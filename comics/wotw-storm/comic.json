@@ -1,0 +1,325 @@
+{
+  "slug": "wotw-storm",
+  "title": "In the Storm",
+  "series": "The War of the Worlds, Book One, Chapter X",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "style": "Soot-black Victorian ink, lit by lightning",
+  "speakers": {
+    "narrator_speech": "The narrator"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/wotw-storm",
+  "blurb": "Driving home at midnight through a thunderstorm, a man sees by lightning what has climbed out of the pit on Horsell Common.",
+  "work": "The War of the Worlds",
+  "theme": {
+    "atmosphere": "rain",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "Soot-black ink, lit by lightning",
+    "motif": "tripod"
+  },
+  "parts": [
+    {
+      "title": "The War of the Worlds, Book One, Chapter X",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "wotw-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "see": "Night outside a brick house. The narrator climbs up into the dog cart, its two lamps lit. His wife stands in the bright doorway, watching, her face very white.",
+      "shot": "Medium long shot from the lane.",
+      "light": "DARK, with warm lamplight from the doorway shown as white.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was nearly eleven when I started to return.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Her face, I remember, was very white as we parted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "wotw-p02.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "see": "The dog cart small on a dark country road. Along the western horizon, a blood-red glow under fast-driving black clouds and smoke.",
+      "shot": "Long shot from behind the cart.",
+      "light": "DARK, with RED on the horizon.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw along the western horizon a blood-red glow, which as I drew nearer, crept slowly up the sky.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "wotw-p03.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "see": "The black silhouette of a hill with tree-tops and roofs, sharp against the red sky. A thin streak of green fire falls through the clouds into a field.",
+      "shot": "Long shot looking up the hill.",
+      "light": "DARK, RED behind the hill, one GREEN streak.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I heard midnight pealing out from Pyrford Church behind me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the third falling star!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "wotw-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "see": "The first lightning bursts overhead; the horse rears and bolts down the hill, the cart bouncing behind, the narrator hauling on the reins.",
+      "shot": "Medium shot, side-on, full motion.",
+      "light": "FLASH, in VIOLET.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The thunder burst like a rocket overhead.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The horse took the bit between his teeth and bolted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "wotw-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "see": "Almost total darkness. On the far slope, something big and wet catches a gleam, like a shining roof, but it is moving.",
+      "shot": "Long shot across the valley.",
+      "light": "DARK: only a gleam of white on the shape.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At first I took it for the wet roof of a house.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "wotw-p06.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "see": "The fighting machine revealed in full on the hillside, taller than the houses, striding over young pine trees and smashing them aside. A brick orphanage on the crest behind.",
+      "shot": "Low angle from the road.",
+      "light": "FLASH: stark black and white.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And this Thing I saw! How can I describe it?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A monstrous tripod, higher than many houses, striding over the young pine trees.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "wotw-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "see": "The next flash: the machine much nearer, heeling over with two feet in the air, mid-stride, like a tilted stool bowled along the ground.",
+      "shot": "Long shot, the machine tilted dramatically.",
+      "light": "FLASH.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Can you imagine a milking stool tilted and bowled violently along the ground?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "wotw-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "see": "Pine trees ahead snap and fly apart as a second machine bursts through the wood, rushing straight at the viewer. The horse's head in the foreground.",
+      "shot": "Head-on, from just behind the horse's ears.",
+      "light": "FLASH.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I was galloping hard to meet it!",
+          "box": {
+            "band": "bottom",
+            "x": 30,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "wotw-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "see": "The dog cart overturned on top of the horse, shafts snapped, a wheel in the air. The narrator flung sideways into a shallow pool of water.",
+      "shot": "Medium shot, side-on.",
+      "light": "FLASH.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "CRASH",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "wotw-p10.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "see": "The narrator crouches under a gorse bush, soaked, feet in the water. High above him, the colossal machine strides past. Beside him, the cart's wheel still spins.",
+      "shot": "Very low angle from the narrator's hiding place, looking up.",
+      "light": "FLASH fading to DARK.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another moment the colossal mechanism went striding by me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ],
+  "ambient": null
+}

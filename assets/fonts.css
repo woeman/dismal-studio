@@ -1,0 +1,28 @@
+/* Free typefaces under the SIL Open Font License, bundled locally so nothing is fetched from elsewhere. */
+@font-face{font-family:'IM Fell English';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/im-fell-english-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'IM Fell English';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/im-fell-english-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'IM Fell English SC';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/im-fell-english-sc-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/eb-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/eb-garamond-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'EB Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/eb-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/cinzel-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/cinzel-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/cinzel-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Cinzel Decorative';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/cinzel-decorative-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/cormorant-garamond-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url('fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:swap;src:url('fonts/cormorant-garamond-latin-600-italic.woff2') format('woff2');}
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/alegreya-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Alegreya';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/alegreya-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'Alegreya';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/alegreya-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Cardo';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/cardo-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Cardo';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/cardo-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'Cardo';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/cardo-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/marcellus-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/old-standard-tt-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Old Standard TT';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/old-standard-tt-latin-400-italic.woff2') format('woff2');}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/old-standard-tt-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/playfair-display-sc-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/playfair-display-sc-latin-700-normal.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display SC';font-style:normal;font-weight:900;font-display:swap;src:url('fonts/playfair-display-sc-latin-900-normal.woff2') format('woff2');}
