@@ -29,7 +29,7 @@
     { id: "nero-marble", name: "Nero Marble", display: "Playfair Display SC", ui: "EB Garamond",
       colours: { bg: "#0b0b0c", bg2: "#1c1c1e", ink: "#f2f0ec", muted: "#a3a3a6", accent: "#d9dcdf" } },
   ];
-  const settings = Object.assign({ textSize: 1, fade: true, motion: true, theme: THEMES[0].id }, store.get("settings", {}));
+  const settings = Object.assign({ textSize: 1, fade: true, motion: true, theme: THEMES[0].id, mode: "scroll" }, store.get("settings", {}));
   const house = () => THEMES.find((t) => t.id === settings.theme) || THEMES[0];
   function applyHouse() {
     const h = house();
@@ -40,6 +40,7 @@
   }
   function applySettings() {
     applyHouse();
+    body.dataset.mode = settings.mode === "page" ? "page" : "scroll";
     document.documentElement.style.setProperty("--ts", settings.textSize);
     body.dataset.fade = settings.fade ? "on" : "off";
     body.dataset.motion = settings.motion && !reduceMotion() ? "on" : "off";
@@ -348,6 +349,11 @@
           <div class="themes" role="group" aria-labelledby="th-l">${THEMES.map((t) => `<button type="button" class="theme-pick" data-theme="${t.id}" aria-pressed="${t.id === house().id}" style="background-image:url('assets/themes/${t.id}/shelf-wide.webp');--pick-font:'${t.display}', serif"><span>${esc(t.name)}</span></button>`).join("")}</div>
         </div>
         <div class="setting">
+          <span class="label" id="md-l">Reading</span>
+          <div class="seg two" role="group" aria-labelledby="md-l">${[["scroll", "Scroll down"], ["page", "Page by page"]].map(([v, l]) => `<button type="button" data-mode="${v}" aria-pressed="${(settings.mode || "scroll") === v}">${l}</button>`).join("")}</div>
+          <span class="hint">Page by page shows one panel at a time. Tap or click the right side for the next, the left side to go back, swipe on a phone, or use the arrow keys.</span>
+        </div>
+        <div class="setting">
           <span class="label" id="ts-l">Text size</span>
           <div class="seg" role="group" aria-labelledby="ts-l">${sizes.map(([v, l], i) => `<button type="button" class="a${i + 1}" data-ts="${v}" aria-pressed="${Math.abs(settings.textSize - v) < .01}">${l}</button>`).join("")}</div>
           <div class="preview words"><div class="caption">The words in every caption and bubble change size.</div><div class="bubble">Like this!</div></div>
@@ -379,6 +385,8 @@
     el.addEventListener("click", (e) => {
       const ts = e.target.closest("[data-ts]");
       if (ts) { settings.textSize = parseFloat(ts.dataset.ts); $$("[data-ts]", el).forEach((b) => b.setAttribute("aria-pressed", b === ts)); applySettings(); Reader.relayout(); }
+      const md = e.target.closest("[data-mode]");
+      if (md) { settings.mode = md.dataset.mode; $$("[data-mode]", el).forEach((b) => b.setAttribute("aria-pressed", b === md)); applySettings(); Reader.setMode(); }
       const th = e.target.closest("[data-theme]");
       if (th) { settings.theme = th.dataset.theme; $$("[data-theme]", el).forEach((b) => b.setAttribute("aria-pressed", b === th)); applySettings(); if (!storyTheme) applyTheme(null); }
       const tg = e.target.closest("[data-toggle]");
@@ -400,6 +408,8 @@
   /* ---------- The reader ---------- */
   const Reader = (() => {
     let comic = null, io = null, ro = null, saveT = 0, current = null, lastY = 0, quietUntil = 0;
+    let pages = [], pageI = 0, touch = null;
+    const paged = () => body.dataset.mode === "page";
     function placeholderClass(c, p) {
       const kind = (c.theme && c.theme.placeholder) || "hatch";
       const L = (p.light || "").toLowerCase();
@@ -447,7 +457,8 @@
         }
       });
       if (insc.length) over.push(`<div class="insc" style="--x:${inscBox.x ?? 6}%;--y:${inscBox.y ?? 30}%;--w:${inscBox.w ?? 88}%">${insc.join("")}</div>`);
-      return `<figure class="panel" id="${esc(p.id)}" data-n="${n}">
+      const [aw, ah] = aspect(p).split("/").map(Number);
+      return `<figure class="panel" id="${esc(p.id)}" data-n="${n}" style="--arn:${(aw / ah).toFixed(4)}">
         <div class="panel-inner words">
           ${top.length ? `<div class="cap-band top">${top.join("")}</div>` : ""}
           <div class="stage" style="--ar:${aspect(p)}">
@@ -523,7 +534,7 @@
             <h1>${esc(c.title)}</h1>
             <p class="o-by">${esc(c.author)}</p>
             <p class="o-src">${esc(c.source)}</p>
-            <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
+            <div class="scroll-cue" aria-hidden="true"><span class="cue-scroll">Scroll</span><span class="cue-page">Tap, swipe or press →</span><i></i></div>
           </header>
           <div class="panels">${c.panels.map((p, i) => panelHTML(c, p, i + 1)).join("")}</div>
           <footer class="ending">
@@ -534,10 +545,31 @@
           </footer>
         </article>
         <div class="where" aria-live="polite"></div>
+        <button class="pg prev" type="button" aria-label="Previous panel">${ICON.back}</button>
+        <button class="pg next" type="button" aria-label="Next panel">${ICON.back}</button>
         ${contentsHTML(c, startAt)}`;
       bindCommon();
       // Tap the page to show or hide the top bar, as in most reading apps
-      $(".story").addEventListener("click", (e) => { if (e.target.closest("a, button")) return; const bar = $(".bar"); if (bar) bar.classList.toggle("hide"); });
+      // Page by page: tap the right side for the next panel, the left for the one before.
+      $(".story").addEventListener("click", (e) => {
+        if (e.target.closest("a, button")) return;
+        if (paged()) { showPage(pageI + (e.clientX < innerWidth * .33 ? -1 : 1), e.clientX < innerWidth * .33 ? -1 : 1); return; }
+        const bar = $(".bar"); if (bar) bar.classList.toggle("hide");
+      });
+      $(".pg.prev").addEventListener("click", () => showPage(pageI - 1, -1));
+      $(".pg.next").addEventListener("click", () => showPage(pageI + 1, 1));
+      const st = $(".story");
+      st.addEventListener("touchstart", (e) => { touch = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() } : null; }, { passive: true });
+      st.addEventListener("touchend", (e) => {
+        if (!touch || !paged()) return;
+        const dx = e.changedTouches[0].clientX - touch.x, dy = e.changedTouches[0].clientY - touch.y;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4 && Date.now() - touch.t < 700) {
+          if (e.cancelable) e.preventDefault();
+          showPage(pageI + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+        }
+        touch = null;
+      });
+      pages = [$(".opening"), ...$$(".panel"), $(".ending")];
       const panels = $$(".panel");
       ro = new ResizeObserver((entries) => entries.forEach((e) => layout(e.target.closest(".panel"))));
       panels.forEach((f) => ro.observe(f.querySelector(".stage")));
@@ -547,8 +579,12 @@
       panels.forEach((f) => io.observe(f));
       if (!settings.fade) panels.forEach((f) => f.classList.add("seen"));
       document.fonts && document.fonts.ready.then(relayout);
-      requestAnimationFrame(() => { relayout(); if (startAt && startAt !== "start") goTo(startAt, false); else scrollTo(0, 0); onScroll(); });
+      requestAnimationFrame(() => {
+        if (paged()) { const i = startAt && startAt !== "start" ? pages.findIndex((el) => el.id === startAt) : 0; showPage(Math.max(i, 0)); return; }
+        relayout(); if (startAt && startAt !== "start") goTo(startAt, false); else scrollTo(0, 0); onScroll();
+      });
       addEventListener("scroll", onScroll, { passive: true });
+      addEventListener("keydown", onKey);
     }
     function nextHTML(c) {
       if (!shelf) return "";
@@ -558,15 +594,63 @@
       const nc = comics[nxt.slug];
       return `<a class="btn primary" href="#/c/${esc(nxt.slug)}">Next: ${esc(nc ? nc.title : "the next comic")}</a>`;
     }
+    function showPage(i, dir = 0) {
+      if (!comic || !pages.length) return;
+      i = clamp(i, 0, pages.length - 1);
+      if (i === pageI && pages[i].classList.contains("on")) return;
+      const el = pages[i];
+      pages.forEach((p, k) => { p.classList.toggle("on", k === i); p.classList.remove("from-left", "from-right"); });
+      if (dir) el.classList.add(dir > 0 ? "from-right" : "from-left");
+      pageI = i;
+      el.classList.add("seen");
+      const st = $(".story"); if (st) st.scrollTop = 0;
+      if (el.classList.contains("panel")) requestAnimationFrame(() => layout(el));
+      const prev = $(".pg.prev"), next = $(".pg.next");
+      if (prev) prev.disabled = i === 0;
+      if (next) next.disabled = i === pages.length - 1;
+      const p = pages.length > 1 ? i / (pages.length - 1) : 0;
+      const prog = $(".progress"); if (prog) prog.style.setProperty("--p", p.toFixed(4));
+      if (comic.theme && comic.theme.atmosphere === "embers") document.documentElement.style.setProperty("--depth", p.toFixed(3));
+      const where = $(".where");
+      const n = el.classList.contains("panel") ? +el.dataset.n : 0;
+      if (where) { if (n) where.innerHTML = `Panel <b>${n}</b> of ${comic.panels.length}`; where.classList.toggle("hide", !n); }
+      if (n) { current = el.id; $$(".drawer a[data-panel]").forEach((a) => a.classList.toggle("here", a.dataset.panel === current)); }
+      const finished = i === pages.length - 1;
+      if (current) store.set("place:" + comic.slug, { panel: finished ? comic.panels[0].id : current, finished, at: Date.now() });
+    }
+    function onKey(e) {
+      if (body.dataset.view !== "read" || !comic || e.altKey || e.ctrlKey || e.metaKey) return;
+      if ($(".sheet.open, .drawer.open")) return;
+      if (e.target.closest && e.target.closest("input, textarea, select, button")) { if (e.key === " " || e.key === "Enter") return; }
+      const fwd = ["ArrowRight", "PageDown"], back = ["ArrowLeft", "PageUp"];
+      if (paged()) { fwd.push("ArrowDown", " "); back.push("ArrowUp"); }
+      if (paged() && (e.key === "Home" || e.key === "End")) { e.preventDefault(); showPage(e.key === "Home" ? 0 : pages.length - 1); return; }
+      let d = fwd.includes(e.key) ? 1 : back.includes(e.key) ? -1 : 0;
+      if (!d) return;
+      if (e.key === " " && e.shiftKey) d = -1;
+      e.preventDefault();
+      if (paged()) { showPage(pageI + d, d); return; }
+      // Scrolling: the left and right arrows still jump a whole panel
+      const list = $$(".panel"), at = list.findIndex((f) => f.id === current);
+      const target = list[clamp((at < 0 ? -1 : at) + d, 0, list.length - 1)];
+      if (target) goTo(target.id, true);
+    }
+    function setMode() {
+      if (!comic) return;
+      const bar = $(".bar"); if (bar) bar.classList.remove("hide");
+      if (paged()) { pageI = -1; const i = current ? pages.findIndex((el) => el.id === current) : 0; showPage(Math.max(i, 0)); }
+      else { pages.forEach((p) => p.classList.remove("on", "from-left", "from-right")); requestAnimationFrame(() => { relayout(); if (current) goTo(current, false); onScroll(); }); }
+    }
     function goTo(id, smooth) {
       const el = document.getElementById(id);
       if (!el) return;
+      if (paged()) { showPage(pages.indexOf(el)); return; }
       const y = el.getBoundingClientRect().top + scrollY - (innerHeight > 700 ? 90 : 70);
       quietUntil = performance.now() + 1200;
       scrollTo({ top: y, behavior: smooth && !reduceMotion() ? "smooth" : "auto" });
     }
     function onScroll() {
-      if (body.dataset.view !== "read" || !comic) return;
+      if (body.dataset.view !== "read" || !comic || paged()) return;
       const max = document.documentElement.scrollHeight - innerHeight;
       const p = max > 0 ? clamp(scrollY / max, 0, 1) : 0;
       const prog = $(".progress"); if (prog) prog.style.setProperty("--p", p.toFixed(4));
@@ -596,10 +680,12 @@
     }
     function teardown() {
       removeEventListener("scroll", onScroll);
+      removeEventListener("keydown", onKey);
+      pages = []; pageI = 0;
       if (io) io.disconnect(); if (ro) ro.disconnect(); io = ro = null; comic = null; current = null;
       document.documentElement.style.removeProperty("--depth");
     }
-    return { render, teardown, goTo, relayout };
+    return { render, teardown, goTo, relayout, setMode };
   })();
 
   async function viewRead(slug, startAt) {

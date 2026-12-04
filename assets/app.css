@@ -528,3 +528,37 @@ body[data-house] .drawer::before, body[data-house] .sheet::before { background: 
 .theme-pick[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 8px 26px -10px color-mix(in srgb, var(--accent) 60%, transparent); }
 body[data-house][data-view="shelf"] .studio { filter: drop-shadow(0 2px 0 rgba(0,0,0,.6)) drop-shadow(0 4px 18px rgba(0,0,0,.75)); }
 body[data-house][data-view="shelf"] .shelf-sub { text-shadow: 0 1px 12px rgba(0,0,0,.9); }
+
+/* =====================================================================
+   Page by page (Settings > Reading): one panel on screen at a time.
+   Tap or click right/left, swipe, or use the arrow keys.
+   ===================================================================== */
+.seg.two { grid-template-columns: repeat(2, 1fr); }
+.cue-page { display: none; }
+body[data-mode="page"] .cue-scroll { display: none; }
+body[data-mode="page"] .cue-page { display: inline; }
+.pg { display: none; }
+body[data-mode="page"][data-view="read"] { overflow: hidden; height: 100svh; overscroll-behavior: none; }
+body[data-mode="page"] .story { position: fixed; inset: 0; z-index: 1; max-width: none; padding: 62px 0 58px; overflow-y: auto; overscroll-behavior: contain;
+  display: grid; -webkit-tap-highlight-color: transparent; touch-action: pan-y; }
+body[data-mode="page"] .story .panels { display: contents; }
+body[data-mode="page"] .story > .opening, body[data-mode="page"] .story > .ending, body[data-mode="page"] .story .panel { display: none; grid-area: 1 / 1; margin: 0; }
+body[data-mode="page"] .story .on { display: flex; flex-direction: column; justify-content: center; min-height: 100%; }
+body[data-mode="page"] .story .opening.on, body[data-mode="page"] .story .ending.on { align-items: center; }
+body[data-mode="page"] .panel.on .panel-inner { width: min(var(--col), 100%, calc((100svh - 190px) * var(--arn, 1.5))); margin: 0 auto; }
+body[data-mode="page"] .bar.hide { transform: none; opacity: 1; }
+body[data-motion="on"][data-mode="page"] .story .from-right { animation: pgR .38s var(--ease) both; }
+body[data-motion="on"][data-mode="page"] .story .from-left { animation: pgL .38s var(--ease) both; }
+@keyframes pgR { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+@keyframes pgL { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: none; } }
+@media (hover: hover) and (min-width: 760px) {
+  body[data-mode="page"][data-view="read"] .pg { display: grid; place-items: center; position: fixed; top: 50%; z-index: 20; width: 52px; height: 52px; margin-top: -26px;
+    border-radius: 50%; border: 1px solid var(--hair, var(--line)); background: var(--glass, rgba(10,10,12,.7)); color: var(--ink); cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); opacity: .55; transition: opacity .25s, border-color .25s; }
+  body[data-mode="page"] .pg:hover { opacity: 1; border-color: var(--accent); }
+  body[data-mode="page"] .pg:disabled { opacity: .15; cursor: default; }
+  body[data-mode="page"] .pg svg { width: 22px; height: 22px; }
+  body[data-mode="page"] .pg.prev { left: 18px; }
+  body[data-mode="page"] .pg.next { right: 18px; }
+  body[data-mode="page"] .pg.next svg { transform: scaleX(-1); }
+}
