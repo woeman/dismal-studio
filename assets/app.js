@@ -91,61 +91,92 @@
 
   /* ---------- Covers, drawn in code until real cover art arrives ---------- */
   function motifSVG(motif, c) {
-    const a = c.accent, ink = c.ink, bg = c.bg, bg2 = c.bg2;
-    const hatch = (id, col, op) => `<pattern id="${id}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="${col}" stroke-opacity="${op}" stroke-width="1"/></pattern>`;
+    const a = c.accent, ink = c.ink;
+    const svg = (inner) => `<svg class="motif" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${inner}</svg>`;
+    const rnd = (seed) => () => (seed = (seed * 16807) % 2147483647) / 2147483647;
     switch (motif) {
-      case "gate": return `<svg class="motif" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>${hatch("h1", ink, .16)}<radialGradient id="g1" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="${a}" stop-opacity=".95"/><stop offset=".35" stop-color="${a}" stop-opacity=".35"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
-        <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${bg2}"/><stop offset="1" stop-color="#000"/></linearGradient></defs>
-        <rect width="200" height="300" fill="url(#g2)"/><rect width="200" height="300" fill="url(#h1)"/>
-        <path d="M30 300V118Q30 52 100 40Q170 52 170 118V300Z" fill="#0a0806" stroke="${ink}" stroke-opacity=".5" stroke-width="1.2"/>
-        <path d="M58 300V132Q58 84 100 76Q142 84 142 132V300Z" fill="#000"/>
-        <ellipse cx="100" cy="230" rx="70" ry="110" fill="url(#g1)"/>
-        <rect x="44" y="96" width="112" height="14" fill="none" stroke="${ink}" stroke-opacity=".4"/>
-        <g stroke="${ink}" stroke-opacity=".34" stroke-width="1">${[[52,70],[74,96],[99,112],[115,146],[60,82],[86,124],[128,140]].map(([x1,x2], i) => `<line x1="${x1}" y1="${i < 4 ? 101 : 105.5}" x2="${x2}" y2="${i < 4 ? 101 : 105.5}"/>`).join("")}</g>
-        <g fill="#000"><path d="M93 268c0-6 3-10 4-10s4 4 4 10v14h-8z"/><circle cx="97" cy="254" r="3"/><path d="M104 270c0-5 2-8 3-8s3 3 3 8v12h-6z"/><circle cx="107" cy="258" r="2.4"/></g>
-      </svg>`;
-      case "moon": return `<svg class="motif" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs><radialGradient id="m1" cx="62%" cy="26%" r="50%"><stop offset="0" stop-color="#cfe6e1" stop-opacity=".35"/><stop offset="1" stop-color="#cfe6e1" stop-opacity="0"/></radialGradient>
-        <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16303a"/><stop offset=".55" stop-color="${bg2}"/><stop offset="1" stop-color="#03080a"/></linearGradient>
-        <mask id="mm"><rect width="200" height="300" fill="#fff"/><circle cx="132" cy="70" r="27" fill="#000"/></mask></defs>
-        <rect width="200" height="300" fill="url(#m2)"/><rect width="200" height="300" fill="url(#m1)"/>
-        <circle cx="122" cy="78" r="30" fill="#f3efe0" mask="url(#mm)"/>
-        <circle cx="117" cy="104" r="1.8" fill="#fff"/><circle cx="117" cy="104" r="5" fill="#fff" opacity=".18"/>
-        <path d="M40 150q22-18 44-6q8 4 16 2q8-2 16-10q20 2 42-6q-20 14-40 18q-10 2-18 10q-6-6-14-6q-22-4-46-2z" fill="#e9eee9" opacity=".92"/>
-        ${[0,1,2,3,4,5,6].map(i => `<path d="M-10 ${214+i*13} q25 -${6-i*.6} 55 0 t55 0 t55 0 t55 0" fill="none" stroke="#cfe6e1" stroke-opacity="${.32 - i*.035}" stroke-width="1"/>`).join("")}
-        <path d="M70 244l18-62l2 0l-4 62zM88 182l26 40h-24z" fill="#05090b" opacity=".85"/>
-      </svg>`;
-      case "ram": return `<svg class="motif" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs><pattern id="mk" width="20" height="14" patternUnits="userSpaceOnUse"><rect width="20" height="14" fill="${a}"/><path d="M1 13V1h11v8H5V5h4" fill="none" stroke="#120c08" stroke-width="1.8"/><path d="M12 13h7V1" fill="none" stroke="#120c08" stroke-width="1.8"/></pattern>
-        <radialGradient id="r1" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="${a}" stop-opacity=".18"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient></defs>
-        <rect width="200" height="300" fill="#120c08"/><rect width="200" height="300" fill="url(#r1)"/>
-        <rect y="40" width="200" height="14" fill="url(#mk)"/>
-        <g transform="translate(0 16)"><path d="M24 128Q100 64 176 128Q100 192 24 128Z" fill="${a}"/>
-        <circle cx="100" cy="128" r="34" fill="#120c08"/><circle cx="100" cy="128" r="22" fill="${a}" opacity=".9"/><circle cx="100" cy="128" r="11" fill="#120c08"/>
-        <circle cx="94" cy="121" r="3.5" fill="#f3dfc3"/>
-        <path d="M24 128Q100 64 176 128" fill="none" stroke="#120c08" stroke-width="3"/>
-        ${[0,1,2,3,4,5,6,7,8].map(i => `<line x1="${40+i*15}" y1="${108 - Math.sin((i/8)*Math.PI)*22}" x2="${36+i*15.5}" y2="${96 - Math.sin((i/8)*Math.PI)*28}" stroke="${a}" stroke-width="2" stroke-linecap="round"/>`).join("")}</g>
-      </svg>`;
-      case "tripod": return `<svg class="motif" viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs><radialGradient id="t1" cx="50%" cy="100%" r="70%"><stop offset="0" stop-color="${a}" stop-opacity=".95"/><stop offset=".45" stop-color="${a}" stop-opacity=".35"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
-        <linearGradient id="t2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1c1b"/><stop offset="1" stop-color="#050505"/></linearGradient></defs>
-        <rect width="200" height="300" fill="url(#t2)"/><rect y="90" width="200" height="160" fill="url(#t1)"/>
-        <g stroke="#ecebe6" stroke-opacity=".14" stroke-width=".8">${Array.from({length: 26}, (_, i) => `<line x1="${i*9-20}" y1="0" x2="${i*9+20}" y2="300"/>`).join("")}</g>
-        <path d="M162 34l-14 44l11 2l-20 42l5-34l-11-2l12-52z" fill="#f4f1ff" opacity=".88"/><path d="M162 34l-14 44l11 2l-20 42l5-34l-11-2l12-52z" fill="none" stroke="#b9a8ff" stroke-opacity=".5" stroke-width="3" filter="blur(2px)"/>
-        <g fill="#050505"><path d="M72 104q28-26 58 0l-4 12h-50z"/>
-        <path d="M80 116l-34 128h5l34-122zM100 116l2 128h5l-2-128zM120 116l38 124h5l-38-126z"/>
-        <path d="M86 118q-4 30 -14 46q12-14 16-44zM112 118q8 26 20 38q-14-10 -18-38z" opacity=".9"/></g>
-        <rect x="88" y="106" width="22" height="3" fill="${a}" opacity=".85"/>
-        <path d="M0 250q30-8 50-2t46 0t56-4t48 6v50H0z" fill="#030303"/>
-      </svg>`;
-      default: return `<svg class="motif" viewBox="0 0 200 300" aria-hidden="true"><rect width="200" height="300" fill="${bg}"/></svg>`;
+      case "gate": {
+        const r = rnd(7);
+        const sparks = Array.from({ length: 34 }, () => { const x = 52 + r() * 96, y = 70 + r() * 190, s = r(); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(s * 1.1 + .25).toFixed(2)}" fill="#ffc48a" opacity="${(s * .7 + .15).toFixed(2)}"/>`; }).join("");
+        return svg(`<defs>
+          <radialGradient id="gt-fire" cx="50%" cy="88%" r="62%"><stop offset="0" stop-color="#ffd7a0"/><stop offset=".12" stop-color="#ff8a3a"/><stop offset=".38" stop-color="#b8320c" stop-opacity=".85"/><stop offset=".75" stop-color="#3a0c05" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+          <linearGradient id="gt-stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${ink}" stop-opacity=".08"/><stop offset=".5" stop-color="${ink}" stop-opacity=".55"/><stop offset="1" stop-color="${ink}" stop-opacity=".08"/></linearGradient>
+          <linearGradient id="gt-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".75"/><stop offset=".5" stop-color="#000" stop-opacity="0"/></linearGradient>
+          <filter id="gt-blur"><feGaussianBlur stdDeviation="6"/></filter></defs>
+          <rect width="200" height="300" fill="url(#gt-shade)"/>
+          <path d="M56 300V136C56 96 76 66 100 50C124 66 144 96 144 136V300Z" fill="#050302"/>
+          <path d="M56 300V136C56 96 76 66 100 50C124 66 144 96 144 136V300Z" fill="url(#gt-fire)"/>
+          <ellipse cx="100" cy="262" rx="58" ry="40" fill="#ff7a2e" opacity=".35" filter="url(#gt-blur)"/>
+          <g fill="none" stroke="url(#gt-stone)" stroke-width=".7">
+            <path d="M40 300V130C40 82 66 46 100 28C134 46 160 82 160 130V300"/>
+            <path d="M48 300V133C48 89 71 56 100 39C129 56 152 89 152 133V300"/>
+            <path d="M56 300V136C56 96 76 66 100 50C124 66 144 96 144 136V300" stroke-width="1.1"/>
+            ${[0, 1, 2, 3, 4, 5, 6].map((i) => { const t = (i + 1) / 8, ang = Math.PI * (1 - t); const cx = 100, cy = 136, rx = 52, ry = 96; const x1 = cx + Math.cos(ang) * 44, y1 = cy - Math.sin(ang) * 86, x2 = cx + Math.cos(ang) * 60, y2 = cy - Math.sin(ang) * 106; return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}"/>`; }).join("")}
+          </g>
+          <g stroke="${ink}" stroke-opacity=".28" stroke-width=".6">${[0, 1, 2].map((i) => `<path d="M${68 + i * 2} ${104 + i * 5}H${132 - i * 2}" stroke-dasharray="${[5, 2, 9, 3, 4, 2][i] || 4} 2"/>`).join("")}</g>
+          ${sparks}`);
+      }
+      case "moon": {
+        const swell = Array.from({ length: 16 }, (_, i) => { const y = 196 + i * 6.5 + i * i * .25; return `<path d="M-10 ${y.toFixed(1)}q30 -${(2.6 - i * .1).toFixed(2)} 60 0t60 0t60 0t60 0" fill="none" stroke="#d7ece6" stroke-opacity="${(.22 - i * .012).toFixed(3)}" stroke-width=".55"/>`; }).join("");
+        return svg(`<defs>
+          <radialGradient id="mn-halo" cx="64%" cy="24%" r="46%"><stop offset="0" stop-color="#e6f3ef" stop-opacity=".42"/><stop offset=".35" stop-color="#9cc7c0" stop-opacity=".14"/><stop offset="1" stop-color="#9cc7c0" stop-opacity="0"/></radialGradient>
+          <radialGradient id="mn-disc" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#fbf8ee"/><stop offset=".7" stop-color="#dfe3d8"/><stop offset="1" stop-color="#b9c3bd"/></radialGradient>
+          <mask id="mn-m"><rect width="200" height="300" fill="#fff"/><circle cx="140" cy="64" r="22" fill="#000"/></mask>
+          <linearGradient id="mn-path" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f2ee" stop-opacity=".5"/><stop offset="1" stop-color="#e8f2ee" stop-opacity="0"/></linearGradient>
+          <linearGradient id="mn-bird" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7f2"/><stop offset="1" stop-color="#9fb4b0"/></linearGradient><filter id="mn-soft"><feGaussianBlur stdDeviation="1.6"/></filter></defs>
+          <rect width="200" height="300" fill="url(#mn-halo)"/>
+          <circle cx="128" cy="72" r="25" fill="url(#mn-disc)" mask="url(#mn-m)"/>
+          <circle cx="128" cy="72" r="25" fill="none" stroke="#e6f3ef" stroke-opacity=".12" stroke-width="10" mask="url(#mn-m)" filter="url(#mn-soft)"/>
+          <path d="M104 196L118 196L150 300L74 300Z" fill="url(#mn-path)" opacity=".35"/>
+          ${swell}
+          <path d="M48 142C64 133 78 131 91 136C95 138 98 139 101 138.4C104 137.6 107 135.6 111 133C125 125 142 121 160 123C145 126 131 131 119 139C113 143 107 145.6 101 146.2C97 146.6 93 145 89 143C76 137.4 63 138 48 142Z" fill="url(#mn-bird)" opacity=".82"/>
+          <path d="M84 196L90 160L91 160L92 196M76 182Q90 176 104 182L92 172Z" fill="#020607" opacity=".85"/>`);
+      }
+      case "ram": {
+        const key = (y) => `<g fill="none" stroke="${a}" stroke-width=".8" stroke-opacity=".75">${Array.from({ length: 12 }, (_, i) => `<path d="M${i * 18 - 4} ${y + 10}V${y}h12v7h-7v-3h3"/>`).join("")}<path d="M-10 ${y - 4}H210M-10 ${y + 14}H210" stroke-width=".5"/></g>`;
+        const rays = Array.from({ length: 48 }, (_, i) => { const t = (i / 48) * Math.PI * 2, r1 = 17, r2 = 28; return `<path d="M${(100 + Math.cos(t) * r1).toFixed(1)} ${(146 + Math.sin(t) * r1).toFixed(1)}L${(100 + Math.cos(t) * r2).toFixed(1)} ${(146 + Math.sin(t) * r2).toFixed(1)}"/>`; }).join("");
+        return svg(`<defs>
+          <radialGradient id="rm-glow" cx="50%" cy="49%" r="40%"><stop offset="0" stop-color="${a}" stop-opacity=".38"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
+          <radialGradient id="rm-iris" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#f0a060"/><stop offset=".6" stop-color="${a}"/><stop offset="1" stop-color="#5a2208"/></radialGradient>
+          <clipPath id="rm-lid"><path d="M30 146Q100 92 170 146Q100 200 30 146Z"/></clipPath></defs>
+          <rect width="200" height="300" fill="url(#rm-glow)"/>
+          ${key(44)}
+          <path d="M30 146Q100 92 170 146Q100 200 30 146Z" fill="#0b0604"/>
+          <g clip-path="url(#rm-lid)">
+            <circle cx="100" cy="146" r="30" fill="url(#rm-iris)"/>
+            <g stroke="#1a0a03" stroke-opacity=".55" stroke-width=".6">${rays}</g>
+            <circle cx="100" cy="146" r="12" fill="#070302"/>
+            <circle cx="93" cy="139" r="3.2" fill="#fbe6cc" opacity=".9"/>
+          </g>
+          <g fill="none" stroke="${a}" stroke-opacity=".9" stroke-width=".9"><path d="M30 146Q100 92 170 146Q100 200 30 146Z"/><path d="M22 146Q100 80 178 146" stroke-opacity=".45" stroke-width=".6"/><path d="M26 152Q100 210 174 152" stroke-opacity=".3" stroke-width=".5"/></g>`);
+      }
+      case "tripod": {
+        const r = rnd(11);
+        const rain = Array.from({ length: 70 }, () => { const x = r() * 240 - 30, y = r() * 300, l = 10 + r() * 22; return `<path d="M${x.toFixed(1)} ${y.toFixed(1)}l${(l * .22).toFixed(1)} ${l.toFixed(1)}"/>`; }).join("");
+        return svg(`<defs>
+          <radialGradient id="tp-fire" cx="50%" cy="100%" r="75%"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".8"/><stop offset=".35" stop-color="${a}" stop-opacity=".45"/><stop offset="1" stop-color="${a}" stop-opacity="0"/></radialGradient>
+          <radialGradient id="tp-flash" cx="80%" cy="8%" r="60%"><stop offset="0" stop-color="#e9e4ff" stop-opacity=".35"/><stop offset="1" stop-color="#e9e4ff" stop-opacity="0"/></radialGradient>
+          <filter id="tp-glow"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+          <rect width="200" height="300" fill="url(#tp-flash)"/>
+          <rect y="120" width="200" height="140" fill="url(#tp-fire)"/>
+          <g stroke="#e8e6f2" stroke-opacity=".13" stroke-width=".5">${rain}</g>
+          <g fill="none" stroke-linecap="round"><path d="M168 0L160 26L166 30L150 66L154 70L142 96M160 26L176 44M150 66L138 72" stroke="#c9bcff" stroke-width="2.4" stroke-opacity=".5" filter="url(#tp-glow)"/><path d="M168 0L160 26L166 30L150 66L154 70L142 96M160 26L176 44M150 66L138 72" stroke="#fbfaff" stroke-width=".7"/></g>
+          <g fill="#030303">
+            <path d="M80 106Q100 88 122 104Q126 108 122 112L80 114Q74 110 80 106Z"/>
+            <path d="M84 113L52 252L54.5 252L88 114ZM100 114L101 252L103.5 252L104 114ZM116 112L152 248L154.5 248L120 112Z"/>
+            <path d="M90 115Q84 140 72 154M110 115Q118 136 130 146" stroke="#030303" stroke-width="1" fill="none"/>
+          </g>
+          <path d="M80 106Q100 88 122 104" fill="none" stroke="#ff8a6a" stroke-opacity=".35" stroke-width=".7"/>
+          <rect x="94" y="107" width="14" height="1.6" fill="#ff4a2a"/><rect x="90" y="106" width="22" height="3.5" fill="#ff4a2a" opacity=".3" filter="url(#tp-glow)"/>
+          <path d="M0 252Q40 244 80 250T150 246T200 250V300H0Z" fill="#020202"/>`);
+      }
+      default: return svg(`<rect width="200" height="300" fill="${c.bg}"/>`);
     }
   }
   function coverHTML(c, big = false) {
     const t = c.theme || DEFAULT_THEME;
     const art = c.cover ? `<img class="cover-art" src="comics/${esc(c.slug)}/${esc(c.cover)}" alt="">` : motifSVG(t.motif, t.colours || DEFAULT_THEME.colours);
-    return `<div class="cover${big ? " big" : ""}" style="${coverVars(t)}">
+    return `<div class="cover${big ? " big" : ""}" data-motif="${esc(t.motif || "")}" style="${coverVars(t)}">
       ${art}
       ${c.sampler ? '<span class="c-flag">Sampler</span>' : ""}
       <div class="c-text"><p class="c-series">${esc(c.work || c.series)}</p><h3 class="c-title">${esc(c.title)}</h3><p class="c-author">${esc(c.author)}</p></div>
