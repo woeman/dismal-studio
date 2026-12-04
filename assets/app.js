@@ -262,7 +262,7 @@
     main.innerHTML = `
       <div class="wrap">
         <header class="shelf-head fade-up">
-          <img class="studio-mark" src="assets/icons/mark.webp" alt="" width="84" height="84">
+          <img class="studio-mark" src="assets/icons/mark.webp" alt="" width="81" height="120">
           <h1 class="studio"><span class="the">The</span>Dismal Studio</h1>
           <i class="house-divider" aria-hidden="true"></i>
           <p class="shelf-sub">Comics adapted from great stories that belong to everyone.</p>

@@ -579,3 +579,7 @@ body[data-motion="on"][data-mode="page"] .story .from-left { animation: pgL .38s
 body[data-mode="page"] .story { -webkit-user-select: none; user-select: none; }
 body[data-mode="page"] .story img { -webkit-user-drag: none; }
 body[data-mode="page"] .story.dragging { cursor: grabbing; }
+
+/* The studio mark: the opal quill, a jewel set on the stone */
+.studio-mark { width: clamp(54px, 9vw, 74px); height: auto; border-radius: 0; box-shadow: none;
+  filter: drop-shadow(0 14px 22px rgba(0,0,0,.85)) drop-shadow(0 0 26px rgba(40,170,160,.22)); }
