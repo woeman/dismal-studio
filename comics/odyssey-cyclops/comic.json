@@ -203,13 +203,13 @@
           "speaker": "men",
           "text": "Let us take the cheeses and lambs and make off to the ship!",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 4,
+            "y": 6,
+            "w": 48
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 58,
+            "y": 46
           }
         },
         {
@@ -217,9 +217,9 @@
           "voice": "narrator",
           "text": "But I would not listen to them, for I wanted to see the owner himself.",
           "box": {
-            "band": "top",
+            "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 94
           }
         }
       ],
