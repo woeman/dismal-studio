@@ -448,3 +448,83 @@ body[data-atmos="rain"] { --tex: url("textures/wotw.webp");
 .ph.storm.violet { background: radial-gradient(ellipse at 50% 35%, rgba(255,255,255,.95) 0%, rgba(217,207,245,.85) 35%, rgba(110,86,184,.9) 85%), url("textures/wotw.webp") center / 360px; }
 .ph.storm.green::after { width: 1px; box-shadow: 0 0 10px 1px rgba(110,255,140,.5); }
 .ph::selection { background: transparent; }
+
+/* =====================================================================
+   House themes (Settings > Theme). Each sets the shelf backdrop, the page
+   stone, the cover frame, the ornament and a stone per story, all made
+   in Gemini and prepared by tools/make-themes.py into assets/themes/.
+   ===================================================================== */
+body[data-house="obsidian"] {
+  --house-wide: url("themes/obsidian/shelf-wide.webp"); --house-tall: url("themes/obsidian/shelf-tall.webp");
+  --house-tex: url("themes/obsidian/texture.webp"); --house-divider: url("themes/obsidian/divider.webp"); --divider-ar: 9.28;
+  --house-frame: url("themes/obsidian/frame.webp"); --frame-slice: 36 38 42 37; --frame-w: 4.2% 6.8% 4.9% 6.6%;
+  --s-dante: url("themes/obsidian/story-dante.webp"); --s-mariner: url("themes/obsidian/story-mariner.webp");
+  --s-odyssey: url("themes/obsidian/story-odyssey.webp"); --s-wotw: url("themes/obsidian/story-wotw.webp");
+  --studio-grad: linear-gradient(180deg, #f6efe2 0%, #d9cdb6 45%, #9c8f78 52%, #e7dcc6 100%);
+}
+body[data-house="kintsugi"] {
+  --house-wide: url("themes/kintsugi/shelf-wide.webp"); --house-tall: url("themes/kintsugi/shelf-tall.webp");
+  --house-tex: url("themes/kintsugi/texture.webp"); --house-divider: url("themes/kintsugi/divider.webp"); --divider-ar: 16.7;
+  --house-frame: url("themes/kintsugi/frame.webp"); --frame-slice: 39 27 26 29; --frame-w: 4.6% 4.6% 3.1% 4.9%;
+  --s-dante: url("themes/kintsugi/story-dante.webp"); --s-mariner: url("themes/kintsugi/story-mariner.webp");
+  --s-odyssey: url("themes/kintsugi/story-odyssey.webp"); --s-wotw: url("themes/kintsugi/story-wotw.webp");
+  --studio-grad: linear-gradient(180deg, #fbf1da 0%, #e8cf98 46%, #a8803a 54%, #f0dcae 100%);
+}
+body[data-house="nero-marble"] {
+  /* No phone-shaped backdrop yet: the wide one is cropped to fit */
+  --house-wide: url("themes/nero-marble/shelf-wide.webp"); --house-tall: url("themes/nero-marble/shelf-wide.webp");
+  --house-tex: url("themes/nero-marble/texture.webp"); --house-divider: url("themes/nero-marble/divider.webp"); --divider-ar: 5.77;
+  --house-frame: url("themes/nero-marble/frame.webp"); --frame-slice: 34 34 33 35; --frame-w: 4% 5.8% 3.9% 6%;
+  --s-dante: url("themes/nero-marble/story-dante.webp"); --s-mariner: url("themes/nero-marble/story-mariner.webp");
+  --s-odyssey: url("themes/nero-marble/story-odyssey.webp"); --s-wotw: url("themes/nero-marble/story-wotw.webp");
+  --studio-grad: linear-gradient(180deg, #ffffff 0%, #e4e6e9 44%, #8d9095 53%, #eef0f2 100%);
+}
+body[data-house] { --tex: var(--house-tex); --tex-size: 640px; }
+body[data-house][data-atmos="embers"] { --tex: var(--s-dante); }
+body[data-house][data-atmos="fog"] { --tex: var(--s-mariner); }
+body[data-house][data-atmos="meander"] { --tex: var(--s-odyssey); }
+body[data-house][data-atmos="rain"] { --tex: var(--s-wotw); }
+body[data-house] .atmos { background: var(--sheen), var(--light), var(--tex) center top / var(--tex-size) var(--tex-size) repeat, var(--bg); }
+
+/* The shelf sits on the theme's own lit backdrop */
+body[data-house][data-view="shelf"] .atmos { background: var(--house-wide) center top / cover no-repeat, var(--bg); }
+body[data-house][data-view="shelf"] .atmos::before { opacity: .04; }
+body[data-house][data-view="shelf"] .atmos::after { background: radial-gradient(ellipse 120% 90% at 50% 35%, transparent 50%, rgba(0,0,0,.55) 100%); }
+@media (max-aspect-ratio: 4/5) { body[data-house][data-view="shelf"] .atmos { background-image: var(--house-tall); } }
+
+/* Type follows the theme */
+body[data-house] .studio { font-family: var(--f-display); background: var(--studio-grad); -webkit-background-clip: text; background-clip: text; }
+body[data-house] .studio .the, body[data-house] .shelf-label span, body[data-house] .book-title, body[data-house] .cover .c-flag, body[data-house] .sheet h2 { font-family: var(--f-display); }
+body[data-house="kintsugi"] .studio { font-weight: 600; letter-spacing: .1em; }
+body[data-house="nero-marble"] .studio { font-weight: 400; letter-spacing: .1em; }
+
+/* The ornament */
+.house-divider { display: block; width: min(340px, 68%); aspect-ratio: var(--divider-ar, 9); margin: 26px auto 0; background: var(--house-divider) center / contain no-repeat;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.7)); }
+body[data-house="kintsugi"] .house-divider { width: min(300px, 62%); }
+body[data-house="nero-marble"] .house-divider { width: min(240px, 52%); }
+.ending .house-divider { margin: 0 auto 6px; }
+
+/* Covers: the theme's frame laid over each one, and the story's stone behind its art */
+body[data-house] .cover::before { inset: 0; border: 1px solid transparent; border-radius: 0; opacity: 1; z-index: 4;
+  border-image: var(--house-frame) var(--frame-slice) / var(--frame-w) stretch; border-image-outset: 0; }
+body[data-house] .cover { border-radius: 2px; }
+body[data-house] .cover[data-motif="gate"] { background: linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,.15)), var(--s-dante) center / 320px, var(--c-bg); }
+body[data-house] .cover[data-motif="moon"] { background: linear-gradient(180deg, rgba(10,30,36,.35), rgba(0,0,0,.3)), var(--s-mariner) center / 320px, var(--c-bg); }
+body[data-house] .cover[data-motif="ram"] { background: linear-gradient(180deg, rgba(0,0,0,.2), rgba(0,0,0,.4)), var(--s-odyssey) center / 320px, var(--c-bg); }
+body[data-house] .cover[data-motif="tripod"] { background: var(--s-wotw) center / 320px, var(--c-bg); }
+body[data-house] .cover .c-text { padding-bottom: 14%; }
+
+/* Sheets and the contents drawer are cut from the same stone */
+body[data-house] .drawer::before, body[data-house] .sheet::before { background: var(--house-tex) center / 512px; opacity: .6; }
+
+/* Theme picker */
+.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 10px; }
+.theme-pick { position: relative; aspect-ratio: 3 / 2; border: 1px solid var(--hair, var(--line)); border-radius: 10px; overflow: hidden; cursor: pointer; padding: 0;
+  background-color: #111; background-size: cover; background-position: center top; color: #f2ece0; display: flex; align-items: flex-end; justify-content: center;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.04); transition: border-color .25s, box-shadow .25s, transform .25s var(--ease); }
+.theme-pick span { width: 100%; padding: 22px 8px 9px; font-family: var(--pick-font); font-size: 15px; letter-spacing: .08em; background: linear-gradient(to top, rgba(0,0,0,.85), transparent); }
+.theme-pick:hover { transform: translateY(-2px); }
+.theme-pick[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 8px 26px -10px color-mix(in srgb, var(--accent) 60%, transparent); }
+body[data-house][data-view="shelf"] .studio { filter: drop-shadow(0 2px 0 rgba(0,0,0,.6)) drop-shadow(0 4px 18px rgba(0,0,0,.75)); }
+body[data-house][data-view="shelf"] .shelf-sub { text-shadow: 0 1px 12px rgba(0,0,0,.9); }

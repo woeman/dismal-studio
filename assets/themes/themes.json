@@ -1,0 +1,64 @@
+{
+  "kintsugi": {
+    "shelf-wide": true,
+    "shelf-tall": true,
+    "texture": true,
+    "stories": [
+      "dante",
+      "mariner",
+      "odyssey",
+      "wotw"
+    ],
+    "frame": [
+      39,
+      27,
+      26,
+      29
+    ],
+    "divider": [
+      900,
+      54
+    ]
+  },
+  "nero-marble": {
+    "shelf-wide": true,
+    "texture": true,
+    "stories": [
+      "dante",
+      "mariner",
+      "odyssey",
+      "wotw"
+    ],
+    "frame": [
+      34,
+      34,
+      33,
+      35
+    ],
+    "divider": [
+      900,
+      156
+    ]
+  },
+  "obsidian": {
+    "shelf-wide": true,
+    "shelf-tall": true,
+    "texture": true,
+    "stories": [
+      "dante",
+      "mariner",
+      "odyssey",
+      "wotw"
+    ],
+    "frame": [
+      36,
+      38,
+      42,
+      37
+    ],
+    "divider": [
+      900,
+      97
+    ]
+  }
+}

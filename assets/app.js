@@ -20,8 +20,26 @@
     set(key, value) { try { localStorage.setItem("dismal:" + key, JSON.stringify(value)); } catch { /* private mode: fine */ } },
   };
 
-  const settings = Object.assign({ textSize: 1, fade: true, motion: true }, store.get("settings", {}));
+  /* ---------- House themes: the look of the shelf, frames and page stone, chosen in Settings ---------- */
+  const THEMES = [
+    { id: "obsidian", name: "Obsidian", display: "Cinzel", ui: "EB Garamond",
+      colours: { bg: "#08080a", bg2: "#17171b", ink: "#ece3d0", muted: "#9b907d", accent: "#c9a25e" } },
+    { id: "kintsugi", name: "Kintsugi", display: "Cormorant Garamond", ui: "Cardo",
+      colours: { bg: "#111010", bg2: "#22201d", ink: "#ede4d2", muted: "#a59a86", accent: "#d4a64a" } },
+    { id: "nero-marble", name: "Nero Marble", display: "Playfair Display SC", ui: "EB Garamond",
+      colours: { bg: "#0b0b0c", bg2: "#1c1c1e", ink: "#f2f0ec", muted: "#a3a3a6", accent: "#d9dcdf" } },
+  ];
+  const settings = Object.assign({ textSize: 1, fade: true, motion: true, theme: THEMES[0].id }, store.get("settings", {}));
+  const house = () => THEMES.find((t) => t.id === settings.theme) || THEMES[0];
+  function applyHouse() {
+    const h = house();
+    body.dataset.house = h.id;
+    const r = document.documentElement.style;
+    r.setProperty("--f-display", `'${h.display}', 'EB Garamond', Georgia, serif`);
+    r.setProperty("--f-ui", `'${h.ui}', Georgia, serif`);
+  }
   function applySettings() {
+    applyHouse();
     document.documentElement.style.setProperty("--ts", settings.textSize);
     body.dataset.fade = settings.fade ? "on" : "off";
     body.dataset.motion = settings.motion && !reduceMotion() ? "on" : "off";
@@ -62,8 +80,10 @@
   const CAP_ADJ = { "Cormorant Garamond": 1.13, "IM Fell English": 1.04, "Cardo": .96, "Old Standard TT": .95 };
   const SPEECH_ADJ = { "Marcellus": .97, "Alegreya": .98, "Old Standard TT": .95 };
   function fontStack(name, fallback) { return name ? `'${name}', ${fallback}` : null; }
+  let storyTheme = null;
   function applyTheme(theme) {
-    const t = theme || DEFAULT_THEME;
+    storyTheme = theme || null;
+    const t = theme || { colours: house().colours, fonts: {} };
     const c = t.colours || {};
     const r = document.documentElement.style;
     const set = (k, v) => v ? r.setProperty(k, v) : r.removeProperty(k);
@@ -240,6 +260,7 @@
         <header class="shelf-head fade-up">
           <img class="studio-mark" src="assets/icons/icon.svg" alt="" width="84" height="84">
           <h1 class="studio"><span class="the">The</span>Dismal Studio</h1>
+          <i class="house-divider" aria-hidden="true"></i>
           <p class="shelf-sub">Comics adapted from great stories that belong to everyone.</p>
         </header>
         <section aria-labelledby="shelf-label" class="fade-up" style="animation-delay:.12s">
@@ -323,6 +344,10 @@
         <div class="grab"></div>
         <h2 id="settings-h">Settings</h2>
         <div class="setting">
+          <span class="label" id="th-l">Theme</span>
+          <div class="themes" role="group" aria-labelledby="th-l">${THEMES.map((t) => `<button type="button" class="theme-pick" data-theme="${t.id}" aria-pressed="${t.id === house().id}" style="background-image:url('assets/themes/${t.id}/shelf-wide.webp');--pick-font:'${t.display}', serif"><span>${esc(t.name)}</span></button>`).join("")}</div>
+        </div>
+        <div class="setting">
           <span class="label" id="ts-l">Text size</span>
           <div class="seg" role="group" aria-labelledby="ts-l">${sizes.map(([v, l], i) => `<button type="button" class="a${i + 1}" data-ts="${v}" aria-pressed="${Math.abs(settings.textSize - v) < .01}">${l}</button>`).join("")}</div>
           <div class="preview words"><div class="caption">The words in every caption and bubble change size.</div><div class="bubble">Like this!</div></div>
@@ -354,6 +379,8 @@
     el.addEventListener("click", (e) => {
       const ts = e.target.closest("[data-ts]");
       if (ts) { settings.textSize = parseFloat(ts.dataset.ts); $$("[data-ts]", el).forEach((b) => b.setAttribute("aria-pressed", b === ts)); applySettings(); Reader.relayout(); }
+      const th = e.target.closest("[data-theme]");
+      if (th) { settings.theme = th.dataset.theme; $$("[data-theme]", el).forEach((b) => b.setAttribute("aria-pressed", b === th)); applySettings(); if (!storyTheme) applyTheme(null); }
       const tg = e.target.closest("[data-toggle]");
       if (tg) { const k = tg.dataset.toggle; settings[k] = !settings[k]; tg.setAttribute("aria-checked", settings[k]); applySettings(); if (k === "fade") $$(".panel").forEach((p) => p.classList.add("seen")); }
     });
@@ -500,7 +527,7 @@
           </header>
           <div class="panels">${c.panels.map((p, i) => panelHTML(c, p, i + 1)).join("")}</div>
           <footer class="ending">
-            <div class="rule" aria-hidden="true">✦</div>
+            <i class="house-divider" aria-hidden="true"></i>
             <p class="fin">Finis</p>
             <p>${c.sampler ? "That's the end of this sampler scene. The full comic comes later." : "The end."}</p>
             <div class="t-actions" style="margin-top:28px">${nextHTML(c)}<a class="btn" href="#/">Back to the shelf</a></div>
