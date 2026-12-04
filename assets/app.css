@@ -571,7 +571,7 @@ body[data-motion="on"][data-mode="page"] .story .from-left { animation: pgL .38s
 .book.soon .cover { filter: grayscale(1) brightness(.62) contrast(.92); }
 .book.soon .book-title, .book.soon .book-by { opacity: .5; }
 .book.soon:hover .cover { transform: none; }
-.cover .c-flag.soon { top: 50%; transform: translate(-50%, -50%); z-index: 5; opacity: 1; padding: .9em 1.4em .85em 1.7em;
+.cover .c-flag.soon { top: 34%; transform: translate(-50%, -50%); z-index: 5; opacity: 1; padding: .9em 1.4em .85em 1.7em;
   font-size: clamp(9.5px, 1.2vw, 11.5px); letter-spacing: .42em; color: #e9e1d2;
   border-top: 1px solid rgba(233,225,210,.45); border-bottom: 1px solid rgba(233,225,210,.45); background: rgba(0,0,0,.55); }
 
