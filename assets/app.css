@@ -562,3 +562,20 @@ body[data-motion="on"][data-mode="page"] .story .from-left { animation: pgL .38s
   body[data-mode="page"] .pg.next { right: 18px; }
   body[data-mode="page"] .pg.next svg { transform: scaleX(-1); }
 }
+
+/* The studio mark: an engraved gold monogram, no glow */
+.studio-mark { border-radius: 22%; box-shadow: 0 0 0 1px rgba(214,170,94,.22), 0 18px 46px -14px rgba(0,0,0,.95), 0 4px 14px rgba(0,0,0,.7); }
+
+/* Comics that aren't out yet sit on the shelf in grey, and can't be opened */
+.book.soon { cursor: default; }
+.book.soon .cover { filter: grayscale(1) brightness(.62) contrast(.92); }
+.book.soon .book-title, .book.soon .book-by { opacity: .5; }
+.book.soon:hover .cover { transform: none; }
+.cover .c-flag.soon { top: 50%; transform: translate(-50%, -50%); z-index: 5; opacity: 1; padding: .9em 1.4em .85em 1.7em;
+  font-size: clamp(9.5px, 1.2vw, 11.5px); letter-spacing: .42em; color: #e9e1d2;
+  border-top: 1px solid rgba(233,225,210,.45); border-bottom: 1px solid rgba(233,225,210,.45); background: rgba(0,0,0,.55); }
+
+/* Dragging a panel with the mouse */
+body[data-mode="page"] .story { -webkit-user-select: none; user-select: none; }
+body[data-mode="page"] .story img { -webkit-user-drag: none; }
+body[data-mode="page"] .story.dragging { cursor: grabbing; }

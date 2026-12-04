@@ -1,19 +1,21 @@
 {
   "slug": "wotw-storm",
   "title": "In the Storm",
-  "series": "The War of the Worlds, Book One, Chapter X",
+  "series": "The War of the Worlds, Book One, Chapters X and XI",
   "author": "H. G. Wells",
   "source": "First book edition, 1898",
   "style": "Soot-black Victorian ink, lit by lightning",
   "speakers": {
-    "narrator_speech": "The narrator"
+    "narrator": "The narrator",
+    "artilleryman": "The artilleryman"
   },
   "voices": {
-    "narrator": "The narrator, remembering"
+    "narrator": "The narrator, remembering",
+    "second": "The artilleryman, remembering"
   },
   "formatVersion": 1,
   "artFolder": "source-art/wotw-storm",
-  "blurb": "Driving home at midnight through a thunderstorm, a man sees by lightning what has climbed out of the pit on Horsell Common.",
+  "blurb": "Driving home at midnight through a thunderstorm, a man sees by lightning what has climbed out of the pit on Horsell Common, and by dawn his little world is a valley of ashes.",
   "work": "The War of the Worlds",
   "theme": {
     "atmosphere": "rain",
@@ -44,20 +46,64 @@
   },
   "parts": [
     {
-      "title": "The War of the Worlds, Book One, Chapter X",
+      "title": "I. The Drive",
       "start": "p01"
+    },
+    {
+      "title": "II. The Machines",
+      "start": "p09"
+    },
+    {
+      "title": "III. At the Window",
+      "start": "p19"
     }
   ],
-  "sampler": true,
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "The narrator",
+      "file": "wotw-ref-narrator.png"
+    },
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R3",
+      "name": "The artilleryman",
+      "file": "wotw-ref-artilleryman.png"
+    },
+    {
+      "id": "R4",
+      "name": "The horse and dog cart",
+      "file": "wotw-ref-dogcart.png"
+    },
+    {
+      "id": "R5",
+      "name": "The narrator's house",
+      "file": "wotw-ref-house.png"
+    },
+    {
+      "id": "R6",
+      "name": "Maybury Hill and the country",
+      "file": "wotw-ref-country.png"
+    }
+  ],
   "panels": [
     {
       "id": "p01",
       "file": "wotw-p01.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "Night outside a brick house. The narrator climbs up into the dog cart, its two lamps lit. His wife stands in the bright doorway, watching, her face very white.",
-      "shot": "Medium long shot from the lane.",
-      "light": "DARK, with warm lamplight from the doorway shown as white.",
+      "refs": [
+        "R1",
+        "R4"
+      ],
+      "see": "Night outside a brick villa in Leatherhead. A groom has lit both lamps of the dog cart. The narrator swings up onto the seat. His wife stands in the bright open doorway, watching him, very still.",
+      "shot": "Medium long shot from the lane, the doorway a block of light.",
+      "light": "DARK",
       "quietZone": "top",
       "words": [
         {
@@ -73,7 +119,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "Her face, I remember, was very white as we parted.",
+          "text": "My wife stood in the light of the doorway, and watched me until I jumped up into the dog cart.",
           "box": {
             "band": "top",
             "x": 3,
@@ -81,16 +127,115 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1536": "panels/p01-1536.webp"
+        }
+      }
     },
     {
       "id": "p02",
       "file": "wotw-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [],
+      "see": "Close on the wife in the doorway, lit from behind and from the cart lamps, her face pale and set with dread, one hand on the door frame. Behind her in the passage, two cousins stand side by side.",
+      "shot": "Close-up, slightly from below, as the narrator sees her from the cart.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Her face, I remember, was very white as we parted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Had it not been for my promise to the innkeeper, she would, I think, have urged me to stay. Would that I had!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1254": "panels/p02-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "wotw-p03.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "The dog cart small on a dark country road. Along the western horizon, a blood-red glow under fast-driving black clouds and smoke.",
-      "shot": "Long shot from behind the cart.",
-      "light": "DARK, with RED on the horizon.",
+      "refs": [
+        "R1",
+        "R4"
+      ],
+      "see": "The dog cart on a dark country lane between tall hedges of dog-roses, the two lamps throwing pools of light ahead. The narrator leans forward on the seat, reins in hand, eager. Clouds race overhead, though nothing stirs in the hedges.",
+      "shot": "Three-quarter view from the front, the horse trotting towards us.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I had been feverishly excited all day.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I can best express my state of mind by saying that I wanted to be in at the death.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1536": "panels/p03-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "wotw-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R4",
+        "R6"
+      ],
+      "see": "The dog cart very small on a long dark road across open country. Along the whole western horizon, a blood-red glow, with black and red smoke mingling into fast-driving storm clouds.",
+      "shot": "Long shot from behind and above the cart, most of the panel sky.",
+      "light": "RED",
       "quietZone": "top",
       "words": [
         {
@@ -104,22 +249,125 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1536": "panels/p04-1536.webp"
+        }
+      }
     },
     {
-      "id": "p03",
-      "file": "wotw-p03.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "The black silhouette of a hill with tree-tops and roofs, sharp against the red sky. A thin streak of green fire falls through the clouds into a field.",
-      "shot": "Long shot looking up the hill.",
-      "light": "DARK, RED behind the hill, one GREEN streak.",
+      "id": "p05",
+      "file": "wotw-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R4"
+      ],
+      "see": "A deserted village street at night, one lit window. At a corner, a silent knot of villagers stand with their backs to us, staring towards the red glow beyond the roofs. The dog cart swerves past them.",
+      "shot": "Medium shot from behind the villagers.",
+      "light": "DARK",
       "quietZone": "top",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "I heard midnight pealing out from Pyrford Church behind me.",
+          "text": "At the corner of the road to Pyrford a knot of people stood with their backs to me. They said nothing to me as I passed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I do not know what they knew of the things happening beyond the hill.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1254": "panels/p05-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "wotw-p06.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R4",
+        "R6"
+      ],
+      "see": "The road climbs a little hill. Behind the cart, a squat church tower. Ahead, the silhouette of Maybury Hill, its tree-tops and roofs black and sharp against a red sky. The trees beside the road shiver in the first gust of the storm.",
+      "shot": "Long shot looking up the road, the hill filling the top half.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I heard midnight pealing out from Pyrford Church behind me,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "and then came the silhouette of Maybury Hill, with its tree-tops and roofs black and sharp against the red.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1024": "panels/p06-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "wotw-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R4",
+        "R6"
+      ],
+      "see": "A thread of green fire pierces the storm clouds and falls into a field to the left of the road, throwing a lurid green glare over the lane, the horse and the startled narrator.",
+      "shot": "Wide shot, the falling streak a sharp diagonal.",
+      "light": "GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even as I beheld this a lurid green glare lit the road about me.",
           "box": {
             "band": "top",
             "x": 3,
@@ -137,16 +385,28 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1536": "panels/p07-1536.webp"
+        }
+      }
     },
     {
-      "id": "p04",
-      "file": "wotw-p04.png",
+      "id": "p08",
+      "file": "wotw-p08.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "The first lightning bursts overhead; the horse rears and bolts down the hill, the cart bouncing behind, the narrator hauling on the reins.",
-      "shot": "Medium shot, side-on, full motion.",
-      "light": "FLASH, in VIOLET.",
+      "refs": [
+        "R1",
+        "R4"
+      ],
+      "see": "The first lightning bursts overhead. The horse rears and bolts down the slope, the cart bouncing behind, the narrator hauling on the reins. Thin hail slants across the scene.",
+      "shot": "Side-on medium shot, full motion, the horse at a flat gallop.",
+      "light": "VIOLET",
       "quietZone": "top",
       "words": [
         {
@@ -168,24 +428,55 @@
             "x": 3,
             "w": 67
           }
+        },
+        {
+          "type": "sfx",
+          "text": "KRAKK",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1536": "panels/p08-1536.webp"
+        }
+      }
     },
     {
-      "id": "p05",
-      "file": "wotw-p05.png",
+      "id": "p09",
+      "file": "wotw-p09.png",
       "shape": "square",
       "aspect": "1:1",
-      "see": "Almost total darkness. On the far slope, something big and wet catches a gleam, like a shining roof, but it is moving.",
-      "shot": "Long shot across the valley.",
-      "light": "DARK: only a gleam of white on the shape.",
+      "refs": [
+        "R6"
+      ],
+      "see": "Almost total darkness. On the far slope of the hill, among pines, something big and wet catches a single gleam, like the shining roof of a house, but it is moving, blurred with speed.",
+      "shot": "Long shot across the dark valley.",
+      "light": "DARK",
       "quietZone": "top",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "At first I took it for the wet roof of a house.",
+          "text": "At first I took it for the wet roof of a house,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "but one flash following another showed it to be in swift rolling movement.",
           "box": {
             "band": "top",
             "x": 3,
@@ -193,16 +484,28 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1254": "panels/p09-1254.webp"
+        }
+      }
     },
     {
-      "id": "p06",
-      "file": "wotw-p06.png",
+      "id": "p10",
+      "file": "wotw-p10.png",
       "shape": "tall",
       "aspect": "2:3",
-      "see": "The fighting machine revealed in full on the hillside, taller than the houses, striding over young pine trees and smashing them aside. A brick orphanage on the crest behind.",
-      "shot": "Low angle from the road.",
-      "light": "FLASH: stark black and white.",
+      "refs": [
+        "R2",
+        "R6"
+      ],
+      "see": "The fighting machine revealed in full on the hillside, taller than the houses, striding over young pine trees and smashing them aside, steel tentacles dangling. The red brick Orphanage stands on the crest behind it.",
+      "shot": "Low angle from the road, the machine towering to the top of the frame.",
+      "light": "FLASH",
       "quietZone": "top",
       "words": [
         {
@@ -218,7 +521,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "A monstrous tripod, higher than many houses, striding over the young pine trees.",
+          "text": "A monstrous tripod, higher than many houses, striding over the young pine trees, and smashing them aside in its career.",
           "box": {
             "band": "top",
             "x": 3,
@@ -226,16 +529,28 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1024": "panels/p10-1024.webp"
+        }
+      }
     },
     {
-      "id": "p07",
-      "file": "wotw-p07.png",
+      "id": "p11",
+      "file": "wotw-p11.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "The next flash: the machine much nearer, heeling over with two feet in the air, mid-stride, like a tilted stool bowled along the ground.",
-      "shot": "Long shot, the machine tilted dramatically.",
-      "light": "FLASH.",
+      "refs": [
+        "R2",
+        "R6"
+      ],
+      "see": "The next flash: the machine much nearer, heeling over with two feet in the air, mid-stride, its body tilted steeply, like a stool bowled along the ground. Pines and heather below.",
+      "shot": "Long shot, the machine tilted dramatically across the frame.",
+      "light": "FLASH",
       "quietZone": "top",
       "words": [
         {
@@ -247,66 +562,143 @@
             "x": 3,
             "w": 67
           }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But instead of a milking stool imagine it a great body of machinery on a tripod stand.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1536": "panels/p11-1536.webp"
+        }
+      }
     },
     {
-      "id": "p08",
-      "file": "wotw-p08.png",
+      "id": "p12",
+      "file": "wotw-p12.png",
       "shape": "square",
       "aspect": "1:1",
-      "see": "Pine trees ahead snap and fly apart as a second machine bursts through the wood, rushing straight at the viewer. The horse's head in the foreground.",
+      "refs": [
+        "R2",
+        "R4"
+      ],
+      "see": "Pine trees ahead snap and fly apart like reeds as a second machine bursts through the wood, rushing straight at us. The horse's head and ears in the foreground, galloping towards it.",
       "shot": "Head-on, from just behind the horse's ears.",
-      "light": "FLASH.",
+      "light": "FLASH",
       "quietZone": "bottom",
       "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then suddenly a second huge tripod appeared, rushing, as it seemed, headlong towards me.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
         {
           "type": "caption",
           "voice": "narrator",
           "text": "And I was galloping hard to meet it!",
           "box": {
             "band": "bottom",
-            "x": 30,
+            "x": 3,
             "w": 67
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1254": "panels/p12-1254.webp"
+        }
+      }
     },
     {
-      "id": "p09",
-      "file": "wotw-p09.png",
+      "id": "p13",
+      "file": "wotw-p13.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "The dog cart overturned on top of the horse, shafts snapped, a wheel in the air. The narrator flung sideways into a shallow pool of water.",
-      "shot": "Medium shot, side-on.",
-      "light": "FLASH.",
+      "refs": [
+        "R1",
+        "R4"
+      ],
+      "see": "The dog cart has heeled over on top of the horse, the shafts snapped, one wheel in the air. The narrator is flung sideways through the air towards a shallow pool of rainwater.",
+      "shot": "Side-on medium shot, frozen mid-crash.",
+      "light": "FLASH",
       "quietZone": "top",
       "words": [
         {
           "type": "sfx",
           "text": "CRASH",
           "box": {
-            "x": 56,
-            "y": 26,
-            "w": 40,
-            "rotate": -7
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was flung sideways and fell heavily into a shallow pool of water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p13-800.webp",
+          "1536": "panels/p13-1536.webp"
+        }
+      }
     },
     {
-      "id": "p10",
-      "file": "wotw-p10.png",
+      "id": "p14",
+      "file": "wotw-p14.png",
       "shape": "tall",
       "aspect": "2:3",
-      "see": "The narrator crouches under a gorse bush, soaked, feet in the water. High above him, the colossal machine strides past. Beside him, the cart's wheel still spins.",
+      "refs": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "see": "The narrator crouches, soaked, under a clump of gorse, his feet still in the water. Beside him, the black bulk of the overturned cart and its wheel still spinning slowly. High above, a colossal leg of the machine strides past.",
       "shot": "Very low angle from the narrator's hiding place, looking up.",
-      "light": "FLASH fading to DARK.",
+      "light": "FLASH",
       "quietZone": "top",
       "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "By the lightning flashes I saw the black bulk of the overturned dog cart and the silhouette of the wheel still spinning slowly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
         {
           "type": "caption",
           "voice": "narrator",
@@ -318,8 +710,703 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p14-800.webp",
+          "1024": "panels/p14-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p15",
+      "file": "wotw-p15.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2"
+      ],
+      "see": "The machine seen close as it sweeps past: one long glittering tentacle gripping a young pine tree, the brazen hood on top turned sideways like a head looking about, a huge white-metal basket slung behind the body, and puffs of green smoke squirting from the leg joints.",
+      "shot": "Medium shot from below, the machine's body and hood filling the panel.",
+      "light": "FLASH, with GREEN smoke",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Seen nearer, the Thing was incredibly strange, for it was no mere insensate machine driving on its way.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The brazen hood that surmounted it moved to and fro with the inevitable suggestion of a head looking about.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p15-800.webp",
+          "1024": "panels/p15-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p16",
+      "file": "wotw-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R6"
+      ],
+      "see": "Half a mile off across hedge tops, two fighting machines stoop over a glowing cylinder half-buried in a field, one with its hood thrown back as if howling. Hail blurs the distance.",
+      "shot": "Long shot over a hedge, the two machines in the middle distance.",
+      "light": "FLASH",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "ALOO! ALOO!",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I have no doubt this Thing in the field was the third of the ten cylinders they had fired at us from Mars.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p16-800.webp",
+          "1536": "panels/p16-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p17",
+      "file": "wotw-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "A dark lane turned into a muddy torrent of storm water. A panicked stranger in a dark coat blunders into the narrator, crying out, and springs sideways away from him; the narrator reels back, arms up.",
+      "shot": "Medium shot, both figures caught mid-movement.",
+      "light": "FLASH",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There in the darkness a man blundered into me and sent me reeling back.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He gave a cry of terror, sprang sideways, and rushed on.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p17-800.webp",
+          "1254": "panels/p17-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p18",
+      "file": "wotw-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "By a garden fence on a hill, the narrator kneels over a dead man in black broadcloth whom he has just turned over. Lightning shows the dead man's face, eyes closed, still. The narrator recoils, about to spring to his feet. No blood.",
+      "shot": "Close two-shot from beside the fence.",
+      "light": "FLASH",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The lightning flashed for a third time, and his face leaped upon me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the landlord of the Spotted Dog, whose conveyance I had taken.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p18-800.webp",
+          "1254": "panels/p18-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p19",
+      "file": "wotw-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "Inside the narrator's dark hall, he crouches at the foot of the staircase with his back to the wall, soaked and shivering, knees drawn up. The front door behind him is locked and bolted. Little pools of water on the stair carpet.",
+      "shot": "Low angle from the hall floor, the stairs climbing into darkness above.",
+      "light": "DARK",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I let myself in with my latchkey, closed, locked and bolted the door.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I crouched at the foot of the staircase with my back to the wall, shivering violently.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p19-800.webp",
+          "1024": "panels/p19-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p20",
+      "file": "wotw-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "The narrator, in dry clothes, stops short in the doorway of his dark study. The open window frames a distant view: a common lit by a vivid red glare, and across the light, huge black shapes moving busily to and fro. The red light flickers on the walls and ceiling.",
+      "shot": "From behind the narrator in the doorway, the window bright at the far end.",
+      "light": "FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The window of my study looks over the trees and the railway towards Horsell Common.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Across the light huge black shapes, grotesque and strange, moved busily to and fro.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p20-800.webp",
+          "1024": "panels/p20-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p21",
+      "file": "wotw-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "The view from the window: a broad black country set with fires. Glowing ruins of houses along a road, a wrecked train on a railway embankment with its front smashed and burning and a row of lit carriage windows behind, and tiny black figures hurrying across the line. Far off, the whole country burns.",
+      "shot": "Panorama from the window, high viewpoint.",
+      "light": "FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I perceived this was a wrecked train, the fore part smashed and on fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the strangest spectacle, that black expanse set with fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p21-800.webp",
+          "1536": "panels/p21-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p22",
+      "file": "wotw-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "The narrator sits in his desk chair turned to the open window, chin on his hand, staring out. Far off in the red glare, three gigantic black machines go to and fro about the sand pits.",
+      "shot": "From inside the study, over the narrator's shoulder.",
+      "light": "FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Were they intelligent mechanisms? Such a thing I felt was impossible.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Or did a Martian sit within each, ruling, directing, using, much as a man's brain sits and rules in his body?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p22-800.webp",
+          "1254": "panels/p22-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p23",
+      "file": "wotw-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "The storm has passed; the sky is clear and starry, with one small reddish star low in the west. A soldier clambers over the garden palings. Above, the narrator leans eagerly out of his open upstairs window.",
+      "shot": "Wide shot of the garden and the back of the house.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Over the smoke of the burning land the little fading pinpoint of Mars was dropping into the west, when a soldier came into my garden.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Hist!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p23-800.webp",
+          "1536": "panels/p23-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p24",
+      "file": "wotw-p24.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "The soldier stands at the corner of the house under the window, looking up, hatless, his coat unbuttoned. The narrator leans down from the open window above him. Starlight, the garden dim.",
+      "shot": "Vertical shot, the narrator at the top, the soldier at the bottom, the empty wall between them.",
+      "light": "DARK",
+      "quietZone": "middle",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Who's there?",
+          "box": {
+            "x": 46,
+            "y": 28,
+            "w": 46
+          },
+          "tail": {
+            "x": 60,
+            "y": 80
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Where are you going?",
+          "box": {
+            "x": 8,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 30,
+            "y": 18
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "God knows.",
+          "box": {
+            "x": 46,
+            "y": 48,
+            "w": 46
+          },
+          "tail": {
+            "x": 60,
+            "y": 80
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Come into the house.",
+          "box": {
+            "x": 8,
+            "y": 58,
+            "w": 46
+          },
+          "tail": {
+            "x": 30,
+            "y": 18
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p24-800.webp",
+          "1024": "panels/p24-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p25",
+      "file": "wotw-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "In the unlit dining room, the soldier sits at the table with his head down on his arms, sobbing. The narrator stands beside him holding a decanter, looking down, bewildered.",
+      "shot": "Medium shot across the table.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "They wiped us out—simply wiped us out.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He put his head on his arms, and began to sob and weep like a little boy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p25-800.webp",
+          "1254": "panels/p25-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p26",
+      "file": "wotw-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R3"
+      ],
+      "see": "The soldier's memory of the evening battle on the common: a fighting machine walks leisurely across burning heather, its hood turning like a cowled head; one jointed arm holds a metal case with green flashes about it, a beam of heat smoking from its funnel. In the foreground, the young soldier hides under the body of his fallen horse, peeping out. A wrecked field gun smokes nearby.",
+      "shot": "Low wide shot from the soldier's hiding place, the machine in the middle distance.",
+      "light": "FIRE, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "second",
+          "text": "Just like parade it had been a minute before—then stumble, bang, swish!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A kind of arm carried a complicated metallic case, and out of the funnel of this there smoked the Heat-Ray.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p26-800.webp",
+          "1536": "panels/p26-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p27",
+      "file": "wotw-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "The two men eat bread and cold mutton in the dark dining room with no lamp lit, their hands meeting over the plate. Grey first light from the window just shows their faces, blackened and haggard.",
+      "shot": "Close two-shot across the table.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We lit no lamp for fear of attracting the Martians, and ever and again our hands would touch upon bread or meat.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I began to see his face, blackened and haggard, as no doubt mine was also.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p27-800.webp",
+          "1254": "panels/p27-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p28",
+      "file": "wotw-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R2",
+        "R3",
+        "R6"
+      ],
+      "see": "The two men seen from behind at the study window, looking out at dawn over a valley of ashes: gutted houses and blackened trees, one white railway signal untouched. Three metallic giants stand about the pit, their hoods turning, puffs of green vapour streaming up. Beyond, tall pillars of smoke, reddened by the first light.",
+      "shot": "Over-the-shoulder wide shot, the two silhouettes framing the view.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In one night the valley had become a valley of ashes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Three of the metallic giants stood about the pit, their cowls rotating as though they were surveying the desolation they had made.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Beyond were the pillars of fire about Chobham. They became pillars of bloodshot smoke at the first touch of day.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p28-800.webp",
+          "1536": "panels/p28-1536.webp"
+        }
+      }
     }
   ],
-  "ambient": null
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
 }

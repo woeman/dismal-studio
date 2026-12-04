@@ -1,17 +1,19 @@
 {
-  "shelfTitle": "The sampler: four scenes, four styles",
+  "shelfTitle": "The shelf",
   "comics": [
-    {
-      "slug": "dante-gate-of-hell"
-    },
-    {
-      "slug": "mariner-albatross"
-    },
     {
       "slug": "odyssey-cyclops"
     },
     {
       "slug": "wotw-storm"
+    },
+    {
+      "slug": "dante-gate-of-hell",
+      "status": "soon"
+    },
+    {
+      "slug": "mariner-albatross",
+      "status": "soon"
     }
   ]
 }

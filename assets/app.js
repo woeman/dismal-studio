@@ -196,10 +196,13 @@
   }
   function coverHTML(c, big = false) {
     const t = c.theme || DEFAULT_THEME;
-    const art = c.cover ? `<img class="cover-art" src="comics/${esc(c.slug)}/${esc(c.cover)}" alt="">` : motifSVG(t.motif, t.colours || DEFAULT_THEME.colours);
+    const small = c.coverSmall ? `comics/${esc(c.slug)}/${esc(c.coverSmall)}` : "";
+    const art = c.soon ? "" : c.cover
+      ? `<img class="cover-art" src="${small || `comics/${esc(c.slug)}/${esc(c.cover)}`}"${small ? ` srcset="${small} 600w, comics/${esc(c.slug)}/${esc(c.cover)} 1200w" sizes="${big ? "(min-width: 860px) 420px, 78vw" : "(min-width: 760px) 260px, 46vw"}"` : ""} alt="" decoding="async">`
+      : motifSVG(t.motif, t.colours || DEFAULT_THEME.colours);
     return `<div class="cover${big ? " big" : ""}" data-motif="${esc(t.motif || "")}" style="${coverVars(t)}">
       ${art}
-      ${c.sampler ? '<span class="c-flag">Sampler</span>' : ""}
+      ${c.soon ? '<span class="c-flag soon">Coming soon</span>' : ""}
       <div class="c-text"><p class="c-series">${esc(c.work || c.series)}</p><h3 class="c-title">${esc(c.title)}</h3><p class="c-author">${esc(c.author)}</p></div>
     </div>`;
   }
@@ -255,11 +258,11 @@
     document.title = STUDIO;
     const list = await loadShelf();
     const items = await Promise.all(list.comics.map((e) => loadComic(e.slug).catch(() => null)));
-    const books = items.filter(Boolean);
+    const books = items.map((c, i) => c && Object.assign(c, { soon: list.comics[i].status === "soon" })).filter(Boolean);
     main.innerHTML = `
       <div class="wrap">
         <header class="shelf-head fade-up">
-          <img class="studio-mark" src="assets/icons/icon.svg" alt="" width="84" height="84">
+          <img class="studio-mark" src="assets/icons/mark.webp" alt="" width="84" height="84">
           <h1 class="studio"><span class="the">The</span>Dismal Studio</h1>
           <i class="house-divider" aria-hidden="true"></i>
           <p class="shelf-sub">Comics adapted from great stories that belong to everyone.</p>
@@ -267,7 +270,9 @@
         <section aria-labelledby="shelf-label" class="fade-up" style="animation-delay:.12s">
           <div class="rule shelf-label" id="shelf-label"><span>${esc(list.shelfTitle || "The shelf")}</span></div>
           <ul class="shelf">
-            ${books.map((c) => `<li><a class="book" href="#/c/${esc(c.slug)}">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc((c.theme && c.theme.tagline) || c.author)} · ${c.panels.length} panels</p></a></li>`).join("")}
+            ${books.map((c) => c.soon
+              ? `<li><div class="book soon" aria-label="${esc(c.title)}, coming soon">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc(c.work || c.author)} · Coming soon</p></div></li>`
+              : `<li><a class="book" href="#/c/${esc(c.slug)}">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc((c.theme && c.theme.tagline) || c.author)} · ${c.panels.length} panels</p></a></li>`).join("")}
           </ul>
         </section>
         <footer class="shelf-foot">
@@ -351,7 +356,7 @@
         <div class="setting">
           <span class="label" id="md-l">Reading</span>
           <div class="seg two" role="group" aria-labelledby="md-l">${[["scroll", "Scroll down"], ["page", "Page by page"]].map(([v, l]) => `<button type="button" data-mode="${v}" aria-pressed="${(settings.mode || "scroll") === v}">${l}</button>`).join("")}</div>
-          <span class="hint">Page by page shows one panel at a time. Tap or click the right side for the next, the left side to go back, swipe on a phone, or use the arrow keys.</span>
+          <span class="hint">Page by page shows one panel at a time. Tap or click the right side for the next and the left side to go back, swipe (on a phone, a trackpad, or by dragging with the mouse), or use the arrow keys.</span>
         </div>
         <div class="setting">
           <span class="label" id="ts-l">Text size</span>
@@ -408,7 +413,7 @@
   /* ---------- The reader ---------- */
   const Reader = (() => {
     let comic = null, io = null, ro = null, saveT = 0, current = null, lastY = 0, quietUntil = 0;
-    let pages = [], pageI = 0, touch = null;
+    let pages = [], pageI = 0, touch = null, drag = null, dragged = false, wheelX = 0, wheelLock = 0, wheelT = 0;
     const paged = () => body.dataset.mode === "page";
     function placeholderClass(c, p) {
       const kind = (c.theme && c.theme.placeholder) || "hatch";
@@ -534,7 +539,7 @@
             <h1>${esc(c.title)}</h1>
             <p class="o-by">${esc(c.author)}</p>
             <p class="o-src">${esc(c.source)}</p>
-            <div class="scroll-cue" aria-hidden="true"><span class="cue-scroll">Scroll</span><span class="cue-page">Tap, swipe or press →</span><i></i></div>
+            <div class="scroll-cue" aria-hidden="true"><span class="cue-scroll">Scroll</span><span class="cue-page">Swipe, tap or press →</span><i></i></div>
           </header>
           <div class="panels">${c.panels.map((p, i) => panelHTML(c, p, i + 1)).join("")}</div>
           <footer class="ending">
@@ -553,6 +558,7 @@
       // Page by page: tap the right side for the next panel, the left for the one before.
       $(".story").addEventListener("click", (e) => {
         if (e.target.closest("a, button")) return;
+        if (dragged) { dragged = false; return; }
         if (paged()) { showPage(pageI + (e.clientX < innerWidth * .33 ? -1 : 1), e.clientX < innerWidth * .33 ? -1 : 1); return; }
         const bar = $(".bar"); if (bar) bar.classList.toggle("hide");
       });
@@ -569,6 +575,22 @@
         }
         touch = null;
       });
+      // On a computer: drag with the mouse, or swipe sideways with two fingers on a trackpad
+      st.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse" && e.button === 0 && paged() && !e.target.closest("a, button")) drag = { x: e.clientX, y: e.clientY }; });
+      st.addEventListener("pointermove", (e) => { if (drag && Math.abs(e.clientX - drag.x) > 8) st.classList.add("dragging"); });
+      addEventListener("pointerup", onDragEnd);
+      st.addEventListener("dragstart", (e) => { if (paged()) e.preventDefault(); });
+      st.addEventListener("wheel", (e) => {
+        if (!paged()) return;
+        const now = Date.now();
+        if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) * 1.2) { if (now - wheelT > 200) wheelX = 0; return; }
+        e.preventDefault();
+        if (now - wheelT > 260) wheelX = 0;
+        wheelT = now;
+        if (now < wheelLock) return; // let the trackpad's glide finish before the next turn
+        wheelX += e.deltaX;
+        if (Math.abs(wheelX) > 70) { const d = wheelX > 0 ? 1 : -1; wheelX = 0; wheelLock = now + 650; showPage(pageI + d, d); }
+      }, { passive: false });
       pages = [$(".opening"), ...$$(".panel"), $(".ending")];
       const panels = $$(".panel");
       ro = new ResizeObserver((entries) => entries.forEach((e) => layout(e.target.closest(".panel"))));
@@ -588,8 +610,9 @@
     }
     function nextHTML(c) {
       if (!shelf) return "";
-      const i = shelf.comics.findIndex((e) => e.slug === c.slug);
-      const nxt = shelf.comics[(i + 1) % shelf.comics.length];
+      const ready = shelf.comics.filter((e) => e.status !== "soon");
+      const i = ready.findIndex((e) => e.slug === c.slug);
+      const nxt = ready[(i + 1) % ready.length];
       if (!nxt || nxt.slug === c.slug) return "";
       const nc = comics[nxt.slug];
       return `<a class="btn primary" href="#/c/${esc(nxt.slug)}">Next: ${esc(nc ? nc.title : "the next comic")}</a>`;
@@ -617,6 +640,15 @@
       if (n) { current = el.id; $$(".drawer a[data-panel]").forEach((a) => a.classList.toggle("here", a.dataset.panel === current)); }
       const finished = i === pages.length - 1;
       if (current) store.set("place:" + comic.slug, { panel: finished ? comic.panels[0].id : current, finished, at: Date.now() });
+    }
+    function onDragEnd(e) {
+      if (!drag) return;
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      drag = null;
+      const st = $(".story"); if (st) st.classList.toggle("dragging", false);
+      if (Math.abs(dx) > 8) dragged = true;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.2) { const d = dx < 0 ? 1 : -1; showPage(pageI + d, d); }
+      setTimeout(() => { dragged = false; }, 0);
     }
     function onKey(e) {
       if (body.dataset.view !== "read" || !comic || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -681,6 +713,8 @@
     function teardown() {
       removeEventListener("scroll", onScroll);
       removeEventListener("keydown", onKey);
+      removeEventListener("pointerup", onDragEnd);
+      drag = null;
       pages = []; pageI = 0;
       if (io) io.disconnect(); if (ro) ro.disconnect(); io = ro = null; comic = null; current = null;
       document.documentElement.style.removeProperty("--depth");
@@ -732,6 +766,8 @@
     const parts = path.split("/").filter(Boolean);
     const q = new URLSearchParams(query || "");
     try {
+      const soon = parts[0] === "c" && parts[1] && ((await loadShelf()).comics.find((e) => e.slug === parts[1]) || {}).status === "soon";
+      if (soon) { location.replace("#/"); return; }
       if (parts[0] === "about") await viewAbout();
       else if (parts[0] === "c" && parts[1] && parts[2] === "read") {
         const place = savedPlace(parts[1]);
