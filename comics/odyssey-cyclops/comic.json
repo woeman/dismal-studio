@@ -16,7 +16,7 @@
   },
   "formatVersion": 1,
   "artFolder": "source-art/odyssey-cyclops",
-  "blurb": "Odysseus and twelve men walk into the wrong cave. To escape the one-eyed giant, he will need wine, a sharpened stake and a false name.",
+  "blurb": "Odysseus and twelve men walk into the wrong cave. To escape the one-eyed giant, he will need wine, a sharpened stake, a false name and a very large ram.",
   "work": "The Odyssey",
   "theme": {
     "atmosphere": "meander",
@@ -47,18 +47,107 @@
   },
   "parts": [
     {
-      "title": "The Odyssey, Book IX",
+      "title": "I. The Cave",
       "start": "p01"
+    },
+    {
+      "title": "II. Noman",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Ram",
+      "start": "p21"
     }
   ],
-  "sampler": true,
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R2",
+      "name": "Polyphemus",
+      "file": "odyssey-ref-polyphemus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R4",
+      "name": "The great ram",
+      "file": "odyssey-ref-ram.png"
+    },
+    {
+      "id": "R5",
+      "name": "The cave",
+      "file": "odyssey-ref-cave.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    }
+  ],
   "panels": [
     {
       "id": "p01",
       "file": "odyssey-p01.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "A great cave in a sea cliff, overhung with laurels. Odysseus leads a line of twelve men up from the shore; one carries a fat goatskin of wine.",
+      "refs": [
+        "R6"
+      ],
+      "see": "A single Greek ship with a row of oarsmen glides into a bay at dawn. On the hills above, thin columns of smoke rise from distant fires.",
+      "shot": "Side-on, the ship small against a wide patterned sea.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We came to the land of the lawless and inhuman Cyclopes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They have no laws nor assemblies, but live in caves on the tops of high mountains.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1536": "panels/p01-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "odyssey-p02.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "A great cave mouth in a sea cliff, overhung with laurel trees. Odysseus leads a line of men up from the shore; behind him a man carries a fat goatskin of wine on his shoulder.",
       "shot": "Side-on procession, like a vase frieze.",
       "light": "Flat vase colours.",
       "quietZone": "top",
@@ -76,7 +165,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "This was the abode of a huge monster who would have nothing to do with other people.",
+          "text": "I took a skin of sweet black wine, for my mind misgave me that I might have to deal with some savage.",
           "box": {
             "band": "top",
             "x": 3,
@@ -84,15 +173,28 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1536": "panels/p02-1536.webp"
+        }
+      }
     },
     {
-      "id": "p02",
-      "file": "odyssey-p02.png",
+      "id": "p03",
+      "file": "odyssey-p03.png",
       "shape": "square",
       "aspect": "1:1",
-      "see": "Inside the cave: racks of cheeses, pens full of lambs. Two of the men tug at Odysseus's arm, pointing back to the door. He folds his arms and refuses.",
-      "shot": "Three figures side-on.",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "Inside the cave: racks loaded with round cheeses, pens crowded with lambs and kids. Two men tug at Odysseus's arm and point back to the door. He folds his arms and refuses.",
+      "shot": "Three figures side-on, the cheese racks behind.",
       "light": "Flat vase colours.",
       "quietZone": "top",
       "words": [
@@ -121,17 +223,75 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1254": "panels/p03-1254.webp"
+        }
+      }
     },
     {
-      "id": "p03",
-      "file": "odyssey-p03.png",
+      "id": "p04",
+      "file": "odyssey-p04.png",
       "shape": "tall",
       "aspect": "2:3",
-      "see": "Polyphemus, enormous, stoops in the cave mouth rolling a giant boulder across it. Tiny men cower at the bottom of the panel.",
-      "shot": "Full figure, the giant filling the height.",
+      "refs": [
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "see": "Polyphemus, enormous, stoops through the cave mouth and flings down a huge load of firewood. At the very bottom of the panel, tiny men scramble away to hide at the back of the cave.",
+      "shot": "Full figure, the giant filling the height, the men tiny at his feet.",
       "light": "Flat vase colours.",
-      "quietZone": "top-left",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He was a horrid creature, not like a human being at all, but resembling rather some crag on the top of a high mountain.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "KRASH",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1024": "panels/p04-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "odyssey-p05.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R5"
+      ],
+      "see": "The giant leans his shoulder into a gigantic round boulder and rolls it across the cave mouth, shutting out the daylight.",
+      "shot": "Side-on, the boulder as tall as the giant's chest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
       "words": [
         {
           "type": "caption",
@@ -142,7 +302,32 @@
             "x": 3,
             "w": 67
           }
-        },
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1024": "panels/p05-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "odyssey-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R2"
+      ],
+      "see": "By his fire, the seated giant turns his great head and his single eye finds the men. Odysseus steps forward, one hand raised, his men huddled behind him.",
+      "shot": "Side-on, the giant's head on one side, Odysseus small on the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
         {
           "type": "speech",
           "speaker": "polyphemus",
@@ -156,16 +341,80 @@
             "x": 23,
             "y": 31
           }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "We are Achaeans on our way home from Troy. We pray you, show us hospitality.",
+          "box": {
+            "x": 38,
+            "y": 24,
+            "w": 60
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1254": "panels/p06-1254.webp"
+        }
+      }
     },
     {
-      "id": "p04",
-      "file": "odyssey-p04.png",
+      "id": "p07",
+      "file": "odyssey-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R2"
+      ],
+      "see": "Close on the giant's huge bearded face in profile, lip curled in contempt, the single eye narrowed.",
+      "shot": "Close-up, profile.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "polyphemus",
+          "text": "We Cyclopes do not care about Zeus or any of your blessed gods, for we are ever so much stronger than they.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1254": "panels/p07-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "odyssey-p08.png",
       "shape": "wide",
       "aspect": "3:2",
-      "see": "Polyphemus's huge hand snatches up two of the men like puppies. The others fling up their arms in horror.",
+      "refs": [
+        "R2",
+        "R3"
+      ],
+      "see": "The giant's enormous hand sweeps down and snatches up two of the men like puppies. The other men fling up their arms in horror.",
       "shot": "Side-on frieze, stylised, no gore.",
       "light": "Flat vase colours.",
       "quietZone": "top",
@@ -183,7 +432,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "We wept and lifted up our hands to heaven.",
+          "text": "We wept and lifted up our hands to heaven, for we did not know what else to do.",
           "box": {
             "band": "top",
             "x": 3,
@@ -191,22 +440,91 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1536": "panels/p08-1536.webp"
+        }
+      }
     },
     {
-      "id": "p05",
-      "file": "odyssey-p05.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Odysseus steps up to the seated giant and raises a wide ivy-wood bowl of dark wine to him.",
-      "shot": "Side-on, the giant's head and the man's raised bowl.",
+      "id": "p09",
+      "file": "odyssey-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "see": "Night. The giant sleeps stretched full length among his sheep. Odysseus stands over him with his sword half drawn, but his head is turned towards the huge boulder sealing the door.",
+      "shot": "Side-on, the sleeping giant along the bottom, the boulder at one side.",
       "light": "Flat vase colours.",
       "quietZone": "top",
       "words": [
         {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was at first inclined to drive my sword into his vitals.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But we should never be able to shift the stone which the monster had put in front of the door.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1536": "panels/p09-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "odyssey-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R4",
+        "R5"
+      ],
+      "see": "Morning. With one easy hand the giant rolls the boulder aside and drives his flock out into the daylight, waving his other arm at them.",
+      "shot": "Side-on, the flock streaming out past him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He rolled the stone away and put it back again, as easily as though he were clapping the lid on a quiver.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
           "type": "speech",
-          "speaker": "odysseus",
-          "text": "Look here, Cyclops, you have been eating a great deal of man's flesh, so take this and drink some wine.",
+          "speaker": "polyphemus",
+          "text": "Shoo, shoo!",
           "box": {
             "x": 5,
             "y": 4,
@@ -218,14 +536,136 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1536": "panels/p10-1536.webp"
+        }
+      }
     },
     {
-      "id": "p06",
-      "file": "odyssey-p06.png",
+      "id": "p11",
+      "file": "odyssey-p11.png",
       "shape": "square",
       "aspect": "1:1",
-      "see": "The giant, drunk and swaying, leans his great face down to Odysseus, holding out the empty bowl.",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "Odysseus and his men work on a long beam of green olive wood: two men smooth it with knives while Odysseus chars its sharpened point in the fire.",
+      "shot": "Side-on, the beam running across the panel.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So I was left to scheme some way of taking my revenge and covering myself with glory.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1254": "panels/p11-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "odyssey-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "see": "The men crowd round a bronze helmet, each dropping in a pebble to cast lots. Odysseus watches, grim.",
+      "shot": "Side-on group.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The lot fell upon the very four whom I should have chosen, and I myself made five.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1254": "panels/p12-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p13",
+      "file": "odyssey-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R2"
+      ],
+      "see": "Evening. Odysseus steps up to the seated giant and raises a wide ivy-wood bowl of dark wine to him.",
+      "shot": "Side-on, the giant's head and the man's raised bowl.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Look here, Cyclops, you have been eating a great deal of man's flesh, so take this and drink some wine.",
+          "box": {
+            "x": 38,
+            "y": 6,
+            "w": 58
+          },
+          "tail": {
+            "x": 68,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p13-800.webp",
+          "1254": "panels/p13-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p14",
+      "file": "odyssey-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R2"
+      ],
+      "see": "The giant, swaying and drunk, leans his great face down to Odysseus, holding out the empty bowl for more.",
       "shot": "Side-on, close on the two faces.",
       "light": "Flat vase colours.",
       "quietZone": "top",
@@ -257,38 +697,49 @@
             "x": 77,
             "y": 48
           }
-        },
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p14-800.webp",
+          "1254": "panels/p14-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p15",
+      "file": "odyssey-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2"
+      ],
+      "see": "The giant topples backwards, sprawling face upward on the cave floor, the bowl rolling from his hand, already asleep.",
+      "shot": "Side-on, the giant lying full length across the panel.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
         {
           "type": "speech",
           "speaker": "polyphemus",
-          "text": "Then I will eat all Noman's comrades before Noman himself.",
+          "text": "Then I will eat all Noman's comrades before Noman himself, and keep Noman for the last.",
           "box": {
             "x": 5,
-            "y": 38,
+            "y": 4,
             "w": 46
           },
           "tail": {
             "x": 23,
-            "y": 65
+            "y": 31
           }
-        }
-      ],
-      "media": null
-    },
-    {
-      "id": "p07",
-      "file": "odyssey-p07.png",
-      "shape": "wide",
-      "aspect": "3:2",
-      "see": "The giant lies asleep. Odysseus and four men hold a long sharpened olive beam with its point thrust into the fire.",
-      "shot": "Side-on frieze.",
-      "light": "The beam's tip glowing dark red.",
-      "quietZone": "top",
-      "words": [
+        },
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "Then I thrust the beam of wood far into the embers to heat it.",
+          "text": "As he spoke he reeled, and fell sprawling face upwards on the ground.",
           "box": {
             "band": "top",
             "x": 3,
@@ -296,13 +747,62 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p15-800.webp",
+          "1536": "panels/p15-1536.webp"
+        }
+      }
     },
     {
-      "id": "p08",
-      "file": "odyssey-p08.png",
+      "id": "p16",
+      "file": "odyssey-p16.png",
       "shape": "wide",
       "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R2"
+      ],
+      "see": "The giant lies asleep in the background. In front, Odysseus and four men hold the long sharpened olive beam with its point thrust deep into the fire.",
+      "shot": "Side-on frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I thrust the beam far into the embers, and encouraged my men lest any of them should turn faint-hearted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p16-800.webp",
+          "1536": "panels/p16-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p17",
+      "file": "odyssey-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R2",
+        "R3"
+      ],
       "see": "The famous vase scene: Odysseus and four men, in a line, drive the beam into the single eye of the reclining giant. Odysseus at the front, twisting it.",
       "shot": "Side-on frieze, exactly like an ancient vase.",
       "light": "Flat vase colours.",
@@ -329,15 +829,72 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p17-800.webp",
+          "1536": "panels/p17-1536.webp"
+        }
+      }
     },
     {
-      "id": "p09",
-      "file": "odyssey-p09.png",
+      "id": "p18",
+      "file": "odyssey-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R3"
+      ],
+      "see": "The giant rears up to full height, roaring, flinging the beam away from him, one hand over his ruined eye. Tiny men scatter at his feet.",
+      "shot": "Full figure, the giant filling the height.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His hideous yells made the cave ring again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "AAAARGH",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p18-800.webp",
+          "1024": "panels/p18-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p19",
+      "file": "odyssey-p19.png",
       "shape": "square",
       "aspect": "1:1",
-      "see": "The blinded giant stands at the boulder, roaring, hands to his ruined eye. Outside, small dark heads of other Cyclopes peer over the hill.",
-      "shot": "Split view: the cave mouth, the hill outside.",
+      "refs": [
+        "R2",
+        "R5"
+      ],
+      "see": "The blinded giant stands at the boulder, roaring, hands to his eye. Outside, on the dark hill, the heads and shoulders of other Cyclopes peer over the slope.",
+      "shot": "Split view: the cave mouth on one side, the hill outside on the other.",
       "light": "Flat vase colours.",
       "quietZone": "top",
       "words": [
@@ -371,13 +928,123 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p19-800.webp",
+          "1254": "panels/p19-1254.webp"
+        }
+      }
     },
     {
-      "id": "p10",
-      "file": "odyssey-p10.png",
+      "id": "p20",
+      "file": "odyssey-p20.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "Inside the dark cave, Odysseus crouches with his men behind a rock, hiding a smile behind his hand. Outside the door, the other Cyclopes walk away over the hill.",
+      "shot": "Side-on, Odysseus close, the departing giants small.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "cyclopes",
+          "text": "If no man is attacking you, you must be ill. Pray to your father Poseidon.",
+          "offPanel": true,
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 2,
+            "y": 10
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I laughed inwardly at the success of my clever stratagem.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1254,
+        "height": 1254,
+        "files": {
+          "800": "panels/p20-800.webp",
+          "1254": "panels/p20-1254.webp"
+        }
+      }
+    },
+    {
+      "id": "p21",
+      "file": "odyssey-p21.png",
       "shape": "wide",
       "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "see": "Night in the cave. Odysseus and his men quietly bind the big rams together in threes with willow withies; a man is tucked beneath each middle ram. Odysseus rests a hand on the largest ram of all.",
+      "shot": "Side-on frieze of rams.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I bound the rams noiselessly in threes together, a man under the middle sheep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As for myself, there was a ram finer than any of the others.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p21-800.webp",
+          "1536": "panels/p21-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p22",
+      "file": "odyssey-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R2",
+        "R4"
+      ],
       "see": "The blind giant sits in the doorway, feeling the backs of his sheep as they pass. Odysseus clings hidden beneath the belly of the great ram, which comes last.",
       "shot": "Side-on, like a classic Greek vase frieze.",
       "light": "Flat vase colours.",
@@ -400,22 +1067,72 @@
       ],
       "media": null,
       "art": {
-        "width": 813,
-        "height": 390,
+        "width": 1536,
+        "height": 1024,
         "files": {
-          "800": "panels/p10-800.webp",
-          "813": "panels/p10-813.webp"
-        },
-        "sample": true,
-        "note": "Cropped from the 'Beneath the Ram' sample in the photo album"
+          "800": "panels/p22-800.webp",
+          "1536": "panels/p22-1536.webp"
+        }
       }
     },
     {
-      "id": "p11",
-      "file": "odyssey-p11.png",
+      "id": "p23",
+      "file": "odyssey-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R4",
+        "R6"
+      ],
+      "see": "On the beach, the men drive the fat sheep aboard the ship. Odysseus, finger to his lips, hushes the crew, who weep for the lost men.",
+      "shot": "Side-on, ship along the shore.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The crew rejoiced at seeing those of us who had escaped, but wept for the others.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I made signs to them by nodding and frowning that they were to hush their crying.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p23-800.webp",
+          "1536": "panels/p23-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p24",
+      "file": "odyssey-p24.png",
       "shape": "tall",
       "aspect": "2:3",
-      "see": "Odysseus's ship rows hard away across a patterned sea; he stands at the stern shouting back. On the cliff, Polyphemus hurls a mountain-top; it crashes into the waves just behind them.",
+      "refs": [
+        "R1",
+        "R2",
+        "R6"
+      ],
+      "see": "The ship rows away across a patterned sea; Odysseus stands at the stern, cupping his hands to shout. Far above on the cliff, the tiny figure of the giant stands at his cave mouth.",
       "shot": "Tall view: giant on the cliff at top, ship at bottom.",
       "light": "Flat vase colours.",
       "quietZone": "middle",
@@ -423,7 +1140,7 @@
         {
           "type": "speech",
           "speaker": "odysseus",
-          "text": "Cyclops, if anyone asks who put your eye out, say it was Odysseus, son of Laertes, who lives in Ithaca!",
+          "text": "Cyclops, you should have taken better measure of your man before eating up his comrades in your cave!",
           "box": {
             "x": 5,
             "y": 34,
@@ -433,7 +1150,32 @@
             "x": 23,
             "y": 61
           }
-        },
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p24-800.webp",
+          "1024": "panels/p24-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p25",
+      "file": "odyssey-p25.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R6"
+      ],
+      "see": "On the cliff the giant tears the top off a mountain and hurls it; it crashes into the sea just behind the ship's rudder, throwing up a great curling wave.",
+      "shot": "Tall view: giant throwing at top, the ship and splash at bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "middle",
+      "words": [
         {
           "type": "sfx",
           "text": "KRA-KOOM",
@@ -443,10 +1185,153 @@
             "w": 40,
             "rotate": -7
           }
+        },
+        {
+          "type": "speech",
+          "speaker": "men",
+          "text": "Do not be mad enough to provoke this savage creature further!",
+          "box": {
+            "x": 5,
+            "y": 34,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 61
+          }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p25-800.webp",
+          "1024": "panels/p25-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p26",
+      "file": "odyssey-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "At the stern Odysseus shouts back towards the island, arm flung out, while his men grab at him to stop him.",
+      "shot": "Side-on, the ship filling the width.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Cyclops, if anyone asks who put your eye out, say it was Odysseus, son of Laertes, who lives in Ithaca!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p26-800.webp",
+          "1536": "panels/p26-1536.webp"
+        }
+      }
+    },
+    {
+      "id": "p27",
+      "file": "odyssey-p27.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2"
+      ],
+      "see": "The giant stands on the cliff top against the sky, both huge hands lifted up to the heavens in prayer. Below him the sea heaves, its waves curling into the shape of a vast bearded face.",
+      "shot": "Tall: open sky at the top, the giant on the cliff in the middle, the sea face below.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "polyphemus",
+          "text": "Hear me, great Poseidon: grant that Odysseus may never reach his home alive. Or if he must, let him come late and in sore plight, after losing all his men.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus did he pray, and Poseidon heard his prayer.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1024,
+        "height": 1536,
+        "files": {
+          "800": "panels/p27-800.webp",
+          "1024": "panels/p27-1024.webp"
+        }
+      }
+    },
+    {
+      "id": "p28",
+      "file": "odyssey-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "The single ship sails away into the evening across a dark patterned sea, its sail full, very small.",
+      "shot": "Wide and empty, the ship small at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So we sailed on with sorrow in our hearts, glad to have escaped death, though we had lost our comrades.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1536,
+        "height": 1024,
+        "files": {
+          "800": "panels/p28-800.webp",
+          "1536": "panels/p28-1536.webp"
+        }
+      }
     }
-  ],
-  "ambient": null
+  ]
 }

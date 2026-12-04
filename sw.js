@@ -2,9 +2,9 @@
    The reader itself is saved when you first visit, so it opens without a connection.
    Comic details are fetched fresh when online and fall back to the saved copy offline.
    Panels and fonts are saved the first time they're shown. Bump VERSION when the reader changes. */
-const VERSION = "v3";
+const VERSION = "v4";
 const SHELL = `dismal-shell-${VERSION}`;
-const MEDIA = "dismal-media";
+const MEDIA = "dismal-media-2";
 const SHELL_FILES = [
   "./", "index.html", "manifest.webmanifest",
   "assets/app.css", "assets/app.js", "assets/fonts.css",
@@ -28,7 +28,7 @@ self.addEventListener("install", (e) => {
 
 self.addEventListener("activate", (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith("dismal-shell-") && k !== SHELL) await caches.delete(k);
+    for (const k of await caches.keys()) if ((k.startsWith("dismal-shell-") && k !== SHELL) || (k.startsWith("dismal-media") && k !== MEDIA)) await caches.delete(k);
     await self.clients.claim();
   })());
 });
