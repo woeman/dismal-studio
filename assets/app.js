@@ -297,8 +297,8 @@
           <ul class="shelf">
             ${books.map((b) => {
               const c = { slug: b.slug, dir: `originals/${esc(b.slug)}`, cover: "cover.webp", coverSmall: "cover-600.webp", title: b.title, work: "Dismal Originals", author: b.tagline,
-                theme: { motif: "", colours: { bg: "#0d0b09", bg2: "#1a1612", ink: "#f2ead8", accent: b.accent || "#c9a24a" } } };
-              return `<li><a class="book" href="originals/${esc(b.slug)}/">${coverHTML(c)}<h2 class="book-title">${esc(b.title)}</h2><p class="book-blurb">${esc(b.blurb)}</p><p class="book-by">${ed(b)}</p></a></li>`;
+                theme: { motif: "", fonts: { title: b.font }, colours: { bg: "#0d0b09", bg2: "#1a1612", ink: "#f2ead8", accent: b.accent || "#c9a24a" } } };
+              return `<li><a class="book original" href="originals/${esc(b.slug)}/">${coverHTML(c)}<h2 class="book-title">${esc(b.title)}</h2><p class="book-blurb">${esc(b.blurb)}</p><p class="book-by">${ed(b)}</p></a></li>`;
             }).join("")}
           </ul>
         </section>`;

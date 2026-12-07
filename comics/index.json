@@ -28,7 +28,8 @@
         "colour",
         "bw"
       ],
-      "accent": "#c9a24a"
+      "accent": "#d8b45a",
+      "font": "Cormorant Garamond"
     },
     {
       "slug": "the-red-spiral",
@@ -39,7 +40,8 @@
         "colour",
         "bw"
       ],
-      "accent": "#b0473a"
+      "accent": "#d2543f",
+      "font": "Cinzel"
     },
     {
       "slug": "the-last-bus-to-little-rain",
@@ -50,7 +52,8 @@
         "colour",
         "bw"
       ],
-      "accent": "#c0614e"
+      "accent": "#e07a5c",
+      "font": "Playfair Display SC"
     },
     {
       "slug": "the-morning-company",
@@ -60,7 +63,8 @@
       "editions": [
         "bw"
       ],
-      "accent": "#d5c184"
+      "accent": "#cfd8d2",
+      "font": "IM Fell English SC"
     },
     {
       "slug": "manageable",
@@ -70,7 +74,8 @@
       "editions": [
         "colour"
       ],
-      "accent": "#dbc28e"
+      "accent": "#b9d36a",
+      "font": "Old Standard TT"
     }
   ]
 }
