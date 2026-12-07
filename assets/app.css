@@ -109,6 +109,9 @@ body[data-motion="off"] .fade-up { animation: none; }
 .book { display: block; text-decoration: none; color: inherit; }
 .book-title { margin: 14px 0 0; font-family: var(--f-display); font-weight: 400; font-size: clamp(18px, 2.2vw, 21px); line-height: 1.2; letter-spacing: .03em; }
 .book-by { margin: 4px 0 0; color: var(--muted); font-size: 15.5px; font-style: italic; }
+.originals { margin-top: clamp(56px, 9vw, 88px); }
+.shelf-note { margin: -8px auto 26px; text-align: center; color: var(--muted); font-style: italic; font-size: 16px; max-width: 32em; }
+.book-blurb { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink, inherit); opacity: .86; }
 .book .cover { transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
 .book:hover .cover, .book:focus-visible .cover { transform: translateY(-6px) rotate(-.4deg); box-shadow: 0 26px 50px -18px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.08); }
 .shelf-foot { padding: 64px 0 48px; text-align: center; color: var(--muted); font-size: 15.5px; }

@@ -15,5 +15,62 @@
       "slug": "mariner-albatross",
       "status": "soon"
     }
+  ],
+  "originalsTitle": "Originals",
+  "originalsIntro": "Illustrated novels of our own, each with its own look.",
+  "originals": [
+    {
+      "slug": "the-second-amen",
+      "title": "The Second Amen",
+      "tagline": "An illustrated chronicle of the tidal moon",
+      "blurb": "Four witnesses tell how a young king's war over a ferry deed ends in a church where every drowned name needs somebody to answer it.",
+      "editions": [
+        "colour",
+        "bw"
+      ],
+      "accent": "#c9a24a"
+    },
+    {
+      "slug": "the-red-spiral",
+      "title": "The Red Spiral",
+      "tagline": "A tragedy in waking",
+      "blurb": "A mill worker and two heretics overthrow the masters who sell their people's fear as light, then learn the giant beyond the glass never noticed.",
+      "editions": [
+        "colour",
+        "bw"
+      ],
+      "accent": "#b0473a"
+    },
+    {
+      "slug": "the-last-bus-to-little-rain",
+      "title": "The Last Bus to Little Rain",
+      "tagline": "A Quen desert story",
+      "blurb": "When water rises through the floors of a desert town, seven neighbours, a bath and one red bus set out to build somewhere worth missing.",
+      "editions": [
+        "colour",
+        "bw"
+      ],
+      "accent": "#c0614e"
+    },
+    {
+      "slug": "the-morning-company",
+      "title": "The Morning Company",
+      "tagline": "A speculation in daylight",
+      "blurb": "A mirror grinder starts selling ten-minute slices of lamplight, and a harbour has to decide who should own the warmth.",
+      "editions": [
+        "bw"
+      ],
+      "accent": "#d5c184"
+    },
+    {
+      "slug": "manageable",
+      "title": "Manageable",
+      "tagline": "Field accounts, Cycle 418",
+      "blurb": "A small Quen observer files calm official reports on the giants, and keeps seeing the things the forms have no box for.",
+      "editions": [
+        "colour"
+      ],
+      "accent": "#dbc28e"
+    }
   ]
 }
