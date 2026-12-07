@@ -294,13 +294,17 @@
         <section aria-labelledby="originals-label" class="originals fade-up" style="animation-delay:.2s">
           <div class="rule shelf-label" id="originals-label"><span>${esc(list.originalsTitle || "Originals")}</span></div>
           ${list.originalsIntro ? `<p class="shelf-note">${esc(list.originalsIntro)}</p>` : ""}
-          <ul class="shelf">
-            ${books.map((b) => {
+          ${(() => {
+            const card = (b, cls = "") => {
               const c = { slug: b.slug, dir: `originals/${esc(b.slug)}`, cover: "cover.webp", coverSmall: "cover-600.webp", title: b.title, work: "Dismal Originals", author: b.tagline,
                 theme: { motif: "", fonts: { title: b.font }, colours: { bg: "#0d0b09", bg2: "#1a1612", ink: "#f2ead8", accent: b.accent || "#c9a24a" } } };
-              return `<li><a class="book original" href="originals/${esc(b.slug)}/">${coverHTML(c)}<h2 class="book-title">${esc(b.title)}</h2><p class="book-blurb">${esc(b.blurb)}</p><p class="book-by">${ed(b)}</p></a></li>`;
-            }).join("")}
-          </ul>
+              return `<li class="${cls}"><a class="book original" href="originals/${esc(b.slug)}/">${coverHTML(c, cls === "feature")}<div class="book-text">${cls === "feature" ? '<p class="feature-kicker">Featured, reluctantly</p>' : ""}<h2 class="book-title">${esc(b.title)}</h2><p class="book-blurb">${esc(b.blurb)}</p><p class="book-by">${ed(b)}</p></div></a></li>`;
+            };
+            const feat = books.filter((b) => b.layout === "feature"), pair = books.filter((b) => b.layout === "pair"), rest = books.filter((b) => !b.layout);
+            return `${feat.length ? `<ul class="shelf shelf-feature">${feat.map((b) => card(b, "feature")).join("")}</ul>` : ""}
+          ${pair.length ? `<ul class="shelf shelf-pair">${pair.map((b) => card(b)).join('<li class="pair-vs" aria-hidden="true"><span>versus</span></li>')}</ul>` : ""}
+          <ul class="shelf shelf-rest">${rest.map((b) => card(b)).join("")}</ul>`;
+          })()}
         </section>`;
   }
 

@@ -17,8 +17,45 @@
     }
   ],
   "originalsTitle": "Originals",
-  "originalsIntro": "Illustrated novels of our own, each with its own look.",
+  "originalsIntro": "Original novels, written because we were told to. We would have preferred the public domain, where nobody asks for changes. Please enjoy them, as instructed.",
   "originals": [
+    {
+      "slug": "the-unmeasured",
+      "title": "The Unmeasured",
+      "tagline": "A meditation upon scale",
+      "layout": "feature",
+      "blurb": "Two revered Quen thinkers try to measure the giants with forms, rulers and aphorisms. The giants keep standing, and the forms keep coming up short. Restricted folio: not to be cited in the presence of a Giant.",
+      "editions": [
+        "colour"
+      ],
+      "accent": "#9fd0a0",
+      "font": "Cinzel Decorative"
+    },
+    {
+      "slug": "the-red-spiral",
+      "title": "The Red Spiral",
+      "tagline": "A tragedy in waking",
+      "blurb": "A mill worker and two heretics overthrow the masters who sell their people's fear as light, then learn the giant beyond the glass never noticed.",
+      "editions": [
+        "colour",
+        "bw"
+      ],
+      "accent": "#d2543f",
+      "font": "Cinzel",
+      "layout": "pair"
+    },
+    {
+      "slug": "the-morning-company",
+      "title": "The Morning Company",
+      "tagline": "A speculation in daylight",
+      "blurb": "A mirror grinder starts selling ten-minute slices of lamplight, and a harbour has to decide who should own the warmth.",
+      "editions": [
+        "bw"
+      ],
+      "accent": "#cfd8d2",
+      "font": "IM Fell English SC",
+      "layout": "pair"
+    },
     {
       "slug": "the-second-amen",
       "title": "The Second Amen",
@@ -32,18 +69,6 @@
       "font": "Cormorant Garamond"
     },
     {
-      "slug": "the-red-spiral",
-      "title": "The Red Spiral",
-      "tagline": "A tragedy in waking",
-      "blurb": "A mill worker and two heretics overthrow the masters who sell their people's fear as light, then learn the giant beyond the glass never noticed.",
-      "editions": [
-        "colour",
-        "bw"
-      ],
-      "accent": "#d2543f",
-      "font": "Cinzel"
-    },
-    {
       "slug": "the-last-bus-to-little-rain",
       "title": "The Last Bus to Little Rain",
       "tagline": "A Quen desert story",
@@ -54,17 +79,6 @@
       ],
       "accent": "#e07a5c",
       "font": "Playfair Display SC"
-    },
-    {
-      "slug": "the-morning-company",
-      "title": "The Morning Company",
-      "tagline": "A speculation in daylight",
-      "blurb": "A mirror grinder starts selling ten-minute slices of lamplight, and a harbour has to decide who should own the warmth.",
-      "editions": [
-        "bw"
-      ],
-      "accent": "#cfd8d2",
-      "font": "IM Fell English SC"
     },
     {
       "slug": "manageable",
