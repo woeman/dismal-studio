@@ -1,0 +1,1087 @@
+{
+  "slug": "odyssey-cattle",
+  "title": "The Cattle of the Sun",
+  "series": "The Odyssey, Book XII",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "eurylochus": "Eurylochus",
+    "sun": "The Sun",
+    "zeus": "Zeus"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-cattle",
+  "blurb": "One island, one rule, and a month of hunger. Odysseus falls asleep, and wakes to the smell of roast meat.",
+  "work": "The Odyssey",
+  "order": 60,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Oath",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Feast",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Bolt",
+      "start": "p20"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R8",
+      "name": "The winds and the sack",
+      "file": "winds-ref-winds.png"
+    },
+    {
+      "id": "R16",
+      "name": "Eurylochus",
+      "file": "circe-ref-eurylochus.png"
+    },
+    {
+      "id": "R24",
+      "name": "Charybdis and the fig tree",
+      "file": "sirens-ref-charybdis.png"
+    },
+    {
+      "id": "R26",
+      "name": "The cattle of the sun",
+      "file": "cattle-ref-cattle.png"
+    },
+    {
+      "id": "R27",
+      "name": "The Sun",
+      "file": "cattle-ref-sun.png"
+    },
+    {
+      "id": "R28",
+      "name": "Zeus",
+      "file": "cattle-ref-zeus.png"
+    },
+    {
+      "id": "R29",
+      "name": "The raft of mast and keel",
+      "file": "cattle-ref-raft.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "cattle-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R6",
+        "R26"
+      ],
+      "see": "The ship close under a green island. On its slopes graze magnificent long-horned cattle. At the stern Odysseus holds up a flat hand towards the island, signalling to keep away.",
+      "shot": "Side-on, the ship at one side, the island and its cattle across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I remembered what the blind prophet Teiresias had told me, and how carefully Circe had warned me to shun the island of the blessed sun-god.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Head the ship away from the island.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "cattle-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R16"
+      ],
+      "see": "Eurylochus has stood up from his rowing bench, his oar dropped, and jabs a finger at Odysseus. He is hollow-cheeked and angry. Odysseus faces him from the stern.",
+      "shot": "Side-on, the two men facing each other, Eurylochus the larger figure.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "Odysseus, you are cruel. You are very strong yourself and never get worn out. You seem to be made of iron.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "Your men are exhausted with toil and want of sleep. Let us prepare our supper here, hard by the ship.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "cattle-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R16"
+      ],
+      "see": "The whole crew have turned on their benches towards Eurylochus, nodding, some raising a hand in agreement. Odysseus stands alone at the stern, shoulders dropped.",
+      "shot": "Side-on along the ship: the crew massed round Eurylochus at one end, Odysseus alone at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus spoke Eurylochus, and the men approved his words. I saw that heaven meant us a mischief.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "You force me to yield, for you are many against one.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "cattle-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R16"
+      ],
+      "see": "On the beach the men stand in a ring, each with his right hand raised to swear. Odysseus stands in the middle, pointing at the cattle on the hill behind. Eurylochus has his hand raised with the rest.",
+      "shot": "Side-on, Odysseus in the middle of the ring of raised hands.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Each one of you must take his solemn oath that if he meet with a herd of cattle, he will not be so mad as to kill a single head.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They all swore as I bade them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "cattle-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R6"
+      ],
+      "see": "Night, shown by a crescent moon and stars. The men sit round a small fire by the beached ship, heads in their hands, weeping. One has already fallen asleep against another's shoulder.",
+      "shot": "Side-on, the fire in the middle, the grieving men round it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They began talking about their poor comrades whom Scylla had snatched up and eaten. This set them weeping, and they went on crying till they fell off into a sound sleep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "cattle-p06.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R6",
+        "R8"
+      ],
+      "see": "A gale. Small winged men with puffed cheeks, the winds, swoop over the island blowing hard. Below, the crew haul the ship by ropes into the mouth of a sea cave.",
+      "shot": "Tall: the winds flying across the upper middle, the men and ship at the cave mouth at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the third watch of the night Zeus raised a great gale of wind, so that land and sea were covered with thick clouds.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When Dawn appeared, we brought the ship to land and drew her into a cave.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "cattle-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R26"
+      ],
+      "see": "The sun's cattle graze close by, sleek and enormous, watched by a nymph with a herding staff. The men stand looking at them. Odysseus stands between his men and the herd with his arm out like a barrier.",
+      "shot": "Side-on: the cattle and nymph at one side, Odysseus in the middle, the men at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "We have meat and drink in the ship. These cattle belong to the mighty sun, who sees and gives ear to everything.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And again they promised that they would obey.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "cattle-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3"
+      ],
+      "see": "Hunger. Empty jars lie tipped over on the sand beside a slack empty sack. Thin men fish from a rock with hook and line; one holds up a single small fish, another a small bird.",
+      "shot": "Side-on, the empty jars in front, the thin men fishing behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For a whole month the wind blew steadily from the South.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they had eaten all there was in the ship, they were forced to go further afield, with hook and line, catching birds, for they were starving.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "cattle-p09.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "Odysseus alone, far inland, stands beside a spring under an olive tree with both arms raised to the sky in prayer. Far below and small, the shore and the cave.",
+      "shot": "Tall: Odysseus praying in the middle, the tree beside him, the tiny shore at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One day I went up inland, that I might pray heaven to show me some means of getting away.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "cattle-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Odysseus lies fast asleep under the olive tree, his cap tipped forward, one arm flung out. Above him the sun disc looks down.",
+      "shot": "Side-on, the sleeping man along the bottom, the sun above.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I washed my hands and prayed to all the gods in Olympus, till by and by they sent me off into a sweet sleep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "cattle-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R16",
+        "R26"
+      ],
+      "see": "Eurylochus stands on a rock speaking to the gaunt crew gathered below him. Behind him, close and calm, the great cattle graze.",
+      "shot": "Side-on: the cattle at one side, Eurylochus on his rock in the middle, the listening men at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "Listen to me, my poor comrades. All deaths are bad enough, but there is none so bad as famine.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "Why should not we drive in the best of these cows, and offer them in sacrifice to the immortal gods?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "cattle-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R16"
+      ],
+      "see": "Close on Eurylochus, hollow-eyed, one arm thrown out towards the sea behind him.",
+      "shot": "Close-up, profile, the arm pointing to the waves.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "If the sun-god is determined to sink our ship, I for one would rather drink salt water once for all and have done with it, than be starved to death by inches in such a desert island as this is.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "cattle-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R16",
+        "R26"
+      ],
+      "see": "The men drive three of the finest cattle down to the shore with sticks. Others stand round in a ring with their hands raised in prayer, holding leafy oak twigs.",
+      "shot": "Side-on procession: the cattle driven in the middle, the ring of praying men at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The men drove in the best of them, and they all stood round them saying their prayers, using young oak-shoots instead of barley-meal, for there was no barley left.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "cattle-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3"
+      ],
+      "see": "A cooking fire on the beach. Joints of meat roast on long spits. One man pours water from a cup on to the flames as an offering; another turns a spit. Hides lie spread on the sand.",
+      "shot": "Side-on, the fire and the spits in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They had no wine with which to make drink-offerings, so they kept pouring on a little water from time to time.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "cattle-p15.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "Odysseus comes down a hill path and stops dead, a hand clapped to his forehead. From the shore far below a thin line of smoke climbs past him.",
+      "shot": "Tall: Odysseus on the path in the middle, the smoke rising up one side from the tiny camp at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As I drew near I began to smell hot roast meat, so I groaned out a prayer to the immortal gods.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Father Zeus, you have done me a cruel mischief by the sleep into which you have sent me.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "cattle-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R26",
+        "R27"
+      ],
+      "see": "The nymph who herds the cattle runs up a path of cloud, her robe flying, pointing back and down. Ahead of her the Sun god stands in his chariot behind four horses, a crown of rays round his head, and turns to hear her.",
+      "shot": "Side-on: the running nymph at one side, the Sun and his chariot at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Meanwhile Lampetie went straight off to the sun, and told him we had been killing his cows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "cattle-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R27",
+        "R28"
+      ],
+      "see": "The Sun god, crowned with rays, stands before Zeus, who sits on a throne holding a sceptre. The Sun points furiously downward with one hand.",
+      "shot": "Side-on, the two gods facing each other: Zeus seated at one side, the Sun standing at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "sun",
+          "text": "Father Zeus, I must have vengeance on the crew of Odysseus's ship. They have had the insolence to kill my cows, which were the one thing I loved to look upon.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "sun",
+          "text": "If they do not square accounts with me, I will go down to Hades and shine there among the dead.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "cattle-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R28"
+      ],
+      "see": "Zeus has risen from his throne. In his raised right hand he holds a thunderbolt, drawn as on vases: a short double-ended bundle of flames. His face is calm.",
+      "shot": "Side-on, Zeus alone, the thunderbolt held high.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "zeus",
+          "text": "Sun, go on shining upon us gods and upon mankind. I will shiver their ship into little pieces with a bolt of white lightning as soon as they get out to sea.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "cattle-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R16"
+      ],
+      "see": "The camp. Odysseus stands over Eurylochus, shouting. But every man is staring at the ground, where the flayed hides are crawling across the sand by themselves, and at the meat on the spits. The men shrink back.",
+      "shot": "Side-on: Odysseus and Eurylochus at one side, the crawling hides and the spits in the middle, the frightened men at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I rebuked each one of the men separately, but we could see no way out of it, for the cows were dead already.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And the gods began at once to show signs and wonders among us: the hides of the cattle crawled about, and the joints upon the spits began to low like cows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "MMOOOO",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "cattle-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "A calm bright day. The ship runs out to sea under a full sail. The men, well fed now, sit easy at their benches. Odysseus stands at the stern looking back at the island, grim.",
+      "shot": "Side-on, the ship in the middle, the island small behind it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For six days my men kept driving in the best cows and feasting upon them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the seventh day the fury of the gale abated. We went on board, raised our masts, spread sail, and put out to sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "cattle-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R6"
+      ],
+      "see": "Open sea, no land anywhere. Directly over the small ship hangs one heavy black cloud with a scalloped edge, and under it the waves are drawn darker and steeper.",
+      "shot": "The ship small at the bottom, the cloud hanging over it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As soon as we could see nothing but sky and sea, Zeus raised a black cloud over our ship, and the sea grew dark beneath it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "cattle-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R6",
+        "R8"
+      ],
+      "see": "A squall. A winged wind with puffed cheeks blows hard from one side. The mast has snapped and is falling towards the stern, ropes flying. The helmsman at the steering oar throws up his arms beneath it.",
+      "shot": "Tall: the falling mast slanting across the middle, the helmsman at the bottom corner.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A terrific squall from the West snapped the forestays of the mast, so that it fell aft.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The mast fell upon the head of the helmsman, and he fell overboard as though he were diving.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "KRAKK",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "cattle-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R28"
+      ],
+      "see": "From the top corner the arm of Zeus reaches out of the black cloud and hurls a thunderbolt. A great jagged bolt strikes the ship amidships. The ship spins, timbers and oars flying outward.",
+      "shot": "Side-on: Zeus's arm at the top corner, the bolt slanting down, the struck ship in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Zeus let fly with his thunderbolts, and the ship went round and round, and was filled with fire and brimstone as the lightning struck it.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "cattle-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3"
+      ],
+      "see": "The broken hull settles among steep waves. All round it the heads and arms of men bob in the water, small and scattered, rising and falling on the waves like sea-birds.",
+      "shot": "Side-on, the wreck in the middle, the swimmers scattered across the whole width.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The men all fell into the sea. They were carried about in the water round the ship, looking like so many sea-gulls.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But the god presently deprived them of all chance of getting home again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "cattle-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R29"
+      ],
+      "see": "Odysseus, alone in the water, sits astride two long timbers, the mast and the keel, and lashes them together with a leather rope, pulling the knot tight with his teeth.",
+      "shot": "Side-on, Odysseus on the timbers, close.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I lashed the mast and keel together, and getting astride of them was carried wherever the winds chose to take me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "cattle-p26.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R24",
+        "R29"
+      ],
+      "see": "The fig tree above the whirlpool. Odysseus hangs from a branch by his hands and feet, like a bat. Directly beneath him the whirlpool spirals down, and his raft of two timbers is being sucked into it.",
+      "shot": "Tall: the fig tree at the top, Odysseus hanging below it, the whirlpool at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "middle",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "By sunrise I had reached the rock of Scylla, and the whirlpool. I was carried aloft toward the fig tree, which I caught hold of and clung on to like a bat.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "cattle-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R29"
+      ],
+      "see": "The whirlpool has gone flat. Odysseus lies along his two timbers and paddles with both hands, looking back over his shoulder at the rock and the fig tree behind him.",
+      "shot": "Side-on, Odysseus on the raft, the rock small behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At last I let go with my hands and feet, and fell heavily into the sea, hard by my raft, on to which I then got, and began to row with my hands.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "cattle-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R29"
+      ],
+      "see": "A vast empty sea of level wave bands under a crescent moon. One tiny figure lies along two timbers. Far ahead, small, is an island with tall trees and the mouth of a cave, and a single small figure of a woman standing on its shore.",
+      "shot": "Side-on, the raft tiny at one side, the island small at the far side, a great deal of empty sea between.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Hence I was carried along for nine days, till on the tenth night the gods stranded me on the Ogygian island, where dwells the great and powerful goddess Calypso.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,1137 @@
+{
+  "slug": "odyssey-calypso",
+  "title": "Calypso",
+  "series": "The Odyssey, Book V",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "calypso": "Calypso",
+    "hermes": "Hermes",
+    "zeus": "Zeus",
+    "athena": "Athena",
+    "poseidon": "Poseidon",
+    "ino": "Ino"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-calypso",
+  "blurb": "Seven years on an island with a goddess who offers to make him immortal. He builds a raft instead.",
+  "work": "The Odyssey",
+  "order": 70,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Island",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Raft",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Storm",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R8",
+      "name": "The winds and the sack",
+      "file": "winds-ref-winds.png"
+    },
+    {
+      "id": "R15",
+      "name": "Hermes and the moly",
+      "file": "circe-ref-hermes.png"
+    },
+    {
+      "id": "R28",
+      "name": "Zeus",
+      "file": "cattle-ref-zeus.png"
+    },
+    {
+      "id": "R30",
+      "name": "Calypso",
+      "file": "calypso-ref-calypso.png"
+    },
+    {
+      "id": "R31",
+      "name": "Calypso's cave",
+      "file": "calypso-ref-cave.png"
+    },
+    {
+      "id": "R32",
+      "name": "Poseidon",
+      "file": "calypso-ref-poseidon.png"
+    },
+    {
+      "id": "R33",
+      "name": "Athena",
+      "file": "calypso-ref-athena.png"
+    },
+    {
+      "id": "R34",
+      "name": "The raft",
+      "file": "calypso-ref-raft.png"
+    },
+    {
+      "id": "R35",
+      "name": "Ino and her veil",
+      "file": "calypso-ref-ino.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "calypso-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28",
+        "R33"
+      ],
+      "see": "The council of the gods. Zeus sits on his throne with his sceptre. Before him stands Athena in her crested helmet, holding her spear, one hand out, pleading.",
+      "shot": "Side-on, Zeus seated at one side, Athena standing at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Father Zeus, there is not one of his subjects but has forgotten Odysseus, who ruled them as though he were their father.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "There he is, lying in great pain in an island where dwells the nymph Calypso, who will not let him go.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "calypso-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R15",
+        "R28"
+      ],
+      "see": "Zeus turns on his throne and points with his sceptre at Hermes, who stands ready in his traveller's hat and winged sandals, holding his herald's wand.",
+      "shot": "Side-on, Zeus seated, Hermes standing before him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "zeus",
+          "text": "Hermes, you are our messenger. Go and tell Calypso we have decreed that poor Odysseus is to return home.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "calypso-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R15"
+      ],
+      "see": "Hermes flies low and fast over the sea, his body stretched out flat, wand held forward, his winged sandals just clear of the wave tops. A sea bird flies beside him.",
+      "shot": "Side-on, Hermes flying across the whole width just above the waves.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He bound on his glittering golden sandals, and swooped down till he reached the level of the sea, whose waves he skimmed like a cormorant.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "calypso-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R15",
+        "R30",
+        "R31"
+      ],
+      "see": "The mouth of a great cave hung with a vine heavy with grapes. Inside, a fire burns and Calypso stands working at a tall loom. Round the cave grow tall trees full of birds, and four small streams run through flowers. Hermes has stopped at the edge to look.",
+      "shot": "Side-on: Hermes small at one side, the cave mouth and Calypso at her loom in the middle, trees and streams round it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He found her at home. She was busy at her loom, shooting her golden shuttle through the warp and singing beautifully.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even a god could not help being charmed with such a lovely spot.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "calypso-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R15",
+        "R30"
+      ],
+      "see": "Inside the cave. Hermes sits on a fine chair with a small table of food and a cup beside him, one hand raised as he speaks. Calypso stands facing him, very still.",
+      "shot": "Side-on, Hermes seated, Calypso standing.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "hermes",
+          "text": "Zeus says that you are to let this man go at once, for it is decreed that he shall not perish here, far from his own people.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "calypso-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R30"
+      ],
+      "see": "Close on Calypso, shaking with anger, fists clenched at her sides, chin up.",
+      "shot": "Close-up, profile, head and shoulders.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "calypso",
+          "text": "You gods ought to be ashamed of yourselves. You are always jealous, and hate seeing a goddess take a fancy to a mortal man.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "calypso",
+          "text": "I got fond of him and cherished him, and had set my heart on making him immortal.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "calypso-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R31"
+      ],
+      "see": "A bare rocky shore. Odysseus sits hunched on a rock at the water's edge with his back to the island, head in his hand, staring out over a completely empty sea.",
+      "shot": "Side-on, Odysseus small on his rock at one side, the empty sea across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus was on the sea-shore as usual, looking out upon the barren ocean with tears in his eyes, groaning and breaking his heart for sorrow.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "calypso-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R30"
+      ],
+      "see": "Calypso has come up behind Odysseus on his rock and bends to lay a hand on his shoulder. He half turns his head.",
+      "shot": "Side-on, the two figures close.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "calypso",
+          "text": "My poor fellow, you shall not stay here grieving and fretting your life out any longer. I am going to send you away of my own free will.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "calypso",
+          "text": "Go, cut some beams of wood, and make yourself a large raft.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "calypso-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R30"
+      ],
+      "see": "Odysseus has sprung up and stepped back from her, one hand raised, palm out, eyes narrowed in suspicion. Calypso smiles and reaches out to touch his cheek.",
+      "shot": "Side-on, the two facing each other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Now goddess, there is something behind all this. Nothing shall make me go on board a raft unless you first solemnly swear that you mean me no mischief.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "calypso",
+          "text": "You know a great deal, but you are quite wrong here. My heart is not made of iron, and I am very sorry for you.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "calypso-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R30",
+        "R31"
+      ],
+      "see": "Evening in the cave, by the fire. Odysseus and Calypso sit facing each other, each at a small table. On his are bread and meat; on hers a cup and a bowl of something finer. She leans towards him; he looks down at his hands.",
+      "shot": "Side-on, the two seated figures facing each other, the fire between them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "calypso",
+          "text": "If you could only know how much suffering is in store for you, you would stay where you are, keep house along with me, and let me make you immortal.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am quite aware that my wife Penelope is nothing like so tall or so beautiful as yourself. Nevertheless, I want to get home, and can think of nothing else.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "calypso-p11.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R30"
+      ],
+      "see": "Morning. Among very tall straight trees, Calypso hands Odysseus a great bronze axe with a double blade. He takes it in both hands, looking up at the trunks.",
+      "shot": "Tall: the tree trunks running the whole height, the two figures at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She gave him a great bronze axe that suited his hands, and led the way to the far end of the island, where the largest trees grew.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "calypso-p12.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "Odysseus at work, stripped to the waist. A tree is falling at one side. In the middle he swings the axe at another. At the other side lie trunks already trimmed and squared, laid in a row.",
+      "shot": "Side-on: the falling tree, Odysseus mid-swing, the row of squared trunks.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He cut down twenty trees in all and adzed them smooth, squaring them by rule in good workmanlike fashion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "calypso-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R34"
+      ],
+      "see": "Close on Odysseus kneeling on the timbers, turning an auger with both hands to bore a hole. Wooden pegs and a mallet lie beside him. The timbers are already joined side by side.",
+      "shot": "Side-on, close on the hands, the auger and the timbers.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Calypso came back with some augers, so he bored holes with them, and fitted the timbers together with bolts and rivets.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "calypso-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R30",
+        "R34"
+      ],
+      "see": "The finished raft on the beach: broad and flat, with a raised deck, a low fence of woven wicker round the edge, a mast with a yard, and a steering oar. Odysseus ties off a rope. Calypso arrives carrying a folded cloth for the sail.",
+      "shot": "Side-on, the raft across the middle, Calypso arriving at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He made a mast with a yard arm, and a rudder to steer with. Calypso brought him some linen to make the sails, and he made these too, excellently.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In four days he had completed the whole work.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "calypso-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R30",
+        "R34"
+      ],
+      "see": "The raft moves away from the shore under its square sail. Odysseus sits at the steering oar facing forward, with two skins and a bag at his feet. On the beach behind him Calypso stands alone, hands empty at her sides, watching.",
+      "shot": "Side-on, Calypso small on the shore at one side, the raft leaving at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the fifth day Calypso sent him from the island. She gave him a goat skin full of black wine, and another larger one of water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Moreover, she made the wind fair and warm for him, and gladly did Odysseus spread his sail before it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "calypso-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R34"
+      ],
+      "see": "Night at sea, shown by a crescent moon. Odysseus sits wide awake at the steering oar, his face turned up and to his left, where seven small stars are set in the shape of a ladle.",
+      "shot": "Side-on, Odysseus on the raft low in the picture, the stars above and to one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He never closed his eyes, but kept them fixed on the Pleiads and on the Bear, for Calypso had told him to keep this to his left.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "calypso-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R34"
+      ],
+      "see": "Day. Far ahead of the raft, low on the horizon, a rounded line of mountains rises out of the sea like a shield lying flat. Odysseus half stands at the oar, shading his eyes.",
+      "shot": "Side-on, the raft at one side, the low rounded land small at the far side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Days seven and ten did he sail over the sea, and on the eighteenth the dim outlines of the mountains of the Phaeacian coast appeared, rising like a shield on the horizon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "calypso-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R32",
+        "R34"
+      ],
+      "see": "Poseidon stands in his chariot on a mountain peak, trident in hand, and glares down. Far below and far away, tiny on the sea, is the raft with its sail.",
+      "shot": "Tall: Poseidon large on the peak in the upper middle, the tiny raft at the bottom corner.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "poseidon",
+          "text": "So the gods have been changing their minds about Odysseus while I was away. Still, he shall have plenty of hardship yet before he has done with it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "calypso-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R8",
+        "R32"
+      ],
+      "see": "Poseidon, waist-deep in the sea, drives his trident down into the water and stirs it. Round him the waves rise into steep curling peaks, and four small winged men with puffed cheeks, the winds, rush in from every side at once.",
+      "shot": "Side-on, Poseidon in the middle, the four winds flying in from both sides.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He grasped his trident, stirred it round in the sea, and roused the rage of every wind that blows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Winds from East, South, North and West fell upon him all at the same time.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "calypso-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R34"
+      ],
+      "see": "A towering wave curls over the raft. The mast has snapped half way up, the sail and yard are flying off, and Odysseus is thrown through the air off the deck, arms spread.",
+      "shot": "Tall: the wave rearing up one side, the broken mast in the middle, Odysseus in mid-air.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am afraid Calypso was right when she said I should have trouble by sea before I got back home. It is all coming true.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As he spoke, a sea broke over him with such terrific fury that he was carried overboard a long way off.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "KRAKK",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "calypso-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R8",
+        "R34"
+      ],
+      "see": "Odysseus hauls himself back on to the mastless raft by his arms, hair and beard streaming water. Two winged winds blow at the raft from opposite sides, spinning it.",
+      "shot": "Side-on, Odysseus climbing aboard in the middle, a wind at each side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He swam as fast as he could towards it, got hold of it, and climbed on board again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The sea took the raft and tossed it about as Autumn winds whirl thistledown round and round upon a road.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "calypso-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R34",
+        "R35"
+      ],
+      "see": "A sea goddess, Ino, has risen out of the waves and sits lightly on the edge of the raft: a young woman with wet hair, the lower folds of her robe still in the water. She holds out a long veil to Odysseus, who kneels on the deck gripping the timbers.",
+      "shot": "Side-on, Ino at one end of the raft, Odysseus at the other, the veil between them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ino",
+          "text": "My poor good man, why is Poseidon so furiously angry with you? For all his bluster he will not kill you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ino",
+          "text": "Take my veil and put it round your chest. You can come to no harm so long as you wear it.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "calypso-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R34"
+      ],
+      "see": "Odysseus alone again on the pitching raft, holding the veil up in one hand and frowning at it with deep distrust. With the other hand he grips the deck. Behind him rings spread on the water where the goddess dived.",
+      "shot": "Side-on, close on Odysseus and the veil.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "This is only some one or other of the gods who is luring me to ruin by advising me to quit my raft.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I will stick to the raft as long as her timbers hold together.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "calypso-p24.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R34"
+      ],
+      "see": "A huge wave breaks straight down on the raft and bursts it apart. Timbers fly outward in every direction like straws. Odysseus is in the middle of them, arms over his head.",
+      "shot": "Tall: the wave coming down from the upper middle, the raft exploding at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Poseidon sent a terrible great wave that broke right over the raft, which then went to pieces as though it were a heap of dry chaff tossed about by a whirlwind.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "calypso-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R32",
+        "R35"
+      ],
+      "see": "Odysseus sits astride a single plank like a rider on a horse, the veil tied round his chest under his arms. Behind him, smaller, Poseidon turns his sea chariot and horses away, looking back over his shoulder.",
+      "shot": "Side-on, Odysseus on the plank in front, Poseidon driving away behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus got astride of one plank and rode upon it as if he were on horseback. He bound Ino's veil under his arms, and plunged into the sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "poseidon",
+          "text": "There now, swim up and down as you best can. I do not think you will be able to say that I have let you off too lightly.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "calypso-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R8",
+        "R33"
+      ],
+      "see": "Athena stands on a cloud bank holding three of the small winged winds still, gathered under her arm and by the wrist like naughty children. The fourth she lets fly. Below, on long smooth swells, a tiny swimmer with a veil round his chest.",
+      "shot": "Side-on, Athena and the winds across the upper middle, the swimmer small below.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But Athena resolved to help Odysseus, so she bound the ways of all the winds except one.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He floated about for two nights and two days in the water, with a heavy swell on the sea and death staring him in the face.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "calypso-p27.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "A sheer black cliff with surf exploding against it. Odysseus clings to the rock face with both hands, his body flattened against it, as a wave drags back at him.",
+      "shot": "Tall: the cliff running the whole height, Odysseus clinging in the middle, the wave pulling away below.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A wave caught him and took him with such force against the rocks that he would have been smashed, if Athena had not shown him what to do.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He caught hold of the rock with both hands and clung to it, groaning with pain, till the wave retired.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "calypso-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R35"
+      ],
+      "see": "The calm mouth of a river, with reeds on its bank. Odysseus lies face down among the reeds, arms spread, his lips to the ground. Behind him the veil floats away down the stream, and at the edge of the panel two hands rise from the water to take it.",
+      "shot": "Side-on, Odysseus lying in the reeds in the middle, the veil and the two hands at the far side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He swam on till he came to the mouth of a river. Then the god staid his stream and stilled the waves, making all calm before him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He left the river, laid himself down among the rushes, and kissed the bounteous earth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

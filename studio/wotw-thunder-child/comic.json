@@ -1,0 +1,1153 @@
+{
+  "slug": "wotw-thunder-child",
+  "title": "The Thunder Child",
+  "series": "The War of the Worlds, Book One, Chapter XVII",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "One ship against three",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving at sea",
+  "artFolder": "source-art/wotw-thunder-child",
+  "episode": 6,
+  "parts": [
+    {
+      "title": "I. The Rout",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Sea",
+      "start": "p09"
+    },
+    {
+      "title": "III. The Thunder Child",
+      "start": "p16"
+    }
+  ],
+  "blurb": "London is lost. On the Essex coast the brother and the two women buy a passage on a paddle steamer, and three fighting machines wade out to stop the ships. One old ironclad goes to meet them.",
+  "speakers": {
+    "captain": "The captain"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R9",
+      "name": "The machine in battle",
+      "file": "wotw2-ref-battle.png"
+    },
+    {
+      "id": "R12",
+      "name": "The black tube and the Black Smoke",
+      "file": "wotw3-ref-smoke.png"
+    },
+    {
+      "id": "R13",
+      "name": "The brother",
+      "file": "wotw4-ref-brother.png"
+    },
+    {
+      "id": "R14",
+      "name": "London, 1898",
+      "file": "wotw4-ref-london.png"
+    },
+    {
+      "id": "R15",
+      "name": "The two ladies and the pony-chaise",
+      "file": "wotw5-ref-ladies.png"
+    },
+    {
+      "id": "R16",
+      "name": "The Thunder Child",
+      "file": "wotw6-ref-thunder-child.png"
+    },
+    {
+      "id": "R17",
+      "name": "The paddle steamer",
+      "file": "wotw6-ref-steamer.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "From a balloon",
+      "file": "wotw6-p01.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R14"
+      ],
+      "see": "London seen from very high above on a blazing June morning, like a huge map: a tangled maze of streets, squares, crescents and the curving river. Every road that runs out of the maze to the north and east is stippled black along its whole length with tiny dots, streams of them, all flowing outward into the open country.",
+      "shot": "Vertical bird's-eye view looking almost straight down, the city filling the lower three-quarters, the roads radiating upward and outward.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "If one could have hung that June morning in a balloon in the blazing blue above London every northward and eastward road running out of the tangled maze of streets would have seemed stippled black with the streaming fugitives,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Never before in the history of the world had such a mass of human beings moved and suffered together.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "Ink upon the chart",
+      "file": "wotw6-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R12"
+      ],
+      "see": "The same map-like view from high above, but of the southern and western suburbs. Great irregular blots of solid black lie over the streets as if ink had been flung across a chart. Each blot spreads out fingers, banks up against a hill, and pours over a crest into the next valley. Between the blots the little streets are white and empty.",
+      "shot": "High bird's-eye view, three or four black splashes spreading across the pale engraved map of streets.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Over Ealing, Richmond, Wimbledon, it would have seemed as if some monstrous pen had flung ink upon the chart.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Steadily, incessantly, each black splash grew and spread, exactly as a gout of ink would spread itself upon blotting paper.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Hamstringing mankind",
+      "file": "wotw6-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R12"
+      ],
+      "see": "Low blue hills south of the river. Three fighting machines walk calmly and far apart across the country, glittering in the sun. One lays a rolling black cloud along a valley from its tube; another plays a jet of white steam on a spent black bank, clearing it. In the foreground a railway line is torn up and telegraph poles lie snapped, their wires trailing.",
+      "shot": "Wide landscape shot, the wrecked railway in the foreground, the three machines small and methodical across the middle distance.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And beyond, over the blue hills that rise southward of the river, the glittering Martians went to and fro, calmly and methodically spreading their poison cloud over this patch of country and then over that,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were hamstringing mankind.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "The Pool of London",
+      "file": "wotw6-p04.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R14"
+      ],
+      "see": "The Thames at Tower Bridge. Under one of its great stone arches a mass of boats, barges and small steamers has jammed solid, hull against hull. Sailors and lightermen fight with oars and boathooks against people swarming on to them from the bank. Higher up, people are actually climbing down the stone pier of the bridge from the roadway above, clinging to the masonry.",
+      "shot": "Vertical shot from the water looking up at the bridge tower and pier, the jam of boats at the bottom, the climbing figures up the stonework.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At that the Pool became a scene of mad confusion, fighting, and collision, and for some time a multitude of boats and barges jammed in the northern arch of the Tower Bridge,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "People were actually clambering down the piers of the bridge from above.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "Beyond the Clock Tower",
+      "file": "wotw6-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R14",
+        "R12"
+      ],
+      "see": "The Thames at Westminster. The Clock Tower of the Houses of Parliament stands on the left, and beyond it, taller than the tower, a fighting machine wades down the middle of the river, the water round its three legs. Thin remnants of black vapour hang between the arches of the bridge. On the water in the foreground floats nothing but wreckage: overturned boats, spars, a drifting hat.",
+      "shot": "Wide shot down the river from water level, the wreckage in the foreground, the Clock Tower and the machine side by side against the sky.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When, an hour later, a Martian appeared beyond the Clock Tower and waded down the river, nothing but wreckage floated above Limehouse.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "The sixth star",
+      "file": "wotw6-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "Night in a meadow. The pony-chaise stands under a hedge with the two women asleep in it under a rug. Beside it the brother stands on watch, his back to us, looking at the horizon, where a silent flash of green light has just lit the edge of the sky far beyond a line of dark hills.",
+      "shot": "Medium shot from behind the brother, the chaise at the left, the green flash low on the far horizon.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The sixth star fell at Wimbledon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My brother, keeping watch beside the women in the chaise in a meadow, saw the green flash of it far beyond the hills.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "The rights of property",
+      "file": "wotw6-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "A farm gate in open country. Behind it a farmer and his two sons stand with shotguns in their hands, guarding a barn, a cattle-shed and a field of young crops. On the road in front of them a straggling line of hungry, dusty refugees from the city has stopped, staring at the farm. Among them the brother leads the pony-chaise past without stopping.",
+      "shot": "Wide shot along the road, the armed farmers behind the gate on the right, the refugees on the left.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "That day the scattered multitudes began to realise the urgent need of provisions.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Farmers were out to defend their cattle-sheds, granaries, and ripening root crops with arms in their hands.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "The Committee of Public Supply",
+      "file": "wotw6-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "A street in a country town. A group of grim townsmen with armbands and sticks lead the grey pony away out of the shafts of the chaise. The brother argues with their leader, who holds up a hand and offers only a scrap of paper. The two ladies stand in the road beside the empty chaise, the slender one calm, the one in white dismayed.",
+      "shot": "Medium shot in the street, the pony being led off to the right, the brother and the leader face to face in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On Wednesday the three fugitives reached Chelmsford, and there a body of the inhabitants, calling itself the Committee of Public Supply, seized the pony as provisions,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "In sight of the sea",
+      "file": "wotw6-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "The brother and the two ladies, on foot now and carrying their bags, come over a low rise on the flat Essex coast and stop. Before them lies the sea, dead calm, and on it an astonishing crowd of shipping of every kind, hundreds of vessels, stretching away out of sight.",
+      "shot": "Wide shot from behind the three small figures on the rise, the whole sweep of sea and shipping beyond them.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Near Tillingham they suddenly came in sight of the sea, and the most amazing crowd of shipping of all sorts that it is possible to imagine.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "A huge sickle-shaped curve",
+      "file": "wotw6-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "The great fleet of rescue. Close inshore a multitude of fishing smacks with brown sails, steam launches and yachts; beyond them the big ships: grimy colliers, trim merchantmen, cattle ships, passenger steamers, ocean tramps, white and grey liners, an old white troopship. They lie in one huge curve like a sickle that fades into mist at its far end. Along the beach, small boats bargain with crowds of people.",
+      "shot": "Very wide panorama along the coast, the curve of ships running from the near right to the misty far left.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They lay in a huge sickle-shaped curve that vanished into mist at last towards the Naze.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Close inshore was a multitude of fishing smacks—English, Scotch, French, Dutch, and Swedish; steam launches from the Thames, yachts, electric boats; and beyond were ships of large burden,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "The ram Thunder Child",
+      "file": "wotw6-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R16"
+      ],
+      "see": "A couple of miles out on the flat calm sea lies a single warship: a long, black ironclad ram, so low in the water that she looks half sunk, her twin funnels and iron upperworks rising from a hull that is almost awash. A thin thread of smoke rises straight up from her. Nothing else warlike is in sight.",
+      "shot": "Still shot across the smooth water, the low black ship alone in the middle of the frame, a wide calm sky above.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "About a couple of miles out lay an ironclad, very low in the water, almost, to my brother's perception, like a water-logged ship.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This was the ram Thunder Child. It was the only warship in sight,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "The French and the Martians",
+      "file": "wotw6-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "On the shingle above the beach. The lady in white has sat down on a bag and refuses to go on, weeping, shaking her head, one hand pointing back inland. The slender lady bends over her with a hand on her shoulder, patient and firm. The brother stands by, holding the bags, looking out at the boats.",
+      "shot": "Medium three-shot on the shingle, the sea and a few boats behind them.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At the sight of the sea, Mrs. Elphinstone, in spite of the assurances of her sister-in-law, gave way to panic.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She seemed, poor woman, to imagine that the French and the Martians might prove very similar.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "Thirty-six pounds",
+      "file": "wotw6-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15",
+        "R17"
+      ],
+      "see": "At the water's edge. A ship's boat has run its bow on to the beach; two sailors stand in the shallows, one holding out his open palm. The brother counts money into it. Behind him the slender lady helps the one in white towards the boat. Offshore lies a small Thames paddle steamer, her decks already dotted with people.",
+      "shot": "Wide shot along the water's edge, the boat and the bargain in the foreground, the paddle steamer beyond.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They sent a boat and drove a bargain for thirty-six pounds for the three. The steamer was going, these men said, to Ostend.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "A string of flags",
+      "file": "wotw6-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R16",
+        "R17"
+      ],
+      "see": "From the dangerously crowded deck of the paddle steamer, every seat and rail packed with passengers, all heads turned out to sea. Out there the low black ironclad has come alive: a puff of white smoke from a small gun at her side, a string of signal flags running up her mast, and a jet of black smoke springing from her two funnels.",
+      "shot": "Vertical shot over the heads of the passengers at the rail, the ironclad in the upper middle of the frame against the open sky.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He would probably have remained longer had it not been for the sound of guns that began about that hour in the south.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As if in answer, the ironclad seaward fired a small gun and hoisted a string of flags. A jet of smoke sprang out of her funnels.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "A leisurely parody of a human stride",
+      "file": "wotw6-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R17"
+      ],
+      "see": "The low, hazy line of the Essex coast seen from the steamer's deck. Along the muddy shore, small and faint in the far distance but plainly taller than the trees and a church tower beside it, a fighting machine comes striding. In the foreground the passengers stand on the seats and crowd the bulwarks, staring; on the bridge the captain shakes his fist and shouts down at the engine room.",
+      "shot": "Wide shot from the deck, the backs of the staring passengers along the bottom, the tiny striding machine on the far coastline.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A Martian appeared, small and faint in the remote distance, advancing along the muddy coast from the direction of Foulness.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Every soul aboard stood at the bulwarks or on the seats of the steamer and stared at that distant shape, higher than the trees or church towers inland, and advancing with a leisurely parody of a human stride.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "Stalking seaward",
+      "file": "wotw6-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2"
+      ],
+      "see": "Three fighting machines, far apart, walking out from the land into the sea. The nearest wades knee-deep in open water; the second strides over a clump of stunted trees on the shore; the third, farthest off, wades through a shining mudflat that seems to hang between sea and sky. Ahead of them the nearest small ships are turning to run.",
+      "shot": "Very wide shot across the water, the three machines spaced across the frame, each smaller than the last.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then, far away beyond the Crouch, came another, striding over some stunted trees, and then yet another, still farther off, wading deeply through a shiny mudflat that seemed to hang halfway up between sea and sky.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were all stalking seaward, as if to intercept the escape of the multitudinous vessels that were crowded between Foulness and the Naze.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "Terrifying slowness",
+      "file": "wotw6-p17.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R17"
+      ],
+      "see": "The stern of the little paddle steamer, seen from her own after deck. Her paddle wheels thrash the water into pouring foam and a long white wake runs straight back towards the coast, where the three machines stand in the sea, no smaller than before. Passengers grip the stern rail, looking back.",
+      "shot": "Vertical shot from the deck looking aft, the rail and passengers at the bottom, the wake leading the eye up to the machines on the horizon.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In spite of the throbbing exertions of the engines of the little paddle-boat, and the pouring foam that her wheels flung behind her, she receded with terrifying slowness from this ominous advance.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "Writhing with the approaching terror",
+      "file": "wotw6-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "The great crescent of shipping breaking up in panic. Ships turn every way at once: one passing close behind another, one swinging from broadside to end on, steamers blowing off white steam from their whistles, sails being shaken out on the smacks, steam launches darting between the big hulls. Two vessels are about to collide.",
+      "shot": "Wide shot across the crowded water at deck height, hulls and masts overlapping in confusion from edge to edge.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Glancing northwestward, my brother saw the large crescent of shipping already writhing with the approaching terror;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "steamships whistling and giving off volumes of steam, sails being let out, launches rushing hither and thither.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "Like the blade of a plough",
+      "file": "wotw6-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R13",
+        "R16",
+        "R17"
+      ],
+      "see": "The deck of the paddle steamer heels steeply. The brother has been flung to his hands and knees among falling passengers. Towering over the rail, not a hundred yards off, the huge black iron bow of the ironclad tears past through the water like the blade of a plough, throwing up a wall of white foam on either side that leaps towards the steamer.",
+      "shot": "Vertical low shot from the tilted deck, the brother at the bottom, the iron bow and its wave filling the upper two-thirds.",
+      "light": "HAZE",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He sprang to his feet and saw to starboard, and not a hundred yards from their heeling, pitching boat, a vast iron bulk like the blade of a plough tearing through the water,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "Steaming headlong",
+      "file": "wotw6-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R16"
+      ],
+      "see": "The ironclad has passed and is rushing away from us straight towards the land, seen from astern: a long, low black hull almost buried in its own foam, big iron upperworks, and two funnels spitting a blast of smoke shot through with sparks and flame. Beyond her, small on the horizon, stand the three machines. In the foreground the steamer's passengers cling to the rail, drenched, cheering.",
+      "shot": "Wide shot from the steamer's deck, the warship driving away up the centre of the frame along her own white wake.",
+      "light": "HAZE, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Big iron upperworks rose out of this headlong structure, and from that twin funnels projected and spat a smoking blast shot with fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the torpedo ram, Thunder Child, steaming headlong, coming to the rescue of the threatened shipping.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "She fired no gun",
+      "file": "wotw6-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R16"
+      ],
+      "see": "Far out from the shore the three machines now stand close together, so deep in the sea that their legs are almost hidden and only the hoods and upper bodies show above the water. They have stopped, turned towards the single black ship that drives at them at full speed, her guns silent, a white bow wave at her ram. The flat coast lies behind them.",
+      "shot": "Wide side-on shot at sea level, the ship on the left racing right, the three half-sunk machines waiting on the right.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He saw the three of them now close together, and standing so far out to sea that their tripod supports were almost entirely submerged.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Thunder Child fired no gun, but simply drove full speed towards them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They did not know what to make of her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "The black gas",
+      "file": "wotw6-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R2",
+        "R12",
+        "R16"
+      ],
+      "see": "The foremost machine has lowered its black tube and fired. A canister has struck the ironclad's side and burst, and a jet of ink-black vapour glances off the iron and rolls away across the water in an unfolding cloud. The ship drives clean out of it, untouched, still coming on.",
+      "shot": "Close shot at sea level from off the ship's bow, the black cloud unrolling to the left, the ironclad bursting clear of it towards the machine.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Suddenly the foremost Martian lowered his tube and discharged a canister of the black gas at the ironclad.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It hit her larboard side and glanced off in an inky jet that rolled away to seaward, an unfolding torrent of Black Smoke, from which the ironclad drove clear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "The Heat-Ray",
+      "file": "wotw6-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R9",
+        "R16"
+      ],
+      "see": "The machines have separated and risen higher out of the water as they back towards the shore. One of them holds up the camera-like box of the Heat-Ray and points it slanting down at the charging ship. Where the invisible ray touches the sea a bank of white steam leaps up, and a flicker of flame shows on the ironclad's side.",
+      "shot": "Medium shot from low on the water, the machine above on the right aiming down, the ship below on the left in the rising steam.",
+      "light": "STEAM, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One of them raised the camera-like generator of the Heat-Ray. He held it pointing obliquely downward, and a bank of steam sprang from the water at its touch.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It must have driven through the iron of the ship's side like a white-hot iron rod through paper.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "Cut down",
+      "file": "wotw6-p24.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R9",
+        "R16"
+      ],
+      "see": "The ironclad's guns have spoken. The machine reels backwards, its legs buckling, its hood thrown back, and crashes down into the sea; a huge column of water and steam shoots high into the air around it. Flashes from the ship's guns show through the reek below.",
+      "shot": "Vertical shot, the falling machine and the towering column of water filling the frame, the low black ship at the bottom edge.",
+      "light": "STEAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "BOOM",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A flicker of flame went up through the rising steam, and then the Martian reeled and staggered.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another moment he was cut down, and a great body of water and steam shot high in the air.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "She was alive still",
+      "file": "wotw6-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R16"
+      ],
+      "see": "Out of the white wall of steam drives the ironclad, long and black, on fire: flames stream back from her middle, her ventilators and both funnels spout fire, her upperworks are wrecked. But her ram still cuts the water and she is still steering, straight ahead, towards a second tall shape half seen in the steam.",
+      "shot": "Wide side-on shot at sea level, the burning ship bursting out of the steam bank from left to right.",
+      "light": "STEAM, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For, surging out beyond the white tumult, drove something long and black, the flames streaming from its middle parts, its ventilators and funnels spouting fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She was alive still; the steering gear, it seems, was intact and her engines working.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Like a thing of cardboard",
+      "file": "wotw6-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R9",
+        "R16"
+      ],
+      "see": "The end of the ship. Her decks and funnels are leaping upward in a blinding explosion, but the flaming wreck, still driving forward, has struck the second machine at the legs and is crumpling it: the tripod folds, the hood pitches forward over the burning hull. Steam boils up all round them.",
+      "shot": "Wide dramatic shot at sea level, the exploding ship and the collapsing machine locked together in the centre.",
+      "light": "STEAM, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "BOOM",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She headed straight for a second Martian, and was within a hundred yards of him when the Heat-Ray came to bear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The flaming wreckage, still driving forward with the impetus of its pace, had struck him and crumpled him up like a thing of cardboard.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "Two!",
+      "file": "wotw6-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R17"
+      ],
+      "see": "The bridge and deck of the paddle steamer. The captain, a stout man in a peaked cap, leans out over the bridge rail with two fingers thrust in the air, yelling. Below him the whole crowd of passengers is shouting and waving hats, the brother among them with his mouth open. Far behind them, on the water, there is only a low bank of steam and dark vapour hiding the coast.",
+      "shot": "Medium shot looking up at the bridge from the deck, the cheering crowd below the captain, the blank bank of vapour on the horizon.",
+      "light": "HAZE",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "captain",
+          "text": "Two!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The whole steamer from end to end rang with frantic cheering",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And when at last the confusion cleared, the drifting bank of black vapour intervened, and nothing of the Thunder Child could be made out, nor could the third Martian be seen.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "It rained down darkness",
+      "file": "wotw6-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R17"
+      ],
+      "see": "Deep twilight at sea. The little paddle steamer, small and dark at the bottom of the frame, steams away from a coast that is only a grey band. The evening star shows in a clear pale sky above low cloud. Out of the greyness over the land something has risen into that clear sky: a flat, broad, very large dark shape, sweeping round in a vast curve, and beneath its path a dark veil falls towards the land.",
+      "shot": "Very wide still shot, mostly sky, the steamer tiny at the bottom, the flat shape small and strange high in the western sky.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was deep twilight when the captain cried out and pointed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Something rushed up into the sky out of the greyness—something flat and broad, and very large, that swept round in a vast curve,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And as it flew it rained down darkness upon the land.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

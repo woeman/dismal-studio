@@ -1,0 +1,1059 @@
+{
+  "slug": "odyssey-sirens",
+  "title": "The Sirens",
+  "series": "The Odyssey, Book XII",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "men": "Odysseus's men",
+    "circe": "Circe",
+    "sirens": "The Sirens"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-sirens",
+  "blurb": "A song no sailor survives, and one man who means to hear it. Then the strait, where the only choice is which monster to feed.",
+  "work": "The Odyssey",
+  "order": 50,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. Circe's Warning",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Song",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Strait",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R12",
+      "name": "Circe",
+      "file": "circe-ref-circe.png"
+    },
+    {
+      "id": "R16",
+      "name": "Eurylochus",
+      "file": "circe-ref-eurylochus.png"
+    },
+    {
+      "id": "R22",
+      "name": "The Sirens",
+      "file": "sirens-ref-sirens.png"
+    },
+    {
+      "id": "R23",
+      "name": "Scylla and her rock",
+      "file": "sirens-ref-scylla.png"
+    },
+    {
+      "id": "R24",
+      "name": "Charybdis and the fig tree",
+      "file": "sirens-ref-charybdis.png"
+    },
+    {
+      "id": "R25",
+      "name": "Odysseus at the mast",
+      "file": "sirens-ref-mast.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "sirens-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R6"
+      ],
+      "see": "A headland above the sea. The crew stand with bowed heads round a fresh mound of stones; on top of it a single oar is planted upright. Below, the beached ship.",
+      "shot": "Side-on, the mound and the oar in the middle, the mourners on each side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We performed the funeral rites of Elpenor. We raised a cairn, set a stone over it, and at the top of the cairn we fixed the oar that he had been used to row with.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "sirens-p02.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R12"
+      ],
+      "see": "Circe comes down to the shore with her wand, followed by maids carrying baskets of bread, meat and a jar of wine. The crew turn to her; Odysseus steps forward.",
+      "shot": "Side-on procession: Circe leading her maids towards the men.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "You have done a bold thing in going down alive to the house of Hades, and you will have died twice, to other people's once.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "sirens-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Night, shown by a crescent moon and stars. Circe leads Odysseus by the hand away from the crew, who lie asleep beside the ship's stern in the background. The two sit down together on a rock.",
+      "shot": "Side-on, the two figures close, the sleeping men small behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Circe took me by the hand, and bade me be seated away from the others.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Now pay attention to what I am about to tell you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "sirens-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R12",
+        "R22"
+      ],
+      "see": "Circe speaks with one hand raised. Behind her, drawn smaller in thin pale outline, her words take shape: two Sirens, birds with the heads of women, sitting in a meadow of flowers among heaps of bones.",
+      "shot": "Side-on: Circe at one side, the pale vision of the Sirens across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "First you will come to the Sirens, who enchant all who come near them.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "They sit in a green field and warble him to death with the sweetness of their song.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "sirens-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12",
+        "R25"
+      ],
+      "see": "Circe touches her own ear with one finger. Behind her, in thin pale outline, a small vision: a man tied upright to a ship's mast while rowers bend to their oars.",
+      "shot": "Side-on, Circe and Odysseus facing each other, the small vision between and above them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Stop your men's ears with wax, that none of them may hear. But if you like you can listen yourself, for you may get the men to bind you to the mast.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "sirens-p06.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R23"
+      ],
+      "see": "The next vision, in thin pale outline, filling the panel: a sheer smooth rock whose peak is lost in a cloud. Half way up is a dark cave, and out of it reach six long necks, each ending in a dog-like head with rows of teeth.",
+      "shot": "Tall: the rock running the whole height, the cave and the six necks in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Inside it Scylla sits. She has twelve mis-shapen feet, and six necks of the most prodigious length, and at the end of each neck a frightful head with three rows of teeth.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "sirens-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R12",
+        "R24"
+      ],
+      "see": "The vision changes: a lower rock with a great fig tree in full leaf growing on it, and beneath it a huge whirlpool, a spiral funnel in the sea. Circe holds up six fingers.",
+      "shot": "Side-on: Circe at one side, the pale vision of the fig tree and whirlpool across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Under it lies the sucking whirlpool of Charybdis. Three times in the day does she vomit forth her waters, and three times she sucks them down again.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Hug the Scylla side, for you had better lose six men than your whole crew.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "sirens-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Odysseus has jumped to his feet, gripping his sword hilt, arguing. Circe, still seated, looks up at him with a tired half smile and shakes her head.",
+      "shot": "Side-on, Odysseus standing, Circe seated.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Is there no way of escaping Charybdis, and at the same time keeping Scylla off when she is trying to harm my men?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "You dare devil, you are always wanting to fight somebody or something. Scylla is not mortal. There is no help for it.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "sirens-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R12"
+      ],
+      "see": "Dawn. The ship pulls away from the shore under a filling sail. On the beach Circe, small, walks away inland towards the trees without looking back.",
+      "shot": "Side-on, the ship leaving at one side, Circe walking the other way at the far side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here she ended, and dawn enthroned in gold began to show in heaven, whereon she returned inland.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Presently the great and cunning goddess befriended us with a fair wind that blew dead aft.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "sirens-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "see": "On deck Odysseus stands by the mast with one hand flat against it, speaking to the crew, who have turned on their benches to listen. One man holds up a coil of rope.",
+      "shot": "Side-on, Odysseus at the mast, the listening men.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Take me and bind me to the crosspiece half way up the mast, with a bond so fast that I cannot possibly break away.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "If I beg and pray you to set me free, then bind me more tightly still.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "sirens-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R6"
+      ],
+      "see": "The sea has gone perfectly flat. The sail hangs slack, and men are gathering it in. Ahead lies a low island bright with flowers.",
+      "shot": "Side-on, the ship on level bands of water, the island small ahead.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then all of a sudden it fell dead calm. There was not a breath of wind nor a ripple upon the water, so the men furled the sails and took to their oars.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "sirens-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Close on Odysseus's hands. He slices a round wheel of wax into pieces with his sword and kneads a piece between his palms. Above, a sun disc.",
+      "shot": "Close-up on the hands, the wax and the sword.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I took a large wheel of wax and cut it up small with my sword. Then I kneaded the wax in my strong hands till it became soft.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "sirens-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "see": "Odysseus presses a plug of wax into the ear of a rower, who tilts his head patiently. Behind, other rowers wait their turn, each already holding a hand out.",
+      "shot": "Side-on, close on Odysseus and the rower.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I stopped the ears of all my men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "sirens-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R25"
+      ],
+      "see": "Odysseus stands upright against the mast with his arms behind it. Two men wind rope round and round him and the mast, from his ankles to his chest, pulling it tight.",
+      "shot": "Tall: the mast and the bound man filling the height, the two men working at each side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They bound me hands and feet to the mast as I stood upright on the cross piece. But they went on rowing themselves.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "sirens-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R22",
+        "R25"
+      ],
+      "see": "The famous vase scene. The ship is rowed past two rocky outcrops. Odysseus stands bound to the mast, his head thrown back to listen. On the rocks perch the Sirens, great birds with the heads of women, one with her wings spread, singing down at him.",
+      "shot": "Side-on, exactly like an ancient vase: the ship in the middle, a Siren on a rock at each side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "sirens",
+          "text": "Come here, renowned Odysseus, honour to the Achaean name, and listen to our two voices.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "sirens-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R22"
+      ],
+      "see": "Close on the two Sirens on their rock: bird bodies and claws, beautiful women's faces with open mouths, singing. Among the flowers at their feet lie bones and an old helmet.",
+      "shot": "Side-on, the two Sirens close.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "sirens",
+          "text": "He who listens will go on his way not only charmed, but wiser, for we can tell you everything that is going to happen over the whole world.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "sirens-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R25"
+      ],
+      "see": "Close on Odysseus at the mast, straining forward against the ropes with his whole body, his face twisted, jerking his head and frowning hard at the rowers.",
+      "shot": "Close-up, side-on, the ropes cutting across his chest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They sang these words most musically, and as I longed to hear them further I made signs by frowning to my men that they should set me free.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "sirens-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R16",
+        "R25"
+      ],
+      "see": "Eurylochus and another man have left their oars and are winding still more rope round Odysseus and the mast. The rowers pull harder than ever. Behind the stern, the Sirens' island falls away.",
+      "shot": "Side-on, the mast and the two men binding in the middle, the rowers along the ship.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But they quickened their stroke, and Eurylochus and Perimedes bound me with still stronger bonds, till we had got out of hearing of the Sirens' voices.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "sirens-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R6"
+      ],
+      "see": "Ahead of the ship a huge wave rears up, throwing spray. The rowers have let go of their oars, which trail loose in the water; the men sit frozen, staring ahead.",
+      "shot": "Side-on, the ship at one side, the great wave and spray at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw a great wave from which spray was rising, and I heard a loud roaring sound.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The men were so frightened that they loosed hold of their oars.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "sirens-p20.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "see": "Odysseus, untied, walks down the ship between the benches with a hand on one rower's shoulder, speaking to him face to face. The others look up at him.",
+      "shot": "Side-on, Odysseus leaning to the rower.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "My friends, this is not the first time that we have been in danger, and we are in nothing like so bad a case as when the Cyclops shut us up in his cave.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Trust in Zeus, and row on with might and main.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "sirens-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Close on Odysseus's face in profile, lips pressed shut, eyes turned up towards something high above him that the men cannot see.",
+      "shot": "Close-up, profile.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But I said nothing about the awful monster Scylla, for I knew the men would not go on rowing if I did, but would huddle together in the hold.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "sirens-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R23",
+        "R25"
+      ],
+      "see": "Odysseus stands on the bow in a breastplate and greaves, a long spear in each hand, searching upward. Above him the smooth rock climbs out of sight into cloud. The cave mouth is dark and empty.",
+      "shot": "Tall: Odysseus small on the bow at the bottom, the sheer rock filling the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In one thing only did I disobey Circe's strict instructions: I put on my armour, and seizing two strong spears I took my stand on the ship's bows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But I could not make her out anywhere, though I strained my eyes with looking the gloomy rock all over and over.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "sirens-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R23",
+        "R24"
+      ],
+      "see": "The ship in the strait. On one side the tall sheer rock; on the other the lower rock with its fig tree, and beneath it the sea spiralling down into a great whirlpool. Every man in the ship has his head turned towards the whirlpool.",
+      "shot": "Side-on: the tall rock at one edge, the ship in the middle, the fig tree and whirlpool at the other edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then we entered the Straits in great fear of mind, for on the one hand was Scylla, and on the other dread Charybdis kept sucking up the salt water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "sirens-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R24"
+      ],
+      "see": "Close on the whirlpool: rings of water spiralling down to a black bottom. At the edge of the panel the faces of three rowers stare into it, eyes wide.",
+      "shot": "The spiral filling most of the square, the three faces at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We could see the bottom of the whirlpool all black with sand and mud, and the men were at their wits ends for fear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "sirens-p25.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R6",
+        "R23"
+      ],
+      "see": "Scylla strikes. Six long necks shoot down out of the cave high in the rock, and each dog-like head snatches a man up off the rowing benches. The ship rocks beneath them. Odysseus on the bow spins round too late.",
+      "shot": "Tall: the cave near the top, the six necks reaching down the height, the ship at the bottom. Stylised, no gore.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While we were taken up with this, Scylla pounced down suddenly upon us, and snatched up my six best men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "sirens-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R23"
+      ],
+      "see": "Seen from the deck, looking up past Odysseus's shoulder: high above, small against the rock, the arms and legs of men kick in the air at the ends of the long necks. Odysseus reaches up one helpless hand.",
+      "shot": "Odysseus low at one corner, the tiny struggling figures high above.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In a moment I saw their hands and feet ever so high above me, struggling in the air as Scylla was carrying them off.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "men",
+          "text": "Odysseus!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "sirens-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6",
+        "R23"
+      ],
+      "see": "The ship rows clear of the strait, six benches empty, six oars trailing. At the stern Odysseus stands looking back, his two spears hanging useless in his hands. Behind, the necks draw back into the cave.",
+      "shot": "Side-on, the ship leaving at one side, the rock behind at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They screamed and stretched out their hands to me in their mortal agony.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This was the most sickening sight that I saw throughout all my voyages.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "sirens-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "Evening on open water. Ahead of the ship lies a long green island under a huge low sun disc. On its hills, small, stand long-horned cattle and sheep.",
+      "shot": "Side-on, the ship small at one side, the island and the great sun across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When we had passed Scylla and terrible Charybdis, we reached the noble island of the sun-god.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While still at sea in my ship I could hear the cattle lowing as they came home to the yards, and the sheep bleating.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

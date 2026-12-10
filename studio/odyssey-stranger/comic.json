@@ -1,0 +1,1126 @@
+{
+  "slug": "odyssey-stranger",
+  "title": "The Stranger",
+  "series": "The Odyssey, Books XVII to XX",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "eumaeus": "Eumaeus",
+    "antinous": "Antinous",
+    "irus": "Irus",
+    "suitors": "The suitors",
+    "penelope": "Penelope",
+    "eurycleia": "Eurycleia"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-stranger",
+  "blurb": "An old tramp begs for scraps in a great house. The dog knows him. The nurse knows him. His wife sits an arm's length away and weeps for her husband.",
+  "work": "The Odyssey",
+  "order": 100,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Threshold",
+      "start": "p01"
+    },
+    {
+      "title": "II. The King of the Beggars",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Scar",
+      "start": "p17"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R42",
+      "name": "The beggar",
+      "file": "beggar-ref-beggar.png"
+    },
+    {
+      "id": "R43",
+      "name": "Eumaeus and his dogs",
+      "file": "beggar-ref-eumaeus.png"
+    },
+    {
+      "id": "R45",
+      "name": "Telemachus",
+      "file": "beggar-ref-telemachus.png"
+    },
+    {
+      "id": "R47",
+      "name": "Penelope",
+      "file": "stranger-ref-penelope.png"
+    },
+    {
+      "id": "R48",
+      "name": "The house of Odysseus",
+      "file": "stranger-ref-house.png"
+    },
+    {
+      "id": "R49",
+      "name": "The suitors",
+      "file": "stranger-ref-suitors.png"
+    },
+    {
+      "id": "R50",
+      "name": "Argos the hound",
+      "file": "stranger-ref-argos.png"
+    },
+    {
+      "id": "R51",
+      "name": "Irus the tramp",
+      "file": "stranger-ref-irus.png"
+    },
+    {
+      "id": "R52",
+      "name": "Eurycleia",
+      "file": "stranger-ref-eurycleia.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "stranger-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43",
+        "R48"
+      ],
+      "see": "A road ending at the gate of a great house with a high wall and tall double doors. Eumaeus, with his staff, has stopped and turned to warn the beggar, pointing at the doors. The beggar leans on his own staff and shrugs.",
+      "shot": "Side-on: the two men on the road at one side, the wall and great doors of the house at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "Do not wait long, or some one may see you loitering about outside, and throw something at you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am quite used to being beaten and having things thrown at me. I have been so much buffeted about in war and by sea that I am case-hardened.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "stranger-p02.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43",
+        "R50"
+      ],
+      "see": "Just inside the gate, beside the stable doors, a heap of straw and dung. On it lies a very old hound, thin, ribs showing, coat patchy. He has lifted his grey head and pricked his ears towards the two men walking past.",
+      "shot": "Side-on: the old dog on his heap at one side, the two men passing at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A dog that had been lying asleep raised his head and pricked up his ears. This was Argos, whom Odysseus had bred before setting out for Troy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "stranger-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R50"
+      ],
+      "see": "Close on the old hound. His ears are laid back flat now and his tail beats the straw, his eyes fixed on someone outside the picture. His front legs strain, but he cannot get up.",
+      "shot": "Side-on, the dog filling the lower two thirds of the square.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As soon as he saw Odysseus standing there, he dropped his ears and wagged his tail, but he could not get close up to his master.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "stranger-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43"
+      ],
+      "see": "The beggar has turned his face away from Eumaeus and wipes one eye quickly with the back of his hand. Eumaeus, looking the other way at the dog, notices nothing.",
+      "shot": "Side-on, the two men back to back, the beggar nearer.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus dashed a tear from his eyes without Eumaeus seeing it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Eumaeus, what a noble hound that is over yonder on the manure heap.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "This hound belonged to him who has died in a far country.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "stranger-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R48",
+        "R50"
+      ],
+      "see": "Eumaeus has gone in through the house door. The beggar stands alone in the courtyard, looking back. On his heap the old hound lies stretched out flat, head on his paws, eyes closed, perfectly still.",
+      "shot": "Side-on: the still dog at one side, a wide empty space, the beggar at the door at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But Argos died as soon as he had recognised his master.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "stranger-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R45",
+        "R48",
+        "R49"
+      ],
+      "see": "The great hall. Dozens of richly dressed young men sprawl at small tables, eating and drinking; servants carve meat and pour wine; meat bones litter the floor. The beggar shuffles from table to table with his hand held out. At one table Telemachus sits rigid, watching.",
+      "shot": "Side-on along the hall: the row of feasting suitors, the bent beggar among them, Telemachus at one end.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus went on his round, going from left to right, and stretched out his hands to beg as though he were a real beggar.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "stranger-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R49"
+      ],
+      "see": "A handsome, arrogant young man, Antinous, leans back in his chair with a full table in front of him and scowls at the beggar, flicking his hand to shoo him away.",
+      "shot": "Side-on, Antinous seated at one side, the beggar's outstretched hand entering from the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "What god can have sent such a pestilence to plague us during our dinner? Get out, into the open part of the court.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "stranger-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R49"
+      ],
+      "see": "The beggar has stepped back from the table but looks Antinous straight in the eye, one finger raised. Antinous is half out of his chair, furious.",
+      "shot": "Side-on, the two facing each other across the loaded table.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Your looks, my fine sir, are better than your breeding.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Though you are in another man's house, and surrounded with abundance, you cannot find it in you to give him even a piece of bread.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "stranger-p09.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R42",
+        "R49"
+      ],
+      "see": "Antinous, on his feet, has hurled a heavy wooden footstool. It strikes the beggar high on the back of the right shoulder. The beggar does not move at all: he stands planted like a post, head lowered.",
+      "shot": "Tall: the beggar standing full length in the middle, the footstool striking his shoulder, Antinous's throwing arm at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With these words he threw a footstool at him, and hit him on the right shoulder blade.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus stood firm as a rock, and the blow did not even stagger him, but he shook his head in silence as he brooded on his revenge.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "THUD",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "stranger-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R48"
+      ],
+      "see": "The beggar sits on the wide stone threshold of the hall with his back against the doorpost, his bag at his feet, and speaks out into the room with one hand raised.",
+      "shot": "Side-on, the beggar seated in the doorway.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "If the poor have gods and avenging deities at all, I pray them that Antinous may come to a bad end before his marriage.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "stranger-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R48",
+        "R51"
+      ],
+      "see": "A second beggar has arrived: Irus, a huge, flabby, swaggering tramp. He stands over Odysseus on the threshold with his fists on his hips, belly out. Odysseus, seated, looks up at him without moving.",
+      "shot": "Side-on: Irus standing large at one side, the beggar seated in the doorway at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "irus",
+          "text": "Be off, old man, from the doorway, or you shall be dragged out neck and heels.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "There is room enough in this doorway for the pair of us.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "stranger-p12.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R49",
+        "R51"
+      ],
+      "see": "The suitors have left their tables and crowd round the two tramps in a laughing ring, cups in hand. Antinous, in front, claps his hands with delight.",
+      "shot": "Side-on: the ring of laughing young men, the two ragged figures in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "This is the finest sport that you ever saw. The stranger and Irus have quarreled and are going to fight. Let us set them on to do so at once.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "stranger-p13.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R42",
+        "R51"
+      ],
+      "see": "The beggar has tied his rags up round his waist for the fight. Under them his thighs, chest and arms are thick with muscle: a fighter's body under an old man's head. Behind him Irus stares, his knees knocking, held in place by two grinning servants.",
+      "shot": "Tall: the beggar full length in front, Irus trembling smaller behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus girded his old rags about his loins, thus baring his stalwart thighs, his broad chest and shoulders, and his mighty arms.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "suitors",
+          "text": "The stranger has brought such a thigh out of his old rags that there will soon be nothing left of Irus.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "stranger-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R51"
+      ],
+      "see": "One blow. The beggar's fist has landed under Irus's ear. Irus is toppling over backwards, arms flung wide, feet leaving the ground.",
+      "shot": "Side-on, the beggar's arm fully stretched, Irus falling away from it. Stylised, no blood.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Irus hit Odysseus on the right shoulder. But Odysseus gave Irus a blow on the neck under the ear, and he fell groaning in the dust.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "KRAK",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "stranger-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R48",
+        "R49",
+        "R51"
+      ],
+      "see": "The beggar has dragged Irus by one foot across the courtyard and props him sitting against the wall by the gate, pushing a staff into his limp hands. Behind, the suitors are helpless with laughter, bent double, arms in the air.",
+      "shot": "Side-on: the laughing suitors at one side, the beggar propping Irus against the gate wall at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Sit here, and keep the dogs and pigs off. If you try to make yourself king of the beggars any more you shall fare still worse.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The suitors threw up their hands and nearly died of laughter.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "stranger-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R47",
+        "R48"
+      ],
+      "see": "Night. The hall is empty of suitors; tables are pushed aside, a brazier burns. The beggar sits alone near the fire. Down a staircase at the far end comes Penelope, veiled, followed by two maids, one carrying a chair inlaid with spirals.",
+      "shot": "Side-on: the beggar by the fire at one side, Penelope coming down the stairs at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Penelope came down from her room, and they set her a seat inlaid with scrolls of silver and ivory near the fire in her accustomed place.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "stranger-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R47"
+      ],
+      "see": "Penelope sits in her fine chair on one side of the brazier; the beggar sits on a low stool covered with a fleece on the other. She leans a little forward, hands in her lap. He keeps his head down under the battered cap.",
+      "shot": "Side-on, the two seated figures facing each other across the fire.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Stranger, I shall first ask you who and whence are you? Tell me of your town and parents.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Madam, ask me some other question, and do not seek to know my race and family, or you will recall memories that will yet more increase my sorrow.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "stranger-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47"
+      ],
+      "see": "Penelope speaks, one hand lifted. Behind her, in thin pale outline, two small pictures of herself: in one she weaves at a tall loom under a sun disc; in the other she stands at the same loom under a crescent moon, holding a torch and pulling the threads out.",
+      "shot": "Side-on: Penelope at one side, the two pale pictures of the loom across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "I used to keep working at my great web all day long, but at night I would unpick the stitches again by torch light. I fooled them in this way for three years.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "stranger-p19.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42"
+      ],
+      "see": "Close on the beggar, speaking smoothly, eyes lowered, one hand spread as if laying out a tale.",
+      "shot": "Close-up, profile, head and shoulders.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "It was in Crete that I saw Odysseus and showed him hospitality, for the winds took him there as he was on his way to Troy.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "stranger-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R42",
+        "R47"
+      ],
+      "see": "Penelope weeps, her veil pulled half across her face, tears running down her cheek and falling. An arm's length away the beggar sits rigid, staring straight ahead with wide fixed eyes, his hands gripping his own knees.",
+      "shot": "Tall: Penelope above and to one side, the rigid beggar below and to the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Penelope wept as she listened, for the husband who was all the time sitting by her side.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus felt for her and was sorry for her, but he kept his eyes as hard as horn or iron.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "stranger-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R52"
+      ],
+      "see": "Penelope, composed again, turns in her chair and beckons to a very old woman, Eurycleia, who comes forward bent, in a plain dress and head cloth.",
+      "shot": "Side-on, Penelope seated at one side, the old nurse approaching from the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Come here, Eurycleia, and wash your master's age-mate. I suppose Odysseus's hands and feet are very much the same now as his are, for trouble ages all of us dreadfully fast.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "stranger-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R52"
+      ],
+      "see": "Eurycleia kneels and sets down a wide bronze basin, pouring water into it from a jug. The beggar has shifted his stool round so that his back is to the fire and his legs are in shadow; he watches her warily.",
+      "shot": "Side-on, the kneeling nurse and basin at one side, the beggar turned away from the fire at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus sat by the fire, but ere long he turned away from the light, for it occurred to him that when the old woman had hold of his leg she would recognise a certain scar which it bore.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "stranger-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R52"
+      ],
+      "see": "Close on the old woman's two hands holding the beggar's leg above the basin; on the thigh just above the knee is a long pale scar. Behind, in thin pale outline, her memory: a boy with a spear, and a great wild boar charging him out of a thicket, its tusk at his leg.",
+      "shot": "Side-on: the hands, the leg and the scar large at one side, the pale boar hunt across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She at once knew the scar as one that had been given him by a wild boar, when he was hunting on Mount Parnassus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "stranger-p24.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R42",
+        "R52"
+      ],
+      "see": "She has let go. The leg drops, the bronze basin tips over and water pours out across the floor. The old woman's hands are still in the air, open, and her mouth is open too.",
+      "shot": "Tall: her raised hands near the middle, the falling leg and the overturning basin below.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She dropped the foot at once. The leg fell into the bath, which rang out and was overturned, so that all the water was spilt on the ground.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "CLANG",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "stranger-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R52"
+      ],
+      "see": "Eurycleia, tears running down her face, has reached up and taken the beggar's chin in her hand, as one would a child's. He looks down at her.",
+      "shot": "Side-on, close on the two faces, hers lower, looking up.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurycleia",
+          "text": "My dear child, I am sure you must be Odysseus himself, only I did not know you till I had actually touched and handled you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "stranger-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R47",
+        "R52"
+      ],
+      "see": "The beggar has gripped the old woman by the throat with his right hand and pulled her close with his left, his mouth at her ear. Behind them, small, Penelope sits gazing into the fire, turned the other way, noticing nothing.",
+      "shot": "Side-on, the two heads close together in front, Penelope small in the background facing away.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Nurse, do you wish to be the ruin of me? Hold your tongue, and do not say a word about it to any one else in the house.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eurycleia",
+          "text": "I will hold my tongue like a stone or a piece of iron.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "stranger-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R47"
+      ],
+      "see": "Penelope and the beggar by the fire again. She points across the hall. Behind her, in thin pale outline, what she plans: twelve axe heads set upright in a straight row, and a great curved bow hanging on a peg.",
+      "shot": "Side-on: Penelope at one side, the beggar at the other, the pale row of axes and the bow between and above them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "I am about to hold a tournament of axes. Whichever of them can string the bow most easily, and send his arrow through all the twelve axes, him will I follow.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "You need not defer your tournament, for Odysseus will return ere ever they can string the bow.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "stranger-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R48"
+      ],
+      "see": "Deep night, a crescent moon over the courtyard. The beggar lies on a spread ox hide in the porch of his own house, wide awake, on his back, one fist pressed hard against his chest.",
+      "shot": "Side-on, the lying figure along the bottom, the dark doorway behind, the moon above.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Heart, be still. You had worse than this to bear on the day when the terrible Cyclops ate your brave companions.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

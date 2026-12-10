@@ -1,0 +1,1067 @@
+{
+  "slug": "odyssey-winds",
+  "title": "The Bag of Winds",
+  "series": "The Odyssey, Book X",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "men": "Odysseus's men",
+    "aeolus": "Aeolus",
+    "household": "Aeolus's household"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-winds",
+  "blurb": "A king gives Odysseus every storm in the world, tied up in a sack. Ithaca is in sight, close enough to see the fires burning, when his crew decide to look inside.",
+  "work": "The Odyssey",
+  "order": 20,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Keeper of the Winds",
+      "start": "p01"
+    },
+    {
+      "title": "II. In Sight of Home",
+      "start": "p09"
+    },
+    {
+      "title": "III. The Harbour",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R7",
+      "name": "Aeolus and his household",
+      "file": "winds-ref-aeolus.png"
+    },
+    {
+      "id": "R8",
+      "name": "The winds and the sack",
+      "file": "winds-ref-winds.png"
+    },
+    {
+      "id": "R9",
+      "name": "Aeolus's island and hall",
+      "file": "winds-ref-island.png"
+    },
+    {
+      "id": "R10",
+      "name": "The Laestrygonians",
+      "file": "winds-ref-laestrygonians.png"
+    },
+    {
+      "id": "R11",
+      "name": "The harbour of Telepylus",
+      "file": "winds-ref-harbour.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "winds-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "A fleet of twelve Greek ships under sail crosses a wide patterned sea in a long line, one ship leading. Dolphins leap beside them.",
+      "shot": "Side-on, the ships small and overlapping like a frieze, the leading ship a little larger.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we went on to the Aeolian island, where lives Aeolus son of Hippotas, dear to the immortal gods.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "winds-p02.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R9"
+      ],
+      "see": "A strange island that floats on the sea: sheer smooth cliffs ringed all round by a high wall of riveted metal plates, a palace roof showing above the wall. The ships, tiny, draw in beneath it.",
+      "shot": "Side-on, the island in the middle like a great bowl resting on the waves, the ships small at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It is an island that floats, as it were, upon the sea, iron bound with a wall that girds it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "winds-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R7",
+        "R9"
+      ],
+      "see": "Inside the palace hall, a long feast. Old King Aeolus and his wife sit at the head; their grown sons and daughters recline on couches in pairs, the tables heaped with roast meat, a servant pouring wine.",
+      "shot": "Side-on frieze of feasters, the king and queen at one end.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Aeolus has six daughters and six lusty sons, and they all live with their dear father and mother, feasting and enjoying every conceivable kind of luxury.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "winds-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R7"
+      ],
+      "see": "Odysseus sits on a stool in front of Aeolus's chair, telling his story with one hand raised. The old king leans forward to listen, chin on his fist. A cup stands forgotten on the small table between them.",
+      "shot": "Side-on, the two figures facing each other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Aeolus entertained me for a whole month, asking me questions all the time about Troy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I said I must go, and asked him to further me on my way, he made no sort of difficulty.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "winds-p05.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R7",
+        "R8"
+      ],
+      "see": "Aeolus stands on a high rock with both arms raised in command. Small winged wind-spirits with puffed cheeks and streaming hair spiral down around him and dive, one after another, into the open mouth of a great ox-hide sack at his feet.",
+      "shot": "Tall: the king in the middle, the winds circling down around him, the sack at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He flayed me a prime ox-hide to hold the ways of the roaring winds.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For Zeus had made him captain over the winds, and he could stir or still each one of them according to his own pleasure.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "winds-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R7",
+        "R8"
+      ],
+      "see": "On the deck of the ship, Aeolus kneels and knots a bright silver cord round the neck of the bulging sack. Odysseus stands over him, watching closely.",
+      "shot": "Side-on, close on the sack, the old king's hands and the two faces.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He put the sack in the ship, and bound the mouth so tightly with a silver thread that not even a breath of a side-wind could blow from any quarter.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "winds-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R8"
+      ],
+      "see": "The fleet runs before the wind with every sail full. Behind the ships a single gentle winged youth, the West Wind, flies low over the waves and blows into the sails.",
+      "shot": "Side-on, the ships racing one way across the panel, the wind-spirit behind them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The West wind, which was fair for us, did he alone let blow as it chose.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But it all came to nothing, for we were lost through our own folly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "winds-p08.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Night, shown by a thin crescent moon and a few stars. Odysseus stands alone at the stern, both hands gripping the steering oar, eyes fixed ahead. The crew sleep slumped over their oars. The tied sack lies at his feet.",
+      "shot": "Side-on, the ship filling the width, Odysseus at the stern.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nine days and nine nights did we sail.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I never let the rudder out of my own hands, that we might get home the faster.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "winds-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R6"
+      ],
+      "see": "Dawn. Ahead of the ship a rocky island rises from the sea: steep hills, olive trees, and on the slopes small fires with tiny figures tending them, thin smoke going straight up. At the stern Odysseus lifts his head towards it.",
+      "shot": "Side-on: the stern of the ship and Odysseus at one side, the island across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the tenth day our native land showed on the horizon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We got so close in that we could see the stubble fires burning.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "winds-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R8"
+      ],
+      "see": "Odysseus has sunk down asleep at the stern, his head on his arm, one hand still resting on the steering oar. The tied sack sits beside him. Small in the distance behind him, the island with its fires.",
+      "shot": "Side-on, close on the sleeping man and the sack.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I, being then dead beat, fell into a light sleep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "winds-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R8"
+      ],
+      "see": "Four crewmen huddle together in the middle of the ship, heads close, whispering. One jerks a thumb back towards the sleeping captain; another points at the bulging sack. Their faces are sour and greedy.",
+      "shot": "Side-on group, the sack at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "men",
+          "text": "See what fine prizes he is taking home from Troy, while we come back with hands as empty as we set out with.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "winds-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R8"
+      ],
+      "see": "Close on the sack. Two pairs of hands pick at the silver cord round its neck, the knot already half undone. Eager faces crowd in at the edges. The sack bulges and strains.",
+      "shot": "Close-up, the sack filling the lower middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "men",
+          "text": "Quick, let us see how much gold and silver there is in the sack he gave him.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus they talked, and evil counsels prevailed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "winds-p13.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R8"
+      ],
+      "see": "The sack bursts open. A roaring column of winged wind-spirits, cheeks puffed and hair streaming, spirals up out of it. The men are flung backwards off their feet, and the sail tears loose.",
+      "shot": "Tall: the open sack and the tumbling men at the bottom, the winds spiralling up through the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "WHOOOSH",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They loosed the sack, whereupon the wind flew howling forth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "winds-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R8"
+      ],
+      "see": "A storm. Huge curling waves toss the ships about like toys, sails torn, oars flying. Wind-spirits tear across the sky, blowing hard. Far behind at one edge, the island of home shrinks away, very small.",
+      "shot": "Side-on, the ships tilted at wild angles among the waves.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It raised a storm that carried us weeping out to sea, and away from our own country.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "winds-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R6"
+      ],
+      "see": "Odysseus, awake now, stands gripping the ship's rail with both hands and stares down into the heaving sea beneath him, his cloak whipped out by the wind.",
+      "shot": "Side-on, Odysseus large, the waves reaching up below him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I awoke, and knew not whether to throw myself into the sea, or to live on and make the best of it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "winds-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Odysseus lies on the deck wrapped from head to foot in his cloak, his face covered, still as a dead man; his pointed cap lies on the planks beside him. Around him the crew sit with their heads in their hands. The ship drives on under a torn sail.",
+      "shot": "Side-on, the wrapped figure lying along the deck, the mourning men around him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But I bore it, covered myself up, and lay down in the ship.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The men lamented bitterly as the fierce winds bore our fleet back to the Aeolian island.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "winds-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R7",
+        "R9"
+      ],
+      "see": "The doorway of Aeolus's hall. Odysseus and two of his men sit low on the stone threshold with bowed heads and open hands, like beggars. Inside, the feasting family have stopped and turned to stare, their cups halted in the air.",
+      "shot": "Side-on: the three men on the threshold at one side, the frozen feast at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "household",
+          "text": "Odysseus, what brings you here? What god has been ill-treating you?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "My men have undone me; they, and cruel sleep, have ruined me. My friends, mend me this mischief, for you can if you will.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "winds-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R7"
+      ],
+      "see": "Aeolus has risen to his full height from his chair, one arm flung out pointing at the door, his face hard with anger and fear. At the bottom of the panel Odysseus, small, turns away with his head bowed.",
+      "shot": "Tall: the king towering in the middle, Odysseus small below him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "aeolus",
+          "text": "Vilest of mankind, get you gone at once out of the island; him whom heaven hates will I in no wise help.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And with these words he sent me sorrowing from his door.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "winds-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R6"
+      ],
+      "see": "A flat, dead-calm sea with no waves at all. The ships crawl across it under bare masts, sails furled. The rowers are bent double over their oars, exhausted, some collapsed where they sit.",
+      "shot": "Side-on, the ships in a slow line, the water drawn as plain level bands.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we sailed sadly on till the men were worn out with long and fruitless rowing, for there was no longer any wind to help them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the seventh day we reached the rocky stronghold of Lamus: Telepylus, the city of the Laestrygonians.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "winds-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R6",
+        "R11"
+      ],
+      "see": "A harbour shut in by towering sheer cliffs, with only a narrow gap between two headlands. Inside, on still flat water, eleven ships lie moored close together side by side. Outside the gap, alone, one ship is tied by a rope to a rock at the very end of the point.",
+      "shot": "Tall: the cliffs rising up both sides like walls, the crowded ships in the middle, the single ship low at one side outside the gap.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My captains took all their ships inside, and made them fast close to one another, for there was never so much as a breath of wind inside.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I kept my own ship outside, and moored it to a rock at the very end of the point.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "winds-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R10"
+      ],
+      "see": "On a road outside a town, three crewmen stop a tall, strong young woman who carries a big water jar on her head; she stands a full head taller than the men. She points calmly up the road towards a great stone house.",
+      "shot": "Side-on, the three men facing the young woman.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "men",
+          "text": "Who is the king of this country, and over what kind of people does he rule?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She was daughter to a Laestrygonian named Antiphates, and she directed them to her father's house.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "winds-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R10"
+      ],
+      "see": "The doorway of a huge stone house. In it stands the queen, a giantess as tall as the house itself, looking down. At her feet the three men, tiny, shrink back in horror, one of them dropping his staff.",
+      "shot": "Full figure, the giantess filling the height, the men tiny at her feet.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They found his wife to be a giantess as huge as a mountain, and they were horrified at the sight of her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "winds-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R10"
+      ],
+      "see": "The giant king Antiphates strides in and snatches up one of the three men in his fist. The other two are already running flat out away down the road, looking back over their shoulders.",
+      "shot": "Side-on frieze, stylised, no gore.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She at once called her husband Antiphates, and forthwith he set about killing my men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He snatched up one of them, and began to make his dinner off him then and there, whereon the other two ran back to the ships as fast as ever they could.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "winds-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R10",
+        "R11"
+      ],
+      "see": "Antiphates stands at the cliff edge bellowing, his hands cupped round his mouth. All along the cliff top beyond him giants rise up in a long row, dozens of them, heaving boulders above their heads. Far below lie the moored ships.",
+      "shot": "Side-on, the row of giants along the cliff top, the harbour small beneath.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Antiphates raised a hue-and-cry after them, and thousands of sturdy Laestrygonians sprang up from every quarter: ogres, not men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "winds-p25.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R6",
+        "R10",
+        "R11"
+      ],
+      "see": "From the cliff tops the giants hurl boulders down into the harbour. Below, the trapped ships are smashed and tipped over, masts snapping, hulls driven into one another, men leaping into the water.",
+      "shot": "Tall view: the giants throwing at the top, the broken ships at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "middle",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "KRAKK",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They threw vast rocks at us from the cliffs as though they had been mere stones, and I heard the horrid sound of the ships crunching up against one another.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "winds-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R10"
+      ],
+      "see": "At the water's edge giants wade among the wreckage with long fishing spears raised, like fishermen on a vase. Men swim and cling to broken planks and oars in the patterned water.",
+      "shot": "Side-on frieze, stylised, the spears raised but not striking, no gore.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I heard the death cries of my men, as the Laestrygonians speared them like fishes and took them home to eat them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "winds-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "At the bow of his ship, Odysseus swings his sword down on the taut mooring rope where it runs to the rock, cutting it through. Behind him his crew are already throwing themselves onto the oars.",
+      "shot": "Side-on, Odysseus and the rope close, the rowers behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I drew my sword, and cut the cable of my own ship.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Row with all your might, if you too would not fare like the rest!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "winds-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "One ship, alone and very small, rows away across a huge empty patterned sea. Behind it at the far edge stand the dark cliffs of the harbour. There is nothing else on the water.",
+      "shot": "Wide and empty, the ship small at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As for the others, there was not one of them left.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we sailed sadly on, glad to have escaped death, though we had lost our comrades.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

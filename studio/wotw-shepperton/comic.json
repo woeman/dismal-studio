@@ -1,0 +1,1406 @@
+{
+  "slug": "wotw-shepperton",
+  "title": "Against the Lightning",
+  "series": "The War of the Worlds, Book One, Chapters XII and XIII",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "formatVersion": 1,
+  "work": "The War of the Worlds",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "Black ink in broad daylight",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving in broad daylight, then steam",
+  "artFolder": "source-art/wotw-shepperton",
+  "episode": 2,
+  "parts": [
+    {
+      "title": "I. Sunday Morning",
+      "start": "p01"
+    },
+    {
+      "title": "II. Shepperton Lock",
+      "start": "p08"
+    },
+    {
+      "title": "III. The Boiling River",
+      "start": "p17"
+    }
+  ],
+  "blurb": "On a hot Sunday morning the guns are waiting in the meadows, and the people of Weybridge still think it an outing. At Shepperton Lock one shell finds its mark, and the river boils for it.",
+  "speakers": {
+    "narrator": "The narrator",
+    "artilleryman": "The artilleryman",
+    "lieutenant": "The lieutenant of hussars",
+    "oldman": "The old man with the orchids",
+    "boatman": "A boatman",
+    "woman": "A woman in the crowd",
+    "jersey": "A man in a blue jersey",
+    "curate": "The curate"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R1",
+      "name": "The narrator",
+      "file": "wotw-ref-narrator.png"
+    },
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R3",
+      "name": "The artilleryman",
+      "file": "wotw-ref-artilleryman.png"
+    },
+    {
+      "id": "R5",
+      "name": "The narrator's house",
+      "file": "wotw-ref-house.png"
+    },
+    {
+      "id": "R6",
+      "name": "Maybury Hill and the country",
+      "file": "wotw-ref-country.png"
+    },
+    {
+      "id": "R7",
+      "name": "The soldiers and the guns",
+      "file": "wotw2-ref-army.png"
+    },
+    {
+      "id": "R8",
+      "name": "Shepperton Lock and the river",
+      "file": "wotw2-ref-river.png"
+    },
+    {
+      "id": "R9",
+      "name": "The machine in battle",
+      "file": "wotw2-ref-battle.png"
+    },
+    {
+      "id": "R10",
+      "name": "The curate",
+      "file": "wotw2-ref-curate.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "Packing the flask",
+      "file": "wotw2-p01.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R5"
+      ],
+      "see": "The narrator's dining room in cold grey first light, no lamp lit. At the table the young soldier, hatless, tunic torn, carefully pours whiskey from a decanter into a small flask. Beside him the narrator pushes packets of biscuits into the pockets of his tweed jacket. Through the window behind them: a trampled lawn, broken rose bushes and thin smoke.",
+      "shot": "Medium shot across the table, both men hurried and intent, not speaking.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the dawn grew brighter we withdrew from the window, and went very quietly downstairs.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My plan was to return at once to Leatherhead. But the artilleryman dissuaded me:",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "It's no kindness to the right sort of wife to make her a widow.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "The dropped things",
+      "file": "wotw2-p02.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "A rough, unpaved road running downhill between brick villas at dawn, utterly deserted, the chimney tops of the houses sheared clean off. In the middle distance the narrator and the soldier run down the road towards us, bent low. In the near foreground, lying on the road where people dropped them: a mantel clock, a single slipper and a silver spoon. Beyond the roofs, thin pillars of smoke.",
+      "shot": "Low shot from road level looking up the hill, the three dropped things large and sharp in the foreground, the two men small above them.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then we crept out of the house, and ran as quickly as we could down the ill-made road by which I had come overnight.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here and there were things that people had dropped—a clock, a slipper, a silver spoon, and the like poor valuables.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "The hussars",
+      "file": "wotw2-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R7"
+      ],
+      "see": "A sandy road through a pine wood in clear, windless morning sun. The trees on the far side of the road are scorched: bare grey stems with dead foliage. On the near side they are untouched. Three hussars on horseback have halted in the road: a young lieutenant in front, two privates behind him, one carrying a brass signalling instrument folded on a tripod stand. The young soldier has jumped down the bank into the road and stands at the salute before the lieutenant. The narrator stands above on the bank among the tree stems.",
+      "shot": "Wide shot along the road, the riders on the right, the saluting soldier in the centre, the narrator high on the left.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Everything was strangely still. Even the birds were hushed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "lieutenant",
+          "text": "You are the first men I've seen coming this way this morning. What's brewing?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Gun destroyed last night, sir. Have been hiding. Trying to rejoin battery, sir.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "Giants in armour",
+      "file": "wotw2-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R7"
+      ],
+      "see": "The hussar lieutenant leans down from his saddle, eager and amused, one eyebrow raised in open disbelief. Below him the young soldier stands stiffly at attention in his torn tunic, face blackened with smoke, looking up in dead earnest, one hand lifted high above his own head to show a great height. The horse's neck and bridle fill one side.",
+      "shot": "Close two-shot, slightly from below, the mounted officer above, the soldier below.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "lieutenant",
+          "text": "What the dickens are they like?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Giants in armour, sir. Hundred feet high. Three legs and a body like 'luminium, with a mighty great head in a hood, sir.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "lieutenant",
+          "text": "Get out! What confounded nonsense!",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "We saw them no more",
+      "file": "wotw2-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R7"
+      ],
+      "see": "Seen from behind the narrator, who stands on the bank pointing away over the treetops. Below him on the road the lieutenant has turned in his saddle to look back up at him, sober now, already wheeling his horse away. Ahead of the officer the two privates ride off down the long straight road between the burnt pines, towards a low haze of smoke above the distant treetops.",
+      "shot": "Over-the-shoulder wide shot from the bank, the road running away into the distance.",
+      "light": "DAY",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "It's perfectly true.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "lieutenant",
+          "text": "Well, I suppose it's my business to see it too.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He thanked me and rode on, and we saw them no more.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "Bows and arrows",
+      "file": "wotw2-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R7"
+      ],
+      "see": "Seen through an open five-barred field gate: across a stretch of flat green meadow, six field guns stand in a perfectly neat row at equal distances, all pointing the same way, their gunners standing by them as stiffly as if on parade, the ammunition waggons drawn up behind. In the foreground at the gate, seen from behind: the narrator looking on, relieved, and the young soldier hanging back from the gate, grim, already half turned to walk on.",
+      "shot": "Wide shot through the gate, the row of guns small, bright and orderly in the sunlit middle distance.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Suddenly through the gate of a field we saw six twelve-pounders standing neatly at equal distances pointing towards Woking.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "That's good! They will get one fair shot, at any rate.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "It's bows and arrows against the lightning, anyhow. They 'aven't seen that fire-beam yet.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "Death is coming",
+      "file": "wotw2-p07.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "A village street in a tumult of Sunday-morning flight: carts and an old horse omnibus being loaded, families in their best clothes, straw hats and bonnets, a mounted hussar hurrying them along. In the foreground a shrivelled old man stands guard over a huge wooden box with a row of flower pots holding orchids set out on its lid. The narrator has gripped the old man by the arm and points away over the pine tops beyond the roofs, shouting into his face. The old man only blinks at him, puzzled and cross.",
+      "shot": "Medium shot, the narrator and the old man in the foreground, the street crowding away behind them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Do you know what's over there?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "oldman",
+          "text": "Eh? I was explainin' these is vallyble.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Death! Death is coming! Death!",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "The crowd at the ferry",
+      "file": "wotw2-p08.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R8"
+      ],
+      "see": "Midday at the river, hot and bright. A gravelly beach on the near bank, crowded with fugitives and their bundles and boxes; rowing boats and a big flat ferry-boat going to and fro, all overloaded. Across the broad water: an inn with a lawn, and beyond it a square stone church tower rising above the trees. In the crowd, a husband and wife carry a small wooden door between them like a stretcher, piled with household goods. The narrator and the young soldier stand at the edge of the crowd, watching.",
+      "shot": "Wide establishing shot from a little above the beach, the whole river and the far bank laid out clearly.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We remained at Weybridge until midday, and at that hour we found ourselves at the place near Shepperton Lock where the Wey and Thames join.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As yet the flight had not grown to a panic, but there were already far more people than all the boats going to and fro could enable to cross.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "The sound of a gun",
+      "file": "wotw2-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R8"
+      ],
+      "see": "The crowd on the beach suddenly frozen, every head turned the same way, upriver. A boatman stands in his boat with one hand raised for quiet. A small dog yelps at nothing. A stout woman in a bonnet clutches her shawl, trying to look sure of herself. Behind them everything is still: flat meadows, cows grazing unconcerned, pollard willows motionless in the sun, and a faint haze beginning to rise over the distant treetops.",
+      "shot": "Medium shot along the beach, the listening faces in profile, the quiet meadows beyond.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "boatman",
+          "text": "What's that?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then the sound came again, a muffled thud—the sound of a gun. The fighting was beginning.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "woman",
+          "text": "The sojers'll stop 'em.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "Here they are",
+      "file": "wotw2-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R8"
+      ],
+      "see": "Far away across flat meadows, over the tops of little trees, four fighting machines appear one after another in a line, striding fast towards the river. They are tiny at this distance, small as birds on the horizon, little cowled figures, their hoods catching the sun. In the near foreground, seen from behind, a man in a fisherman's jersey stands up in a rocking boat, pointing at them with his whole arm, and the heads of the crowd turn to look.",
+      "shot": "Very wide shot from the beach, the pointing man large and dark in the foreground, the machines minute and bright on the horizon.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "jersey",
+          "text": "Here they are! Yonder! D'yer see them? Yonder!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Little cowled figures they seemed at first, going with a rolling motion and as fast as flying birds.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "The Heat-Ray strikes Chertsey",
+      "file": "wotw2-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R8"
+      ],
+      "see": "The same view moments later. Five fighting machines now, much nearer and much larger, sweeping across the flat meadows at different distances, their metal bodies glittering in the sun. The farthest one, on the extreme left, flourishes a boxy metal case high in the air on a jointed arm. On the horizon beyond it, the roofs and steeple of a small town burst into flame and smoke.",
+      "shot": "Wide panorama from the riverbank, the five machines spread across the frame, the nearest already towering over the willows.",
+      "light": "NOON, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Their armoured bodies glittered in the sun as they swept swiftly forward upon the guns, growing rapidly larger as they drew nearer.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The ghostly, terrible Heat-Ray smote towards Chertsey, and struck the town.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "A silence",
+      "file": "wotw2-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "The crowd at the water's edge, seen from the river, facing us: a wall of faces all staring up and past us at something enormous, struck silent with horror. A mother gripping a child, a man with a heavy portmanteau on his shoulder, an old woman, a boy with his mouth open, a boatman with his oars forgotten. Nobody screams and nobody moves. Among them the narrator, hatless, his eyes narrowed: the only face already thinking.",
+      "shot": "Close frontal shot of the crowd, shoulder to shoulder, a strong hard shadow beginning to fall across them from the left.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There was no screaming or shouting, but a silence.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then a hoarse murmur and a movement of feet—a splashing from the water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "Get under water",
+      "file": "wotw2-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "The crowd breaks and runs up the beach, away from the river. Against the whole rush, the narrator alone runs the other way, down the gravelly beach and into the shallows, one arm flung out, his mouth wide open in a shout. A man with a portmanteau on his shoulder knocks him staggering as he passes. Behind the narrator a few others begin to follow him into the water, and people leap out of a boat that is putting back to shore.",
+      "shot": "Side-on medium shot, the crowd streaming one way across the frame and the narrator driving the other way through them.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The terrible Heat-Ray was in my mind. To get under water! That was it!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Get under water!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I faced about again, and rushed towards the approaching Martian, rushed right down the gravelly beach and headlong into the water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "Ants in a nest",
+      "file": "wotw2-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R2",
+        "R8"
+      ],
+      "see": "The fighting machine towers over the river, immense, one foot planted on the near bank, its hood turned away from us towards the far bank, a boxy metal case swinging loose on a jointed arm. Far below it, tiny, the narrator, waist-deep, throws himself forward under the water; around him small figures leap from boats and splash. The machine pays them no attention at all.",
+      "shot": "Extreme low angle from the surface of the water, the machine filling the whole height of the frame against a blank bright sky.",
+      "light": "NOON",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then, as the Martian towered overhead scarcely a couple of hundred yards away, I flung myself forward under the surface.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Martian machine took no more notice for the moment of the people running this way and that than a man would of the confusion of ants in a nest against which his foot has kicked.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "The hidden guns",
+      "file": "wotw2-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R7",
+        "R8"
+      ],
+      "see": "The machine has waded across the river and risen to its full height on the far bank, close beside the village. From behind the cottages and garden walls at the edge of the village, six hidden field guns fire all at once: six jets of flame and white smoke, the gunners braced at the recoil. The first shell bursts in the air just above the machine's hood. In the near foreground, seen from behind, the narrator's head and shoulders rise out of the river, watching.",
+      "shot": "Wide shot across the water, the guns low on the right, the machine tall on the left, the shell burst a hard star of smoke above it.",
+      "light": "NOON, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Forthwith the six guns which, unknown to anyone on the right bank, had been hidden behind the outskirts of that village, fired simultaneously.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "BOOM",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The first shell burst six yards above the hood.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "Clean in the face",
+      "file": "wotw2-p16.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R9"
+      ],
+      "see": "The fourth shell bursts full on the machine's hood as it twists round. The hood bulges and flies apart in a dozen torn fragments of glittering metal, with a flash of fire and a ball of smoke where the head was. Below the burst, the body and the three long legs still stand upright, frozen in the instant. The river lies flat and bright at its feet.",
+      "shot": "Low angle from the water, the burst at the top of the frame, the legs running the height of the panel.",
+      "light": "NOON, with FIRE",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The shell burst clean in the face of the Thing.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The hood bulged, flashed, was whirled off in a dozen tattered fragments of red flesh and glittering metal.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "Like a drunken giant",
+      "file": "wotw2-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R8",
+        "R9"
+      ],
+      "see": "The headless machine reels like a drunken giant, staggering sideways with its long legs crossing, smoke pouring from the torn stump where the hood was, the boxy metal case still held stiffly up on its arm. It lurches towards the village. In the foreground, the narrator and other people shoulder-deep in the river throw up their arms and cheer.",
+      "shot": "Shot from the water, the cheering heads and arms small along the bottom edge, the machine tilted steeply across the frame.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Hit!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The decapitated colossus reeled like a drunken giant; but it did not fall over.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Thing was now but a mere intricate device of metal whirling to destruction.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "The church tower",
+      "file": "wotw2-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R8",
+        "R9"
+      ],
+      "see": "The headless machine blunders in a straight line into the square stone tower of the village church and smashes it down like a battering ram: the top of the tower breaks and topples, stones and dust bursting outward, rooks scattering into the air. The machine's legs are tangled in the falling masonry, its body pitching forward. Elms and the roof of the inn below.",
+      "shot": "Long shot from the river, looking up over the inn roof and the trees, the tower breaking at the centre of the frame.",
+      "light": "NOON",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It drove along in a straight line, incapable of guidance.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It struck the tower of Shepperton Church, smashing it down as the impact of a battering ram might have done, swerved aside, blundered on and collapsed with tremendous force into the river out of my sight.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "The spout",
+      "file": "wotw2-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R8"
+      ],
+      "see": "Beyond a bend of the river, behind a line of trees, a colossal spout of water, steam, mud and shattered metal shoots far up into the sky, many times higher than the trees, like a geyser. Towards us round the bend sweeps a huge muddy wave, steaming. In the middle distance small empty boats begin to toss, and tiny figures in the water struggle for the shore.",
+      "shot": "Long vertical shot down the river, the spout a towering white column, the wave a low dark line advancing under it.",
+      "light": "STEAM",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A violent explosion shook the air, and a spout of water, steam, mud, and shattered metal shot far up into the sky.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another moment a huge wave, like a muddy tidal bore but almost scaldingly hot, came sweeping round the bend upstream.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "The death flurry",
+      "file": "wotw2-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R9"
+      ],
+      "see": "The fallen machine lies right across the river, for the most part under water, thick clouds of steam pouring off the wreck. Its gigantic jointed legs churn the water, flinging up mud and froth. Its steel tentacles sway and strike in the air like living arms. Jets of a red-brown fluid spurt up out of the wreckage. Half a dozen empty rowing boats pitch on the waves around it.",
+      "shot": "Wide shot from water level, the wreck a dark thrashing mass in the centre, wrapped in white steam.",
+      "light": "STEAM, with RED-BROWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The tentacles swayed and struck like living arms, and it was as if some wounded thing were struggling for its life amid the waves.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Enormous quantities of a ruddy-brown fluid were spurting up in noisy jets out of the machine.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "The others come",
+      "file": "wotw2-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R2"
+      ],
+      "see": "A man standing knee-deep near the towing path shouts and points upriver, his words lost in the noise. The narrator, chest-deep in the steaming water, has turned to look back. Through the thinning steam four fighting machines come with gigantic strides down the riverbank straight towards us, one with its hood thrown back as if howling. Far behind them, small flashes of gunfire from the village.",
+      "shot": "Medium shot over the narrator's shoulder, the pointing man to one side, the four machines rising grey and enormous in the steam behind.",
+      "light": "STEAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My attention was diverted from this death flurry by a furious yelling, like that of the thing called a siren in our manufacturing towns.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Looking back, I saw the other Martians advancing with gigantic strides down the riverbank from the direction of Chertsey.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Shepperton guns spoke this time unavailingly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "Figures of grey",
+      "file": "wotw2-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R9"
+      ],
+      "see": "A whirling white fog of steam fills the whole scene. Through it, dim and enormous, like pale grey shadows: two fighting machines stoop low over the frothing wreck of their comrade in the river. Two more stand in the water beyond them, each holding a boxy metal case high on a jointed arm; from the cases, thin straight beams strike down at the far bank this way and that, and wherever they touch, houses and trees burst into flame.",
+      "shot": "Low shot from the water, the machines rising the full height of the frame, only silhouettes in the steam, magnified by the mist, the fires small and sharp behind.",
+      "light": "STEAM, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I saw them dimly, colossal figures of grey, magnified by the mist.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The generators of the Heat-Rays waved high, and the hissing beams smote down this way and that.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "The Ray comes leaping",
+      "file": "wotw2-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R8"
+      ],
+      "see": "The narrator stands breast-high in steaming water, seen from behind and a little to one side, dumbfounded. Ahead of him along the riverbank, houses cave in and dart out flames, and the trees turn to fire. Tiny figures scramble out of the river through the reeds and run to and fro on the towing path. A line of blinding white flashes comes leaping along the path towards him, and where it crosses the river the water rises in a long boiling ridge crested with steam.",
+      "shot": "Wide shot over the narrator's shoulder, the line of white flashes running from the far distance straight towards the foreground.",
+      "light": "STEAM, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then suddenly the white flashes of the Heat-Ray came leaping towards me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It swept across the river to Shepperton, and the water in its track rose in a boiling weal crested with steam.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "The scalding wave",
+      "file": "wotw2-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "A huge steaming wave breaks over the narrator from behind. He staggers through leaping, hissing water towards the shore, half blind, one forearm across his eyes, his mouth open in a cry, his soaked clothes plastered to him, his hair in his face. The gravel bank is just ahead of him.",
+      "shot": "Close shot from the shore, the narrator coming straight towards us, the wave rearing white behind his shoulders.",
+      "light": "STEAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another moment the huge wave, well-nigh at the boiling-point had rushed upon me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I screamed aloud, and scalded, half blinded, agonised, I staggered through the leaping, hissing water towards the shore.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Had my foot stumbled, it would have been the end.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "The foot",
+      "file": "wotw2-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R2"
+      ],
+      "see": "The narrator lies face down, helpless, on a broad bare spit of loose gravel running out into the river, one arm stretched in front of him. A few yards beyond his head, the colossal metal foot of a fighting machine drives straight down into the gravel, scattering stones in a ring; the jointed leg rises out of the top of the frame into the steam. Nothing else of the machine is seen.",
+      "shot": "Ground-level shot along the gravel, the narrator's head and hand near us, the foot huge and sharp just behind him.",
+      "light": "STEAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I fell helplessly, in full sight of the Martians, upon the broad, bare gravelly spit. I expected nothing but death.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I have a dim memory of the foot of a Martian coming down within a score of yards of my head, driving straight into the loose gravel, whirling it this way and that and lifting again;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "By a miracle",
+      "file": "wotw2-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R2",
+        "R9"
+      ],
+      "see": "Far away across a vast space of river and flat meadow, four fighting machines walk off in a close group, carrying between them the limp wreckage of the fifth, its long legs trailing. They are pale and faint through veils of smoke and steam, growing small. Behind them the riverside burns. In the near foreground, the narrator on the gravel has raised himself on one arm, watching them go.",
+      "shot": "Very wide, very still shot from the gravel spit, the narrator small and dark at one lower corner, the four machines distant in the haze.",
+      "light": "STEAM, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "of a long suspense, and then of the four carrying the debris of their comrade between them, receding interminably, as it seemed to me, across a vast space of river and meadow.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And then, very slowly, I realised that by a miracle I had escaped.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "The drifting boat",
+      "file": "wotw2-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "A hot, still, windless afternoon. A very small rowing boat with no oars drifts down the wide river through wisps of steam. In it the narrator, stripped to his trousers, scalded and smoke-blackened, paddles weakly with his bare hands and looks back over his shoulder. On the bank a row of riverside houses burns quietly with nobody near them, thin threads of flame and smoke going straight up into the empty sky.",
+      "shot": "Wide shot from the opposite bank, the boat small in the middle of the river, the burning houses reflected in the water.",
+      "light": "DAY, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were no oars in the boat, but I contrived to paddle, as well as my parboiled hands would allow, down the river towards Halliford and Walton.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was strange to see the place quite tranquil, quite desolate under the hot blue sky, with the smoke and little threads of flame going straight up into the heat of the afternoon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "What does it mean?",
+      "file": "wotw2-p28.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R10"
+      ],
+      "see": "Sunset at the edge of a meadow, in the shadow of a hedge. The narrator, bare-chested, scalded, his face and shoulders blackened by smoke, has just sat up in the long grass. Beside him sits a young curate in soot-smudged shirt sleeves, hugging his knees, his pale clean-shaven face turned up, staring blankly at the sky. Above them a mackerel sky: rows and rows of small soft clouds across the middle of the frame, thinning to plain sky at the top. Low on the horizon, smoke.",
+      "shot": "Two-shot from the meadow, the two seated figures low in the frame, the sky filling the upper two-thirds.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I became aware of him as a seated figure in soot-smudged shirt sleeves, and with his upturned, clean-shaven face staring at a faint flickering that danced over the sky.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Have you any water?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "You have been asking for water for the last hour.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "What does it mean? What do these things mean?",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

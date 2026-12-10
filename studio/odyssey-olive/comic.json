@@ -1,0 +1,1206 @@
+{
+  "slug": "odyssey-olive",
+  "title": "The Olive Tree",
+  "series": "The Odyssey, Books XXIII and XXIV",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "penelope": "Penelope",
+    "telemachus": "Telemachus",
+    "eurycleia": "Eurycleia",
+    "laertes": "Laertes",
+    "athena": "Athena",
+    "townsfolk": "The people outside"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-olive",
+  "blurb": "The suitors are gone, and his wife still will not cross the room. There is one thing only the two of them know: what their bed is made of.",
+  "work": "The Odyssey",
+  "order": 120,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Bed",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Long Night",
+      "start": "p13"
+    },
+    {
+      "title": "III. The Orchard",
+      "start": "p20"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R33",
+      "name": "Athena",
+      "file": "calypso-ref-athena.png"
+    },
+    {
+      "id": "R45",
+      "name": "Telemachus",
+      "file": "beggar-ref-telemachus.png"
+    },
+    {
+      "id": "R47",
+      "name": "Penelope",
+      "file": "stranger-ref-penelope.png"
+    },
+    {
+      "id": "R48",
+      "name": "The house of Odysseus",
+      "file": "stranger-ref-house.png"
+    },
+    {
+      "id": "R52",
+      "name": "Eurycleia",
+      "file": "stranger-ref-eurycleia.png"
+    },
+    {
+      "id": "R55",
+      "name": "Odysseus revealed",
+      "file": "bow-ref-odysseus.png"
+    },
+    {
+      "id": "R56",
+      "name": "Odysseus restored",
+      "file": "olive-ref-odysseus.png"
+    },
+    {
+      "id": "R57",
+      "name": "The olive-tree bed",
+      "file": "olive-ref-bed.png"
+    },
+    {
+      "id": "R58",
+      "name": "Laertes and his orchard",
+      "file": "olive-ref-laertes.png"
+    },
+    {
+      "id": "R59",
+      "name": "The men of Ithaca",
+      "file": "olive-ref-ithacans.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "olive-p01.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R47",
+        "R52"
+      ],
+      "see": "An upstairs bedroom at night, one small lamp burning. Old Eurycleia, out of breath and laughing, bends over Penelope, who lies asleep on a couch, and shakes her gently by the shoulder.",
+      "shot": "Tall: the staircase coming up at the bottom, the old nurse bending over the sleeping queen in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurycleia",
+          "text": "Wake up Penelope, my dear child, and see with your own eyes something that you have been wanting this long time past. Odysseus has at last indeed come home again.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "olive-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R52"
+      ],
+      "see": "Penelope sits up on the couch, pushing the nurse's hand away, frowning, not believing a word. Eurycleia clasps her hands together, begging to be believed.",
+      "shot": "Side-on, Penelope sitting up at one side, the nurse pleading at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "My good nurse, you must be mad.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Odysseus is dead far away from the Achaean land; he will never return home again.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "olive-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R48",
+        "R55"
+      ],
+      "see": "The great hall, swept and empty, lit by one fire in the middle. On one side Penelope sits upright on a chair against the wall, staring across. On the other side Odysseus, still ragged and grimy from the fight, sits against a tall column looking at the ground. The whole width of the hall lies between them.",
+      "shot": "Side-on, very wide and still: Penelope at one edge, the fire in the middle, Odysseus at the other edge, a long empty floor between.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She sat down opposite Odysseus by the fire, while Odysseus sat looking upon the ground, waiting to see what his brave wife would say to him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For a long time she sat silent and as one lost in amazement.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "olive-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R47"
+      ],
+      "see": "Telemachus stands over his seated mother, both hands thrown out towards his father, impatient. Penelope does not look at her son; her eyes stay fixed across the hall.",
+      "shot": "Side-on, Telemachus standing and pointing across, Penelope seated and still.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Mother, why do you keep away from my father in this way? Your heart always was as hard as a stone.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "If he really is Odysseus, we shall get to understand one another better by and by, for there are tokens with which we two are alone acquainted.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "olive-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R55"
+      ],
+      "see": "Odysseus, ragged and tired, looks up at his son with a slow smile and lifts one hand to calm him.",
+      "shot": "Side-on, Odysseus seated against the column, smiling, Telemachus at the edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Let your mother put me to any proof she likes; she will make up her mind about it presently.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "olive-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R48"
+      ],
+      "see": "Inside the house a bard plays the lyre and men and maids dance in a ring with joined hands. A wall divides the picture. Outside it, in the dark street, two townspeople have stopped to listen, one with a hand cupped to his ear, the other shaking his head.",
+      "shot": "Side-on, cut by the house wall: the dancers and the lyre player across most of the picture, the two listeners in the street at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The house re-echoed with the sound of men and women dancing, so that no rumours about the death of the suitors should get about in the town.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "townsfolk",
+          "text": "I suppose the queen has been getting married at last.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "olive-p07.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33",
+        "R56"
+      ],
+      "see": "Odysseus steps out of a tall bronze bath, washed and oiled, a fine cloak round his shoulders, taller and broader than before, his hair thick and curling. Behind him stands Athena, one hand held over his head as if pouring something unseen upon it.",
+      "shot": "Tall: Odysseus full length in the middle, the bath at his feet, Athena standing behind and a little above him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Athena made him look taller and stronger than before; she made the hair grow thick on the top of his head, and flow down in curls like hyacinth blossoms.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He came from the bath looking like one of the immortals.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "olive-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R52",
+        "R56"
+      ],
+      "see": "Odysseus, now clean and splendid in his cloak, has sat down again opposite Penelope and turned half away from her, speaking over his shoulder to the old nurse. Penelope has still not moved.",
+      "shot": "Side-on, Odysseus seated and turning away at one side, Penelope seated upright at the other, the nurse behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "My dear, heaven has endowed you with a heart more unyielding than woman ever yet had.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Come, nurse, get a bed ready for me; I will sleep alone, for this woman has a heart as hard as iron.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "olive-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R52"
+      ],
+      "see": "Close on Penelope. She speaks to the nurse and points towards an inner door, but her eyes are turned sideways, watching the man.",
+      "shot": "Close-up, profile, Penelope's head and pointing hand, her eye turned back the other way.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Eurycleia, take his bed outside the bed chamber that he himself built. Bring the bed outside this room, and put bedding upon it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She said this to try him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "olive-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R56"
+      ],
+      "see": "Odysseus has sprung to his feet, the chair knocked back, one hand flung out, hurt and angry.",
+      "shot": "Side-on, Odysseus standing, leaning forward, arm out.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Wife, I am much displeased at what you have just been saying. Who has been taking my bed from the place in which I left it?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "There is no man living who could move it from its place, for I made it with my very own hands.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "olive-p11.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R57"
+      ],
+      "see": "A memory, drawn in thin pale cream outline: a young Odysseus builds a stone wall, stone by stone, round a living olive tree that grows straight up through the middle of the unfinished room, its leafy crown above the walls.",
+      "shot": "Tall: the olive tree rising up the middle of the picture, the half-built walls round its trunk, the young builder small at its foot. All in pale outline, like a drawing of something remembered.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "There was a young olive growing within the precincts of the house, in full vigour, and about as thick as a bearing-post. I built my room round this with strong walls of stone and a roof to cover them.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "olive-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R57"
+      ],
+      "see": "The bed itself, in an empty room. One of its four posts is the trunk of an olive tree, rooted in the floor, smoothed and inlaid, with a few cut stubs of branches still showing. Crimson leather straps are stretched across the frame.",
+      "shot": "Side-on, the great bed alone, the rooted olive post nearest us, roots going into the floor.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I cut off the top boughs of the olive tree and left the stump standing, and made it the centre-post of my bed.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I desire to learn whether it is still there, or whether any one has been removing it by cutting down the olive tree at its roots.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "olive-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R56"
+      ],
+      "see": "Penelope runs the width of the hall, her chair fallen behind her, veil flying, arms already out. Odysseus stands waiting, his own arms just beginning to lift.",
+      "shot": "Side-on: the empty chair at one edge, Penelope running in the middle, Odysseus standing at the other edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When she heard the sure proofs Odysseus now gave her, she fairly broke down. She flew weeping to his side, flung her arms about his neck, and kissed him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Do not be angry with me, Odysseus. Hard of belief though I have been, I can mistrust no longer.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "olive-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R56"
+      ],
+      "see": "Close on the two of them holding each other, her arms round his neck, his face bowed on her shoulder, both weeping.",
+      "shot": "Close-up, the two heads and shoulders, side-on, filling the lower three quarters.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Odysseus in his turn melted, and wept as he clasped his dear and faithful wife to his bosom.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "olive-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A picture of a saying, drawn in thin pale cream outline: a wrecked ship going down in high waves, and three or four swimmers, heads and arms above the water, struggling towards a low shore where one man is already crawling up on to the sand.",
+      "shot": "Side-on: the sinking ship at one edge, the swimmers across the middle, the shore at the other edge. All in pale outline.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the sight of land is welcome to men who are swimming towards the shore, when Poseidon has wrecked their ship, even so was her husband welcome to her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She could not tear her two fair arms from about his neck.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "olive-p16.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33"
+      ],
+      "see": "The edge of the world at night. Athena stands at the horizon with one arm stretched out, palm flat, holding back a chariot whose two horses are just rising out of the sea. Its driver, the Dawn, a woman with a veil, waits with slack reins. Stars and a crescent moon above.",
+      "shot": "Tall: stars and moon in the upper middle, Athena large in the middle with her arm out, the horses' heads rising from the waves at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Athena held night back in the far west, while she would not suffer Dawn to leave Oceanus, nor to yoke the two steeds that bear her onward to break the day upon mankind.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "olive-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R56"
+      ],
+      "see": "Odysseus and Penelope sit side by side on a bench, her hand in his. Above their heads, in thin pale outline, a small lone figure walks inland over hills with a ship's oar on his shoulder.",
+      "shot": "Side-on, the two seated in the lower half, the small pale walker with the oar above them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Wife, we have not yet reached the end of our troubles. I must go carrying an oar, till I come to a country where the people have never heard of the sea.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "If the gods are going to vouchsafe you a happier time in your old age, you may hope then to have some respite from misfortune.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "olive-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R56",
+        "R57"
+      ],
+      "see": "A maid with a burning torch leads Odysseus and Penelope, hand in hand, through a doorway into the bedroom, where the great bed with its olive-tree post stands made up with soft coverlets.",
+      "shot": "Side-on: the bed with the olive post at one side, the maid with the torch in the middle, the couple coming in at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They made the bed ready with soft coverlets, and showed Odysseus and Penelope to bed by torch light.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They then came joyfully to the rites of their own old bed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "olive-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R56"
+      ],
+      "see": "Odysseus and Penelope lie side by side under a coverlet, propped on their elbows, talking, a lamp beside them. Across the dark wall behind them, in thin pale cream outline, his whole journey runs in a row of small pictures: a one-eyed giant, a ship with a full sail, a woman with a cup among pigs, a bird-woman singing, a six-headed monster, a raft.",
+      "shot": "Side-on: the bed and the two of them along the bottom, the row of small pale pictures across the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He told her everything, and she was so delighted to listen that she never went to sleep till he had ended his whole story.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here a deep sleep took hold upon him and eased the burden of his sorrows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "olive-p20.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R56"
+      ],
+      "see": "First light. Odysseus buckles on a sword at the door of the house; a helmet and a spear wait beside him. Penelope stands close, one hand on his arm.",
+      "shot": "Side-on, Odysseus arming at the doorway, Penelope beside him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Wife, we have both of us had our full share of troubles. I am now going to the wooded lands out in the country to see my father, who has so long been grieved on my account.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "olive-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R56",
+        "R58"
+      ],
+      "see": "A terraced orchard and vineyard in morning sun. An old man in a patched shirt, leather leggings and a goatskin cap is bent double, hoeing round a vine, alone. Some way off, half hidden under a tall pear tree, Odysseus stands watching him with a hand over his eyes.",
+      "shot": "Side-on: Odysseus under the pear tree at one edge, rows of vines between, the bent old man at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He found his father alone, hoeing a vine. He had on a dirty old shirt, patched and very shabby, and a goat skin cap on his head.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When Odysseus saw him so worn, so old and full of sorrow, he stood still under a tall pear tree and began to weep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "olive-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R56",
+        "R58"
+      ],
+      "see": "Odysseus has walked up and stands beside the old man with a polite hand out, like a passing stranger. Laertes, still bent over his hoe, looks up at him sideways without knowing him.",
+      "shot": "Side-on, Odysseus standing at one side, old Laertes bent over the vine at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the end he deemed it best to be crafty with him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I see, sir, that you are an excellent gardener. But you take better care of your garden than of yourself.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "olive-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R58"
+      ],
+      "see": "Old Laertes on his knees among the vines, pouring dust from both cupped hands over his own grey head, his mouth open in a groan.",
+      "shot": "Side-on, the kneeling old man alone, dust falling from his hands.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "laertes",
+          "text": "My unhappy son! He has perished far from his own country; the fishes of the sea have eaten him.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He filled both hands with the dust from off the ground and poured it over his grey head.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "olive-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R56",
+        "R58"
+      ],
+      "see": "Odysseus has dropped to his knees and thrown both arms round his father, kissing him. The old man holds him off a little with one dusty hand, peering into his face.",
+      "shot": "Side-on, the two kneeling figures together among the vines.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am he, father, about whom you are asking. I have returned after having been away for twenty years.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "laertes",
+          "text": "If you really are my son Odysseus, you must give me such manifest proof as shall convince me.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "olive-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R56",
+        "R58"
+      ],
+      "see": "Odysseus stands with his father and points along the rows of fruit trees. Among the trees, in thin pale cream outline, a small boy trots behind a younger, upright Laertes, who is touching each trunk as he names it.",
+      "shot": "Side-on: Odysseus pointing and old Laertes at one side, the rows of trees across the picture, the pale boy and his father walking among them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I will point out to you the trees in the vineyard which you gave me, and I asked you all about them as I followed you round the garden.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "You gave me thirteen pear trees, ten apple trees, and forty fig trees; you also said you would give me fifty rows of vines.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "olive-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R56",
+        "R58"
+      ],
+      "see": "The old man's knees have given way. Odysseus catches him and holds him up against his chest. Laertes' face is turned up to the sky.",
+      "shot": "Side-on, Odysseus holding his father up, the old man's head thrown back.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Laertes' strength failed him. He threw his arms about him, and Odysseus had to support him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "laertes",
+          "text": "O father Zeus, then you gods are still in Olympus after all.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "olive-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R55",
+        "R58",
+        "R59"
+      ],
+      "see": "Outside the farm gate three generations stand in a row in helmets with shields and spears: white-haired Laertes, washed and standing straight, Odysseus, and young Telemachus. The old man looks along the row and laughs. Across the fields a crowd of armed townsmen is coming, led by a grey-bearded man in black.",
+      "shot": "Side-on: grandfather, father and son in a row at one side, open ground, the armed crowd small at the far edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The fathers of the suitors hurried off for their armour, and Eupeithes led them on in their folly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "laertes",
+          "text": "Good heavens, what a day I am enjoying. My son and grandson are vying with one another in the matter of valour.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "olive-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R33",
+        "R55",
+        "R59"
+      ],
+      "see": "Athena stands between the two sides with both arms spread wide, one palm towards each. In front of her feet a thunderbolt has struck the earth. On one side the townsmen's spears and shields are dropping from their hands. On the other Odysseus, in mid-charge, has stopped and is lowering his spear.",
+      "shot": "Side-on and balanced: the townsmen at one edge, Athena in the exact middle with the thunderbolt at her feet, Odysseus at the other edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Men of Ithaca, cease this dreadful war. Odysseus, noble son of Laertes, stop this warful strife, or Zeus will be angry with you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus obeyed her gladly. Then Athena made a covenant of peace between the two contending parties.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

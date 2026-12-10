@@ -1,0 +1,1161 @@
+{
+  "slug": "odyssey-beggar",
+  "title": "The Beggar",
+  "series": "The Odyssey, Books XIII to XVI",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "athena": "Athena",
+    "shepherd": "A young shepherd",
+    "eumaeus": "Eumaeus",
+    "telemachus": "Telemachus"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-beggar",
+  "blurb": "Home after twenty years, and he does not recognise it. A goddess turns him into an old tramp; a pig farmer feeds him; and a young man walks in at the gate.",
+  "work": "The Odyssey",
+  "order": 90,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Mist",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Swineherd",
+      "start": "p10"
+    },
+    {
+      "title": "III. Father and Son",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R33",
+      "name": "Athena",
+      "file": "calypso-ref-athena.png"
+    },
+    {
+      "id": "R39",
+      "name": "Odysseus among the Phaeacians",
+      "file": "nausicaa-ref-odysseus.png"
+    },
+    {
+      "id": "R42",
+      "name": "The beggar",
+      "file": "beggar-ref-beggar.png"
+    },
+    {
+      "id": "R43",
+      "name": "Eumaeus and his dogs",
+      "file": "beggar-ref-eumaeus.png"
+    },
+    {
+      "id": "R44",
+      "name": "The swineherd's farm",
+      "file": "beggar-ref-farm.png"
+    },
+    {
+      "id": "R45",
+      "name": "Telemachus",
+      "file": "beggar-ref-telemachus.png"
+    },
+    {
+      "id": "R46",
+      "name": "The cove of Ithaca",
+      "file": "beggar-ref-cove.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "beggar-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R39",
+        "R46"
+      ],
+      "see": "A cove wrapped in mist, drawn as soft level bands that hide the hills. Odysseus has woken on the sand and sits up beside a pile of bronze tripods and a chest, slapping his thighs with both hands in despair, staring round at a place he does not know.",
+      "shot": "Side-on, Odysseus sitting up in the middle, the treasure beside him, bands of mist across the background.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus woke up once more upon his own soil. He had been so long away that he did not know it again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Alas, among what manner of people am I fallen? Are they savage and uncivilised, or hospitable and humane?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "beggar-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R39"
+      ],
+      "see": "A slim young shepherd in a cloak folded double over the shoulders, with sandals and a light javelin, has walked up out of the mist. Odysseus, on his feet now, greets the youth with an open hand.",
+      "shot": "Side-on, Odysseus at one side, the young shepherd at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "My friend, tell me truly, what land and country is this?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "shepherd",
+          "text": "Stranger, you must be very simple not to know what country this is. The name of Ithaca is known even as far as Troy.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "beggar-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R39"
+      ],
+      "see": "Close on Odysseus. His eyes have lit up, but he keeps his face smooth and spreads one hand in an easy, storytelling gesture. The shepherd, at the edge of the panel, listens with the hint of a smile.",
+      "shot": "Side-on, close on Odysseus, the shepherd's face at the edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He did not speak the truth, and made up a lying story in the instinctive wiliness of his heart.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I heard of Ithaca when I was in Crete beyond the seas. I am flying because I killed the fleetest runner in Crete.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "beggar-p04.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33",
+        "R39"
+      ],
+      "see": "The shepherd is gone. In the same spot stands Athena, tall, in her crested helmet and scaly cape, the javelin now a long spear. She smiles and strokes Odysseus's cheek with one hand. He stares up at her.",
+      "shot": "Tall: Athena standing full height, Odysseus smaller beside her, looking up.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "He must be indeed a shifty lying fellow who could surpass you in all manner of craft. Can you not drop your tricks, even now that you are in your own country again?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Did you not know Zeus's daughter Athena, me, who have been ever with you?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "beggar-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R33",
+        "R39",
+        "R46"
+      ],
+      "see": "The mist has rolled back. Athena points with her spear and the whole place stands clear: a sheltered harbour between two headlands, a great old olive tree at its head, the dark mouth of a cave beside it, and behind, a steep wooded mountain.",
+      "shot": "Side-on: Athena and Odysseus at one side, the harbour, olive tree, cave and mountain across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "This is the haven of the old merman Phorcys, and here is the olive tree that grows at the head of it, and this is the wooded mountain Neritum.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "beggar-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R39"
+      ],
+      "see": "Odysseus on his knees, bent right down, both hands flat on the earth, kissing the ground.",
+      "shot": "Side-on, the kneeling figure low in the square.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Odysseus rejoiced at finding himself again in his own land, and kissed the bounteous soil.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "beggar-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R33",
+        "R39",
+        "R46"
+      ],
+      "see": "At the mouth of the cave Athena rolls a big stone across the entrance with one hand; inside, the bronze gleams. In front, under the great olive tree, two places on its roots where they will sit. Odysseus sets down the last tripod.",
+      "shot": "Side-on: the cave and Athena with the stone at one side, the olive tree in the middle, Odysseus at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They stowed everything carefully away, and Athena set a stone against the door of the cave.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then the two sat down by the root of the great olive, and consulted how to compass the destruction of the wicked suitors.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "beggar-p08.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R33",
+        "R39"
+      ],
+      "see": "Athena and Odysseus sit facing each other on the roots of the olive tree. Between and behind them, in thin pale outline, what she describes: a hall full of young men sprawled on couches, feasting and drinking, and above them a woman alone at a loom.",
+      "shot": "Side-on: Athena at one side, Odysseus at the other, the pale vision of the hall between them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Think how you can lay hands on these disreputable people who have been lording it in your house these three years, courting your wife.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Stand by my side, and I will fight three hundred men, if you, goddess, will be with me.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "beggar-p09.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33",
+        "R42"
+      ],
+      "see": "Athena touches Odysseus on the head with a short wand. He has become an old beggar: bent, wrinkled, thin-limbed, in a filthy torn tunic with a ragged deer skin over it, a battered old felt cap, leaning on a staff, a bag full of holes slung on a cord from his shoulder.",
+      "shot": "Tall: Athena standing straight behind, the bent beggar in front and below her.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Athena touched him with her wand and covered him with wrinkles, and withered the flesh over his whole body.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She threw an old rag of a wrap about him, and furnished him with a staff and a wallet all in holes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "beggar-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43",
+        "R44"
+      ],
+      "see": "A farm on a hilltop: a round yard walled with rough stones and topped with thorn bushes, a row of low sties, pigs everywhere, and a small hut. In front of the hut a sturdy old man, the swineherd Eumaeus, sits cutting a piece of leather with a knife. Up the track, small, comes the beggar on his staff.",
+      "shot": "Side-on: the beggar small on the track at one side, the yard, sties and hut across the rest, Eumaeus seated by the hut.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He took the rough track up through the wooded country, till he reached the place where Athena had said that he would find the swineherd.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He found him sitting in front of his hut, cutting out a pair of sandals from a good stout ox hide.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "beggar-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43"
+      ],
+      "see": "Four big hounds, teeth bared, rush at the beggar. He has sat straight down on the ground and let his staff drop from his open hand.",
+      "shot": "Side-on, the dogs charging from one side, the seated beggar at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When the hounds saw Odysseus they set up a furious barking and flew at him, but Odysseus was cunning enough to sit down and loose his hold of the stick.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "RRRAUF!",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "beggar-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43"
+      ],
+      "see": "Eumaeus has run out, his piece of leather dropped behind him, and is flinging stones at the dogs, which slink away. With his other hand he reaches down to help the beggar up.",
+      "shot": "Side-on, Eumaeus in the middle, the dogs retreating at one side, the beggar on the ground at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "Old man, the dogs were likely to have made short work of you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "I have lost the best of masters, and am in continual grief on his account. But come inside.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "beggar-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43"
+      ],
+      "see": "Inside the hut, by a small fire. Eumaeus spreads a thick shaggy goat skin over a heap of rushes for his guest. The beggar stands leaning on his staff, one hand raised in thanks.",
+      "shot": "Side-on, Eumaeus bending over the bed at one side, the beggar at the other, the fire between.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "May Zeus, sir, grant you your heart's desire in return for the kind way in which you have received me.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "Stranger, though a still poorer man should come here, it would not be right for me to insult him, for all strangers and beggars are from Zeus.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "beggar-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43"
+      ],
+      "see": "The two sit facing each other on the floor. Eumaeus holds out roast meat still on the spit; beside him stands a wooden bowl of wine. The beggar reaches for the meat with both hands.",
+      "shot": "Side-on, the two seated men, the spit between them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "Fall to, stranger, on a dish of servant's pork. The fat pigs have to go to the suitors, who eat them up without shame or scruple.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "beggar-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42"
+      ],
+      "see": "Close on the beggar eating, tearing meat with his teeth. Under the ragged cap his eyes are not an old man's eyes: they are hard and fixed, looking at nothing.",
+      "shot": "Close-up, profile.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus went on eating and drinking ravenously without a word, brooding his revenge.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "beggar-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43"
+      ],
+      "see": "Night in the hut. Eumaeus talks sadly, staring into the fire, one hand open and empty. The beggar sits listening with his head bowed so that the cap hides his face. A dog sleeps with its head on Eumaeus's foot.",
+      "shot": "Side-on, the two men seated either side of the fire.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "The wolves and birds of prey have long since torn Odysseus to pieces, or the fishes of the sea have eaten him.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "Go where I may, I shall never find so good a master.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "beggar-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43",
+        "R44",
+        "R45"
+      ],
+      "see": "Early morning. A tall young man, Telemachus, with a spear and a traveller's cloak, walks in at the gate of the yard. The four hounds run to him wagging their tails and jumping up to lick his hands. In the doorway of the hut the beggar turns his head sharply.",
+      "shot": "Side-on: Telemachus and the fawning dogs at the gate at one side, the hut with the beggar in the doorway at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Eumaeus, I hear footsteps. The dogs are fawning upon him and not barking.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "beggar-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43",
+        "R45"
+      ],
+      "see": "Eumaeus has dropped two wooden bowls, which roll on the floor, and thrown his arms round Telemachus, kissing his forehead. Behind them, in the corner, the beggar has half risen and stares at the young man.",
+      "shot": "Side-on, Eumaeus and Telemachus embracing in the middle, the beggar smaller in the corner.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eumaeus",
+          "text": "So you are come, Telemachus, light of my eyes that you are.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A father could not be more delighted at the return of an only son.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "beggar-p19.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R45"
+      ],
+      "see": "Telemachus steps into the hut. The beggar has stood up stiffly to give him his seat. Telemachus stops him with a gentle hand on his shoulder.",
+      "shot": "Side-on, the two facing each other, the young man taller and straight, the beggar bent.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Sit down, stranger. I can easily find another seat.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "beggar-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43",
+        "R45"
+      ],
+      "see": "The three sit at their meal. Telemachus speaks with his head low, turning a cup in his hands. The beggar leans forward, gripping his staff, his voice fierce. Eumaeus looks from one to the other.",
+      "shot": "Side-on, the three seated figures: Telemachus, Eumaeus in the middle, the beggar.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "My house is in the hands of numberless marauders, eating up my house under the pretext of paying court to my mother.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "If I were son to Odysseus, or indeed Odysseus himself, I would rather die fighting in my own house than see such disgraceful sights day after day.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "beggar-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R43",
+        "R45"
+      ],
+      "see": "Eumaeus kneels at the door tying on his sandals, already half turned to go. Telemachus bends to him, a hand on his arm, speaking low.",
+      "shot": "Side-on, Eumaeus kneeling at the doorway, Telemachus bending over him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Old friend Eumaeus, go at once and tell Penelope that I am safe. Tell it to herself alone.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "beggar-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33",
+        "R42",
+        "R43",
+        "R45"
+      ],
+      "see": "Athena stands outside the open door of the hut, tall as the doorpost, and beckons with a lift of her chin. The beggar, inside, sees her. Telemachus, sitting with his back to the door, sees nothing. The four hounds cower away along the wall, tails between their legs.",
+      "shot": "Tall: Athena full height at the door, the hut interior beside her, the cowering dogs at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Athena stood against the side of the entry, and revealed herself to Odysseus, but Telemachus could not see her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The dogs did not bark, but went scared and whining off to the other side of the yards.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "beggar-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R33",
+        "R42"
+      ],
+      "see": "Outside, by the yard wall. Athena raises her short wand over the beggar's head. He looks up at her, waiting.",
+      "shot": "Side-on, Athena at one side with the wand raised, the beggar at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Odysseus, noble son of Laertes, it is now time for you to tell your son. Do not keep him in the dark any longer.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "beggar-p24.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R39",
+        "R45"
+      ],
+      "see": "Odysseus stands in the doorway of the hut as himself: upright, strong, dark-bearded, in a clean tunic and cloak. Telemachus has jumped up and backed away, one arm across his eyes.",
+      "shot": "Tall: Odysseus full length in the doorway, Telemachus shrinking back at the lower corner.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Stranger, how suddenly you have changed from what you were a moment or two ago. Are you some one or other of the gods that live in heaven?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "beggar-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R39",
+        "R45"
+      ],
+      "see": "Odysseus has stepped forward and taken his son's face between his hands. A single tear runs down his cheek.",
+      "shot": "Side-on, close on the two heads, father and son face to face.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am no god. Why should you take me for one? I am your father, on whose account you grieve and suffer so much at the hands of lawless men.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "beggar-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R39",
+        "R45"
+      ],
+      "see": "Telemachus has pulled back out of his hands and holds up a palm between them, shaking his head. Odysseus stands with his arms open and empty.",
+      "shot": "Side-on, the two a pace apart.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "You are not my father, but some god is flattering me with vain hopes.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "There is no other Odysseus who will come hereafter. Such as I am, it is I, who after long wandering have got home in the twentieth year to my own country.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "beggar-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R39",
+        "R45"
+      ],
+      "see": "Father and son sit on the floor of the hut locked in each other's arms, heads on each other's shoulders, both weeping with open mouths. Above the hut roof two eagles circle.",
+      "shot": "Side-on, the embracing pair in the middle, the two eagles small above.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Telemachus threw his arms about his father and wept.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were both so much moved that they cried aloud like eagles that have been robbed of their half fledged young.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "beggar-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R39",
+        "R45"
+      ],
+      "see": "Later, by the fire. The two sit close, heads together, planning. Telemachus counts on his fingers, worried. Odysseus, calm, points one finger straight up.",
+      "shot": "Side-on, the two seated figures leaning together over the fire.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Father, two men cannot stand against many and brave ones.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Think whether Athena and her father Zeus may seem sufficient, or whether I am to try and find some one else as well.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

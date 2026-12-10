@@ -1,0 +1,1185 @@
+{
+  "slug": "wotw-under-foot",
+  "title": "Under Foot",
+  "series": "The War of the Worlds, Book Two, Chapters I and II",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "Buried alive beside the pit",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving in the dark",
+  "artFolder": "source-art/wotw-under-foot",
+  "episode": 7,
+  "parts": [
+    {
+      "title": "I. The Road to Sheen",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Fifth Cylinder",
+      "start": "p11"
+    },
+    {
+      "title": "III. What We Saw from the Ruined House",
+      "start": "p19"
+    }
+  ],
+  "blurb": "Book Two. The narrator and the curate creep through the dead suburbs to Sheen, break into a house for food, and the fifth cylinder falls on top of them. From a hole in the wall they see the Martians themselves.",
+  "speakers": {
+    "narrator": "The narrator",
+    "curate": "The curate"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R10",
+      "name": "The curate",
+      "file": "wotw2-ref-curate.png"
+    },
+    {
+      "id": "R12",
+      "name": "The black tube and the Black Smoke",
+      "file": "wotw3-ref-smoke.png"
+    },
+    {
+      "id": "R18",
+      "name": "The narrator in Book Two",
+      "file": "wotw7-ref-narrator.png"
+    },
+    {
+      "id": "R19",
+      "name": "The ruined kitchen",
+      "file": "wotw7-ref-kitchen.png"
+    },
+    {
+      "id": "R20",
+      "name": "The Martians",
+      "file": "wotw7-ref-martian.png"
+    },
+    {
+      "id": "R21",
+      "name": "The pit and the handling-machine",
+      "file": "wotw7-ref-pit.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "A little island of daylight",
+      "file": "wotw7-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R12"
+      ],
+      "see": "A single empty villa with a garden, standing in clear daylight. All round it, on every side, at the distance of a field or two, lies a still, level sea of ink-black vapour filling the roads and hollows, with only treetops and a church spire standing out of it. Nothing moves. A small figure stands at an upper window of the house.",
+      "shot": "Wide high shot, the pale house and garden in the centre, the black vapour ringing it right round the frame.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We stopped there all Sunday night and all the next day—the day of the panic—in a little island of daylight, cut off by the Black Smoke from the rest of the world.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "The schoolroom",
+      "file": "wotw7-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "A children's schoolroom in the empty house: a globe on a stand, wooden forms, copybooks on a table. The narrator, unshaven, in a borrowed flannel shirt, his hands and face still marked by scalds, paces with his fists clenched. In the doorway behind him the curate hovers, wringing his hands, his mouth open in complaint.",
+      "shot": "Medium shot across the schoolroom, the narrator in the foreground turned away, the curate small in the doorway.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My mind was occupied by anxiety for my wife.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I grew very weary and irritable with the curate's perpetual ejaculations; I tired of the sight of his selfish despair.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Laying the stuff",
+      "file": "wotw7-p03.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R12"
+      ],
+      "see": "Seen from inside a front room of the house: through the window a fighting machine towers in the field outside, playing a hissing jet of white steam from a nozzle on to the black vapour, which sinks and vanishes where the jet touches it. The steam strikes the house: the window panes burst inward. In the room the curate flees towards us clutching one hand.",
+      "shot": "Vertical shot from the back of the room, the fleeing curate at the bottom, the shattered window and the machine's legs beyond it.",
+      "light": "STEAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A Martian came across the fields about midday, laying the stuff with a jet of superheated steam that hissed against the walls, smashed all the windows it touched, and scalded the curate's hand as he fled out of the front room.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "Safe here",
+      "file": "wotw7-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "A bedroom in the house. The narrator, in his borrowed flannel shirt and a soft hat, packs bread and bottles into a bag on the bed, resolute. The curate sits slumped on a chair by the wall, his scalded hand wrapped in a rag, shaking his head, refusing to look up.",
+      "shot": "Medium two-shot, the narrator busy on the left, the curate sunk in his chair on the right.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "We are safe here—safe here.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I resolved to leave him—would that I had!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "Like Pompeii",
+      "file": "wotw7-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R12"
+      ],
+      "see": "A village street after the Black Smoke has settled: every surface, road, roofs, hedges, is coated thick with fine black dust like soot. An overturned cart, scattered luggage and the still, dust-covered shapes of fallen horses and people lie along the road, like figures of ash. The narrator and the curate pick their way between them, small, handkerchiefs to their faces.",
+      "shot": "Wide shot down the blackened street, the two men walking away from us through the middle of it.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In Sunbury, and at intervals along the road, were dead bodies lying in contorted attitudes, horses as well as men, overturned carts and luggage, all covered thickly with black dust.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "That pall of cindery powder made me think of what I had read of the destruction of Pompeii.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "Bushey Park",
+      "file": "wotw7-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "A great park untouched by the war: an avenue of huge chestnut trees in full leaf, clean grass, a herd of deer moving quietly to and fro in the shade. The narrator and the curate walk through it, dusty and dark against the green. Far off between the trunks a few men and women hurry away.",
+      "shot": "Wide calm shot along the avenue, the deer in the middle ground, the two men small at one side.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We went through Bushey Park, with its deer going to and fro under the chestnuts, and some men and women hurrying in the distance towards Hampton,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "These were the first people we saw.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "Red masses",
+      "file": "wotw7-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "A long stone bridge over the Thames at evening. The narrator and the curate hurry across it, bent low, exposed against the sky. On the water below, drifting down the stream, float several large shapeless masses of some red growth, some many feet across. On the far bank the town burns on its hill.",
+      "shot": "Wide shot from the riverbank below the bridge, the two figures crossing above, the red masses on the water in the foreground.",
+      "light": "DUSK, with RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We hurried across the exposed bridge, of course, but I noticed floating down the stream a number of red masses, some many feet across.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I did not know what these were",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "Over the housetops",
+      "file": "wotw7-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R18",
+        "R10"
+      ],
+      "see": "A suburban street of villas at dusk. People run towards us in terror. Above the roofs, not a hundred yards away, loom the hood and upper body of a fighting machine, enormous against the evening sky, turned away. In the foreground the narrator and the curate have stopped dead against a garden wall, staring up.",
+      "shot": "Vertical shot up the street, the two men at the bottom, the machine's upperworks towering over the chimneys at the top third.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The upperworks of a Martian fighting-machine loomed in sight over the housetops, not a hundred yards away from us.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Had the Martian looked down we must immediately have perished.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "One by one",
+      "file": "wotw7-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2"
+      ],
+      "see": "Open meadows at dusk. A fighting machine stands among four or five tiny human figures who run from its feet in every direction. One long steel tentacle has caught up a struggling figure and lifts it high towards a great metal basket that projects behind the machine's body, like a workman's basket hung over his shoulder.",
+      "shot": "Wide shot across the meadow from far off, the machine in the centre, the tiny figures scattering, the lifted one clear against the sky.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Four or five little black figures hurried before it across the green-grey of the field, and in a moment it was evident this Martian pursued them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He used no Heat-Ray to destroy them, but picked them up one by one.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "The ditch",
+      "file": "wotw7-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "Night. The narrator and the curate lie pressed flat in the bottom of a dry ditch under a garden wall, side by side, faces turned up, not daring to move. Above the rim of the ditch the first stars are out.",
+      "shot": "Close shot along the ditch at ground level, the two faces near us, the dark wall and the stars above.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the first time I realised that the Martians might have any other purpose than destruction with defeated humanity.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We stood for a moment petrified, then turned and fled through a gate behind us into a walled garden, fell into, rather than found, a fortunate ditch, and lay there, scarce daring to whisper to each other until the stars were out.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "The white house",
+      "file": "wotw7-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The pantry of a deserted house at night, lit only by faint starlight from a small window. On the shelves: two loaves in a pan, half a ham, a raw steak on a plate, bottles of beer under a shelf, bags and tins. The narrator reaches for the bread with a hatchet tucked in his belt; the curate peers in over his shoulder.",
+      "shot": "Close shot into the narrow pantry from the doorway, the shelves of food catching the little light.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here there stood a white house within a walled garden, and in the pantry of this domicile we found a store of food—two loaves of bread in a pan, an uncooked steak, and the half of a ham.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "Not midnight yet",
+      "file": "wotw7-p12.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The kitchen of the house in darkness, no lamp lit. The narrator and the curate sit on a table by the window eating bread and ham with their fingers, sharing one beer bottle. The neat kitchen is just visible round them: a dresser with pans, a range, a window showing the night garden.",
+      "shot": "Wide shot across the dark kitchen, the two men small on the table against the dim window.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We sat in the adjacent kitchen in the dark—for we dared not strike a light—and ate bread and ham, and drank beer out of the same bottle.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "It can't be midnight yet.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "Green and black",
+      "file": "wotw7-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The same kitchen in the instant of a blinding flash from outside the window: every object, the dresser, the pans, the table, the two men frozen with their heads turned, leaps out in harsh light and hard black shadow.",
+      "shot": "Medium shot from the back of the kitchen towards the blazing window, the two men silhouetted against it.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And then came a blinding glare of vivid green light. Everything in the kitchen leaped out, clearly visible in green and black, and vanished again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "Such a concussion",
+      "file": "wotw7-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The kitchen bursting in. The window explodes inward under a mass of earth; the ceiling plaster comes down in slabs and dust; the dresser's crockery flies. The narrator is flung headlong across the floor towards the iron range; the curate throws his arms over his head.",
+      "shot": "Vertical shot from floor level, the ceiling falling from the top of the frame, the narrator thrown across the bottom.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "CRASH",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And then followed such a concussion as I have never heard before or since.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The plaster of the ceiling came down upon us, smashing into a multitude of fragments upon our heads.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "Don't move",
+      "file": "wotw7-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "Pitch darkness in the wrecked kitchen, the faintest grey showing shapes. The narrator lies on the floor among broken plaster, coming to. The curate kneels over him, a dark cut on his own forehead, dabbing water on the narrator's face with a rag, one finger held up for silence.",
+      "shot": "Close two-shot at floor level, the two faces barely lit.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "Are you better?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "Don't move. The floor is covered with smashed crockery from the dresser. You can't possibly move without making a noise, and I fancy they are outside.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "A metallic rattle",
+      "file": "wotw7-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The two men sit rigid side by side on the littered floor in the dark, backs against the wall, heads turned towards the buried window, listening. The curate grips the narrator's sleeve and points at the wall with his other hand. Dust still drifts down.",
+      "shot": "Wide shot across the dark kitchen, the two listeners small at one side, the black blocked window opposite.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Outside and very near was an intermittent, metallic rattle.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "That!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Yes. But what is it?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "A Martian!",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "The triangular aperture",
+      "file": "wotw7-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "Dawn inside the wrecked kitchen. The window is solid black, burst in by a great tongue of garden earth that has flowed over the table and across the floor. The only light is a thin grey shaft from a triangular hole in the back wall, between a fallen beam and a heap of broken bricks. It shows the smashed crockery on the floor, the dresser still standing neat with its pans, and the two men sitting dazed in the wreck.",
+      "shot": "Wide shot of the whole ruined room, the shaft of light from the triangular hole cutting across it.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And then the light filtered in, not through the window, which remained black, but through a triangular aperture between a beam and a heap of broken bricks in the wall behind us.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The window had been burst in by a mass of garden mould, which flowed over the table upon which we had been sitting and lay about our feet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "Buried under the ruins",
+      "file": "wotw7-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The two men crouch in the dark below the triangular hole, looking up and out through it. Through the gap, bright against the dawn, stands the lower body and the jointed legs of a fighting machine, motionless, on guard; below it a dull glow rises from something in the ground. The narrator whispers; the curate has clasped his hands.",
+      "shot": "Vertical shot from behind the two crouching men, dark at the bottom, the bright triangular gap and the machine's legs above them.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the dawn grew clearer, we saw through the gap in the wall the body of a Martian, standing sentinel, I suppose, over the still glowing cylinder.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "The fifth cylinder, the fifth shot from Mars, has struck this house and buried us under the ruins!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "God have mercy upon us!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "Silent and shivering",
+      "file": "wotw7-p19.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The scullery: a tiny dark stone room with a sink and a copper. The two men crouch against the wall, knees drawn up, the curate's pale face and white collar and cuffs just visible, the narrator staring at the faint grey oblong of the kitchen doorway. Dust shivers down from the ceiling with each blow from outside.",
+      "shot": "Close shot in the cramped scullery, the two figures in the foreground, the dim doorway beyond.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Outside there began a metallic hammering, then a violent hooting, and then again, after a quiet interval, a hissing like the hissing of an engine.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For many hours we must have crouched there, silent and shivering, until our tired attention failed. . . .",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "The peephole",
+      "file": "wotw7-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The ruined kitchen in late daylight. Across the room the curate lies stretched on the heap of rubble with his face pressed to the triangular hole, his shoulders hunched so that his head is hidden. The narrator creeps towards him on hands and knees over the broken crockery, placing each hand with extreme care.",
+      "shot": "Wide shot across the kitchen floor from low down, the narrator creeping in the foreground, the curate at the bright hole in the far wall.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I perceived him across the room, lying against the triangular hole that looked out upon the Martians. His shoulders were hunched, so that his head was hidden from me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "The great pit",
+      "file": "wotw7-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R21"
+      ],
+      "see": "The view from the slit, framed at the edges by dark broken brick and a beam. Where a suburban street stood there is now an enormous circular pit, its rim heaped high with thrown-up earth that half buries the wrecked houses round it. In the centre of the pit lies the end of a huge metal cylinder, opened. Puffs of bright green vapour drift up from machinery at work in the bottom. Evening sky above.",
+      "shot": "Wide shot looking down and out across the whole pit from its very edge, the dark jagged frame of the peephole at the sides and bottom.",
+      "light": "SUNSET, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The building had vanished, completely smashed, pulverised, and dispersed by the blow.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We hung now on the very edge of the great circular pit the Martians were engaged in making.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "Stiff and tall",
+      "file": "wotw7-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R21"
+      ],
+      "see": "On the far rim of the pit, among smashed shrubs and heaps of gravel, a fighting machine stands empty and perfectly still, stiff and tall against the evening sky, its hood open and vacant, its tentacles hanging limp, like a suit of clothes on a peg.",
+      "shot": "Vertical shot from low in the pit looking up at the abandoned machine, the sky filling the frame behind it.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One of the great fighting-machines, deserted by its occupant, stood stiff and tall against the evening sky.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They have become practically mere brains, wearing different bodies according to their needs just as men wear suits of clothes",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "The handling-machine",
+      "file": "wotw7-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R21"
+      ],
+      "see": "In the bottom of the pit, beside the open cylinder, a glittering machine like a huge metal spider or crab: a low body on five jointed, agile legs, bristling with jointed levers, bars and clutching tentacles. With three long tentacles it is drawing rods, plates and bars out of the cylinder and laying them in neat rows on a levelled patch of earth. In the body of the machine, where a crab's head would be, sits a grey-brown leathery shape.",
+      "shot": "Wide shot across the floor of the pit, the handling-machine in the centre, the cylinder mouth on the left, the rows of metal parts on the right.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It presented a sort of metallic spider with five jointed, agile legs, and with an extraordinary number of jointed levers, bars, and reaching and clutching tentacles about its body.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Its motion was so swift, complex, and perfect that at first I did not see it as a machine, in spite of its metallic glitter.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "The real Martians",
+      "file": "wotw7-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R20"
+      ],
+      "see": "On the heaped earth near the cylinder lie three Martians in the low evening sun. Each is a single huge round body, a head about four feet across, of grey-brown, wet-looking, leathery skin, with no limbs and no body beneath it. Each has two very large dark eyes, a fleshy beak below them, and round the beak two bunches of slender whip-like tentacles on which it tries, and fails, to raise itself. Their skin heaves as they pant.",
+      "shot": "Medium shot at ground level, the nearest Martian large in the frame facing us, two more behind it on the mould.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were huge round bodies—or, rather, heads—about four feet in diameter, each body having in front of it a face.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In a group round the mouth were sixteen slender, almost whiplike tentacles, arranged in two bunches of eight each.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "Merely heads",
+      "file": "wotw7-p25.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R20"
+      ],
+      "see": "One Martian, very close: the great dark eyes, each as large as a plate, fixed and without expression; the fleshy beak; the heavy leathery brow glistening; the tentacles coiled on the earth below. Reflected small in one eye is the evening sky. There is intelligence in it and nothing else.",
+      "shot": "Vertical close-up, the eyes in the upper half of the frame, the beak and tentacles below.",
+      "light": "SUNSET",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were heads—merely heads. Entrails they had none. They did not eat, much less digest.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Instead, they took the fresh, living blood of other creatures, and injected it into their own veins.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "The red weed",
+      "file": "wotw7-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R19"
+      ],
+      "see": "The triangular hole in the kitchen wall, seen from inside, some days later. All round its edges a strange plant has crept in from outside: fleshy, cactus-like branches with swollen bladders, a fringe of red against the daylight. Beyond it, out of focus, the pit.",
+      "shot": "Close shot of the triangular hole from the dark kitchen, the red fringe round the bright opening.",
+      "light": "GLOOM, with RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It spread up the sides of the pit by the third or fourth day of our imprisonment, and its cactus-like branches formed a carmine fringe to the edges of our triangular window.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "A scowling face",
+      "file": "wotw7-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "At the peephole. The narrator, lying on the rubble with his eye to the slit, has been dragged round by the arm: the curate crouches over him, gripping his sleeve with both hands, his face thin, unshaven and scowling, his lips moving without a sound, jerking his head towards the hole.",
+      "shot": "Close two-shot on the rubble under the hole, the thin shaft of light falling across the curate's face.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The curate reminded me of his presence by pulling violently at my arm. I turned to a scowling face, and silent, eloquent lips.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He wanted the slit, which permitted only one of us to peep through;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "A likeness to its own",
+      "file": "wotw7-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R21"
+      ],
+      "see": "The pit at dusk. The handling-machine has assembled the parts from the cylinder into a second machine exactly like itself, half finished, lying beside it. On the left a smaller digging machine works its way round the wall of the pit with no rider at all, scooping and banking the earth and throwing out jets of green vapour. The Martians lie watching, dark lumps on the mould.",
+      "shot": "Wide shot across the pit, the two spider-like machines in the centre, the digging machine and its green jets at the left.",
+      "light": "DUSK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The busy handling-machine had already put together several of the pieces of apparatus it had taken out of the cylinder into a shape having an unmistakable likeness to its own;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It piped and whistled as it worked. So far as I could see, the thing was without a directing Martian at all.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

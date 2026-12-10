@@ -1,0 +1,1273 @@
+{
+  "slug": "wotw-exodus",
+  "title": "The Exodus from London",
+  "series": "The War of the Worlds, Book One, Chapter XVI",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "A whole population in movement",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving in white dust",
+  "artFolder": "source-art/wotw-exodus",
+  "episode": 5,
+  "parts": [
+    {
+      "title": "I. The Flight",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Lane",
+      "start": "p09"
+    },
+    {
+      "title": "III. The Torrent",
+      "start": "p16"
+    }
+  ],
+  "blurb": "Monday. Six million people take to the roads at once. The narrator's brother, with two women in a pony-chaise and a borrowed revolver, has to get across the torrent at Barnet.",
+  "speakers": {
+    "brother": "The brother",
+    "miss": "Miss Elphinstone",
+    "mrs": "Mrs. Elphinstone",
+    "youth": "A youth driving a cart",
+    "crowd": "Voices in the crowd",
+    "blind": "A blind man",
+    "girl": "A little girl",
+    "mother": "Her mother",
+    "servant": "Lord Garrick's man",
+    "rider": "A man on a black horse"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R12",
+      "name": "The black tube and the Black Smoke",
+      "file": "wotw3-ref-smoke.png"
+    },
+    {
+      "id": "R13",
+      "name": "The brother",
+      "file": "wotw4-ref-brother.png"
+    },
+    {
+      "id": "R14",
+      "name": "London, 1898",
+      "file": "wotw4-ref-london.png"
+    },
+    {
+      "id": "R15",
+      "name": "The two ladies and the pony-chaise",
+      "file": "wotw5-ref-ladies.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "The roaring wave of fear",
+      "file": "wotw5-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R14"
+      ],
+      "see": "Dawn outside a great London railway station. The whole forecourt and the street leading to it are packed solid with people pressing towards the entrance: families with bundles, men in top hats, women holding children up above the crush, cabs stranded like rocks in the flood. Policemen at the gates are being pushed back. More people pour in from every side street.",
+      "shot": "Wide high shot from an upper window across the forecourt, the station front at the far side, the crowd filling everything between.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So you understand the roaring wave of fear that swept through the greatest city in the world just as Monday was dawning—",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "the stream of flight rising swiftly to a torrent, lashing in a foaming tumult round the railway stations.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "Standing-room",
+      "file": "wotw5-p02.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R14"
+      ],
+      "see": "A goods yard by a railway line. A steam locomotive stands hissing at the head of a train whose every carriage is crammed, with people on the steps, the buffers and the roofs. A dense crowd surges against the engine itself; a dozen strong men with linked arms hold them back from the footplate, where the driver and stoker shrink against the cab.",
+      "shot": "Vertical shot from the crowd looking up at the black front of the engine, steam rising up the frame.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "People were fighting savagely for standing-room in the carriages even at two o'clock.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A dozen stalwart men fought to keep the crowd from crushing the driver against his furnace.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Cutting off all escape",
+      "file": "wotw5-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R12"
+      ],
+      "see": "Midday over the Thames in London. A broad bank of dense black vapour rolls slowly along the river and across low streets on the far shore, already pouring over one end of a long stone bridge; people run back off the bridge towards us. Far beyond, small above the rooftops, a single fighting machine stands in the haze. The sky above is clear.",
+      "shot": "Wide shot along the river from a bridge, the black bank advancing from the right, the tiny figures fleeing left.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "By midday a Martian had been seen at Barnes, and a cloud of slowly sinking black vapour drove along the Thames and across the flats of Lambeth, cutting off all escape over the bridges in its sluggish advance.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "The cycle shop",
+      "file": "wotw5-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R14"
+      ],
+      "see": "A London shop front with its plate-glass window smashed in. The brother, hatless, climbs out through the broken window dragging a bicycle after him, its front tyre flat, one of his wrists scratched. Behind him other hands are already reaching in for the remaining bicycles. Vehicles hurry past in the road.",
+      "shot": "Medium shot from the pavement, the brother and the bicycle coming through the jagged window frame towards us.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My brother had the luck to be foremost in the sack of a cycle shop.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He got up and off, notwithstanding, with no further injury than a cut wrist.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "Curious, wondering",
+      "file": "wotw5-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "The main street of a village just outside London, early morning. Villagers stand in their doorways, at half-opened shops and in the roadway itself, staring in astonishment at a thin, hurrying procession of cyclists, a few horsemen and a cab or two going north. Among the cyclists the brother pedals hard on a bicycle with a flat front tyre. Dust hangs along the road ahead.",
+      "shot": "Wide shot down the village street, the staring villagers on both sides, the riders passing between them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Along the road people were standing in the roadway, curious, wondering.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Most of the fugitives at that hour were mounted on cycles, and the dust hung in heavy clouds along the road to St. Albans.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "The pony-chaise",
+      "file": "wotw5-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "A quiet grass lane between high hedges. A little open pony-chaise has been stopped by three rough men. Two of them are trying to drag the two ladies out of it: one lady, short and dressed in white, shrinks back screaming; the other, dark and slender, strikes at the man gripping her arm with a carriage whip. The third man holds the frightened pony's head. Round the bend of the lane the brother comes running.",
+      "shot": "Wide shot along the lane, the struggle round the chaise in the centre, the brother arriving small at the left.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He heard their screams, and, hurrying round the corner, saw a couple of men struggling to drag them out of the little pony-chaise in which they had been driving.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The other, a dark, slender figure, slashed at the man who gripped her arm with a whip she held in her disengaged hand.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "An expert boxer",
+      "file": "wotw5-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "The brother, in a boxer's stance, has just landed a straight punch: one of the roughs falls backwards against the wheel of the chaise, arms flying. Behind them the slender lady, still in the chaise, turns to look, whip in hand.",
+      "shot": "Close action shot from the side, the brother's fist extended, the falling man against the wheel.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My brother, being an expert boxer, went into him forthwith and sent him down against the wheel of the chaise.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "Take this!",
+      "file": "wotw5-p08.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "Farther down the lane. The slender lady stands in the road beside the halted chaise holding a revolver in both hands, a puff of smoke at its muzzle, perfectly steady. The brother, dishevelled, his jaw bruised, turns towards her in surprise. Beyond him two of the roughs are running away down the lane; the third lies where he fell.",
+      "shot": "Wide shot, the lady with the revolver in the foreground at the right, the brother in the middle, the men fleeing in the distance.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "BANG",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She fired at six yards' distance, narrowly missing my brother.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "miss",
+          "text": "Take this!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "Go back to the chaise.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "Give me the reins",
+      "file": "wotw5-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "In the pony-chaise, moving. The brother sits on the front seat, panting, hat gone, jaw bruised, knuckles grazed, the revolver on his knee. Behind him the slender lady leans forward and takes the reins out of his hands with complete composure, laying the whip along the pony's side. The lady in white clings to the seat beside her.",
+      "shot": "Close three-shot from in front of the chaise, the pony's ears at the bottom edge.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "I'll sit here, if I may.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "miss",
+          "text": "Give me the reins.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So, quite unexpectedly, my brother found himself, panting, with a cut mouth, a bruised jaw, and bloodstained knuckles, driving along an unknown lane with these two women.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "We have money",
+      "file": "wotw5-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "A halt by the wayside in the sunny lane. The pony, still in the shafts, grazes happily at the hedge. The lady in white sits on the grass bank, anxious, looking back down the lane. The slender lady and the brother stand talking by the chaise; she has hesitated, then looks him straight in the eye.",
+      "shot": "Wide shot along the lane, the pony and chaise on the left, the two talking in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He learned they were the wife and the younger sister of a surgeon living at Stanmore.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "miss",
+          "text": "We have money.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "So have I.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "Calling upon George",
+      "file": "wotw5-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R15"
+      ],
+      "see": "The two ladies side by side in the chaise. The short lady in white wrings her handkerchief and looks back over her shoulder, calling out, close to tears. Beside her the dark, slender one sits upright and quiet, hands folded on the whip, looking steadily ahead, already decided.",
+      "shot": "Close two-shot from the front, the contrast between the two faces the whole point.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Mrs. Elphinstone—that was the name of the woman in white—would listen to no reasoning, and kept calling upon \"George\";",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "but her sister-in-law was astonishingly quiet and deliberate, and at last agreed to my brother's suggestion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "Beating invisible things",
+      "file": "wotw5-p12.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "A hot white lane, the sand glaring underfoot, the hedges grey with dust. The brother walks at the pony's head, leading the chaise with the two ladies in it towards us. Past them, going the other way, walks a man in full evening dress, dusty and hatless, one hand clutched in his own hair, the other striking at the empty air beside him.",
+      "shot": "Vertical shot down the lane, the man in evening dress in the foreground with his back half turned, the chaise beyond, all three in it looking back at him.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the sun crept up the sky the day became excessively hot, and under foot a thick, whitish sand grew burning and blinding.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They heard his voice, and, looking back at him, saw one hand clutched in his hair and the other beating invisible things.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "Rahnd Edgware",
+      "file": "wotw5-p13.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R13"
+      ],
+      "see": "At a corner where the lane meets a row of villas, a small cart pulled by a sweating black pony comes fast round the bend. It is driven by a sallow, wild-eyed youth in a bowler hat grey with dust; crowded into it are three factory girls in shawls and two small children. The youth leans out to shout a question at the brother without stopping.",
+      "shot": "Vertical shot from the lane, the cart swinging round the corner straight towards us, the pony's head large at the bottom, the brother stepping aside.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "youth",
+          "text": "This'll tike us rahnd Edgware?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He whipped up at once without the formality of thanks.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "What is this?",
+      "file": "wotw5-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "The lane bends between the backs of villas towards a main road. Ahead, above the roofs, tongues of smoky flame leap up against the hot sky, and a pale haze of dust hides the white houses beyond. The lady in white has half risen in the chaise, pointing ahead in alarm. The brother, at the pony's head, has stopped dead.",
+      "shot": "Wide shot from behind the chaise, the three small in the lane, the fire and dust rising ahead of them.",
+      "light": "DUST, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The tumultuous noise resolved itself now into the disorderly mingling of many voices, the gride of many wheels, the creaking of waggons, and the staccato of hoofs.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mrs",
+          "text": "Good heavens! What is this you are driving us into?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "A boiling stream of people",
+      "file": "wotw5-p15.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "The mouth of the lane, opening on the main road. The road is a solid river of human beings and vehicles, all rushing one way, packed from fence to fence: heads, hats, horses' heads, cart wheels, waggons, one pressing on another, under a towering bank of luminous white dust that swallows them as they pass. In the foreground, seen from behind, the brother stands at the pony's head, tiny against it.",
+      "shot": "Tall shot from the lane, the brother and the pony dark at the bottom, the torrent crossing the frame, the dust cloud filling the upper half.",
+      "light": "DUST",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For the main road was a boiling stream of people, a torrent of human beings rushing northward, one pressing on another.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "crowd",
+          "text": "Way! Make way!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "A whole population in movement",
+      "file": "wotw5-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "The main road seen from a little above: an endless host between two rows of villas, as far as the eye can reach in both directions. Carriages, cabs and carts jammed wheel to wheel in the middle; people on foot along the margins, stumbling in the ditches, pressed against fences and gates. Far off the whole column dissolves into dust.",
+      "shot": "Very wide panorama along the road, the crowd running from the near right corner away to the far left.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Edgware had been a scene of confusion, Chalk Farm a riotous tumult, but this was a whole population in movement.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It had no character of its own.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "Eternity!",
+      "file": "wotw5-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [],
+      "see": "In an open cart jolting along in the crush stands a blind man in the peaked cap and braided tunic of the Salvation Army, his sightless face lifted, his crooked fingers clawing the air above his head, his mouth wide open, bawling one word over and over. Round the cart, exhausted people take no notice.",
+      "shot": "Low angle from beside the cart wheel, the blind man against the white dust.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "blind",
+          "text": "Eternity! Eternity!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His voice was hoarse and very loud so that my brother could hear him long after he was lost to sight in the dust.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "Beyond counting",
+      "file": "wotw5-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A stretch of the jammed road, side on. Passing left to right: a hansom cab, a closed carriage, a baker's van, a mail cart, a huge timber waggon crowded with rough men, and a heavy brewer's dray. Their drivers whip stupidly at foaming horses or sit staring at nothing. People on foot are squeezed between the wheels.",
+      "shot": "Wide side-on shot at wheel height, the vehicles overlapping across the whole frame like a frieze.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were cabs, carriages, shop cars, waggons, beyond counting; a mail cart, a road-cleaner's cart, a huge timber waggon crowded with roughs.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "crowd",
+          "text": "Clear the way!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "Fear behind them",
+      "file": "wotw5-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "The people on foot, coming straight at us and past: a well-dressed mother with a crying child, her fine clothes smothered in dust; a clerk in a ruined collar; a street beggar in black rags; a workman shouldering through; a soldier with his arm in a sling; a man in a nightshirt with a coat thrown over it. Every face is dry-lipped, exhausted and afraid, and every one glances back.",
+      "shot": "Vertical frontal shot at head height, faces filling the frame from edge to edge, the dust bright behind them.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were fear and pain on their faces, and fear behind them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Their skins were dry, their lips black and cracked. They were all thirsty, weary, and footsore.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "The pebble",
+      "file": "wotw5-p20.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R15"
+      ],
+      "see": "In the mouth of the lane, beside the wheel of the halted pony-chaise, a little old man with a grey military moustache and a filthy black frock coat sits on the bank. He has taken off one boot and is shaking a pebble out of it, with great dignity, while the flood roars past a few feet away.",
+      "shot": "Close shot at ground level, the old man and his boot in the foreground, the chaise wheel beside him, the blurred crowd behind.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A little old man, with a grey military moustache and a filthy black frock coat, limped out and sat down beside the trap, removed his boot, shook out a pebble, and hobbled on again;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "Ellen!",
+      "file": "wotw5-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "Under the hedge at the lane's mouth. The brother kneels and lifts up a small girl of eight or nine who has thrown herself down weeping; she has gone rigid in his arms, staring over his shoulder. From the passing crowd behind them a woman reaches out with both arms, crying out, pushing against the stream to get to her.",
+      "shot": "Medium shot, the brother and the child in the foreground, the mother's face and outstretched arms among the crowd beyond.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "girl",
+          "text": "I can't go on! I can't go on!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mother",
+          "text": "Ellen!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And the child suddenly darted away from my brother, crying \"Mother!\"",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "Lord Garrick",
+      "file": "wotw5-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "A closed carriage with only one horse in its traces has pulled out of the torrent into the lane. On the grass under a privet hedge two servants have laid a white stretcher; on it lies an old man in fine clothes, deathly pale, eyes closed. One of the servants has run across to the brother and grips his sleeve, pleading. The brother gestures helplessly at the houses.",
+      "shot": "Wide shot along the hedge, the stretcher on the left, the servant and the brother in the middle, the crowd passing behind.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "servant",
+          "text": "Where is there any water? He is dying fast, and very thirsty. It is Lord Garrick.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "Lord Garrick! The Chief Justice?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "The sovereigns",
+      "file": "wotw5-p23.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "In the middle of the road, among trampling feet and turning wheels, a bearded, eagle-faced man in a good coat stares down in horror: the small handbag he was lugging has split, and a mass of gold coins pours out of it and rolls away in all directions between the boots and hoofs. The shaft of a passing cab is about to strike his shoulder.",
+      "shot": "Vertical low shot at the level of the road, the bright scattered coins at the bottom, the man stooping over them in the middle, legs, wheels and horses closing in on every side.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A bearded, eagle-faced man lugging a small handbag, which split even as my brother's eyes rested on it and disgorged a mass of sovereigns.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He flung himself, with both hands open, upon the heap of coins, and began thrusting handfuls in his pocket.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "Stop!",
+      "file": "wotw5-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13"
+      ],
+      "see": "The bearded man is on his knees in the road, stuffing coins into his pockets with both hands. Directly above him a cart horse rears, its forelegs in the air, the driver hauling at the reins. From the side the brother lunges forward through the crowd, one arm stretched out to catch the horse's bit, shouting.",
+      "shot": "Low dramatic shot from the road, the rearing horse filling the upper frame, the kneeling man beneath, the instant before.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "Stop!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A horse rose close upon him, and in another moment, half rising, he had been borne down under the horse's hoofs.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "A handful of gold",
+      "file": "wotw5-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R13"
+      ],
+      "see": "At the edge of the road. The brother, bent double, drags the bearded man backwards by the collar out of the way of the wheels. The man, his legs trailing useless, twists round and glares up at his rescuer with fury, beating at the brother's arm with a fist full of gold coins. A horseman on a black horse blocks the traffic beside them for a moment.",
+      "shot": "Close shot from the roadside, the two men struggling in the foreground, the black horse and its rider above them.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "rider",
+          "text": "Get him out of the road.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But he still clutched after his money, and regarded my brother fiercely, hammering at his arm with a handful of gold.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "crowd",
+          "text": "Go on! Go on!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "We cannot cross this",
+      "file": "wotw5-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "Back in the lane, a hundred yards from the road, the roar hidden by the bend. The two women sit crouched together in the chaise, shivering in the heat, the one in white weeping, the slender one white-faced with her hand over her eyes. The brother stands at the pony's head, dusty and whip-marked, looking back towards the road, then at her, resolved.",
+      "shot": "Wide shot along the quiet lane, the chaise in the centre, a haze of dust over the hedge behind.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "Let us go back! We cannot cross this—hell.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The two women sat silent, crouching in their seat and shivering.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "We must go that way.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "This girl proved her quality",
+      "file": "wotw5-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "The crossing. The brother has plunged into the traffic and hangs on to the bridle of a cab horse, forcing it back, the cabman slashing down at him with a whip. Through the gap, the slender lady, standing up in the chaise with the reins short in her hands, drives the pony straight across the cab horse's nose into the stream. A waggon's wheel grinds against the chaise and tears a splinter from it.",
+      "shot": "Wide action shot from inside the torrent, the chaise breaking in from the right, the brother and the cab horse at the left.",
+      "light": "DUST",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For the second time that day this girl proved her quality.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My brother plunged into the traffic and held back a cab horse, while she drove the pony across its head.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brother",
+          "text": "Point the revolver at the man behind, if he presses us too hard. No!—point it at his horse.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "None of them dared to sleep",
+      "file": "wotw5-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R15"
+      ],
+      "see": "Evening in open country beyond the town. On a railway embankment in the middle distance two trains crawl northward one close behind the other, every carriage swarming with people, men clinging to the roofs and sitting on the coal behind the engines. In the foreground, at the edge of a field, the pony-chaise is drawn up under a tree; the two women sit wrapped in a rug and the brother stands watch beside them, all three watching the trains.",
+      "shot": "Wide still shot, the three small figures dark in the foreground corner, the trains along the horizon, a wide cold evening sky.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They saw two trains running slowly one after the other without signal or order—trains swarming with people, with men even among the coals behind the engines.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The night was cold, and none of them dared to sleep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

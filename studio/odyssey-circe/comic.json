@@ -1,0 +1,1167 @@
+{
+  "slug": "odyssey-circe",
+  "title": "Circe",
+  "series": "The Odyssey, Book X",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "men": "Odysseus's men",
+    "eurylochus": "Eurylochus",
+    "polites": "Polites",
+    "circe": "Circe",
+    "hermes": "Hermes"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-circe",
+  "blurb": "One ship left, and an island with a single thread of smoke. Half the crew walk into the forest to find out who lives there. Only one of them comes back on two legs.",
+  "work": "The Odyssey",
+  "order": 30,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Smoke in the Forest",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Sty",
+      "start": "p09"
+    },
+    {
+      "title": "III. The Oath",
+      "start": "p18"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R12",
+      "name": "Circe",
+      "file": "circe-ref-circe.png"
+    },
+    {
+      "id": "R13",
+      "name": "Circe's house",
+      "file": "circe-ref-house.png"
+    },
+    {
+      "id": "R14",
+      "name": "The beasts and the swine",
+      "file": "circe-ref-beasts.png"
+    },
+    {
+      "id": "R15",
+      "name": "Hermes and the moly",
+      "file": "circe-ref-hermes.png"
+    },
+    {
+      "id": "R16",
+      "name": "Eurylochus",
+      "file": "circe-ref-eurylochus.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "circe-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "A single Greek ship glides silently into a sheltered bay under a low, thickly wooded island. Its sail is furled, and the rowers sit slumped and still at their oars.",
+      "shot": "Side-on, the ship small, the dark wooded shore rising behind it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We came to the Aeaean island, where Circe lives, a great and cunning goddess.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We brought our ship into a safe harbour without a word, for some god guided us thither.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "circe-p02.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "Odysseus stands on a high crag with his spear, one hand shading his eyes. Far below, from the middle of a dense forest that covers the island, one thin column of smoke rises straight up.",
+      "shot": "Tall: Odysseus on the crag in the upper middle, the forest and the smoke below and beside him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Climbing to the top of a high look-out, I espied the smoke of Circe's house rising upwards amid a dense forest of trees.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "circe-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Odysseus comes down to the beached ship bent under a huge antlered stag slung round his neck, its four feet tied together, leaning on his spear as he walks. The hungry crew jump up from the sand and stare.",
+      "shot": "Side-on, Odysseus and the stag at one side, the ship and the men at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Some god took pity upon my solitude, and sent a fine antlered stag right into the middle of my path.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Look here, my friends, we are not going to die so much before our time after all.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "circe-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R16"
+      ],
+      "see": "Odysseus and Eurylochus stand facing each other, each with a group of men behind him. Between them a third man shakes a bronze helmet, and one pebble leaps out of it towards Eurylochus, who flinches.",
+      "shot": "Side-on, the helmet in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I divided them into two companies. I gave one company to Eurylochus, while I took command of the other myself.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then we cast lots in a helmet, and the lot fell upon Eurylochus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "circe-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R16"
+      ],
+      "see": "Eurylochus leads a long file of men away from the beach into tall dark trees. Some wipe their eyes; the last man looks back over his shoulder. At the edge of the panel the men left behind stand at the ship and weep too.",
+      "shot": "Side-on procession, like a vase frieze, walking into the forest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So he set out with his twenty-two men, and they wept, as also did we who were left behind.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "circe-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R13",
+        "R14"
+      ],
+      "see": "A clearing in the forest, with a house of cut stone and tall doors. Wolves and lions come crowding round the men like dogs greeting their master, wagging their tails, rearing up to nuzzle them. The men stand frozen with fear, arms held high out of reach.",
+      "shot": "Side-on frieze, men and tame beasts mixed together, the house at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were wild mountain wolves and lions prowling all round it: poor bewitched creatures whom she had tamed by her enchantments.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They did not attack my men, but wagged their great tails, and rubbed their noses lovingly against them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "circe-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R12",
+        "R13"
+      ],
+      "see": "Seen through the open upper half of a doorway: Circe stands working at a tall upright loom, her head lifted, singing. Outside, in front of the door, three men stand listening, heads tilted; one raises a hand to call out.",
+      "shot": "Side-on: the three men at one side, Circe and the loom framed by the doorway at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "polites",
+          "text": "There is some one inside working at a loom and singing most beautifully. Let us call her, and see whether she is woman or goddess.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "circe-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R12",
+        "R13",
+        "R16"
+      ],
+      "see": "Circe stands in her open doorway, smiling, one arm held out in welcome. The men file in past her. At the bottom corner of the panel Eurylochus alone hangs back, half hidden behind a tree trunk, watching.",
+      "shot": "Tall: Circe in the doorway in the middle, the men going in, Eurylochus small behind the tree at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She came down, unfastened the door, and bade them enter. They, thinking no evil, followed her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All except Eurylochus, who suspected mischief and staid outside.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "circe-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R12",
+        "R13"
+      ],
+      "see": "Inside the hall the men sit in a row on benches and chairs, drinking greedily from wide cups. At one end Circe stirs a large mixing bowl with her wand, and with her other hand tips a small flask into it. She watches the men, not the bowl.",
+      "shot": "Side-on frieze: Circe and the bowl at one end, the row of drinking men.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She mixed them a mess with cheese, honey, meal and Pramnian wine, but she drugged it with wicked poisons to make them forget their homes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "circe-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R12",
+        "R14"
+      ],
+      "see": "The famous vase scene. Circe stands with her wand raised. Before her the men are caught half changed: men's bodies with the heads of boars, one with a curling pig's tail, one dropping to all fours, cups falling from their hands.",
+      "shot": "Side-on frieze, exactly like an ancient vase.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they had drunk, she turned them into pigs by a stroke of her wand.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "circe-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R12",
+        "R14"
+      ],
+      "see": "A stone pigsty. Circe leans over the wall scattering acorns from a basket. Inside, a crowd of bristly pigs; one stands apart with its head raised, looking straight out with sad, human eyes.",
+      "shot": "Side-on, the pigs close, Circe above them.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were like pigs, head, hair, and all, and they grunted just as pigs do.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But their senses were the same as before, and they remembered everything.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "circe-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R16"
+      ],
+      "see": "At the ship, Eurylochus has collapsed to his knees on the sand, his face in his hands, shaking. Odysseus grips him by both shoulders. Other men crowd round.",
+      "shot": "Side-on, the two figures close, the ship's prow behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "They followed her into the house, and from that moment I saw them no more, for not one of them ever came out.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "circe-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R16"
+      ],
+      "see": "Odysseus stands with his sword slung over his shoulder and his bow in his hand, already turned towards the forest. Eurylochus kneels and holds him back, both arms wrapped round his knees.",
+      "shot": "Side-on, Odysseus standing, Eurylochus kneeling.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurylochus",
+          "text": "Sir, do not force me to go with you. You will not bring one of them back, nor even return alive yourself.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Stay where you are, then, eating and drinking at the ship. But I must go.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "circe-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R15"
+      ],
+      "see": "Among the tall trees a young god steps into Odysseus's path: Hermes, a beardless youth in a traveller's broad hat and winged sandals, holding a herald's wand. He takes Odysseus's hand in his own. Far off between the trunks, the stone house.",
+      "shot": "Tall: the two figures face to face in the middle, tall tree trunks rising on both sides.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "hermes",
+          "text": "My poor unhappy man, whither are you going over this mountain top, alone and without knowing the way?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "hermes",
+          "text": "Your men are shut up in Circe's pigstyes, like so many wild boars in their lairs.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "circe-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R15"
+      ],
+      "see": "Hermes stoops and pulls a small plant easily from the ground: a black root and a single milk-white flower. He holds it up to Odysseus, who reaches out an open hand for it.",
+      "shot": "Side-on, close on the two hands and the plant, the two faces above.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The root was black, while the flower was as white as milk. The gods call it Moly, and mortal men cannot uproot it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "hermes",
+          "text": "When Circe strikes you with her wand, draw your sword and spring upon her as though you were going to kill her.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "circe-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12",
+        "R13"
+      ],
+      "see": "Odysseus sits on a fine chair with a footstool under his feet, drinking deep from a golden cup. Circe stands close in front of him, watching his face intently, her wand held ready behind her back.",
+      "shot": "Side-on, the seated man and the standing woman.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She set me on a richly decorated seat inlaid with silver, and mixed a mess in a golden goblet for me to drink.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But she drugged it, for she meant me mischief.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "circe-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Circe brings her wand down on Odysseus's shoulder and points with her other arm towards the door. He sits exactly as he was, unchanged, looking calmly up at her over the rim of the empty cup.",
+      "shot": "Side-on, the wand touching his shoulder, a wide gap of plain ground behind her pointing arm.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I had drunk it without its charming me, she struck me with her wand.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "There now, be off to the pigstye, and make your lair with the rest of them.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "circe-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Another famous vase scene. Odysseus springs up from the chair with his sword drawn. Circe recoils, her wand and the cup flying from her hands, her head turned back to look at him.",
+      "shot": "Side-on, exactly like an ancient vase: Odysseus lunging from one side, Circe starting away at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But I rushed at her with my sword drawn, as though I would kill her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whereon she fell with a loud scream.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "circe-p19.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Circe kneels and clasps Odysseus's knees with both arms, her face turned up to him in astonishment. He stands over her with the sword still in his hand. The wand lies on the floor.",
+      "shot": "Side-on, close on the two figures.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Who and whence are you? How can it be that my drugs have no power to charm you?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Surely you can be none other than the bold hero Odysseus, who Hermes always said would come here some day.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "circe-p20.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Odysseus stands with his sword lowered but still drawn, his other hand raised, demanding. Circe has risen and lifts her right hand high, palm open, swearing an oath.",
+      "shot": "Side-on, the two figures facing each other, hands raised.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Circe, how can you expect me to be friendly with you when you have just been turning all my men into pigs? First take your solemn oath to plot no further harm against me.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So she swore at once, as I had told her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "circe-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R12",
+        "R13"
+      ],
+      "see": "A rich table is set before Odysseus: bread, meat, golden cups, a maid pouring water into a basin. He sits with his chin on his fist and touches nothing. Circe leans towards him, one hand open, asking.",
+      "shot": "Side-on, Odysseus seated and brooding at one side, Circe and the laden table at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "Odysseus, why do you sit like that as though you were dumb, gnawing at your own heart, and refusing both meat and drink?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "If you want me to eat and drink, you must free my men, and bring them to me that I may see them with my own eyes.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "circe-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R12",
+        "R13",
+        "R14"
+      ],
+      "see": "Circe, wand in hand, throws open the gate of the sty. The big hogs come out in a line and stand in the courtyard looking up at her.",
+      "shot": "Side-on frieze: Circe at the open gate, the line of hogs facing her.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She went straight through the court with her wand in her hand, and opened the pigstye doors.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My men came out like so many prime hogs, and stood looking at her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "circe-p23.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R3",
+        "R12",
+        "R14"
+      ],
+      "see": "Circe pours ointment from a small jar over the hogs. The change is shown rising up the panel in three figures: at the bottom a hog; in the middle a man with a boar's head rearing upright, bristles dropping away; above, a tall, handsome young man standing straight, looking at his own hands.",
+      "shot": "Tall: the three stages rising one above another, Circe at the side with her jar.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She anointed each with a second drug, whereon the bristles fell off, and they became men again, younger than they were before, and much taller and better looking.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "circe-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R12"
+      ],
+      "see": "The restored men crowd round Odysseus, seizing his hands, weeping and laughing at once. At the side Circe stands watching them, her head bowed, moved.",
+      "shot": "Side-on group, Odysseus in the middle of the men, Circe a little apart.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They knew me at once, seized me each of them by the hand, and wept for joy till the whole house was filled with the sound of their halloa-ballooing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "I know how much you have all of you suffered at sea, but that is over now, so stay here, and eat and drink.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "circe-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R13",
+        "R14"
+      ],
+      "see": "A long feast in Circe's hall: the whole crew eating and drinking on couches, fat and at ease, the tame wolves and lions asleep under the tables. Three men have drawn Odysseus aside at one end, and one of them points away towards the door and the sea.",
+      "shot": "Side-on frieze of feasters, the small group with Odysseus at one end.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We stayed with Circe for a whole twelvemonth, feasting upon an untold quantity both of meat and wine.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "men",
+          "text": "Sir, it is time you began to think about going home, if so be you are to be spared to see your house and native country at all.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "circe-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R12"
+      ],
+      "see": "Night, shown by a small lamp on a tall stand. Circe sits on the edge of a couch. Odysseus kneels before her with his arms round her knees, asking. She looks down at him gravely, one hand raised.",
+      "shot": "Side-on, the kneeling man and the seated goddess.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Circe, please to keep the promise you made me about furthering me on my homeward voyage.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "There is another journey which you have got to take before you can sail homewards. You must go to the house of Hades, to consult the ghost of the blind Theban prophet Teiresias.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "circe-p27.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R6",
+        "R12"
+      ],
+      "see": "At the bottom of the panel Odysseus sits hunched with his head in his hands, Circe standing beside him and pointing upward. Above them, like a vision: the ship under a white sail, driven by a small winged man with puffed cheeks, the North Wind, across the sea towards a dark shore of tall poplars and drooping willows where pale, thin shades wait.",
+      "shot": "Tall: the vision of the ship and the shore of the dead in the upper middle, Odysseus and Circe small at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was dismayed when I heard this. I sat up and wept, and would gladly have lived no longer to see the light of the sun.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "circe",
+          "text": "You will want no guide. Raise your mast, set your white sails, sit quite still, and the North Wind will blow you there of itself.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "circe-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R6",
+        "R12"
+      ],
+      "see": "Dawn on the beach. The ship is drawn up ready; a black ram and a black ewe stand tied beside it. The men sit weeping on the sand with their heads down. Behind their backs Circe walks away along the shore, drawn only as a thin pale outline, as if half invisible. No one sees her.",
+      "shot": "Side-on: the ship and the two sheep at one side, the weeping men in the middle, the faint outline of Circe leaving at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Circe brought the ram and the ewe, and we made them fast hard by the ship. She passed through the midst of us without our knowing it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For who can see the comings and goings of a god, if the god does not wish to be seen?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}
