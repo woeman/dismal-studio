@@ -298,7 +298,7 @@
           "voice": "narrator",
           "text": "The naked hulk alongside came, / And the twain were casting dice;",
           "box": {
-            "band": "bottom",
+            "band": "top",
             "x": 3,
             "w": 46
           }
