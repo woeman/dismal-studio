@@ -161,9 +161,9 @@ body[data-motion="off"] .fade-up { animation: none; }
 .bar-title { flex: 1; min-width: 0; text-align: center; font-family: var(--f-title); font-size: 15px; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .86; }
 .progress { position: fixed; top: 0; left: 0; height: 2px; z-index: 31; width: 100%; transform-origin: left; transform: scaleX(var(--p, 0));
   background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 60%, white)); box-shadow: 0 0 12px var(--accent); }
-.where { position: fixed; bottom: max(14px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); z-index: 30;
-  padding: 7px 14px; border-radius: 999px; background: rgba(10,9,8,.78); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-  border: 1px solid var(--line); font-size: 14px; letter-spacing: .06em; color: var(--muted); transition: opacity .4s; white-space: nowrap; }
+.bar-mid { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; line-height: 1.25; }
+.bar-mid .bar-title { flex: none; max-width: 100%; }
+.where { font-size: 12px; letter-spacing: .06em; color: var(--muted); transition: opacity .4s; white-space: nowrap; }
 .where b { color: var(--ink); font-weight: 600; }
 .where.hide { opacity: 0; pointer-events: none; }
 
@@ -423,7 +423,6 @@ body[data-atmos="rain"] { --tex: url("textures/wotw.webp");
 
 /* Reading chrome in smoked glass */
 .bar { background: linear-gradient(to bottom, rgba(6,6,8,.86), rgba(6,6,8,.5) 70%, transparent); }
-.where { background: var(--glass); border-color: var(--hair); box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 10px 30px -10px #000; backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); }
 .drawer, .sheet { background: linear-gradient(180deg, rgba(255,255,255,.035), transparent 30%), var(--glass); border-color: var(--hair);
   backdrop-filter: blur(22px) saturate(1.2); -webkit-backdrop-filter: blur(22px) saturate(1.2); }
 .drawer::before, .sheet::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: url("textures/slab.webp") center / 512px; opacity: .55; }
