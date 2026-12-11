@@ -2,7 +2,7 @@
    The reader itself is saved when you first visit, so it opens without a connection.
    Comic details are fetched fresh when online and fall back to the saved copy offline.
    Panels and fonts are saved the first time they're shown. Bump VERSION when the reader changes. */
-const VERSION = "v10";
+const VERSION = "v11";
 const SHELL = `dismal-shell-${VERSION}`;
 const MEDIA = "dismal-media-2";
 const SHELL_FILES = [

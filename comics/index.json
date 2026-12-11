@@ -1,5 +1,11 @@
 {
   "shelfTitle": "The shelf",
+  "tabLabels": {
+    "The Odyssey": "The Odyssey",
+    "Inferno": "Dante's Inferno",
+    "The Rime of the Ancient Mariner": "The Ancient Mariner",
+    "The War of the Worlds": "The War of the Worlds"
+  },
   "comics": [
     {
       "slug": "odyssey-cyclops"
@@ -9,9 +15,6 @@
     },
     {
       "slug": "odyssey-circe"
-    },
-    {
-      "slug": "wotw-storm"
     },
     {
       "slug": "dante-gate-of-hell"
@@ -45,6 +48,9 @@
     },
     {
       "slug": "mariner-seraph-band"
+    },
+    {
+      "slug": "wotw-storm"
     }
   ],
   "originalsTitle": "Originals",

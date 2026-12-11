@@ -260,6 +260,17 @@
     const list = await loadShelf();
     const items = await Promise.all(list.comics.map((e) => loadComic(e.slug).catch(() => null)));
     const books = items.map((c, i) => c && Object.assign(c, { soon: list.comics[i].status === "soon" })).filter(Boolean);
+    // One tab per story (the Odyssey, the Inferno, the Mariner...), each holding its parts in shelf order.
+    const labels = list.tabLabels || {};
+    const groups = [];
+    for (const c of books) {
+      const work = c.work || c.series || c.title;
+      let g = groups.find((x) => x.work === work);
+      if (!g) groups.push(g = { work, label: labels[work] || work, books: [] });
+      g.books.push(c);
+    }
+    const saved = store.get("shelfTab", null);
+    const pick = groups.some((g) => g.work === saved) ? saved : (groups[0] && groups[0].work);
     main.innerHTML = `
       <div class="wrap">
         <header class="shelf-head fade-up">
@@ -270,11 +281,14 @@
         </header>
         <section aria-labelledby="shelf-label" class="fade-up" style="animation-delay:.12s">
           <div class="rule shelf-label" id="shelf-label"><span>${esc(list.shelfTitle || "The shelf")}</span></div>
-          <ul class="shelf">
-            ${books.map((c) => c.soon
+          <div class="shelf-tabs" role="tablist" aria-label="Stories">
+            ${groups.map((g, i) => `<button type="button" class="shelf-tab" role="tab" id="tab-${i}" aria-controls="shelf-panel-${i}" aria-selected="${g.work === pick}" tabindex="${g.work === pick ? 0 : -1}" data-work="${esc(g.work)}"><span class="st-name">${esc(g.label)}</span><span class="st-count">${g.books.length}</span></button>`).join("")}
+          </div>
+          ${groups.map((g, i) => `<ul class="shelf" id="shelf-panel-${i}" role="tabpanel" aria-labelledby="tab-${i}"${g.work === pick ? "" : " hidden"}>
+            ${g.books.map((c) => c.soon
               ? `<li><div class="book soon" aria-label="${esc(c.title)}, coming soon">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc(c.work || c.author)} · Coming soon</p></div></li>`
               : `<li><a class="book" href="#/c/${esc(c.slug)}">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc((c.theme && c.theme.tagline) || c.author)} · ${c.panels.length} panels</p></a></li>`).join("")}
-          </ul>
+          </ul>`).join("")}
         </section>
         ${originalsHTML(list)}
         <footer class="shelf-foot">
@@ -283,6 +297,25 @@
         </footer>
       </div>`;
     bindCommon();
+    const tabs = $$(".shelf-tab", main);
+    const choose = (j, focus) => {
+      tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === j)); t.tabIndex = k === j ? 0 : -1; });
+      $$('.shelf[role="tabpanel"]', main).forEach((u, k) => { u.hidden = k !== j; });
+      store.set("shelfTab", tabs[j].dataset.work);
+      if (focus) tabs[j].focus();
+      tabs[j].scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    };
+    tabs.forEach((btn, i) => {
+      btn.addEventListener("click", () => choose(i, false));
+      btn.addEventListener("keydown", (e) => {
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        const j = step ? (i + step + tabs.length) % tabs.length : e.key === "Home" ? 0 : e.key === "End" ? tabs.length - 1 : -1;
+        if (j < 0) return;
+        e.preventDefault(); choose(j, true);
+      });
+    });
+    const cur = tabs.find((b) => b.getAttribute("aria-selected") === "true");
+    if (cur) cur.parentNode.scrollLeft = cur.offsetLeft - (cur.parentNode.clientWidth - cur.offsetWidth) / 2;
   }
 
   /* ---------- Originals: our own illustrated novels, each read on its own page ---------- */
