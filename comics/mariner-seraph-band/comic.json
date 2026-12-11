@@ -1,0 +1,533 @@
+{
+  "slug": "mariner-seraph-band",
+  "title": "The Seraph Band",
+  "series": "The Rime of the Ancient Mariner, Part VI",
+  "author": "Samuel Taylor Coleridge",
+  "source": "Coleridge's text, as published in his lifetime",
+  "style": "Luminous, storm-tossed seascapes",
+  "speakers": {
+    "mariner": "The Mariner",
+    "first": "First Voice",
+    "second": "Second Voice"
+  },
+  "voices": {
+    "narrator": "The Mariner, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/mariner-seraph-band",
+  "blurb": "Two voices in the air drive the ship on. The dead men's stare breaks, the Mariner sees his own lighthouse and kirk, and a shining seraph stands over every corpse.",
+  "work": "The Rime of the Ancient Mariner",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "wash",
+    "colours": {
+      "bg": "#081216",
+      "bg2": "#14262b",
+      "ink": "#e6ecea",
+      "muted": "#8fa5a3",
+      "accent": "#d9a35a",
+      "captionBg": "#f1e9d6",
+      "captionInk": "#1d2426",
+      "captionEdge": "#3b4a4c",
+      "bubbleBg": "#fbf8f0",
+      "bubbleInk": "#151b1d",
+      "bubbleEdge": "#1d2426",
+      "panelBg": "#18292d"
+    },
+    "fonts": {
+      "title": "Cormorant Garamond",
+      "caption": "Cormorant Garamond",
+      "speech": "Alegreya",
+      "inscription": "Cormorant Garamond",
+      "sfx": "Cormorant Garamond"
+    },
+    "tagline": "Luminous, storm-tossed seas",
+    "motif": "moon"
+  },
+  "parts": [
+    {
+      "title": "Part VI",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "mariner6-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner lies senseless on the deck as the ship runs on under the moon.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But tell me, tell me! speak again, / Thy soft response renewing— / What makes that ship drive on so fast? / What is the Ocean doing?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "FIRST VOICE.\n\nBut tell me, tell me! speak again,\nThy soft response renewing--\nWhat makes that ship drive on so fast?\nWhat is the OCEAN doing?\n\nSECOND VOICE.\n\nStill as a slave before his lord,\nThe OCEAN hath no blast;\nHis great bright eye most silently\nUp to the Moon is cast--"
+    },
+    {
+      "id": "p02",
+      "file": "mariner6-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Two spirits, one dark and one shining, fly above the clouds; far below, the tiny ship.",
+      "shot": "Very wide shot.",
+      "light": "Moonlight through cloud.",
+      "quietZone": "bottom-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“See, brother, see! how graciously / She looketh down on him.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“The air is cut away before, / And closes from behind.”",
+          "box": {
+            "band": "bottom",
+            "x": 62,
+            "w": 35
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "If he may know which way to go;\nFor she guides him smooth or grim\nSee, brother, see! how graciously\nShe looketh down on him.\n\nFIRST VOICE.\n\nBut why drives on that ship so fast,\nWithout or wave or wind?\n\nSECOND VOICE.\n\nThe air is cut away before,\nAnd closes from behind."
+    },
+    {
+      "id": "p03",
+      "file": "mariner6-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship drives on under full sail across a moonlit sea.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Fly, brother, fly! more high, more high / Or we shall be belated: / For slow and slow that ship will go, / When the Mariner's trance is abated.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I woke, and we were sailing on / As in a gentle weather:",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "Fly, brother, fly! more high, more high\nOr we shall be belated:\nFor slow and slow that ship will go,\nWhen the Mariner's trance is abated."
+    },
+    {
+      "id": "p04",
+      "file": "mariner6-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner wakes on the deck to find the whole dead crew standing over him.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "'Twas night, calm night, the Moon was high; / The dead men stood together.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All fixed on me their stony eyes, / That in the Moon did glitter.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "I woke, and we were sailing on\nAs in a gentle weather:\n'Twas night, calm night, the Moon was high;\nThe dead men stood together.\n\nAll stood together on the deck,\nFor a charnel-dungeon fitter:\nAll fixed on me their stony eyes,\nThat in the Moon did glitter."
+    },
+    {
+      "id": "p05",
+      "file": "mariner6-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner kneels, hands clasped, before the staring dead.",
+      "shot": "Medium shot.",
+      "light": "Moonlight.",
+      "quietZone": "bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The pang, the curse, with which they died, / Had never passed away: / I could not draw my eyes from theirs, / Nor turn them up to pray.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 47
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "The pang, the curse, with which they died,\nHad never passed away:\nI could not draw my eyes from theirs,\nNor turn them up to pray."
+    },
+    {
+      "id": "p06",
+      "file": "mariner6-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner stands at the rail over a calm sea, the wind lifting his hair.",
+      "shot": "Medium shot.",
+      "light": "Soft dawn light.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And now this spell was snapt: once more / I viewed the ocean green.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But soon there breathed a wind on me, / Nor sound nor motion made: / It raised my hair, it fanned my cheek / Like a meadow-gale of spring—",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "And now this spell was snapt: once more\nI viewed the ocean green.\nAnd looked far forth, yet little saw\nOf what had else been seen--\n\nLike one that on a lonesome road\nDoth walk in fear and dread,\nAnd having once turned round walks on,\nAnd turns no more his head;\nBecause he knows, a frightful fiend\nDoth close behind him tread.\n\nBut soon there breathed a wind on me,\nNor sound nor motion made:\nIts path was not upon the sea,\nIn ripple or in shade.\n\nIt raised my hair, it fanned my cheek\nLike a meadow-gale of spring--\nIt mingled strangely with my fears,\nYet it felt like a welcoming.\n\nSwiftly, swiftly flew the ship,\nYet she sailed softly too:\nSweetly, sweetly blew the breeze--\nOn me alone it blew."
+    },
+    {
+      "id": "p07",
+      "file": "mariner6-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From the bow the Mariner sees a lighthouse and a kirk on the headland ahead.",
+      "shot": "Wide shot.",
+      "light": "Golden light at dawn.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Oh! dream of joy! is this indeed / The light-house top I see? / Is this the hill? is this the kirk? / Is this mine own countree!",
+          "box": {
+            "band": "top",
+            "x": 52,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We drifted o'er the harbour-bar, / And I with sobs did pray— / O let me be awake, my God! / Or let me sleep alway.",
+          "box": {
+            "band": "bottom",
+            "x": 57,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Oh! dream of joy! is this indeed\nThe light-house top I see?\nIs this the hill? is this the kirk?\nIs this mine own countree!\n\nWe drifted o'er the harbour-bar,\nAnd I with sobs did pray--\nO let me be awake, my God!\nOr let me sleep alway."
+    },
+    {
+      "id": "p08",
+      "file": "mariner6-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship glides into the moonlit harbour between the lighthouse and the kirk.",
+      "shot": "Very wide shot.",
+      "light": "Moonlight on glassy water.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The harbour-bay was clear as glass, / So smoothly it was strewn! / And on the bay the moonlight lay, / And the shadow of the moon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The rock shone bright, the kirk no less, / That stands above the rock:",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "The harbour-bay was clear as glass,\nSo smoothly it was strewn!\nAnd on the bay the moonlight lay,\nAnd the shadow of the moon.\n\nThe rock shone bright, the kirk no less,\nThat stands above the rock:\nThe moonlight steeped in silentness\nThe steady weathercock.\n\nAnd the bay was white with silent light,\nTill rising from the same,\nFull many shapes, that shadows were,\nIn crimson colours came."
+    },
+    {
+      "id": "p09",
+      "file": "mariner6-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Shining seraphs stand over the dead men on the deck; the Mariner kneels in wonder.",
+      "shot": "Wide shot.",
+      "light": "Golden light from the seraphs.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I turned my eyes upon the deck— / Oh, Christ! what saw I there!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Each corse lay flat, lifeless and flat, / And, by the holy rood! / A man all light, a seraph-man, / On every corse there stood.",
+          "box": {
+            "band": "bottom",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "A little distance from the prow\nThose crimson shadows were:\nI turned my eyes upon the deck--\nOh, Christ! what saw I there!\n\nEach corse lay flat, lifeless and flat,\nAnd, by the holy rood!\nA man all light, a seraph-man,\nOn every corse there stood."
+    },
+    {
+      "id": "p10",
+      "file": "mariner6-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Seen from the shore, the ship glows with a row of shining figures along its rail.",
+      "shot": "Very wide shot.",
+      "light": "Golden light in the water.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This seraph-band, each waved his hand, / No voice did they impart— / No voice; but oh! the silence sank / Like music on my heart.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "This seraph band, each waved his hand:\nIt was a heavenly sight!\nThey stood as signals to the land,\nEach one a lovely light:\n\nThis seraph-band, each waved his hand,\nNo voice did they impart--\nNo voice; but oh! the silence sank\nLike music on my heart."
+    },
+    {
+      "id": "p11",
+      "file": "mariner6-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A rowing boat with the Pilot, his boy and the Hermit pulls out towards the ship.",
+      "shot": "Wide shot.",
+      "light": "Moonlight and a lantern.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But soon I heard the dash of oars; / I heard the Pilot's cheer; / My head was turned perforce away, / And I saw a boat appear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Pilot, and the Pilot's boy, / I heard them coming fast:",
+          "box": {
+            "band": "bottom",
+            "x": 57,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "But soon I heard the dash of oars;\nI heard the Pilot's cheer;\nMy head was turned perforce away,\nAnd I saw a boat appear.\n\nThe Pilot, and the Pilot's boy,\nI heard them coming fast:\nDear Lord in Heaven! it was a joy\nThe dead men could not blast."
+    },
+    {
+      "id": "p12",
+      "file": "mariner6-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner hails the approaching boat from the rail, arm raised.",
+      "shot": "Medium shot.",
+      "light": "Moonlight and a lantern.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw a third—I heard his voice: / It is the Hermit good!",
+          "box": {
+            "band": "top",
+            "x": 52,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He'll shrieve my soul, he'll wash away / The Albatross's blood.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "I saw a third--I heard his voice:\nIt is the Hermit good!\nHe singeth loud his godly hymns\nThat he makes in the wood.\nHe'll shrieve my soul, he'll wash away\nThe Albatross's blood."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
