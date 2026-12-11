@@ -542,7 +542,7 @@
           </div>
           ${bottom.length ? `<div class="cap-band bottom${bottomClear.every(Boolean) ? " over" : ""}">${bottom.join("")}</div>` : ""}
         </div>
-        ${p.passage ? `<details class="passage"><summary>Read the passage</summary><div class="passage-text">${esc(p.passage)}</div></details>` : ""}
+        ${p.passage ? `<details class="passage"><summary>Original text</summary><div class="passage-text">${esc(p.passage)}</div></details>` : ""}
       </figure>`;
     }
 
