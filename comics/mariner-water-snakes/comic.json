@@ -1,0 +1,492 @@
+{
+  "slug": "mariner-water-snakes",
+  "title": "The Water-Snakes",
+  "series": "The Rime of the Ancient Mariner, Part IV",
+  "author": "Samuel Taylor Coleridge",
+  "source": "Coleridge's text, as published in his lifetime",
+  "style": "Luminous, storm-tossed seascapes",
+  "speakers": {
+    "mariner": "The Mariner",
+    "guest": "The Wedding-Guest"
+  },
+  "voices": {
+    "narrator": "The Mariner, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/mariner-water-snakes",
+  "blurb": "Alone among the dead men, the Mariner cannot pray, until the moonlit water-snakes move him to bless them, and the Albatross falls from his neck.",
+  "work": "The Rime of the Ancient Mariner",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "wash",
+    "colours": {
+      "bg": "#081216",
+      "bg2": "#14262b",
+      "ink": "#e6ecea",
+      "muted": "#8fa5a3",
+      "accent": "#d9a35a",
+      "captionBg": "#f1e9d6",
+      "captionInk": "#1d2426",
+      "captionEdge": "#3b4a4c",
+      "bubbleBg": "#fbf8f0",
+      "bubbleInk": "#151b1d",
+      "bubbleEdge": "#1d2426",
+      "panelBg": "#18292d"
+    },
+    "fonts": {
+      "title": "Cormorant Garamond",
+      "caption": "Cormorant Garamond",
+      "speech": "Alegreya",
+      "inscription": "Cormorant Garamond",
+      "sfx": "Cormorant Garamond"
+    },
+    "tagline": "Luminous, storm-tossed seas",
+    "motif": "moon"
+  },
+  "parts": [
+    {
+      "title": "Part IV",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "mariner4-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Outside the church door, the ragged Mariner reaches for the Wedding-Guest, who shrinks back.",
+      "shot": "Wide shot.",
+      "light": "Moonlight and warm light from the wedding inside.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“I fear thee, ancient Mariner! / I fear thy skinny hand! / And thou art long, and lank, and brown, / As is the ribbed sea-sand.”",
+          "box": {
+            "band": "top",
+            "x": 62,
+            "w": 35
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Fear not, fear not, thou Wedding-Guest! / This body dropt not down.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "\"I fear thee, ancient Mariner!\nI fear thy skinny hand!\nAnd thou art long, and lank, and brown,\nAs is the ribbed sea-sand.\n\n\"I fear thee and thy glittering eye,\nAnd thy skinny hand, so brown.\"--\nFear not, fear not, thou Wedding-Guest!\nThis body dropt not down."
+    },
+    {
+      "id": "p02",
+      "file": "mariner4-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner stands alone among the dead crew strewn across the deck.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Alone, alone, all, all alone, / Alone on a wide wide sea! / And never a saint took pity on / My soul in agony.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The many men, so beautiful! / And they all dead did lie:",
+          "box": {
+            "band": "bottom",
+            "x": 58,
+            "w": 39
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "Alone, alone, all, all alone,\nAlone on a wide wide sea!\nAnd never a saint took pity on\nMy soul in agony."
+    },
+    {
+      "id": "p03",
+      "file": "mariner4-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Slimy creatures crawl in the rotting sea beside the hull.",
+      "shot": "Wide shot.",
+      "light": "Moonlight on scummy water.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And a thousand thousand slimy things / Lived on; and so did I.",
+          "box": {
+            "band": "top",
+            "x": 60,
+            "w": 37
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I looked upon the rotting sea, / And drew my eyes away;",
+          "box": {
+            "band": "bottom",
+            "x": 58,
+            "w": 39
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "The many men, so beautiful!\nAnd they all dead did lie:\nAnd a thousand thousand slimy things\nLived on; and so did I."
+    },
+    {
+      "id": "p04",
+      "file": "mariner4-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner slumps against the rail among the dead, the Albatross still on him.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I looked upon the rotting deck, / And there the dead men lay.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I looked to Heaven, and tried to pray: / But or ever a prayer had gusht, / A wicked whisper came, and made / My heart as dry as dust.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "I looked upon the rotting sea,\nAnd drew my eyes away;\nI looked upon the rotting deck,\nAnd there the dead men lay.\n\nI looked to Heaven, and tried to pray:\nBut or ever a prayer had gusht,\nA wicked whisper came, and made\nmy heart as dry as dust."
+    },
+    {
+      "id": "p05",
+      "file": "mariner4-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner sits with his face in his hands, the dead lying all round him.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I closed my lids, and kept them close, / And the balls like pulses beat; / For the sky and the sea, and the sea and the sky / Lay like a load on my weary eye, / And the dead were at my feet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "I closed my lids, and kept them close,\nAnd the balls like pulses beat;\nFor the sky and the sea, and the sea and the sky\nLay like a load on my weary eye,\nAnd the dead were at my feet.\n\nThe cold sweat melted from their limbs,\nNor rot nor reek did they:\nThe look with which they looked on me\nHad never passed away."
+    },
+    {
+      "id": "p06",
+      "file": "mariner4-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The becalmed ship sits on a silver sea under the rising moon and a star.",
+      "shot": "Very wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But oh! more horrible than that / Is a curse in a dead man's eye! / Seven days, seven nights, I saw that curse, / And yet I could not die.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The moving Moon went up the sky, / And no where did abide: / Softly she was going up, / And a star or two beside.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "An orphan's curse would drag to Hell\nA spirit from on high;\nBut oh! more horrible than that\nIs a curse in a dead man's eye!\nSeven days, seven nights, I saw that curse,\nAnd yet I could not die.\n\nThe moving Moon went up the sky,\nAnd no where did abide:\nSoftly she was going up,\nAnd a star or two beside.\n\nHer beams bemocked the sultry main,\nLike April hoar-frost spread;\nBut where the ship's huge shadow lay,\nThe charmed water burnt alway\nA still and awful red."
+    },
+    {
+      "id": "p07",
+      "file": "mariner4-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner leans over the rail; water-snakes trail light through the waves below.",
+      "shot": "Wide shot.",
+      "light": "Moonlight and golden trails.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Beyond the shadow of the ship, / I watched the water-snakes: / They moved in tracks of shining white, / And when they reared, the elfish light / Fell off in hoary flakes.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Beyond the shadow of the ship,\nI watched the water-snakes:\nThey moved in tracks of shining white,\nAnd when they reared, the elfish light\nFell off in hoary flakes."
+    },
+    {
+      "id": "p08",
+      "file": "mariner4-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Close on the water-snakes coiling in blue, green and black, trailing golden fire.",
+      "shot": "Close shot.",
+      "light": "Golden light in dark water.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Within the shadow of the ship / I watched their rich attire: / Blue, glossy green, and velvet black, / They coiled and swam; and every track / Was a flash of golden fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "Within the shadow of the ship\nI watched their rich attire:\nBlue, glossy green, and velvet black,\nThey coiled and swam; and every track\nWas a flash of golden fire."
+    },
+    {
+      "id": "p09",
+      "file": "mariner4-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner lays a hand on his heart as he gazes down at the shining snakes.",
+      "shot": "Medium shot.",
+      "light": "Moonlight and the snakes' glow.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "O happy living things! no tongue / Their beauty might declare: / A spring of love gushed from my heart, / And I blessed them unaware:",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "O happy living things! no tongue\nTheir beauty might declare:\nA spring of love gushed from my heart,"
+    },
+    {
+      "id": "p10",
+      "file": "mariner4-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner kneels on the wet deck, hands clasped in prayer.",
+      "shot": "Medium wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Sure my kind saint took pity on me, / And I blessed them unaware.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "And I blessed them unaware:\nSure my kind saint took pity on me,\nAnd I blessed them unaware."
+    },
+    {
+      "id": "p11",
+      "file": "mariner4-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Albatross slips free from the Mariner and falls over the side.",
+      "shot": "Medium wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The self same moment I could pray; / And from my neck so free",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "The self same moment I could pray;\nAnd from my neck so free"
+    },
+    {
+      "id": "p12",
+      "file": "mariner4-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Under the water, the dead Albatross sinks away below the hull.",
+      "shot": "Wide shot, half underwater.",
+      "light": "Shafts of moonlight in the deep.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Albatross fell off, and sank / Like lead into the sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "The Albatross fell off, and sank\nLike lead into the sea."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
