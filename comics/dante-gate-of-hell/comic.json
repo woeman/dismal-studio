@@ -55,11 +55,11 @@
     {
       "id": "p01",
       "file": "dante-p01.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "A colossal stone gate in a black cliff at the edge of a dead wood. Two tiny robed figures, Dante and Virgil, stand at its foot.",
-      "shot": "Extreme long shot looking up; the figures tiny at the bottom.",
-      "light": "Grey dusk, no stars.",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A colossal arched gate cut into a black cliff, fire burning deep inside it. Dante in red and Virgil in white stand small among the rubble at its foot.",
+      "shot": "Extreme long shot.",
+      "light": "Dark dusk, fire glowing inside the arch.",
       "quietZone": "top",
       "words": [
         {
@@ -73,24 +73,32 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
     },
     {
       "id": "p02",
       "file": "dante-p02.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "Close on the smooth carved band above the arch, worn and cracked, with the top of the arch below.",
-      "shot": "Close-up, straight on.",
-      "light": "Flat grey dusk light.",
-      "quietZone": "the blank stone band across the middle",
+      "aspect": "4:3",
+      "see": "Close on the worn, cracked stone band above the arch, the top of the fiery arch below it.",
+      "shot": "Close-up, looking up.",
+      "light": "Smoke and faint firelight.",
+      "quietZone": "the stone band across the middle",
       "words": [
         {
           "type": "inscription",
           "text": "THROUGH ME THE WAY IS TO THE CITY DOLENT; THROUGH ME THE WAY IS TO ETERNAL DOLE; THROUGH ME THE WAY AMONG THE PEOPLE LOST.",
           "box": {
             "x": 6,
-            "y": 30,
+            "y": 28,
             "w": 88
           }
         },
@@ -99,35 +107,43 @@
           "text": "ALL HOPE ABANDON, YE WHO ENTER IN!",
           "box": {
             "x": 6,
-            "y": 56,
+            "y": 54,
             "w": 88
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
     },
     {
       "id": "p03",
       "file": "dante-p03.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Dante shrinks back from the gate, staring up. Virgil stands beside him, calm, looking at Dante.",
-      "shot": "Medium shot of both, from waist up.",
-      "light": "Grey dusk.",
-      "quietZone": "top",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Before the gate, Dante shrinks back, frightened. Virgil, calm, takes his hand.",
+      "shot": "Medium shot of both.",
+      "light": "Firelight from the arch.",
+      "quietZone": "top corners",
       "words": [
         {
           "type": "speech",
           "speaker": "dante",
           "text": "Master, their sense is hard to me!",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 3,
+            "y": 3,
+            "w": 38
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 34,
+            "y": 37
           }
         },
         {
@@ -135,26 +151,34 @@
           "speaker": "virgil",
           "text": "Here all suspicion needs must be abandoned, all cowardice must needs be here extinct.",
           "box": {
-            "x": 49,
-            "y": 21,
-            "w": 46
+            "x": 63,
+            "y": 3,
+            "w": 35
           },
           "tail": {
-            "x": 77,
-            "y": 48
+            "x": 60,
+            "y": 40
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
     },
     {
       "id": "p04",
       "file": "dante-p04.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Virgil takes Dante's hand. They step together into the black mouth of the arch, seen from behind.",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante and Virgil, seen from behind, step together through the arch into smoke and embers.",
       "shot": "Medium long shot from behind.",
-      "light": "The arch is pitch black inside.",
+      "light": "Ember glow inside the arch.",
       "quietZone": "bottom",
       "words": [
         {
@@ -168,17 +192,25 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
     },
     {
       "id": "p05",
       "file": "dante-p05.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "Starless black air full of swirling, faint grey shapes like a dust storm of souls. Dante, small, presses his hands over his ears; Virgil beside him.",
-      "shot": "Long shot.",
-      "light": "Darker than before; only a faint grey haze.",
-      "quietZone": "top-left",
+      "aspect": "4:3",
+      "see": "Close on Dante pressing his hands over his ears, eyes shut, among ruined arches and fires full of shadowy souls.",
+      "shot": "Close-up.",
+      "light": "Firelight.",
+      "quietZone": "top corners",
       "words": [
         {
           "type": "caption",
@@ -195,26 +227,34 @@
           "speaker": "dante",
           "text": "Master, what is this which now I hear?",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 67,
+            "y": 3,
+            "w": 31
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 60,
+            "y": 46
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
     },
     {
       "id": "p06",
       "file": "dante-p06.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "A tattered banner whirling round at the top; behind it, an endless line of pale shrouded souls snakes down into the distance. Dante and Virgil in the corner, watching.",
-      "shot": "High, deep view down the line of souls.",
-      "light": "Dim grey haze.",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A tattered white banner on a pole races across a burning plain, an endless crowd of souls running after it.",
+      "shot": "Long shot.",
+      "light": "Fire on the horizon.",
       "quietZone": "top and bottom",
       "words": [
         {
@@ -222,14 +262,11 @@
           "speaker": "virgil",
           "text": "These lived withouten infamy or praise. Let us not speak of them, but look, and pass.",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 3,
+            "y": 3,
+            "w": 42
           },
-          "tail": {
-            "x": 23,
-            "y": 31
-          }
+          "offPanel": true
         },
         {
           "type": "caption",
@@ -242,16 +279,55 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
     },
     {
       "id": "p07",
       "file": "dante-p07.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "The bank of a broad black river. A great crowd of shrouded souls presses to the water's edge. Dante and Virgil on a rise in the foreground.",
-      "shot": "Long shot over the shoulders of Dante and Virgil.",
-      "light": "Near dark; the river faintly gleams.",
+      "aspect": "4:3",
+      "see": "Close on naked, wailing souls, stung all over by gadflies and hornets.",
+      "shot": "Close crowd shot.",
+      "light": "Fire and sparks behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "These miscreants, who never were alive, were naked, and were stung exceedingly by gadflies and by hornets that were there.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "dante-p08.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A great crowd of souls presses down to the shore of a broad, dark river, fires burning on the far hills.",
+      "shot": "Long shot along the bank.",
+      "light": "Firelight on the water.",
       "quietZone": "top",
       "words": [
         {
@@ -269,41 +345,43 @@
           "speaker": "dante",
           "text": "Master, who are these, so ready to pass over?",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 3,
+            "y": 3,
+            "w": 44
           },
-          "tail": {
-            "x": 23,
-            "y": 31
-          }
+          "offPanel": true
         },
         {
           "type": "speech",
           "speaker": "virgil",
           "text": "Thou shalt know, upon the dismal shore of Acheron.",
           "box": {
-            "x": 49,
-            "y": 21,
-            "w": 46
+            "x": 53,
+            "y": 12,
+            "w": 44
           },
-          "tail": {
-            "x": 77,
-            "y": 48
-          }
+          "offPanel": true
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
     },
     {
-      "id": "p08",
-      "file": "dante-p08.png",
+      "id": "p09",
+      "file": "dante-p09.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "Out of the mist on the black river comes a flat wooden boat. Charon stands in the stern at the long oar, his white hair streaming.",
-      "shot": "Long shot, low over the water.",
-      "light": "Mist lit faintly from within the boat's wake.",
-      "quietZone": "top",
+      "aspect": "4:3",
+      "see": "Charon, a gaunt old man with wild white hair and glowing eyes, rows a wooden boat across the dark river.",
+      "shot": "Long shot over the water.",
+      "light": "Fire and mist; ember glow in his eyes.",
+      "quietZone": "top-left",
       "words": [
         {
           "type": "caption",
@@ -314,45 +392,40 @@
             "x": 3,
             "w": 67
           }
-        }
-      ],
-      "media": null
-    },
-    {
-      "id": "p09",
-      "file": "dante-p09.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Close on Charon's face, mouth open, roaring. Rings of fire round his eyes.",
-      "shot": "Close-up, slightly from below.",
-      "light": "FIRST ORANGE: his eye-fires glow ember orange and light his cheeks.",
-      "quietZone": "top-right",
-      "words": [
+        },
         {
           "type": "speech",
           "speaker": "charon",
           "text": "Woe unto you, ye souls depraved! Hope nevermore to look upon the heavens!",
           "box": {
-            "x": 49,
-            "y": 4,
-            "w": 46
+            "x": 3,
+            "y": 3,
+            "w": 42
           },
           "tail": {
-            "x": 77,
-            "y": 31
+            "x": 63,
+            "y": 27
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
     },
     {
       "id": "p10",
       "file": "dante-p10.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Charon thrusts his oar out, pointing at Dante, the only solid, living figure among the pale souls. Virgil steps in front of Dante, one hand raised.",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Charon thrusts his oar at Dante, the one living man on the bank. Virgil stands calm beside him.",
       "shot": "Medium shot from the bank.",
-      "light": "Orange glow from Charon's eyes on the oar and water.",
+      "light": "Ember glow in Charon's eyes.",
       "quietZone": "top",
       "words": [
         {
@@ -360,13 +433,13 @@
           "speaker": "charon",
           "text": "And thou, that yonder standest, living soul, withdraw thee from these people, who are dead!",
           "box": {
-            "x": 5,
-            "y": 4,
+            "x": 52,
+            "y": 2,
             "w": 46
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 66,
+            "y": 24
           }
         },
         {
@@ -374,26 +447,34 @@
           "speaker": "virgil",
           "text": "Vex thee not, Charon. It is so willed there where is power to do that which is willed.",
           "box": {
-            "x": 49,
-            "y": 21,
-            "w": 46
+            "x": 2,
+            "y": 2,
+            "w": 44
           },
           "tail": {
-            "x": 77,
-            "y": 48
+            "x": 35,
+            "y": 26
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
     },
     {
       "id": "p11",
       "file": "dante-p11.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "Pale shrouded souls drop one by one from the bank into the crowded boat, like leaves falling from a branch. Charon beats a lagging soul with his oar.",
-      "shot": "High shot looking down from the bank.",
-      "light": "Orange glow from Charon's eyes; everything else near black.",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Souls crowd down the bank into Charon's packed boat as he raises his oar to beat the stragglers.",
+      "shot": "Long shot from the bank.",
+      "light": "Fire and mist.",
       "quietZone": "top",
       "words": [
         {
@@ -407,16 +488,24 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
     },
     {
       "id": "p12",
       "file": "dante-p12.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "The ground cracks and heaves. A blinding vermilion flash fills the sky. Dante falls backwards, limp, arms out, Virgil reaching for him.",
-      "shot": "Low angle, Dante falling towards the viewer.",
-      "light": "The only full burst of colour: vermilion and ember orange light on black.",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Vermilion lightning splits the sky and the ground cracks. Dante lies fallen on the rocks; Virgil kneels over him.",
+      "shot": "Low wide shot.",
+      "light": "Vermilion and ember orange light on black.",
       "quietZone": "top and bottom",
       "words": [
         {
@@ -440,8 +529,18 @@
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
     }
   ],
-  "ambient": null
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
 }
