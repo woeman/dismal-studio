@@ -103,17 +103,13 @@
           }
         },
         {
-          "type": "speech",
-          "speaker": "crew",
-          "text": "Ah wretch! The bird to slay, that made the breeze to blow!",
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ah wretch! said they, the bird to slay, / That made the breeze to blow!",
           "box": {
-            "x": 45,
-            "y": 3,
-            "w": 21
-          },
-          "tail": {
-            "x": 47,
-            "y": 36
+            "band": "bottom",
+            "x": 55,
+            "w": 42
           }
         }
       ],
