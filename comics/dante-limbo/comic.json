@@ -124,17 +124,13 @@
       "quietZone": "top-right and bottom-left",
       "words": [
         {
-          "type": "speech",
-          "speaker": "virgil",
-          "text": "Let us descend now into the blind world. I will be first, and thou shalt second be.",
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Let us descend now into the blind world,” / Began the Poet, pallid utterly; / “I will be first, and thou shalt second be.”",
           "box": {
-            "x": 58,
-            "y": 3,
-            "w": 38
-          },
-          "tail": {
-            "x": 55,
-            "y": 27
+            "band": "top",
+            "x": 54,
+            "w": 43
           }
         },
         {
