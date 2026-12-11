@@ -69,7 +69,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 33,
+            "clear": true
           }
         }
       ],
@@ -140,7 +141,12 @@
           "box": {
             "x": 3,
             "y": 3,
-            "w": 38
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 36
+            }
           },
           "tail": {
             "x": 34,
@@ -152,13 +158,18 @@
           "speaker": "virgil",
           "text": "Here all suspicion needs must be abandoned, all cowardice must needs be here extinct.",
           "box": {
-            "x": 56,
-            "y": 64,
-            "w": 40
+            "x": 62,
+            "y": 3,
+            "w": 36,
+            "phone": {
+              "x": 40,
+              "y": 2,
+              "w": 58
+            }
           },
           "tail": {
-            "x": 62,
-            "y": 42
+            "x": 61,
+            "y": 34
           }
         }
       ],
@@ -189,8 +200,9 @@
           "text": "He laid his hand on mine, and led me in among the secret things.",
           "box": {
             "band": "bottom",
-            "x": 30,
-            "w": 67
+            "x": 53,
+            "w": 44,
+            "clear": true
           }
         }
       ],
@@ -232,11 +244,16 @@
           "box": {
             "x": 67,
             "y": 3,
-            "w": 31
+            "w": 31,
+            "phone": {
+              "x": 63,
+              "y": 2,
+              "w": 36
+            }
           },
           "tail": {
-            "x": 60,
-            "y": 46
+            "x": 66,
+            "y": 32
           }
         }
       ],
@@ -363,7 +380,7 @@
           "text": "Thou shalt know, upon the dismal shore of Acheron.",
           "box": {
             "x": 53,
-            "y": 12,
+            "y": 3,
             "w": 44
           },
           "offPanel": true
@@ -407,11 +424,16 @@
           "box": {
             "x": 3,
             "y": 3,
-            "w": 42
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 54
+            }
           },
           "tail": {
-            "x": 63,
-            "y": 27
+            "x": 60,
+            "y": 24
           }
         }
       ],
@@ -443,7 +465,12 @@
           "box": {
             "x": 52,
             "y": 2,
-            "w": 46
+            "w": 46,
+            "phone": {
+              "x": 40,
+              "y": 2,
+              "w": 58
+            }
           },
           "tail": {
             "x": 66,
@@ -456,12 +483,17 @@
           "text": "Vex thee not, Charon. It is so willed there where is power to do that which is willed.",
           "box": {
             "x": 2,
-            "y": 62,
-            "w": 44
+            "y": 2,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 74,
+              "w": 50
+            }
           },
           "tail": {
-            "x": 35,
-            "y": 27
+            "x": 34,
+            "y": 26
           }
         }
       ],
@@ -534,8 +566,9 @@
           "text": "And as a man whom sleep hath seized I fell.",
           "box": {
             "band": "bottom",
-            "x": 30,
-            "w": 67
+            "x": 56,
+            "w": 41,
+            "clear": true
           }
         }
       ],

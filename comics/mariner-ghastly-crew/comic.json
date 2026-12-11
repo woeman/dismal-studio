@@ -183,7 +183,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 42
+            "w": 37,
+            "clear": true
           }
         },
         {
@@ -372,8 +373,9 @@
           "text": "It ceased; yet still the sails made on / A pleasant noise till noon, / A noise like of a hidden brook / In the leafy month of June, / That to the sleeping woods all night / Singeth a quiet tune.",
           "box": {
             "band": "top",
-            "x": 55,
-            "w": 42
+            "x": 61,
+            "w": 36,
+            "clear": true
           }
         },
         {
@@ -382,8 +384,9 @@
           "text": "Till noon we quietly sailed on, / Yet never a breeze did breathe: / Slowly and smoothly went the ship, / Moved onward from beneath.",
           "box": {
             "band": "bottom",
-            "x": 55,
-            "w": 42
+            "x": 61,
+            "w": 36,
+            "clear": true
           }
         }
       ],

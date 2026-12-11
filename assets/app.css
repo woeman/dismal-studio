@@ -228,12 +228,17 @@ body[data-motion="off"] .scroll-cue i { animation: none; }
 .words { --fs: calc(var(--ts) * clamp(15px, 9px + 2.05cqi, 22px)); }
 .cap-band { display: flex; flex-direction: column; gap: .5em; font-size: var(--fs); padding: 0 0 .7em; }
 .cap-band.bottom { padding: .7em 0 0; }
+/* Captions sit over the art only where every caption in the band has been checked against the
+   picture and marked clear; otherwise the band stays above or below the art on every screen. */
 @container (min-width: 560px) {
-  .cap-band { position: absolute; left: 0; right: 0; z-index: 4; padding: 2.4% 2.4% 0; pointer-events: none; }
-  .cap-band.top { top: 0; }
-  .cap-band.bottom { bottom: 0; padding: 0 2.4% 2.4%; justify-content: flex-end; }
-  .cap-band .caption { margin-left: var(--x); width: var(--w); }
+  .cap-band.over { position: absolute; left: 0; right: 0; z-index: 4; padding: 2.4% 2.4% 0; pointer-events: none; }
+  .cap-band.over.top { top: 0; }
+  .cap-band.over.bottom { bottom: 0; padding: 0 2.4% 2.4%; justify-content: flex-end; }
+  .cap-band.over .caption { margin-left: var(--x); width: var(--w); align-self: flex-start; }
+  .cap-band:not(.over) .caption { align-self: stretch; }
 }
+.caption.said { background: var(--bubble-bg); color: var(--bubble-ink); border-color: var(--bubble-edge); font-family: var(--f-speech); border-radius: .9em; }
+.caption.said .who { display: block; font-family: var(--f-ui); font-size: .62em; letter-spacing: .14em; text-transform: uppercase; opacity: .7; margin-bottom: .2em; }
 .caption { position: relative; align-self: flex-start; max-width: 100%;
   background: var(--caption-bg); color: var(--caption-ink); border: 1px solid var(--caption-edge);
   padding: .5em .8em .55em; font-family: var(--f-caption); font-size: calc(1em * var(--cap-adj)); line-height: 1.32;
@@ -248,7 +253,10 @@ body[data-motion="off"] .scroll-cue i { animation: none; }
   background: var(--bubble-bg); color: var(--bubble-ink); border: 2px solid var(--bubble-edge);
   border-radius: 50% / 50%; padding: .85em 1.25em; text-align: center; font-family: var(--f-speech); line-height: 1.26; font-size: calc(.98em * var(--speech-adj, 1) * var(--fit, 1));
   text-wrap: balance; box-shadow: 0 8px 18px -10px rgba(0,0,0,.7); }
-@container (max-width: 559.98px) { .bubble { width: max(var(--w), 60%); left: min(var(--x), 38%); } }
+@container (max-width: 559.98px) {
+  .bubble { width: var(--pw, max(var(--w), 60%)); left: var(--px, min(var(--x), 38%)); top: var(--py, var(--y)); }
+  .sfx { left: var(--px, var(--x)); top: var(--py, var(--y)); }
+}
 .bubble.tall { border-radius: 1.3em; padding: .75em 1em; }
 .tails { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
 .tails.under { z-index: 1; } .tails.over { z-index: 3; }

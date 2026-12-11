@@ -140,13 +140,18 @@
           "speaker": "mariner",
           "text": "A sail! a sail!",
           "box": {
-            "x": 45,
-            "y": 30,
-            "w": 20
+            "x": 43,
+            "y": 1,
+            "w": 20,
+            "phone": {
+              "x": 45,
+              "y": 1,
+              "w": 46
+            }
           },
           "tail": {
-            "x": 31,
-            "y": 30
+            "x": 36,
+            "y": 20
           }
         }
       ],
@@ -282,13 +287,18 @@
           "speaker": "lifeindeath",
           "text": "The game is done! I've won! I've won!",
           "box": {
-            "x": 3,
+            "x": 38,
             "y": 3,
-            "w": 32
+            "w": 28,
+            "phone": {
+              "x": 3,
+              "y": 3,
+              "w": 58
+            }
           },
           "tail": {
-            "x": 68,
-            "y": 30
+            "x": 69,
+            "y": 22
           }
         },
         {
@@ -330,7 +340,8 @@
           "box": {
             "band": "top",
             "x": 55,
-            "w": 42
+            "w": 42,
+            "clear": true
           }
         }
       ],
@@ -362,7 +373,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 44
+            "w": 40,
+            "clear": true
           }
         }
       ],

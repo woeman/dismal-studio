@@ -496,9 +496,14 @@
       const z = p.quietZone || ""; const zoneBottom = z.startsWith("bottom");
       return `<div class="art"><div class="${placeholderClass(c, p)}${zoneBottom ? " zone-bottom" : ""}${z.includes("middle") ? " zone-mid" : ""}" role="img" aria-label="Not yet drawn: ${esc(p.see)}"><span class="ph-num" aria-hidden="true">Panel ${n}</span><p class="ph-see" aria-hidden="true">${esc(p.see)}</p></div></div>`;
     }
+    /* Small screens can have their own spot for a bubble or sound, chosen against the picture */
+    function phoneVars(b) {
+      const ph = b.phone || {};
+      return ["x", "y", "w"].filter((k) => ph[k] != null).map((k) => `--p${k}:${+ph[k]}%;`).join("");
+    }
     function speakerName(c, id) { return (c.speakers && c.speakers[id]) || id || ""; }
     function panelHTML(c, p, n) {
-      const top = [], bottom = [], over = [], insc = [];
+      const top = [], bottom = [], over = [], insc = [], topClear = [], bottomClear = [];
       let inscBox = null;
       let order = 0;
       p.words.forEach((w, wi) => {
@@ -506,29 +511,36 @@
         const i = order++;
         const text = esc(w.text).replace(/ \/ /g, "\n");
         if (w.type === "caption") {
-          const html = `<div class="caption w" data-band="${b.band || "top"}" data-voice="${esc(w.voice || "narrator")}" style="--x:${b.x ?? 3}%;--w:${b.w ?? 67}%;--i:${i}">${text}</div>`;
+          /* A caption only sits over the art when its spot has been checked against the picture
+             and marked clear. Anything else goes above or below the art, where it can't hide a face. */
+          const html = `<div class="caption w${b.clear ? " clear" : ""}" data-band="${b.band || "top"}" data-voice="${esc(w.voice || "narrator")}" style="--x:${b.x ?? 3}%;--w:${b.w ?? 67}%;--i:${i}">${text}</div>`;
           (b.band === "bottom" ? bottom : top).push(html);
+          (b.band === "bottom" ? bottomClear : topClear).push(!!b.clear);
+        } else if (w.type === "speech" && b.outside) {
+          /* No clear space in the picture: the speech goes under the art, with the speaker's name */
+          bottomClear.push(false);
+          bottom.push(`<div class="caption said w" data-band="bottom" style="--x:${b.x ?? 3}%;--w:${b.w ?? 67}%;--i:${i}"><span class="who">${esc(speakerName(c, w.speaker))}</span>${text}</div>`);
         } else if (w.type === "speech") {
-          over.push(`<div class="bubble w" data-w="${wi}" style="--x:${b.x ?? 5}%;--y:${b.y ?? 5}%;--w:${b.w ?? 46}%;--i:${i}"><span class="sr">${esc(speakerName(c, w.speaker))}${w.offPanel ? ", off panel" : ""}: </span>${text}</div>`);
+          over.push(`<div class="bubble w" data-w="${wi}" style="--x:${b.x ?? 5}%;--y:${b.y ?? 5}%;--w:${b.w ?? 46}%;${phoneVars(b)}--i:${i}"><span class="sr">${esc(speakerName(c, w.speaker))}${w.offPanel ? ", off panel" : ""}: </span>${text}</div>`);
         } else if (w.type === "inscription") {
           const all = p.words.filter((x) => x.type === "inscription");
           const last = all.length > 1 && all[all.length - 1] === w;
           insc.push(`<div class="inscription w${last ? " final" : ""}" style="--i:${i}">${insc.length ? "" : '<span class="sr">Carved in the stone: </span>'}${text}</div>`);
           if (!inscBox) inscBox = b;
         } else if (w.type === "sfx") {
-          over.push(`<div class="sfx w" style="--x:${b.x ?? 52}%;--y:${b.y ?? 44}%;--r:${b.rotate ?? -7}deg;--i:${i}"><span class="sr">Sound: </span>${text}</div>`);
+          over.push(`<div class="sfx w" style="--x:${b.x ?? 52}%;--y:${b.y ?? 44}%;--r:${b.rotate ?? -7}deg;${phoneVars(b)}--i:${i}"><span class="sr">Sound: </span>${text}</div>`);
         }
       });
       if (insc.length) over.push(`<div class="insc" style="--x:${inscBox.x ?? 6}%;--y:${inscBox.y ?? 30}%;--w:${inscBox.w ?? 88}%">${insc.join("")}</div>`);
       const [aw, ah] = aspect(p).split("/").map(Number);
       return `<figure class="panel" id="${esc(p.id)}" data-n="${n}" style="--arn:${(aw / ah).toFixed(4)}">
         <div class="panel-inner words">
-          ${top.length ? `<div class="cap-band top">${top.join("")}</div>` : ""}
+          ${top.length ? `<div class="cap-band top${topClear.every(Boolean) ? " over" : ""}">${top.join("")}</div>` : ""}
           <div class="stage" style="--ar:${aspect(p)}">
             ${artHTML(c, p, n)}
             <div class="overlay"><svg class="tails under" aria-hidden="true"></svg>${over.join("")}<svg class="tails over" aria-hidden="true"></svg></div>
           </div>
-          ${bottom.length ? `<div class="cap-band bottom">${bottom.join("")}</div>` : ""}
+          ${bottom.length ? `<div class="cap-band bottom${bottomClear.every(Boolean) ? " over" : ""}">${bottom.join("")}</div>` : ""}
         </div>
         ${p.passage ? `<details class="passage"><summary>Read the passage</summary><div class="passage-text">${esc(p.passage)}</div></details>` : ""}
       </figure>`;

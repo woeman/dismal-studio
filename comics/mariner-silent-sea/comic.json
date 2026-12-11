@@ -150,13 +150,14 @@
           "speaker": "crew",
           "text": "'Twas right, such birds to slay, that bring the fog and mist!",
           "box": {
-            "x": 3,
-            "y": 3,
-            "w": 30
+            "x": 2,
+            "y": 1,
+            "w": 50,
+            "outside": true
           },
           "tail": {
-            "x": 23,
-            "y": 33
+            "x": 20,
+            "y": 29
           }
         }
       ],
@@ -187,8 +188,9 @@
           "text": "The fair breeze blew, the white foam flew, / The furrow followed free; / We were the first that ever burst / Into that silent sea.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 44
+            "x": 2,
+            "w": 38,
+            "clear": true
           }
         }
       ],
@@ -283,8 +285,9 @@
           "text": "Day after day, day after day, / We stuck, nor breath nor motion; / As idle as a painted ship / Upon a painted ocean.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 46
+            "x": 2,
+            "w": 38,
+            "clear": true
           }
         }
       ],

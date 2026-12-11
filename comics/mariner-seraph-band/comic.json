@@ -68,8 +68,9 @@
           "text": "“But tell me, tell me! speak again, / Thy soft response renewing— / What makes that ship drive on so fast? / What is the Ocean doing?”",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 45
+            "x": 40,
+            "w": 57,
+            "clear": true
           }
         }
       ],
@@ -153,7 +154,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 45
+            "w": 45,
+            "clear": true
           }
         }
       ],
@@ -184,8 +186,9 @@
           "text": "'Twas night, calm night, the Moon was high; / The dead men stood together.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 45
+            "x": 50,
+            "w": 47,
+            "clear": true
           }
         },
         {
@@ -259,7 +262,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 45
+            "w": 42,
+            "clear": true
           }
         },
         {
@@ -353,7 +357,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 45
+            "w": 45,
+            "clear": true
           }
         }
       ],
@@ -427,7 +432,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 45
+            "w": 35,
+            "clear": true
           }
         }
       ],
@@ -459,7 +465,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 45
+            "w": 56,
+            "clear": true
           }
         },
         {
@@ -468,8 +475,9 @@
           "text": "The Pilot, and the Pilot's boy, / I heard them coming fast:",
           "box": {
             "band": "bottom",
-            "x": 57,
-            "w": 40
+            "x": 62,
+            "w": 35,
+            "clear": true
           }
         }
       ],
@@ -500,8 +508,9 @@
           "text": "I saw a third—I heard his voice: / It is the Hermit good!",
           "box": {
             "band": "top",
-            "x": 52,
-            "w": 45
+            "x": 60,
+            "w": 37,
+            "clear": true
           }
         },
         {
