@@ -1,0 +1,532 @@
+{
+  "slug": "dante-thorns",
+  "title": "The Wood of Thorns",
+  "series": "Inferno, Canto XIII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-thorns",
+  "blurb": "Past the river lies a pathless wood of poisoned thorns where the Harpies nest. When Dante snaps a twig, the tree bleeds and speaks: it holds a soul, once the Emperor Frederick's trusted counsellor. Then two men crash through the wood with black hounds at their heels.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XIII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante13-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Nessus wades back across the river of blood as the poets step into a dark wood.",
+      "shot": "Wide shot.",
+      "light": "Red glow fading into gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Not yet had Nessus reached the other side, / When we had put ourselves within a wood, / That was not marked by any path whatever.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "Not yet had Nessus reached the other side,\nWhen we had put ourselves within a wood,\nThat was not marked by any path whatever."
+    },
+    {
+      "id": "p02",
+      "file": "dante13-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil and Dante pick their way through a pathless wood of black, twisted, thorny trees.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Not foliage green, but of a dusky colour, / Not branches smooth, but gnarled and intertangled, / Not apple-trees were there, but thorns with poison.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "Not foliage green, but of a dusky colour,\nNot branches smooth, but gnarled and intertangled,\nNot apple-trees were there, but thorns with poison.\n\nSuch tangled thickets have not, nor so dense,\nThose savage wild beasts, that in hatred hold\n'Twixt Cecina and Corneto the tilled places."
+    },
+    {
+      "id": "p03",
+      "file": "dante13-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Harpies, birds with women's faces, perch on nests in the branches above the poets.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There do the hideous Harpies make their nests, / Who chased the Trojans from the Strophades, / With sad announcement of impending doom;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Broad wings have they, and necks and faces human, / And feet with claws, and their great bellies fledged; / They make laments upon the wondrous trees.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "There do the hideous Harpies make their nests,\nWho chased the Trojans from the Strophades,\nWith sad announcement of impending doom;\n\nBroad wings have they, and necks and faces human,\nAnd feet with claws, and their great bellies fledged;\nThey make laments upon the wondrous trees.\n\nAnd the good Master: \"Ere thou enter farther,\nKnow that thou art within the second round,\"\nThus he began to say, \"and shalt be, till\n\nThou comest out upon the horrible sand;\nTherefore look well around, and thou shalt see\nThings that will credence give unto my speech."
+    },
+    {
+      "id": "p04",
+      "file": "dante13-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stops, hand to his ear, hearing wailing with no one in sight.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, faint red behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I heard on all sides lamentations uttered, / And person none beheld I who might make them, / Whence, utterly bewildered, I stood still.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Therefore the Master said: “If thou break off / Some little spray from any of these trees, / The thoughts thou hast will wholly be made vain.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "I heard on all sides lamentations uttered,\nAnd person none beheld I who might make them,\nWhence, utterly bewildered, I stood still.\n\nI think he thought that I perhaps might think\nSo many voices issued through those trunks\nFrom people who concealed themselves from us;\n\nTherefore the Master said: \"If thou break off\nSome little spray from any of these trees,\nThe thoughts thou hast will wholly be made vain."
+    },
+    {
+      "id": "p05",
+      "file": "dante13-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante reaches out to a twig on a great gnarled tree.",
+      "shot": "Wide shot.",
+      "light": "Firelight in the trees.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then stretched I forth my hand a little forward, / And plucked a branchlet off from a great thorn; / And the trunk cried, “Why dost thou mangle me?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "Then stretched I forth my hand a little forward,\nAnd plucked a branchlet off from a great thorn;\nAnd the trunk cried, \"Why dost thou mangle me?"
+    },
+    {
+      "id": "p06",
+      "file": "dante13-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A face of agony in the bark; the broken twig in Dante's hand drips blood and smoke.",
+      "shot": "Close-up.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "After it had become embrowned with blood, / It recommenced its cry: “Why dost thou rend me? / Hast thou no spirit of pity whatsoever?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So from that splinter issued forth together / Both words and blood; whereat I let the tip / Fall, and stood like a man who is afraid.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "After it had become embrowned with blood,\nIt recommenced its cry: \"Why dost thou rend me?\nHast thou no spirit of pity whatsoever?\n\nMen once we were, and now are changed to trees;\nIndeed, thy hand should be more pitiful,\nEven if the souls of serpents we had been.\"\n\nAs out of a green brand, that is on fire\nAt one of the ends, and from the other drips\nAnd hisses with the wind that is escaping;\n\nSo from that splinter issued forth together\nBoth words and blood; whereat I let the tip\nFall, and stood like a man who is afraid.\n\n\"Had he been able sooner to believe,\"\nMy Sage made answer, \"O thou wounded soul,\nWhat only in my verses he has seen,\n\nNot upon thee had he stretched forth his hand;\nWhereas the thing incredible has caused me\nTo put him to an act which grieveth me.\n\nBut tell him who thou wast, so that by way\nOf some amends thy fame he may refresh\nUp in the world, to which he can return.\"\n\nAnd the trunk said: \"So thy sweet words allure me,\nI cannot silent be; and you be vexed not,\nThat I a little to discourse am tempted."
+    },
+    {
+      "id": "p07",
+      "file": "dante13-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Above the tree, a vision of the soul in life, at the side of the enthroned Emperor Frederick.",
+      "shot": "Wide shot.",
+      "light": "Firelight and a golden glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“I am the one who both keys had in keeping / Of Frederick's heart, and turned them to and fro / So softly in unlocking and in locking,”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“That from his secrets most men I withheld; / Fidelity I bore the glorious office / So great, I lost thereby my sleep and pulses.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "I am the one who both keys had in keeping\nOf Frederick's heart, and turned them to and fro\nSo softly in unlocking and in locking,\n\nThat from his secrets most men I withheld;\nFidelity I bore the glorious office\nSo great, I lost thereby my sleep and pulses."
+    },
+    {
+      "id": "p08",
+      "file": "dante13-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The vision turns grey: courtiers whisper against him before the throne.",
+      "shot": "Wide shot.",
+      "light": "Firelight and a grey glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“The courtesan who never from the dwelling / Of Caesar turned aside her strumpet eyes, / Death universal and the vice of courts,”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Inflamed against me all the other minds, / And they, inflamed, did so inflame Augustus, / That my glad honours turned to dismal mournings.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "The courtesan who never from the dwelling\nOf Caesar turned aside her strumpet eyes,\nDeath universal and the vice of courts,\n\nInflamed against me all the other minds,\nAnd they, inflamed, did so inflame Augustus,\nThat my glad honours turned to dismal mournings."
+    },
+    {
+      "id": "p09",
+      "file": "dante13-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision of scales of justice over a city; Dante bows his head.",
+      "shot": "Wide shot.",
+      "light": "Firelight and a pale glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“My spirit, in disdainful exultation, / Thinking by dying to escape disdain, / Made me unjust against myself, the just.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“I, by the roots unwonted of this wood, / Do swear to you that never broke I faith / Unto my lord, who was so worthy of honour;”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "My spirit, in disdainful exultation,\nThinking by dying to escape disdain,\nMade me unjust against myself, the just.\n\nI, by the roots unwonted of this wood,\nDo swear to you that never broke I faith\nUnto my lord, who was so worthy of honour;\n\nAnd to the world if one of you return,\nLet him my memory comfort, which is lying\nStill prostrate from the blow that envy dealt it.\"\n\nWaited awhile, and then: \"Since he is silent,\"\nThe Poet said to me, \"lose not the time,\nBut speak, and question him, if more may please thee.\"\n\nWhence I to him: \"Do thou again inquire\nConcerning what thou thinks't will satisfy me;\nFor I cannot, such pity is in my heart.\"\n\nTherefore he recommenced: \"So may the man\nDo for thee freely what thy speech implores,\nSpirit incarcerate, again be pleased\n\nTo tell us in what way the soul is bound\nWithin these knots; and tell us, if thou canst,\nIf any from such members e'er is freed.\"\n\nThen blew the trunk amain, and afterward\nThe wind was into such a voice converted:\n\"With brevity shall be replied to you.\n\nWhen the exasperated soul abandons\nThe body whence it rent itself away,\nMinos consigns it to the seventh abyss.\n\nIt falls into the forest, and no part\nIs chosen for it; but where Fortune hurls it,\nThere like a grain of spelt it germinates.\n\nIt springs a sapling, and a forest tree;\nThe Harpies, feeding then upon its leaves,\nDo pain create, and for the pain an outlet.\n\nLike others for our spoils shall we return;\nBut not that any one may them revest,\nFor 'tis not just to have what one casts off.\n\nHere we shall drag them, and along the dismal\nForest our bodies shall suspended be,\nEach to the thorn of his molested shade.\"\n\nWe were attentive still unto the trunk,\nThinking that more it yet might wish to tell us,\nWhen by a tumult we were overtaken,\n\nIn the same way as he is who perceives\nThe boar and chase approaching to his stand,\nWho hears the crashing of the beasts and branches;"
+    },
+    {
+      "id": "p10",
+      "file": "dante13-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Two naked, scratched men crash through the wood towards the poets.",
+      "shot": "Wide shot.",
+      "light": "Shafts of pale light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And two behold! upon our left-hand side, / Naked and scratched, fleeing so furiously, / That of the forest, every fan they broke.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He who was in advance: “Now help, Death, help!”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "And two behold! upon our left-hand side,\nNaked and scratched, fleeing so furiously,\nThat of the forest, every fan they broke.\n\nHe who was in advance: \"Now help, Death, help!\"\nAnd the other one, who seemed to lag too much,\nWas shouting: \"Lano, were not so alert\n\nThose legs of thine at joustings of the Toppo!\"\nAnd then, perchance because his breath was failing,\nHe grouped himself together with a bush."
+    },
+    {
+      "id": "p11",
+      "file": "dante13-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Black hounds tear at a man crouched in a thorn bush.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Behind them was the forest full of black / She-mastiffs, ravenous, and swift of foot / As greyhounds, who are issuing from the chain.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On him who had crouched down they set their teeth, / And him they lacerated piece by piece, / Thereafter bore away those aching members.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "Behind them was the forest full of black\nShe-mastiffs, ravenous, and swift of foot\nAs greyhounds, who are issuing from the chain.\n\nOn him who had crouched down they set their teeth,\nAnd him they lacerated piece by piece,\nThereafter bore away those aching members."
+    },
+    {
+      "id": "p12",
+      "file": "dante13-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante kneels by the broken bush, gathering its torn leaves; Virgil stands by.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thereat my Escort took me by the hand, / And led me to the bush, that all in vain / Was weeping from its bloody lacerations.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Gather them up beneath the dismal bush;”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "Thereat my Escort took me by the hand,\nAnd led me to the bush, that all in vain\nWas weeping from its bloody lacerations.\n\n\"O Jacopo,\" it said, \"of Sant' Andrea,\nWhat helped it thee of me to make a screen?\nWhat blame have I in thy nefarious life?\"\n\nWhen near him had the Master stayed his steps,\nHe said: \"Who wast thou, that through wounds so many\nArt blowing out with blood thy dolorous speech?\"\n\nAnd he to us: \"O souls, that hither come\nTo look upon the shameful massacre\nThat has so rent away from me my leaves,\n\nGather them up beneath the dismal bush;\nI of that city was which to the Baptist\nChanged its first patron, wherefore he for this\n\nForever with his art will make it sad.\nAnd were it not that on the pass of Arno\nSome glimpses of him are remaining still,\n\nThose citizens, who afterwards rebuilt it\nUpon the ashes left by Attila,\nIn vain had caused their labour to be done.\n\nOf my own house I made myself a gibbet."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
