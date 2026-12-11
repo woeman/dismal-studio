@@ -1,0 +1,511 @@
+{
+  "slug": "dante-gluttony",
+  "title": "Cerberus",
+  "series": "Inferno, Canto VI",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "ciacco": "Ciacco"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-gluttony",
+  "blurb": "In the third circle a cold rain never stops, three-headed Cerberus guards the gluttons in the mud, and one of them sits up to tell Dante what is coming for Florence.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto V",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante6-p01.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante comes to on a wet rock, hand to his head; Virgil stands over him.",
+      "shot": "Medium shot.",
+      "light": "Rain, a fire in the rocks.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At the return of consciousness, that closed / Before the pity of those two relations, / Which utterly with sadness had confused me,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 34
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "New torments I behold, and new tormented / Around me, whichsoever way I move, / And whichsoever way I turn, and gaze.",
+          "box": {
+            "band": "bottom",
+            "x": 60,
+            "w": 38
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "dante6-p02.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante and Virgil look out over a flooded, rain-lashed plain under a red sky.",
+      "shot": "Wide shot.",
+      "light": "Rain, red glow on the horizon.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the third circle am I of the rain / Eternal, maledict, and cold, and heavy; / Its law and quality are never new.",
+          "box": {
+            "band": "top",
+            "x": 42,
+            "w": 55
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Huge hail, and water sombre-hued, and snow, / Athwart the tenebrous air pour down amain; / Noisome the earth is, that receiveth this.",
+          "box": {
+            "band": "bottom",
+            "x": 45,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "dante6-p03.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Souls lie face-down in the mud as far as the eye can see; the two poets stand small on a rock.",
+      "shot": "Very wide shot.",
+      "light": "Rain and distant fire.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Howl the rain maketh them like unto dogs; / One side they make a shelter for the other; / Oft turn themselves the wretched reprobates.",
+          "box": {
+            "band": "top",
+            "x": 28,
+            "w": 69
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "dante6-p04.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Three-headed Cerberus stalks the mud, red-eyed, over the sunken souls.",
+      "shot": "Wide shot.",
+      "light": "Firelight from the cliffs.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Cerberus, monster cruel and uncouth, / With his three gullets like a dog is barking / Over the people that are there submerged.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Red eyes he has, and unctuous beard and black, / And belly large, and armed with claws his hands; / He rends the spirits, flays, and quarters them.",
+          "box": {
+            "band": "bottom",
+            "x": 55,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "dante6-p05.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Cerberus turns on the poets with open jaws; Virgil raises a hand.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When Cerberus perceived us, the great worm! / His mouths he opened, and displayed his tusks; / Not a limb had he that was motionless.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "dante6-p06.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Virgil flings handfuls of mud into the three snapping mouths as Dante shrinks behind him.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And my Conductor, with his spans extended, / Took of the earth, and with his fists well filled, / He threw it into those rapacious gullets.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "dante6-p07.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The poets walk on over the bodies in the mud; Cerberus prowls behind.",
+      "shot": "Wide shot.",
+      "light": "Rain, fire among ruins.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We passed across the shadows, which subdues / The heavy rain-storm, and we placed our feet / Upon their vanity that person seems.",
+          "box": {
+            "band": "top",
+            "x": 50,
+            "w": 47
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "dante6-p08.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "One soul, Ciacco, sits up in the mud and reaches towards Dante.",
+      "shot": "Medium wide shot.",
+      "light": "Fire in a ruined arch.",
+      "quietZone": "top-middle and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They all were lying prone upon the earth, / Excepting one, who sat upright as soon / As he beheld us passing on before him.",
+          "box": {
+            "band": "top",
+            "x": 46,
+            "w": 30
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“O thou that art conducted through this Hell,” / He said to me, “recall me, if thou canst; / Thyself wast made before I was unmade.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "dante6-p09.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Ciacco speaks; behind him, a vision of a burning city at war.",
+      "shot": "Medium wide shot.",
+      "light": "Firelight and the burning vision.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“You citizens were wont to call me Ciacco; / For the pernicious sin of gluttony / I, as thou seest, am battered by this rain.”",
+          "box": {
+            "band": "top",
+            "x": 72,
+            "w": 26
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“They, after long contention, / Will come to bloodshed; and the rustic party / Will drive the other out with much offence.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "dante6-p10.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Close on Dante and Ciacco face to face, Virgil watching.",
+      "shot": "Close shot.",
+      "light": "Firelight.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“The just are two, and are not understood there; / Envy and Arrogance and Avarice / Are the three sparks that have all hearts enkindled.”",
+          "box": {
+            "band": "top",
+            "x": 52,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But when thou art again in the sweet world, / I pray thee to the mind of others bring me; / No more I tell thee and no more I answer.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "dante6-p11.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Ciacco sinks back into the mud as the poets look on.",
+      "shot": "Medium wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top-middle and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then his straightforward eyes he turned askance, / Eyed me a little, and then bowed his head; / He fell therewith prone like the other blind.",
+          "box": {
+            "band": "top",
+            "x": 46,
+            "w": 25
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And the Guide said to me: “He wakes no more / This side the sound of the angelic trumpet…”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "dante6-p12.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The poets walk on towards a rocky descent; Virgil points ahead under a break of light.",
+      "shot": "Wide shot.",
+      "light": "Rain, shafts of light.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So we passed onward o'er the filthy mixture / Of shadows and of rain with footsteps slow, / Touching a little on the future life.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Round in a circle by that road we went, / Speaking much more, which I do not repeat; / We came unto the point where the descent is; / There we found Plutus the great enemy.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
