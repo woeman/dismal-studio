@@ -1,0 +1,568 @@
+{
+  "slug": "odyssey-circe",
+  "title": "Circe",
+  "series": "The Odyssey, Book X",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "circe": "Circe",
+    "hermes": "Hermes",
+    "eurylochus": "Eurylochus"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-circe",
+  "blurb": "On a wooded island a goddess sings at her loom, feeds Odysseus's men, and turns them into pigs. Hermes gives Odysseus one white flower to take in with him.",
+  "work": "The Odyssey",
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Sty",
+      "start": "p01"
+    },
+    {
+      "title": "II. Moly",
+      "start": "p07"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R12",
+      "name": "Circe",
+      "file": "circe-ref-circe.png"
+    },
+    {
+      "id": "R13",
+      "name": "Circe's house",
+      "file": "circe-ref-house.png"
+    },
+    {
+      "id": "R14",
+      "name": "The beasts and the swine",
+      "file": "circe-ref-beasts.png"
+    },
+    {
+      "id": "R15",
+      "name": "Hermes and the moly",
+      "file": "circe-ref-hermes.png"
+    },
+    {
+      "id": "R16",
+      "name": "Eurylochus",
+      "file": "circe-ref-eurylochus.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "circe-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus's ship slips into a quiet bay; beyond the trees stands a stone house with smoke rising from it.",
+      "shot": "Wide side-on frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We came to the Aeaean island, where Circe lives, a great and cunning goddess.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 58
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Climbing to the top of a high look-out, I espied the smoke of Circe's house rising upwards amid a dense forest of trees.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "circe-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Outside Circe's house, tame wolves and a lion fawn on the frightened men.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were wild mountain wolves and lions prowling all round it, poor bewitched creatures whom she had tamed by her enchantments.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 62
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They did not attack my men, but wagged their great tails, fawned upon them, and rubbed their noses lovingly against them.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "circe-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Circe stands in her doorway and holds out a cup to the men filing towards her.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They called her and she came down, unfastened the door, and bade them enter. They, thinking no evil, followed her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She mixed them a mess with cheese, honey, meal, and Pramnian wine, but she drugged it with wicked poisons to make them forget their homes.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "circe-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Circe touches a drinking man with her wand; pig's ears sprout as the others recoil.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they had drunk she turned them into pigs by a stroke of her wand, and shut them up in her pig-styes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "circe-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Pigs crowd a wattle sty beside the stone house; a dropped cup lies on the ground.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were like pigs, head, hair, and all, and they grunted just as pigs do;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 34
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "but their senses were the same as before, and they remembered everything.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "circe-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Eurylochus runs from the house back to the ship on the beach.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Eurylochus hurried back to tell me about the sad fate of our comrades.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘From that moment I saw them no more, for not one of them ever came out, though I sat a long time watching for them.’",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "circe-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus strides alone from the shore into the dark wood, hand on his sword.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I took my sword of bronze and slung it over my shoulders. With this I left the ship and went up inland.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "circe-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Hermes, in winged sandals, holds out a white-flowered herb to Odysseus, who kneels to take it.",
+      "shot": "Two figures facing.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-middle",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Take this herb, which is one of great virtue, and keep it about you when you go to Circe's house; it will be a talisman to you against every kind of mischief.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 62
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The root was black, while the flower was as white as milk; the gods call it Moly, and mortal men cannot uproot it.",
+          "box": {
+            "band": "bottom",
+            "x": 28,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "circe-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus drains Circe's cup, the white flower at his belt; Circe watches from her door, wand in hand.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-middle and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She mixed a mess in a golden goblet for me to drink; but she drugged it, for she meant me mischief.",
+          "box": {
+            "band": "top",
+            "x": 34,
+            "w": 24
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I had drunk it without its charming me, she struck me with her wand. ‘There now,’ she cried, ‘be off to the pigstye, and make your lair with the rest of them.’",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "circe-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus strides forward, sword drawn; Circe has fallen to her knees with her hands raised.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-middle and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But I rushed at her with my sword drawn as though I would kill her, whereon she fell with a loud scream and clasped my knees.",
+          "box": {
+            "band": "top",
+            "x": 37,
+            "w": 23
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Surely you can be none other than the bold hero Odysseus, who Hermes always said would come here some day.’ So she swore at once to plot no further harm against me.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "circe-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "By Circe's door, a pig turns back into a man, and the restored men embrace.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She anointed each with a second drug, whereon the bristles fell off, and they became men again, younger than they were before, and much taller and better looking.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They knew me at once, seized me each of them by the hand, and wept for joy.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 55
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "circe-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A long feast in Circe's hall: Odysseus and his men recline on couches beside Circe.",
+      "shot": "Wide frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We stayed with Circe for a whole twelvemonth feasting upon an untold quantity both of meat and wine.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp",
+  "sampler": true
+}
