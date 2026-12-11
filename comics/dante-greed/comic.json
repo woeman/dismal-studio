@@ -1,0 +1,543 @@
+{
+  "slug": "dante-greed",
+  "title": "Greed and Wrath",
+  "series": "Inferno, Canto VII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "plutus": "Plutus"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-greed",
+  "blurb": "Past the demon Plutus, misers and spendthrifts roll great weights against each other forever, Virgil explains Fortune and her wheel, and in the marsh of the Styx below, the wrathful tear at each other.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto VII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante7-p01.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Plutus, a bloated wolf-like demon, rears on a burning ledge; Dante shrinks against Virgil.",
+      "shot": "Wide shot.",
+      "light": "Fire in the rocks.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Pape Satan, Pape Satan, Aleppe!” / Thus Plutus with his clucking voice began;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Let not thy fear / Harm thee; for any power that he may have / Shall not prevent thy going down this crag.”",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "\"Pape Satan, Pape Satan, Aleppe!\"\nThus Plutus with his clucking voice began;\nAnd that benignant Sage, who all things knew,\n\nSaid, to encourage me: \"Let not thy fear\nHarm thee; for any power that he may have\nShall not prevent thy going down this crag."
+    },
+    {
+      "id": "p02",
+      "file": "dante7-p02.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Virgil raises a hand and Plutus collapses in a heap on the rock.",
+      "shot": "Wide shot.",
+      "light": "Fire and smoke.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Be silent, thou accursed wolf; / Consume within thyself with thine own rage.”",
+          "box": {
+            "band": "top",
+            "x": 50,
+            "w": 47
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even as the sails inflated by the wind / Involved together fall when snaps the mast, / So fell the cruel monster to the earth.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "Then he turned round unto that bloated lip,\nAnd said: \"Be silent, thou accursed wolf;\nConsume within thyself with thine own rage.\n\nNot causeless is this journey to the abyss;\nThus is it willed on high, where Michael wrought\nVengeance upon the proud adultery.\"\n\nEven as the sails inflated by the wind\nInvolved together fall when snaps the mast,\nSo fell the cruel monster to the earth."
+    },
+    {
+      "id": "p03",
+      "file": "dante7-p03.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "From a ledge the poets look down on a vast ring where crowds push boulders round and round.",
+      "shot": "Very wide shot.",
+      "light": "Fires on the terraces.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus we descended into the fourth chasm, / Gaining still farther on the dolesome shore / Which all the woe of the universe insacks.",
+          "box": {
+            "band": "top",
+            "x": 45,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here saw I people, more than elsewhere, many, / On one side and the other, with great howls, / Rolling weights forward by main force of chest.",
+          "box": {
+            "band": "bottom",
+            "x": 45,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "Thus we descended into the fourth chasm,\nGaining still farther on the dolesome shore\nWhich all the woe of the universe insacks."
+    },
+    {
+      "id": "p04",
+      "file": "dante7-p04.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Close on the souls straining to roll great rocks with their chests and arms.",
+      "shot": "Medium wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Justice of God, ah! who heaps up so many / New toils and sufferings as I beheld? / And why doth our transgression waste us so?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As doth the billow there upon Charybdis, / That breaks itself on that which it encounters, / So here the folk must dance their roundelay.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "Justice of God, ah! who heaps up so many\nNew toils and sufferings as I beheld?\nAnd why doth our transgression waste us so?\n\nAs doth the billow there upon Charybdis,\nThat breaks itself on that which it encounters,\nSo here the folk must dance their roundelay.\n\nHere saw I people, more than elsewhere, many,\nOn one side and the other, with great howls,\nRolling weights forward by main force of chest."
+    },
+    {
+      "id": "p05",
+      "file": "dante7-p05.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Two lines of boulders smash together in a burst of stone.",
+      "shot": "Medium wide shot.",
+      "light": "Sparks and dust.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They clashed together, and then at that point / Each one turned backward, rolling retrograde,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "They clashed together, and then at that point\nEach one turned backward, rolling retrograde,"
+    },
+    {
+      "id": "p06",
+      "file": "dante7-p06.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The two crowds turn on each other, pointing and shouting across their rocks.",
+      "shot": "Medium wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Crying, “Why keepest?” and, “Why squanderest thou?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus they returned along the lurid circle / On either hand unto the opposite point, / Shouting their shameful metre evermore.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "Crying, \"Why keepest?\" and, \"Why squanderest thou?\"\n\nThus they returned along the lurid circle\nOn either hand unto the opposite point,\nShouting their shameful metre evermore.\n\nThen each, when he arrived there, wheeled about\nThrough his half-circle to another joust;\nAnd I, who had my heart pierced as it were,"
+    },
+    {
+      "id": "p07",
+      "file": "dante7-p07.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante leans on a rock to peer at the tonsured souls; Virgil stands behind him.",
+      "shot": "Medium wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“My Master, now declare to me / What people these are, and if all were clerks, / These shaven crowns upon the left of us.”",
+          "box": {
+            "band": "top",
+            "x": 50,
+            "w": 47
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Clerks those were who no hairy covering / Have on the head, and Popes and Cardinals, / In whom doth Avarice practise its excess.”",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Exclaimed: \"My Master, now declare to me\nWhat people these are, and if all were clerks,\nThese shaven crowns upon the left of us.\"\n\nAnd he to me: \"All of them were asquint\nIn intellect in the first life, so much\nThat there with measure they no spending made.\n\nClearly enough their voices bark it forth,\nWhene'er they reach the two points of the circle,\nWhere sunders them the opposite defect.\n\nClerks those were who no hairy covering\nHave on the head, and Popes and Cardinals,\nIn whom doth Avarice practise its excess.\"\n\nAnd I: \"My Master, among such as these\nI ought forsooth to recognise some few,\nWho were infected with these maladies.\"\n\nAnd he to me: \"Vain thought thou entertainest;\nThe undiscerning life which made them sordid\nNow makes them unto all discernment dim.\n\nForever shall they come to these two buttings;\nThese from the sepulchre shall rise again\nWith the fist closed, and these with tresses shorn.\n\nIll giving and ill keeping the fair world\nHave ta'en from them, and placed them in this scuffle;\nWhate'er it be, no words adorn I for it."
+    },
+    {
+      "id": "p08",
+      "file": "dante7-p08.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A vision: crowned Fortune turns a blazing wheel above the world, scattering gold and crowns; Virgil points to her.",
+      "shot": "Wide shot.",
+      "light": "Golden fire against night.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Now canst thou, Son, behold the transient farce / Of goods that are committed unto Fortune, / For which the human race each other buffet;”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But she is blissful, and she hears it not; / Among the other primal creatures gladsome / She turns her sphere, and blissful she rejoices.”",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "Now canst thou, Son, behold the transient farce\nOf goods that are committed unto Fortune,\nFor which the human race each other buffet;\n\nFor all the gold that is beneath the moon,\nOr ever has been, of these weary souls\nCould never make a single one repose.\"\n\n\"Master,\" I said to him, \"now tell me also\nWhat is this Fortune which thou speakest of,\nThat has the world's goods so within its clutches?\"\n\nAnd he to me: \"O creatures imbecile,\nWhat ignorance is this which doth beset you?\nNow will I have thee learn my judgment of her.\n\nHe whose omniscience everything transcends\nThe heavens created, and gave who should guide them,\nThat every part to every part may shine,\n\nDistributing the light in equal measure;\nHe in like manner to the mundane splendours\nOrdained a general ministress and guide,\n\nThat she might change at times the empty treasures\nFrom race to race, from one blood to another,\nBeyond resistance of all human wisdom.\n\nTherefore one people triumphs, and another\nLanguishes, in pursuance of her judgment,\nWhich hidden is, as in the grass a serpent.\n\nYour knowledge has no counterstand against her;\nShe makes provision, judges, and pursues\nHer governance, as theirs the other gods.\n\nHer permutations have not any truce;\nNecessity makes her precipitate,\nSo often cometh who his turn obtains.\n\nAnd this is she who is so crucified\nEven by those who ought to give her praise,\nGiving her blame amiss, and bad repute.\n\nBut she is blissful, and she hears it not;\nAmong the other primal creatures gladsome\nShe turns her sphere, and blissful she rejoices."
+    },
+    {
+      "id": "p09",
+      "file": "dante7-p09.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The poets climb down steps beside a boiling stream that pours into a dark marsh.",
+      "shot": "Wide shot.",
+      "light": "Steam and distant fire.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Let us descend now unto greater woe; / Already sinks each star that was ascending / When I set out, and loitering is forbidden.”",
+          "box": {
+            "band": "top",
+            "x": 48,
+            "w": 49
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We crossed the circle to the other bank, / Near to a fount that boils, and pours itself / Along a gully that runs out of it.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 47
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "Let us descend now unto greater woe;\nAlready sinks each star that was ascending\nWhen I set out, and loitering is forbidden.\"\n\nWe crossed the circle to the other bank,\nNear to a fount that boils, and pours itself\nAlong a gully that runs out of it.\n\nThe water was more sombre far than perse;\nAnd we, in company with the dusky waves,\nMade entrance downward by a path uncouth.\n\nA marsh it makes, which has the name of Styx,\nThis tristful brooklet, when it has descended\nDown to the foot of the malign gray shores.\n\nAnd I, who stood intent upon beholding,\nSaw people mud-besprent in that lagoon,\nAll of them naked and with angry look."
+    },
+    {
+      "id": "p10",
+      "file": "dante7-p10.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "In the black marsh of the Styx, naked souls wrestle, punch and bite one another.",
+      "shot": "Wide shot.",
+      "light": "Steam and distant fire.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They smote each other not alone with hands, / But with the head and with the breast and feet, / Tearing each other piecemeal with their teeth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "They smote each other not alone with hands,\nBut with the head and with the breast and feet,\nTearing each other piecemeal with their teeth.\n\nSaid the good Master: \"Son, thou now beholdest\nThe souls of those whom anger overcame;\nAnd likewise I would have thee know for certain"
+    },
+    {
+      "id": "p11",
+      "file": "dante7-p11.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Under the dark water, sunken faces breathe up bubbles.",
+      "shot": "Close shot.",
+      "light": "Dim, oily light.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Beneath the water people are who sigh / And make this water bubble at the surface,”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Fixed in the mire they say, ‘We sullen were / In the sweet air, which by the sun is gladdened, / Bearing within ourselves the sluggish reek; / Now we are sullen in this sable mire.’”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "Beneath the water people are who sigh\nAnd make this water bubble at the surface,\nAs the eye tells thee wheresoe'er it turns.\n\nFixed in the mire they say, 'We sullen were\nIn the sweet air, which by the sun is gladdened,\nBearing within ourselves the sluggish reek;\n\nNow we are sullen in this sable mire.'\nThis hymn do they keep gurgling in their throats,\nFor with unbroken words they cannot say it."
+    },
+    {
+      "id": "p12",
+      "file": "dante7-p12.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The poets walk a causeway along the marsh towards the gate of a dark tower.",
+      "shot": "Wide shot.",
+      "light": "Fire on the far shore.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus we went circling round the filthy fen / A great arc 'twixt the dry bank and the swamp, / With eyes turned unto those who gorge the mire;",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Unto the foot of a tower we came at last.",
+          "box": {
+            "band": "bottom",
+            "x": 58,
+            "w": 39
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "Thus we went circling round the filthy fen\nA great arc 'twixt the dry bank and the swamp,\nWith eyes turned unto those who gorge the mire;\n\nUnto the foot of a tower we came at last."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
