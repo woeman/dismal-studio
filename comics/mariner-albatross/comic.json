@@ -50,7 +50,7 @@
       "start": "p01"
     }
   ],
-  "sampler": true,
+  "sampler": false,
   "panels": [
     {
       "id": "p01",
@@ -67,8 +67,8 @@
           "voice": "narrator",
           "text": "It is an ancient Mariner, / And he stoppeth one of three. / 'By thy long grey beard and glittering eye, / Now wherefore stopp'st thou me?'",
           "box": {
-            "band": "bottom",
-            "x": 3,
+            "band": "top",
+            "x": 45,
             "w": 52
           }
         },
