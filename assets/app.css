@@ -633,7 +633,7 @@ body[data-mode="page"] .story.dragging { cursor: grabbing; }
   .pair-vs { padding-bottom: 120px; }
 }
 
-/* Read the passage: the stretch of the original text that a panel tells, folded away under it */
+/* Original text: the stretch of the original text that a panel tells, folded away under it */
 .passage { margin-top: .9em; }
 .passage summary { display: inline-flex; align-items: center; gap: .45em; cursor: pointer; list-style: none; font-family: var(--f-ui); font-size: 15px; letter-spacing: .04em;
   color: var(--muted); padding: .3em 0; -webkit-tap-highlight-color: transparent; transition: color .2s; }
