@@ -535,7 +535,7 @@
       });
       under.innerHTML = u; over.innerHTML = o;
     }
-    /* Fit the bubbles. An oval too tall for its words is widened, or squared off if it still is.
+    /* Fit the bubbles. A speech of three lines or more gets a rounded box in place of an oval.
        No bubble may sit on another: later ones move down, in reading order. If that runs them
        off the bottom of the panel, the speech text steps down in size until they fit. */
     function separate(fig) {
@@ -549,11 +549,9 @@
         ov.style.setProperty("--fit", fit);
         bubbles.forEach((b) => { b.style.marginTop = "0px"; b.style.width = ""; b.style.left = ""; b.classList.remove("tall"); });
         bubbles.forEach((b) => {
-          if (b.offsetHeight <= b.offsetWidth * .6) return;
-          const w = Math.min(W * .92, b.offsetWidth * 1.4);
-          b.style.width = w + "px";
-          b.style.left = clamp(b.offsetLeft, W * .04, W * .96 - w) + "px";
-          if (b.offsetHeight > b.offsetWidth * .6) b.classList.add("tall");
+          /* An oval only holds two lines: the corners of a third spill out of it */
+          const lines = () => { const cs = getComputedStyle(b); return Math.round((b.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)) / parseFloat(cs.lineHeight)); };
+          if (lines() > 2) b.classList.add("tall");
         });
         const placed = [];
         let bottom = 0;
@@ -584,7 +582,7 @@
         <div class="progress" aria-hidden="true"></div>
         <header class="bar" role="banner">
           <a class="icon-btn" href="#/c/${esc(c.slug)}" aria-label="Back to the title page">${ICON.back}</a>
-          <div class="bar-title">${esc(c.title)}</div>
+          <div class="bar-mid"><div class="bar-title">${esc(c.title)}</div><div class="where hide" aria-live="polite"></div></div>
           <button class="icon-btn" type="button" data-open="settings" aria-label="Settings and text size">${ICON.type}</button>
           <button class="icon-btn" type="button" data-open="contents" aria-label="Contents">${ICON.list}</button>
         </header>
@@ -604,7 +602,6 @@
             <div class="t-actions" style="margin-top:28px">${nextHTML(c)}<a class="btn" href="#/">Back to the shelf</a></div>
           </footer>
         </article>
-        <div class="where" aria-live="polite"></div>
         <button class="pg prev" type="button" aria-label="Previous panel">${ICON.back}</button>
         <button class="pg next" type="button" aria-label="Next panel">${ICON.back}</button>
         ${contentsHTML(c, startAt)}`;
@@ -736,13 +733,11 @@
       quietUntil = performance.now() + 1200;
       scrollTo({ top: y, behavior: smooth && !reduceMotion() ? "smooth" : "auto" });
     }
-    let whereN = 0, whereT = 0;
+    let whereN = 0;
     function flashWhere(where, n) {
       whereN = n;
       where.innerHTML = `Panel <b>${n}</b> of ${comic.panels.length}`;
       where.classList.remove("hide");
-      clearTimeout(whereT);
-      whereT = setTimeout(() => where.classList.add("hide"), 1500);
     }
     function onScroll() {
       if (body.dataset.view !== "read" || !comic || paged()) return;
