@@ -1,0 +1,547 @@
+{
+  "slug": "odyssey-winds",
+  "title": "The Bag of Winds",
+  "series": "The Odyssey, Book X",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "men": "Odysseus's men",
+    "aeolus": "Aeolus"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-winds",
+  "blurb": "Aeolus, keeper of the winds, ties every storm but one into an ox-hide sack so Odysseus can sail home. Ithaca is in sight when the crew get curious about what is in the bag.",
+  "work": "The Odyssey",
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Keeper of the Winds",
+      "start": "p01"
+    },
+    {
+      "title": "II. In Sight of Home",
+      "start": "p06"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R7",
+      "name": "Aeolus and his household",
+      "file": "winds-ref-aeolus.png"
+    },
+    {
+      "id": "R8",
+      "name": "The winds and the sack",
+      "file": "winds-ref-winds.png"
+    },
+    {
+      "id": "R9",
+      "name": "Aeolus's island and hall",
+      "file": "winds-ref-island.png"
+    },
+    {
+      "id": "R10",
+      "name": "The Laestrygonians",
+      "file": "winds-ref-laestrygonians.png"
+    },
+    {
+      "id": "R11",
+      "name": "The harbour of Telepylus",
+      "file": "winds-ref-harbour.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "winds-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus's ship rows towards Aeolus's floating island, ringed by a riveted metal wall with a palace on top.",
+      "shot": "Wide side-on frieze.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we went on to the Aeolian island, where lives Aeolus son of Hippotas, dear to the immortal gods.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 50
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It is an island that floats (as it were) upon the sea, iron bound with a wall that girds it.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "winds-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At Aeolus's table, Odysseus raises a cup to the old king, who reclines on a couch and listens; two of the crew eat.",
+      "shot": "Wide frieze of the feast.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-middle and bottom-middle",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Aeolus entertained me for a whole month, asking me questions all the time about Troy, the Argive fleet, and the return of the Achaeans.",
+          "box": {
+            "band": "top",
+            "x": 18,
+            "w": 58
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I said I must go, and asked him to further me on my way, he made no sort of difficulty.",
+          "box": {
+            "band": "bottom",
+            "x": 36,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "winds-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Aeolus hands Odysseus the great ox-hide sack, tied at the neck with silver cord.",
+      "shot": "Two figures facing across the sack.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-middle and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He flayed me a prime ox-hide to hold the ways of the roaring winds.",
+          "box": {
+            "band": "top",
+            "x": 30,
+            "w": 32
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For Zeus had made him captain over the winds, and he could stir or still each one of them according to his own pleasure.",
+          "box": {
+            "band": "bottom",
+            "x": 63,
+            "w": 35
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "winds-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship runs before the wind, every rower at his oar, the sail full.",
+      "shot": "Side-on ship.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He put the sack in the ship, and bound the mouth so tightly with a silver thread that not even a breath of a side-wind could blow from any quarter.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 32
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The West wind which was fair for us did he alone let blow as it chose; but it all came to nothing, for we were lost through our own folly.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "winds-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Night under a crescent moon: Odysseus leans on the steering oar while a crewman dozes amidships.",
+      "shot": "Side-on ship.",
+      "light": "Night, low red sun at the edge.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nine days and nine nights did we sail.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 34
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I never let the rudder out of my own hands, that we might get home the faster.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "winds-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A crewman points ahead to a low green coast with farms and stubble fires.",
+      "shot": "Ship at left, coast across the right.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the tenth day our native land showed on the horizon. We got so close in that we could see the stubble fires burning.",
+          "box": {
+            "band": "top",
+            "x": 46,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "winds-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus sleeps on the deck, his head on a rolled cloak, the tied sack beside him.",
+      "shot": "Side-on ship.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I, being then dead beat, fell into a light sleep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 33
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "winds-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Three crewmen crouch round the sack, whispering, while Odysseus sleeps at the stern.",
+      "shot": "Close on the three men and the sack.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On this the men fell to talking among themselves, and said I was bringing back gold and silver in the sack that Aeolus had given me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 55
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "winds-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A crewman kneels and pulls at the silver cord round the sack's neck.",
+      "shot": "Close on the man and the sack.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Quick, let us see what it all is, and how much gold and silver there is in the sack he gave him.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 34
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "winds-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The sack bursts open and the winds, as wild long-haired faces, roar up out of it; the crew are thrown down.",
+      "shot": "Side-on ship, winds filling the sky.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus they talked and evil counsels prevailed. They loosed the sack, whereupon the wind flew howling forth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 38
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "winds-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A storm: huge waves break over the ship, the sail torn; Odysseus grips the steering oar.",
+      "shot": "Ship tilted in the waves.",
+      "light": "Flat vase colours, white foam.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It raised a storm that carried us weeping out to sea and away from our own country.",
+          "box": {
+            "band": "top",
+            "x": 66,
+            "w": 32
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I awoke, and knew not whether to throw myself into the sea or to live on and make the best of it.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "winds-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Back at the island, Odysseus stands at the foot of the metal wall with open hands; Aeolus, above, flings out his arm to send him away.",
+      "shot": "Ship at left, wall across the right.",
+      "light": "Flat vase colours.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The fierce winds bore our fleet back to the Aeolian island, and I answered sorrowfully, ‘My men have undone me; they, and cruel sleep, have ruined me. My friends, mend me this mischief, for you can if you will.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Vilest of mankind, get you gone at once out of the island; him whom heaven hates will I in no wise help.’ And with these words he sent me sorrowing from his door.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp",
+  "sampler": true
+}
