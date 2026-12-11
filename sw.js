@@ -2,7 +2,7 @@
    The reader itself is saved when you first visit, so it opens without a connection.
    Comic details are fetched fresh when online and fall back to the saved copy offline.
    Panels and fonts are saved the first time they're shown. Bump VERSION when the reader changes. */
-const VERSION = "v13";
+const VERSION = "v14";
 const SHELL = `dismal-shell-${VERSION}`;
 const MEDIA = "dismal-media-2";
 const SHELL_FILES = [
@@ -60,11 +60,6 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
-  // Originals are whole pages of their own: fetch them fresh, keep a copy for reading offline.
-  if (req.mode === "navigate" && url.pathname.includes("/originals/")) {
-    e.respondWith(networkFirst(req, SHELL));
-    return;
-  }
   if (req.mode === "navigate") {
     e.respondWith(networkFirst(new Request(new URL("index.html", self.registration.scope)), SHELL)
       .catch(() => caches.match("index.html")));

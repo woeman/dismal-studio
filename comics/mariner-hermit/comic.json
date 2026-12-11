@@ -1,0 +1,524 @@
+{
+  "slug": "mariner-hermit",
+  "title": "A Sadder and a Wiser Man",
+  "series": "The Rime of the Ancient Mariner, Part VII",
+  "author": "Samuel Taylor Coleridge",
+  "source": "Coleridge's text, as published in his lifetime",
+  "style": "Luminous, storm-tossed seascapes",
+  "speakers": {
+    "mariner": "The Mariner",
+    "hermit": "The Hermit",
+    "pilot": "The Pilot",
+    "boy": "The Pilot's boy"
+  },
+  "voices": {
+    "narrator": "The Mariner, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/mariner-hermit",
+  "blurb": "The Hermit rows out to meet the ship, and it sinks like lead beneath them. Saved, the Mariner is bound to tell his tale for ever, and the Wedding-Guest goes home changed.",
+  "work": "The Rime of the Ancient Mariner",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "wash",
+    "colours": {
+      "bg": "#081216",
+      "bg2": "#14262b",
+      "ink": "#e6ecea",
+      "muted": "#8fa5a3",
+      "accent": "#d9a35a",
+      "captionBg": "#f1e9d6",
+      "captionInk": "#1d2426",
+      "captionEdge": "#3b4a4c",
+      "bubbleBg": "#fbf8f0",
+      "bubbleInk": "#151b1d",
+      "bubbleEdge": "#1d2426",
+      "panelBg": "#18292d"
+    },
+    "fonts": {
+      "title": "Cormorant Garamond",
+      "caption": "Cormorant Garamond",
+      "speech": "Alegreya",
+      "inscription": "Cormorant Garamond",
+      "sfx": "Cormorant Garamond"
+    },
+    "tagline": "Luminous, storm-tossed seas",
+    "motif": "moon"
+  },
+  "parts": [
+    {
+      "title": "Part VII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "mariner7-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Hermit kneels on the moss in a wood above the sea at dusk.",
+      "shot": "Wide shot.",
+      "light": "Last light on the sea.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This Hermit good lives in that wood / Which slopes down to the sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He kneels at morn and noon and eve— / He hath a cushion plump: / It is the moss that wholly hides / The rotted old oak-stump.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "This Hermit good lives in that wood\nWhich slopes down to the sea.\nHow loudly his sweet voice he rears!\nHe loves to talk with marineres\nThat come from a far countree.\n\nHe kneels at morn and noon and eve--\nHe hath a cushion plump:\nIt is the moss that wholly hides\nThe rotted old oak-stump."
+    },
+    {
+      "id": "p02",
+      "file": "mariner7-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A rowing boat with the Pilot, his boy and the Hermit pulls towards the ship under the moon.",
+      "shot": "Wide shot.",
+      "light": "Moonlight and a lantern.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The skiff-boat neared: I heard them talk, / “Why this is strange, I trow! / Where are those lights so many and fair, / That signal made but now?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "The skiff-boat neared: I heard them talk,\n\"Why this is strange, I trow!\nWhere are those lights so many and fair,\nThat signal made but now?"
+    },
+    {
+      "id": "p03",
+      "file": "mariner7-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The boat comes close under the warped hull and ragged sails.",
+      "shot": "Medium shot.",
+      "light": "Moonlight and a lantern.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Strange, by my faith!” the Hermit said— / “And they answered not our cheer! / The planks looked warped! and see those sails, / How thin they are and sere!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Dear Lord! it hath a fiendish look— / (The Pilot made reply) / I am a-feared”—“Push on, push on!” / Said the Hermit cheerily.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "\"Strange, by my faith!\" the Hermit said--\n\"And they answered not our cheer!\nThe planks looked warped! and see those sails,\nHow thin they are and sere!\nI never saw aught like to them,\nUnless perchance it were\n\n\"Brown skeletons of leaves that lag\nMy forest-brook along;\nWhen the ivy-tod is heavy with snow,\nAnd the owlet whoops to the wolf below,\nThat eats the she-wolf's young.\"\n\n\"Dear Lord! it hath a fiendish look--\n(The Pilot made reply)\nI am a-feared\"--\"Push on, push on!\"\nSaid the Hermit cheerily."
+    },
+    {
+      "id": "p04",
+      "file": "mariner7-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A great wave breaks under the ship as the little boat draws near.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The boat came closer to the ship, / But I nor spake nor stirred; / The boat came close beneath the ship, / And straight a sound was heard.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "The boat came closer to the ship,\nBut I nor spake nor stirred;\nThe boat came close beneath the ship,\nAnd straight a sound was heard."
+    },
+    {
+      "id": "p05",
+      "file": "mariner7-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship goes down in a whirlpool while the boat rocks at its edge.",
+      "shot": "Wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Under the water it rumbled on, / Still louder and more dread: / It reached the ship, it split the bay; / The ship went down like lead.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "Under the water it rumbled on,\nStill louder and more dread:\nIt reached the ship, it split the bay;\nThe ship went down like lead."
+    },
+    {
+      "id": "p06",
+      "file": "mariner7-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Pilot and the Hermit haul the half-drowned Mariner into the boat.",
+      "shot": "Medium shot.",
+      "light": "Moonlight and a lantern.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Stunned by that loud and dreadful sound, / Which sky and ocean smote, / Like one that hath been seven days drowned / My body lay afloat;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But swift as dreams, myself I found / Within the Pilot's boat.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "Stunned by that loud and dreadful sound,\nWhich sky and ocean smote,\nLike one that hath been seven days drowned\nMy body lay afloat;\nBut swift as dreams, myself I found\nWithin the Pilot's boat.\n\nUpon the whirl, where sank the ship,\nThe boat spun round and round;\nAnd all was still, save that the hill\nWas telling of the sound."
+    },
+    {
+      "id": "p07",
+      "file": "mariner7-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Pilot lies fallen, the Hermit prays, and the boy laughs with his arms in the air.",
+      "shot": "Medium shot.",
+      "light": "Moonlight and a lantern.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I moved my lips—the Pilot shrieked / And fell down in a fit; / The holy Hermit raised his eyes, / And prayed where he did sit.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Ha! ha!” quoth he, “full plain I see, / The Devil knows how to row.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "I moved my lips--the Pilot shrieked\nAnd fell down in a fit;\nThe holy Hermit raised his eyes,\nAnd prayed where he did sit.\n\nI took the oars: the Pilot's boy,\nWho now doth crazy go,\nLaughed loud and long, and all the while\nHis eyes went to and fro.\n\"Ha! ha!\" quoth he, \"full plain I see,\nThe Devil knows how to row."
+    },
+    {
+      "id": "p08",
+      "file": "mariner7-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "On the shore the Mariner kneels before the Hermit.",
+      "shot": "Medium shot.",
+      "light": "Dusk light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And now, all in my own countree, / I stood on the firm land!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“O shrieve me, shrieve me, holy man!” / The Hermit crossed his brow. / “Say quick,” quoth he, “I bid thee say— / What manner of man art thou?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "And now, all in my own countree,\nI stood on the firm land!\nThe Hermit stepped forth from the boat,\nAnd scarcely he could stand.\n\n\"O shrieve me, shrieve me, holy man!\"\nThe Hermit crossed his brow.\n\"Say quick,\" quoth he, \"I bid thee say--\nWhat manner of man art thou?"
+    },
+    {
+      "id": "p09",
+      "file": "mariner7-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The old Mariner walks alone along a moonlit road between bare trees.",
+      "shot": "Very wide shot.",
+      "light": "Moonlight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Forthwith this frame of mine was wrenched / With a woeful agony, / Which forced me to begin my tale; / And then it left me free.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Since then, at an uncertain hour, / That agony returns; / And till my ghastly tale is told, / This heart within me burns.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "Forthwith this frame of mine was wrenched\nWith a woeful agony,\nWhich forced me to begin my tale;\nAnd then it left me free.\n\nSince then, at an uncertain hour,\nThat agony returns;\nAnd till my ghastly tale is told,\nThis heart within me burns."
+    },
+    {
+      "id": "p10",
+      "file": "mariner7-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In a lamplit street the Mariner seizes a startled man by the coat.",
+      "shot": "Medium shot.",
+      "light": "Lamplight and mist.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I pass, like night, from land to land; / I have strange power of speech; / That moment that his face I see, / I know the man that must hear me: / To him my tale I teach.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "O Wedding-Guest! this soul hath been / Alone on a wide wide sea:",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "I pass, like night, from land to land;\nI have strange power of speech;\nThat moment that his face I see,\nI know the man that must hear me:\nTo him my tale I teach.\n\nWhat loud uproar bursts from that door!\nThe wedding-guests are there:\nBut in the garden-bower the bride\nAnd bride-maids singing are:\nAnd hark the little vesper bell,\nWhich biddeth me to prayer!\n\nO Wedding-Guest! this soul hath been\nAlone on a wide wide sea:\nSo lonely 'twas, that God himself\nScarce seemed there to be.\n\nO sweeter than the marriage-feast,\n'Tis sweeter far to me,\nTo walk together to the kirk\nWith a goodly company!--\n\nTo walk together to the kirk,\nAnd all together pray,\nWhile each to his great Father bends,\nOld men, and babes, and loving friends,\nAnd youths and maidens gay!"
+    },
+    {
+      "id": "p11",
+      "file": "mariner7-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner walks away from the church door, where the wedding party stands in the light.",
+      "shot": "Wide shot.",
+      "light": "Moonlight and warm light from the church.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He prayeth well, who loveth well / Both man and bird and beast. / He prayeth best, who loveth best / All things both great and small;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Mariner, whose eye is bright, / Whose beard with age is hoar, / Is gone: and now the Wedding-Guest / Turned from the bridegroom's door.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "Farewell, farewell! but this I tell\nTo thee, thou Wedding-Guest!\nHe prayeth well, who loveth well\nBoth man and bird and beast.\n\nHe prayeth best, who loveth best\nAll things both great and small;\nFor the dear God who loveth us\nHe made and loveth all.\n\nThe Mariner, whose eye is bright,\nWhose beard with age is hoar,\nIs gone: and now the Wedding-Guest\nTurned from the bridegroom's door."
+    },
+    {
+      "id": "p12",
+      "file": "mariner7-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Wedding-Guest walks home along a country lane at sunrise.",
+      "shot": "Wide shot.",
+      "light": "Dawn.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He went like one that hath been stunned, / And is of sense forlorn: / A sadder and a wiser man, / He rose the morrow morn.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "He went like one that hath been stunned,\nAnd is of sense forlorn:\nA sadder and a wiser man,\nHe rose the morrow morn."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}

@@ -1,0 +1,499 @@
+{
+  "slug": "odyssey-giants",
+  "title": "The Giants",
+  "series": "The Odyssey, Book X",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "antiphates": "Antiphates"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-giants",
+  "blurb": "In a harbour ringed with cliffs, Odysseus's scouts meet a girl fetching water, and then her parents. The giants come down to the shore with rocks and spears, and only one ship gets away.",
+  "work": "The Odyssey",
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Harbour",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Giants",
+      "start": "p06"
+    }
+  ],
+  "ambient": null,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "giants-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The fleet rows on through a windless sea, the men bent over their oars.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we sailed sadly on till the men were worn out with long and fruitless rowing, for there was no longer any wind to help them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the seventh day we reached the rocky stronghold of Lamus—Telepylus, the city of the Laestrygonians.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "Thence we sailed sadly on till the men were worn out with long and fruitless rowing, for there was no longer any wind to help them. Six days, night and day did we toil, and on the seventh day we reached the rocky stronghold of Lamus—Telepylus, the city of the Laestrygonians, where the shepherd who is driving in his sheep and goats [to be milked] salutes him who is driving out his flock [to feed] and this last answers the salute. In that country a man who could do without sleep might earn double wages, one as a herdsman of cattle, and another as a shepherd, for they work much the same by night as they do by day."
+    },
+    {
+      "id": "p02",
+      "file": "giants-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ships lie moored close together inside a harbour ringed by cliffs; one ship waits outside.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When we reached the harbour we found it land-locked under steep cliffs, with a narrow entrance between two headlands.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I kept my own ship outside, and moored it to a rock at the very end of the point.",
+          "box": {
+            "band": "bottom",
+            "x": 40,
+            "w": 57
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "\"When we reached the harbour we found it land-locked under steep cliffs, with a narrow entrance between two headlands. My captains took all their ships inside, and made them fast close to one another, for there was never so much as a breath of wind inside, but it was always dead calm. I kept my own ship outside, and moored it to a rock at the very end of the point;"
+    },
+    {
+      "id": "p03",
+      "file": "giants-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus shades his eyes on a high rock; a thin thread of smoke rises from the empty land.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I climbed a high rock to reconnoitre, but could see no sign neither of man nor cattle, only some smoke rising from the ground.",
+          "box": {
+            "band": "top",
+            "x": 35,
+            "w": 62,
+            "clear": true
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So I sent two of my company with an attendant to find out what sort of people the inhabitants were.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "then I climbed a high rock to reconnoitre, but could see no sign neither of man nor cattle, only some smoke rising from the ground. So I sent two of my company with an attendant to find out what sort of people the inhabitants were."
+    },
+    {
+      "id": "p04",
+      "file": "giants-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Three of the men meet a tall young woman with a water jar, who points them up the road to a house.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Presently they met a young woman who had come outside to fetch water, and who was daughter to a Laestrygonian named Antiphates.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She directed them to her father's house.",
+          "box": {
+            "band": "bottom",
+            "x": 40,
+            "w": 57
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "\"The men when they got on shore followed a level road by which the people draw their firewood from the mountains into the town, till presently they met a young woman who had come outside to fetch water, and who was daughter to a Laestrygonian named Antiphates. She was going to the fountain Artacia from which the people bring in their water, and when my men had come close up to her, they asked her who the king of that country might be, and over what kind of people he ruled;"
+    },
+    {
+      "id": "p05",
+      "file": "giants-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A giantess fills the doorway of the house; the three men cower beside it.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they got there they found his wife to be a giantess as huge as a mountain, and they were horrified at the sight of her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "so she directed them to her father's house, but when they got there they found his wife to be a giantess as huge as a mountain, and they were horrified at the sight of her."
+    },
+    {
+      "id": "p06",
+      "file": "giants-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The giant Antiphates holds one man aloft in his fist while the other two run for their lives.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She at once called her husband Antiphates from the place of assembly, and forthwith he set about killing my men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He snatched up one of them, and began to make his dinner off him then and there, whereon the other two ran back to the ships as fast as ever they could.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "\"She at once called her husband Antiphates from the place of assembly, and forthwith he set about killing my men. He snatched up one of them, and began to make his dinner off him then and there, whereon the other two ran back to the ships as fast as ever they could."
+    },
+    {
+      "id": "p07",
+      "file": "giants-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Giants line the cliff top, lifting boulders over the ships below.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thousands of sturdy Laestrygonians sprang up from every quarter—ogres, not men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60,
+            "clear": true
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "But Antiphates raised a hue-and-cry after them, and thousands of sturdy Laestrygonians sprang up from every quarter—ogres, not men."
+    },
+    {
+      "id": "p08",
+      "file": "giants-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Boulders fly from the cliff and smash into the ships.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They threw vast rocks at us from the cliffs as though they had been mere stones, and I heard the horrid sound of the ships crunching up against one another.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "They threw vast rocks at us from the cliffs as though they had been mere stones, and I heard the horrid sound of the ships crunching up against one another, and"
+    },
+    {
+      "id": "p09",
+      "file": "giants-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Giants wade in among the wrecks, spearing the swimming men.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The death cries of my men, as the Laestrygonians speared them like fishes and took them home to eat them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "the death cries of my men, as the Laestrygonians speared them like fishes and took them home to eat them."
+    },
+    {
+      "id": "p10",
+      "file": "giants-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Odysseus leans from the bow and cuts the cable with his sword as his crew row.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While they were thus killing my men within the harbour I drew my sword, cut the cable of my own ship, and told my men to row with all their might.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "While they were thus killing my men within the harbour I drew my sword, cut the cable of my own ship, and told my men to row with all their might if they too would not fare like the rest;"
+    },
+    {
+      "id": "p11",
+      "file": "giants-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The one ship rows hard out of the harbour as rocks splash down behind it.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So they laid out for their lives, and we were thankful enough when we got into open water out of reach of the rocks they hurled at us.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "so they laid out for their lives, and we were thankful enough when we got into open water out of reach of the rocks they hurled at us."
+    },
+    {
+      "id": "p12",
+      "file": "giants-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A single ship on a wide, empty sea, the land far behind.",
+      "shot": "Very wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As for the others there was not one of them left.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60,
+            "clear": true
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "As for the others there was not one of them left."
+    }
+  ],
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp",
+  "sampler": true
+}

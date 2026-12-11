@@ -1,0 +1,524 @@
+{
+  "slug": "dante-dis",
+  "title": "The City of Dis",
+  "series": "Inferno, Canto VIII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "phlegyas": "Phlegyas",
+    "argenti": "Filippo Argenti"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-dis",
+  "blurb": "The ferryman Phlegyas carries Dante and Virgil across the Styx, where a furious old enemy rises from the mud. At the iron walls of Dis, the fallen angels slam the gate in Virgil's face.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto VIII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante8-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante and Virgil stand below a dark tower; flames burn on its top, and a far light answers.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I say, continuing, that long before / We to the foot of that high tower had come, / Our eyes went upward to the summit of it,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "By reason of two flamelets we saw placed there, / And from afar another answer them,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "I say, continuing, that long before\nWe to the foot of that high tower had come,\nOur eyes went upward to the summit of it,\n\nBy reason of two flamelets we saw placed there,\nAnd from afar another answer them,\nSo far, that hardly could the eye attain it.\n\nAnd, to the sea of all discernment turned,\nI said: \"What sayeth this, and what respondeth\nThat other fire? and who are they that made it?\"\n\nAnd he to me: \"Across the turbid waves\nWhat is expected thou canst now discern,\nIf reek of the morass conceal it not."
+    },
+    {
+      "id": "p02",
+      "file": "dante8-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A small boat speeds across the marsh towards them, a ferryman at the oar.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Cord never shot an arrow from itself / That sped away athwart the air so swift, / As I beheld a very little boat",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Come o'er the water tow'rds us at that moment, / Under the guidance of a single pilot, / Who shouted, “Now art thou arrived, fell soul?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "Cord never shot an arrow from itself\nThat sped away athwart the air so swift,\nAs I beheld a very little boat\n\nCome o'er the water tow'rds us at that moment,\nUnder the guidance of a single pilot,\nWho shouted, \"Now art thou arrived, fell soul?"
+    },
+    {
+      "id": "p03",
+      "file": "dante8-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Phlegyas, wild-haired and furious, drives the boat in with his oar.",
+      "shot": "Medium shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Phlegyas, Phlegyas, thou criest out in vain / For this once,” said my Lord; “thou shalt not have us / Longer than in the passing of the slough.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "\"Phlegyas, Phlegyas, thou criest out in vain\nFor this once,\" said my Lord; \"thou shalt not have us\nLonger than in the passing of the slough.\"\n\nAs he who listens to some great deceit\nThat has been done to him, and then resents it,\nSuch became Phlegyas, in his gathered wrath."
+    },
+    {
+      "id": "p04",
+      "file": "dante8-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil hands Dante down into the boat.",
+      "shot": "Medium shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My Guide descended down into the boat, / And then he made me enter after him, / And only when I entered seemed it laden.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "My Guide descended down into the boat,\nAnd then he made me enter after him,\nAnd only when I entered seemed it laden."
+    },
+    {
+      "id": "p05",
+      "file": "dante8-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The boat crosses the Styx among the wrathful struggling in the mud.",
+      "shot": "Wide shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Soon as the Guide and I were in the boat, / The antique prow goes on its way, dividing / More of the water than 'tis wont with others.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "Soon as the Guide and I were in the boat,\nThe antique prow goes on its way, dividing\nMore of the water than 'tis wont with others."
+    },
+    {
+      "id": "p06",
+      "file": "dante8-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A mud-covered soul rears up at the side of the boat; Dante draws back.",
+      "shot": "Medium shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While we were running through the dead canal, / Uprose in front of me one full of mire, / And said, “Who 'rt thou that comest ere the hour?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I to him: “Although I come, I stay not; / But who art thou that hast become so squalid?” / “Thou seest that I am one who weeps,” he answered.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "While we were running through the dead canal,\nUprose in front of me one full of mire,\nAnd said, \"Who 'rt thou that comest ere the hour?\"\n\nAnd I to him: \"Although I come, I stay not;\nBut who art thou that hast become so squalid?\"\n\"Thou seest that I am one who weeps,\" he answered.\n\nAnd I to him: \"With weeping and with wailing,\nThou spirit maledict, do thou remain;\nFor thee I know, though thou art all defiled."
+    },
+    {
+      "id": "p07",
+      "file": "dante8-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil pushes the clutching soul back into the water.",
+      "shot": "Medium shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then stretched he both his hands unto the boat; / Whereat my wary Master thrust him back, / Saying, “Away there with the other dogs!”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Then stretched he both his hands unto the boat;\nWhereat my wary Master thrust him back,\nSaying, \"Away there with the other dogs!\"\n\nThereafter with his arms he clasped my neck;\nHe kissed my face, and said: \"Disdainful soul,\nBlessed be she who bore thee in her bosom.\n\nThat was an arrogant person in the world;\nGoodness is none, that decks his memory;\nSo likewise here his shade is furious.\n\nHow many are esteemed great kings up there,\nWho here shall be like unto swine in mire,\nLeaving behind them horrible dispraises!\"\n\nAnd I: \"My Master, much should I be pleased,\nIf I could see him soused into this broth,\nBefore we issue forth out of the lake.\"\n\nAnd he to me: \"Ere unto thee the shore\nReveal itself, thou shalt be satisfied;\nSuch a desire 'tis meet thou shouldst enjoy."
+    },
+    {
+      "id": "p08",
+      "file": "dante8-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The muddy souls swarm over Filippo Argenti and tear at him.",
+      "shot": "Medium shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A little after that, I saw such havoc / Made of him by the people of the mire, / That still I praise and thank my God for it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They all were shouting, “At Philippo Argenti!” / And that exasperate spirit Florentine / Turned round upon himself with his own teeth.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "A little after that, I saw such havoc\nMade of him by the people of the mire,\nThat still I praise and thank my God for it.\n\nThey all were shouting, \"At Philippo Argenti!\"\nAnd that exasperate spirit Florentine\nTurned round upon himself with his own teeth.\n\nWe left him there, and more of him I tell not;\nBut on mine ears there smote a lamentation,\nWhence forward I intent unbar mine eyes."
+    },
+    {
+      "id": "p09",
+      "file": "dante8-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From the boat, Dante and Virgil see the walled city of Dis glowing red.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And the good Master said: “Even now, my Son, / The city draweth near whose name is Dis, / With the grave citizens, with the great throng.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I: “Its mosques already, Master, clearly / Within there in the valley I discern / Vermilion, as if issuing from the fire”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "And the good Master said: \"Even now, my Son,\nThe city draweth near whose name is Dis,\nWith the grave citizens, with the great throng.\"\n\nAnd I: \"Its mosques already, Master, clearly\nWithin there in the valley I discern\nVermilion, as if issuing from the fire\n\nThey were.\"  And he to me: \"The fire eternal\nThat kindles them within makes them look red,\nAs thou beholdest in this nether Hell."
+    },
+    {
+      "id": "p10",
+      "file": "dante8-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "They step ashore below iron walls crowded with demons, a fiery gate before them.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then we arrived within the moats profound, / That circumvallate that disconsolate city; / The walls appeared to me to be of iron.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "More than a thousand at the gates I saw / Out of the Heavens rained down, who angrily / Were saying, “Who is this that without death / Goes through the kingdom of the people dead?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "Then we arrived within the moats profound,\nThat circumvallate that disconsolate city;\nThe walls appeared to me to be of iron.\n\nNot without making first a circuit wide,\nWe came unto a place where loud the pilot\nCried out to us, \"Debark, here is the entrance.\"\n\nMore than a thousand at the gates I saw\nOut of the Heavens rained down, who angrily\nWere saying, \"Who is this that without death\n\nGoes through the kingdom of the people dead?\"\nAnd my sagacious Master made a sign\nOf wishing secretly to speak with them.\n\nA little then they quelled their great disdain,\nAnd said: \"Come thou alone, and he begone\nWho has so boldly entered these dominions.\n\nLet him return alone by his mad road;\nTry, if he can; for thou shalt here remain,\nWho hast escorted him through such dark regions.\"\n\nThink, Reader, if I was discomforted\nAt utterance of the accursed words;\nFor never to return here I believed.\n\n\"O my dear Guide, who more than seven times\nHast rendered me security, and drawn me\nFrom imminent peril that before me stood,\n\nDo not desert me,\" said I, \"thus undone;\nAnd if the going farther be denied us,\nLet us retrace our steps together swiftly.\"\n\nAnd that Lord, who had led me thitherward,\nSaid unto me: \"Fear not; because our passage\nNone can take from us, it by Such is given.\n\nBut here await me, and thy weary spirit\nComfort and nourish with a better hope;\nFor in this nether world I will not leave thee."
+    },
+    {
+      "id": "p11",
+      "file": "dante8-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil goes up alone to speak with the demons at the gate; Dante waits behind.",
+      "shot": "Wide shot.",
+      "light": "Firelight from the gate.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So onward goes and there abandons me / My Father sweet, and I remain in doubt, / For No and Yes within my head contend.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I could not hear what he proposed to them; / But with them there he did not linger long, / Ere each within in rivalry ran back.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "So onward goes and there abandons me\nMy Father sweet, and I remain in doubt,\nFor No and Yes within my head contend.\n\nI could not hear what he proposed to them;\nBut with them there he did not linger long,\nEre each within in rivalry ran back."
+    },
+    {
+      "id": "p12",
+      "file": "dante8-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The gate is shut; Virgil walks slowly back to Dante across the bridge.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They closed the portals, those our adversaries, / On my Lord's breast, who had remained without / And turned to me with footsteps far between.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His eyes cast down, his forehead shorn had he / Of all its boldness, and he said, with sighs, / “Who has denied to me the dolesome houses?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "They closed the portals, those our adversaries,\nOn my Lord's breast, who had remained without\nAnd turned to me with footsteps far between.\n\nHis eyes cast down, his forehead shorn had he\nOf all its boldness, and he said, with sighs,\n\"Who has denied to me the dolesome houses?\"\n\nAnd unto me: \"Thou, because I am angry,\nFear not, for I will conquer in the trial,\nWhatever for defence within be planned.\n\nThis arrogance of theirs is nothing new;\nFor once they used it at less secret gate,\nWhich finds itself without a fastening still.\n\nO'er it didst thou behold the dead inscription;\nAnd now this side of it descends the steep,\nPassing across the circles without escort,\n\nOne by whose means the city shall be opened."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
