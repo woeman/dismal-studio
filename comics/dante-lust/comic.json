@@ -1,0 +1,489 @@
+{
+  "slug": "dante-lust",
+  "title": "The Whirlwind",
+  "series": "Inferno, Canto V",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "minos": "Minos"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-lust",
+  "blurb": "Past Minos the judge, Dante enters the storm of the lovers and hears Francesca tell how one book, one afternoon, brought her and Paolo here.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto V",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "lust-p01.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "At a burning gateway, horned Minos sits coiled in his serpent tail and judges a kneeling soul. Dante and Virgil watch.",
+      "shot": "Wide shot of the gate.",
+      "light": "Firelight from the arch.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus I descended out of the first circle / Down to the second, that less space begirds, / And so much greater dole, that goads to wailing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There standeth Minos horribly, and snarls; / Examines the transgressions at the entrance; / Judges, and sends according as he girds him.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "lust-p02.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Minos points at Dante; Virgil raises his hand against him.",
+      "shot": "Medium long shot.",
+      "light": "Firelight.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "minos",
+          "text": "Look how thou enterest, and in whom thou trustest; let not the portal's amplitude deceive thee.",
+          "box": {
+            "x": 58,
+            "y": 3,
+            "w": 38
+          },
+          "tail": {
+            "x": 66,
+            "y": 40
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And unto him my Guide: “Why criest thou too? / Do not impede his journey fate-ordained; / It is so willed there where is power to do / That which is willed; and ask no further question.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "lust-p03.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante and Virgil bend into a howling wind on a ledge above the abyss.",
+      "shot": "Medium shot.",
+      "light": "Fire and smoke in the wind.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The infernal hurricane that never rests / Hurtles the spirits onward in its rapine; / Whirling them round, and smiting, it molests them.",
+          "box": {
+            "band": "top",
+            "x": 54,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "lust-p04.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A great whirlwind carries crowds of souls across the cliffs; the two poets look up.",
+      "shot": "Very wide shot.",
+      "light": "Grey storm over fire.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I understood that unto such a torment / The carnal malefactors were condemned, / Who reason subjugate to appetite.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "lust-p05.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Virgil points out famous souls in the wind: queens, a veiled woman, armoured warriors.",
+      "shot": "Wide shot.",
+      "light": "Firelight from below.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Helen I saw, for whom so many ruthless / Seasons revolved; and saw the great Achilles, / Who at the last hour combated with Love.",
+          "box": {
+            "band": "top",
+            "x": 54,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "lust-p06.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante reaches out towards two lovers drifting together on the wind.",
+      "shot": "Medium long shot.",
+      "light": "Grey storm, fire below.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“O Poet, willingly / Speak would I to those two, who go together, / And seem upon the wind to be so light.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "lust-p07.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante calls to the lovers, who turn towards him.",
+      "shot": "Medium long shot.",
+      "light": "Grey storm, fire below.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "O ye weary souls! Come speak to us, if no one interdicts it.",
+          "box": {
+            "x": 3,
+            "y": 3,
+            "w": 34
+          },
+          "tail": {
+            "x": 36,
+            "y": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "lust-p08.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Close on Francesca, Paolo weeping beside her, and Dante listening, hand on heart.",
+      "shot": "Close shot of three faces.",
+      "light": "Fire glow at the edges.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Love, that on gentle heart doth swiftly seize, / Seized this man for the person beautiful / That was ta'en from me, and still the mode offends me.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Love, that exempts no one beloved from loving, / Seized me with pleasure of this man so strongly, / That, as thou seest, it doth not yet desert me; / Love has conducted us unto one death;”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 50
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "lust-p09.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "In a stone hall, Francesca and Paolo sit close, reading one book by the fire.",
+      "shot": "Medium shot.",
+      "light": "Warm firelight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“There is no greater sorrow / Than to be mindful of the happy time / In misery, and that thy Teacher knows.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“One day we reading were for our delight / Of Launcelot, how Love did him enthral. / Alone we were and without any fear.”",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "lust-p10.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Paolo kisses Francesca; the book lies open on her lap.",
+      "shot": "Close shot.",
+      "light": "Warm firelight.",
+      "quietZone": "bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“When as we read of the much-longed-for smile / Being by such a noble lover kissed, / This one, who ne'er from me shall be divided, / Kissed me upon the mouth all palpitating.”",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "lust-p11.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The book falls to the floor, pages loose, at the lovers' feet.",
+      "shot": "Low close shot.",
+      "light": "Fire glow on the stones.",
+      "quietZone": "bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Galeotto was the book and he who wrote it. / That day no farther did we read therein.”",
+          "box": {
+            "band": "bottom",
+            "x": 54,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "lust-p12.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante lies fainted on the rock; Virgil kneels over him as the lovers drift away on the wind.",
+      "shot": "Wide shot.",
+      "light": "Firelight and grey storm.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And all the while one spirit uttered this, / The other one did weep so, that, for pity,",
+          "box": {
+            "band": "top",
+            "x": 54,
+            "w": 43
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I swooned away as if I had been dying, / And fell, even as a dead body falls.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}

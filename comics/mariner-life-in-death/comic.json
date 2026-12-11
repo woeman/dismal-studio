@@ -1,0 +1,468 @@
+{
+  "slug": "mariner-life-in-death",
+  "title": "Life-in-Death",
+  "series": "The Rime of the Ancient Mariner, Part III",
+  "author": "Samuel Taylor Coleridge",
+  "source": "Coleridge's text, as published in his lifetime",
+  "style": "Luminous, storm-tossed seascapes",
+  "speakers": {
+    "mariner": "The Mariner",
+    "lifeindeath": "Life-in-Death"
+  },
+  "voices": {
+    "narrator": "The Mariner, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/mariner-life-in-death",
+  "blurb": "A ship comes out of the sun with no wind behind it. On its deck Death and Life-in-Death play dice for the crew, and the Mariner is left alone among the dead.",
+  "work": "The Rime of the Ancient Mariner",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "wash",
+    "colours": {
+      "bg": "#081216",
+      "bg2": "#14262b",
+      "ink": "#e6ecea",
+      "muted": "#8fa5a3",
+      "accent": "#d9a35a",
+      "captionBg": "#f1e9d6",
+      "captionInk": "#1d2426",
+      "captionEdge": "#3b4a4c",
+      "bubbleBg": "#fbf8f0",
+      "bubbleInk": "#151b1d",
+      "bubbleEdge": "#1d2426",
+      "panelBg": "#18292d"
+    },
+    "fonts": {
+      "title": "Cormorant Garamond",
+      "caption": "Cormorant Garamond",
+      "speech": "Alegreya",
+      "inscription": "Cormorant Garamond",
+      "sfx": "Cormorant Garamond"
+    },
+    "tagline": "Luminous, storm-tossed seas",
+    "motif": "moon"
+  },
+  "parts": [
+    {
+      "title": "Part III",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "mariner3-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew lie parched and glassy-eyed on deck; the Mariner sits by the mast with the albatross.",
+      "shot": "Wide shot on deck.",
+      "light": "Low sun through haze.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There passed a weary time. Each throat / Was parched, and glazed each eye. / A weary time! a weary time! / How glazed each weary eye, / When looking westward, I beheld / A something in the sky.",
+          "box": {
+            "band": "top",
+            "x": 54,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "mariner3-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the rail, the Mariner stares west at a speck on the horizon; sailors slump beside him.",
+      "shot": "Medium shot at the rail.",
+      "light": "Sun low over the sea.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At first it seemed a little speck, / And then it seemed a mist; / It moved and moved, and took at last / A certain shape, I wist.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "mariner3-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner, blood at his mouth from his bitten arm, points out to sea and cries out.",
+      "shot": "Medium close shot.",
+      "light": "Light breaking through cloud.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With throats unslaked, with black lips baked, / We could nor laugh nor wail; / Through utter drought all dumb we stood! / I bit my arm, I sucked the blood,",
+          "box": {
+            "band": "top",
+            "x": 52,
+            "w": 45
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mariner",
+          "text": "A sail! a sail!",
+          "box": {
+            "x": 45,
+            "y": 30,
+            "w": 20
+          },
+          "tail": {
+            "x": 31,
+            "y": 30
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "mariner3-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A ragged ship comes straight on across a still sea, with no wind.",
+      "shot": "Wide shot.",
+      "light": "Sun behind the ship.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "See! see! (I cried) she tacks no more! / Hither to work us weal; / Without a breeze, without a tide, / She steadies with upright keel!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 32
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "mariner3-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The spectre ship crosses the sun; its bare ribs bar the light.",
+      "shot": "Wide shot.",
+      "light": "The sun seen through the hull.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And straight the Sun was flecked with bars, / (Heaven's Mother send us grace!) / As if through a dungeon-grate he peered / With broad and burning face.",
+          "box": {
+            "band": "top",
+            "x": 70,
+            "w": 28
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "mariner3-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "On the spectre ship, Death and a pale woman throw dice across a table.",
+      "shot": "Medium shot.",
+      "light": "Sun behind them.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The naked hulk alongside came, / And the twain were casting dice;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 36
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Her lips were red, her looks were free, / Her locks were yellow as gold: / Her skin was as white as leprosy, / The Night-mare LIFE-IN-DEATH was she, / Who thicks man's blood with cold.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "mariner3-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The woman rises and points across the water, triumphant; Death slumps beside the dice.",
+      "shot": "Medium shot.",
+      "light": "Sun behind them.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "lifeindeath",
+          "text": "The game is done! I've won! I've won!",
+          "box": {
+            "x": 3,
+            "y": 3,
+            "w": 32
+          },
+          "tail": {
+            "x": 68,
+            "y": 30
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Quoth she, and whistles thrice.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 32
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "mariner3-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Night falls at once; the spectre ship shoots away into the dark.",
+      "shot": "Wide shot.",
+      "light": "Last light under black sky.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Sun's rim dips; the stars rush out; / At one stride comes the dark; / With far-heard whisper, o'er the sea, / Off shot the spectre-bark.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "mariner3-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A horned moon rises with a bright star at its tip over the becalmed ship.",
+      "shot": "Wide shot.",
+      "light": "Moonlight on the water.",
+      "quietZone": "bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Till clomb above the eastern bar / The hornèd Moon, with one bright star / Within the nether tip.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "mariner3-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew turn their dying faces on the Mariner, who stands by the mast with the albatross.",
+      "shot": "Wide shot on deck.",
+      "light": "Moonlight.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One after one, by the star-dogged Moon, / Too quick for groan or sigh, / Each turned his face with a ghastly pang, / And cursed me with his eye.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "mariner3-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew lie dead across the deck; the Mariner stands alone among them.",
+      "shot": "Wide shot on deck.",
+      "light": "Moonlight.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Four times fifty living men, / (And I heard nor sigh nor groan) / With heavy thump, a lifeless lump, / They dropped down one by one.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "mariner3-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Pale souls rise from the bodies and rush past the Mariner into the night.",
+      "shot": "Wide shot on deck.",
+      "light": "Moonlight and ghostly light.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The souls did from their bodies fly, / They fled to bliss or woe! / And every soul, it passed me by, / Like the whizz of my cross-bow!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 38
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
