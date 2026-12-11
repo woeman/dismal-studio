@@ -109,7 +109,6 @@ body[data-motion="off"] .fade-up { animation: none; }
 .book { display: block; text-decoration: none; color: inherit; }
 .book-title { margin: 14px 0 0; font-family: var(--f-display); font-weight: 400; font-size: clamp(18px, 2.2vw, 21px); line-height: 1.2; letter-spacing: .03em; }
 .book-by { margin: 4px 0 0; color: var(--muted); font-size: 15.5px; font-style: italic; }
-.originals { margin-top: clamp(56px, 9vw, 88px); }
 .shelf-note { margin: -8px auto 26px; text-align: center; color: var(--muted); font-style: italic; font-size: 16px; max-width: 32em; }
 .book-blurb { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink, inherit); opacity: .86; }
 .book .cover { transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
@@ -594,44 +593,6 @@ body[data-mode="page"] .story.dragging { cursor: grabbing; }
 /* The studio mark: the opal quill, a jewel set on the stone */
 .studio-mark { width: clamp(54px, 9vw, 74px); height: auto; border-radius: 0; box-shadow: none;
   filter: drop-shadow(0 14px 22px rgba(0,0,0,.85)) drop-shadow(0 0 26px rgba(40,170,160,.22)); }
-
-/* Originals: let the cover art carry the shelf */
-.originals .cover .c-text { padding-top: 38%; background: linear-gradient(to top, rgba(0,0,0,.9) 18%, rgba(0,0,0,.55) 48%, transparent); }
-.originals .cover .c-title { font-weight: 600; font-size: clamp(20px, 3.1vw, 30px); letter-spacing: .04em; text-shadow: 0 2px 18px rgba(0,0,0,.95), 0 0 2px rgba(0,0,0,.8); }
-.originals .cover .c-series { letter-spacing: .32em; opacity: .8; }
-.originals .cover .c-author { color: var(--c-accent); text-shadow: 0 1px 8px rgba(0,0,0,.9); }
-.originals .cover::before { border-color: var(--c-accent); opacity: .55; }
-.originals .book .cover img.cover-art { transition: transform 1.2s var(--ease), filter 1.2s var(--ease); }
-.originals .book:hover img.cover-art, .originals .book:focus-visible img.cover-art { transform: scale(1.045); filter: brightness(1.08) saturate(1.06); }
-
-@media (min-width: 900px) {
-  .originals .cover .c-title { font-size: clamp(17px, 1.75vw, 23px); }
-  .originals .cover .c-series { font-size: 9px; letter-spacing: .26em; }
-  .originals .cover .c-author { font-size: 10px; letter-spacing: .16em; }
-  .originals .cover .c-text { padding: 30% 7% 12%; }
-}
-
-/* Originals layout: one featured book, a contrasting pair, then the rest */
-.originals .shelf + .shelf { margin-top: 48px; }
-.shelf-feature { grid-template-columns: 1fr !important; }
-.shelf-feature .book { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 36px; align-items: center; }
-.shelf-feature .book-title { font-size: clamp(30px, 4.2vw, 46px); margin-top: 6px; }
-.shelf-feature .book-blurb { font-size: clamp(16px, 1.7vw, 19px); max-width: 30em; }
-.feature-kicker { margin: 0; font-family: var(--f-display); text-transform: uppercase; letter-spacing: .3em; font-size: 12px; color: var(--muted); }
-.shelf-pair { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important; align-items: start; gap: 0 22px !important; max-width: 720px; margin-left: auto; margin-right: auto; }
-.pair-vs { align-self: center; padding-bottom: 90px; }
-.pair-vs span { font-family: var(--f-display); font-style: italic; letter-spacing: .2em; text-transform: uppercase; font-size: 12px; color: var(--muted); writing-mode: vertical-rl; transform: rotate(180deg); display: block; border-left: 1px solid currentColor; padding-left: 8px; }
-.shelf-pair li:first-child .cover { box-shadow: 0 20px 50px -14px rgba(180, 40, 30, .55); }
-.shelf-pair li:last-child .cover { box-shadow: 0 20px 50px -14px rgba(200, 215, 210, .4); filter: grayscale(1); }
-.shelf-pair li:first-child { text-align: right; } .shelf-pair li:last-child { text-align: left; }
-@media (min-width: 900px) { .shelf-rest { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; max-width: 880px; margin-left: auto; margin-right: auto; } }
-@media (max-width: 699px) {
-  .shelf-feature .book { grid-template-columns: 1fr; gap: 18px; text-align: center; }
-  .shelf-feature .cover { width: min(80%, 340px); margin: 0 auto; }
-  .shelf-feature .cover .c-title { font-size: clamp(20px, 6.4vw, 28px); }
-  .shelf-pair { gap: 0 10px !important; }
-  .pair-vs { padding-bottom: 120px; }
-}
 
 /* Original text: the stretch of the original text that a panel tells, folded away under it */
 .passage { margin-top: .9em; }

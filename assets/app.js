@@ -290,10 +290,9 @@
               : `<li><a class="book" href="#/c/${esc(c.slug)}">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc((c.theme && c.theme.tagline) || c.author)} · ${c.panels.length} panels</p></a></li>`).join("")}
           </ul>`).join("")}
         </section>
-        ${originalsHTML(list)}
         <footer class="shelf-foot">
           <nav><a class="btn" href="#/about">About these comics</a><button class="btn" type="button" data-open="settings">Settings</button></nav>
-          <p>${esc(STUDIO)} · Stories from the public domain, plus our own originals · Artwork made with AI</p>
+          <p>${esc(STUDIO)} · Stories from the public domain · Artwork made with AI</p>
         </footer>
       </div>`;
     bindCommon();
@@ -316,29 +315,6 @@
     });
     const cur = tabs.find((b) => b.getAttribute("aria-selected") === "true");
     if (cur) cur.parentNode.scrollLeft = cur.offsetLeft - (cur.parentNode.clientWidth - cur.offsetWidth) / 2;
-  }
-
-  /* ---------- Originals: our own illustrated novels, each read on its own page ---------- */
-  function originalsHTML(list) {
-    const books = list.originals || [];
-    if (!books.length) return "";
-    const ed = (b) => (b.editions || []).length > 1 ? "Colour and black & white" : (b.editions || [])[0] === "bw" ? "Black & white" : "Colour";
-    return `
-        <section aria-labelledby="originals-label" class="originals fade-up" style="animation-delay:.2s">
-          <div class="rule shelf-label" id="originals-label"><span>${esc(list.originalsTitle || "Originals")}</span></div>
-          ${list.originalsIntro ? `<p class="shelf-note">${esc(list.originalsIntro)}</p>` : ""}
-          ${(() => {
-            const card = (b, cls = "") => {
-              const c = { slug: b.slug, dir: `originals/${esc(b.slug)}`, cover: "cover.webp", coverSmall: "cover-600.webp", title: b.title, work: "Dismal Originals", author: b.tagline,
-                theme: { motif: "", fonts: { title: b.font }, colours: { bg: "#0d0b09", bg2: "#1a1612", ink: "#f2ead8", accent: b.accent || "#c9a24a" } } };
-              return `<li class="${cls}"><a class="book original" href="originals/${esc(b.slug)}/">${coverHTML(c, cls === "feature")}<div class="book-text">${cls === "feature" ? '<p class="feature-kicker">Featured, reluctantly</p>' : ""}<h2 class="book-title">${esc(b.title)}</h2><p class="book-blurb">${esc(b.blurb)}</p><p class="book-by">${ed(b)}</p></div></a></li>`;
-            };
-            const feat = books.filter((b) => b.layout === "feature"), pair = books.filter((b) => b.layout === "pair"), rest = books.filter((b) => !b.layout);
-            return `${feat.length ? `<ul class="shelf shelf-feature">${feat.map((b) => card(b, "feature")).join("")}</ul>` : ""}
-          ${pair.length ? `<ul class="shelf shelf-pair">${pair.map((b) => card(b)).join('<li class="pair-vs" aria-hidden="true"><span>versus</span></li>')}</ul>` : ""}
-          <ul class="shelf shelf-rest">${rest.map((b) => card(b)).join("")}</ul>`;
-          })()}
-        </section>`;
   }
 
   /* ---------- Title page ---------- */
@@ -848,8 +824,6 @@
         <p class="lead">${esc(STUDIO)} adapts great stories that are in the public domain, so they belong to everyone.</p>
         <h2>The stories</h2>
         <ul class="credits">${items.map((c) => `<li><b>${esc(c.title)}</b><span>${esc(c.series)}, by ${esc(c.author)}</span><span>${esc(c.source)}</span></li>`).join("")}</ul>
-        ${(list.originals || []).length ? `<h2>The originals</h2>
-        <p>The Originals shelf holds illustrated novels of our own: ${list.originals.map((b) => `<i>${esc(b.title)}</i>`).join(", ")}. Their people, places and authors are invented. Where a character or a byline is written in homage to a real writer or thinker, the book says so, and none of the dialogue is quoted from them.</p>` : ""}
         <h2>The artwork</h2>
         <p>The artwork is AI-generated. Each panel is made from a written art brief, then chosen, checked and placed by hand. The words are not part of the pictures: they are set in type over the art, so they stay sharp at any size and can be read aloud by a screen reader.</p>
         <h2>The words</h2>
