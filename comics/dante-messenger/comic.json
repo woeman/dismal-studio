@@ -1,0 +1,552 @@
+{
+  "slug": "dante-messenger",
+  "title": "The Messenger from Heaven",
+  "series": "Inferno, Canto IX",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-messenger",
+  "blurb": "Shut out of Dis, Virgil waits for help while the three Furies shriek from the tower and call for Medusa. Then a messenger from Heaven crosses the Styx on foot, opens the gate with a little rod, and the poets walk in among the burning tombs.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto IX",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante9-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, pale with fear, watches Virgil turn back from the shut gate of Dis.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "That hue which cowardice brought out on me, / Beholding my Conductor backward turn, / Sooner repressed within him his new colour.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He stopped attentive, like a man who listens, / Because the eye could not conduct him far / Through the black air, and through the heavy fog.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "That hue which cowardice brought out on me,\nBeholding my Conductor backward turn,\nSooner repressed within him his new colour.\n\nHe stopped attentive, like a man who listens,\nBecause the eye could not conduct him far\nThrough the black air, and through the heavy fog.\n\n\"Still it behoveth us to win the fight,\"\nBegan he; \"Else. . .Such offered us herself. . .\nO how I long that some one here arrive!\"\n\nWell I perceived, as soon as the beginning\nHe covered up with what came afterward,\nThat they were words quite different from the first;\n\nBut none the less his saying gave me fear,\nBecause I carried out the broken phrase,\nPerhaps to a worse meaning than he had.\n\n\"Into this bottom of the doleful conch\nDoth any e'er descend from the first grade,\nWhich for its pain has only hope cut off?\"\n\nThis question put I; and he answered me:\n\"Seldom it comes to pass that one of us\nMaketh the journey upon which I go."
+    },
+    {
+      "id": "p02",
+      "file": "dante9-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil grips Dante's arm and points up; far off a pale figure stands in the rocks.",
+      "shot": "Medium shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“True is it, once before I here below / Was conjured by that pitiless Erictho, / Who summoned back the shades unto their bodies.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“That is the lowest region and the darkest, / And farthest from the heaven which circles all. / Well know I the way; therefore be reassured.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "True is it, once before I here below\nWas conjured by that pitiless Erictho,\nWho summoned back the shades unto their bodies.\n\nNaked of me short while the flesh had been,\nBefore within that wall she made me enter,\nTo bring a spirit from the circle of Judas;\n\nThat is the lowest region and the darkest,\nAnd farthest from the heaven which circles all.\nWell know I the way; therefore be reassured.\n\nThis fen, which a prodigious stench exhales,\nEncompasses about the city dolent,\nWhere now we cannot enter without anger."
+    },
+    {
+      "id": "p03",
+      "file": "dante9-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Three Furies rise on top of the burning tower; Dante and Virgil are small below.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Because mine eye had altogether drawn me / Tow'rds the high tower with the red-flaming summit, / Where in a moment saw I swift uprisen",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The three infernal Furies stained with blood, / Who had the limbs of women and their mien,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "And more he said, but not in mind I have it;\nBecause mine eye had altogether drawn me\nTow'rds the high tower with the red-flaming summit,\n\nWhere in a moment saw I swift uprisen\nThe three infernal Furies stained with blood,\nWho had the limbs of women and their mien,"
+    },
+    {
+      "id": "p04",
+      "file": "dante9-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The three Furies, hair of green snakes, tear at their breasts on the battlements.",
+      "shot": "Close shot.",
+      "light": "Fire behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And with the greenest hydras were begirt; / Small serpents and cerastes were their tresses, / Wherewith their horrid temples were entwined.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Each one her breast was rending with her nails; / They beat them with their palms, and cried so loud, / That I for dread pressed close unto the Poet.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "And with the greenest hydras were begirt;\nSmall serpents and cerastes were their tresses,\nWherewith their horrid temples were entwined.\n\nAnd he who well the handmaids of the Queen\nOf everlasting lamentation knew,\nSaid unto me: \"Behold the fierce Erinnys.\n\nThis is Megaera, on the left-hand side;\nShe who is weeping on the right, Alecto;\nTisiphone is between;\" and then was silent.\n\nEach one her breast was rending with her nails;\nThey beat them with their palms, and cried so loud,\nThat I for dread pressed close unto the Poet."
+    },
+    {
+      "id": "p05",
+      "file": "dante9-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The face of Medusa looms in the smoke above the tower.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Medusa come, so we to stone will change him!” / All shouted looking down; “in evil hour / Avenged we not on Theseus his assault!”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "\"Medusa come, so we to stone will change him!\"\nAll shouted looking down; \"in evil hour\nAvenged we not on Theseus his assault!"
+    },
+    {
+      "id": "p06",
+      "file": "dante9-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil turns Dante round and covers his eyes with his own hands.",
+      "shot": "Medium shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Turn thyself round, and keep thine eyes close shut, / For if the Gorgon appear, and thou shouldst see it, / No more returning upward would there be.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus said the Master; and he turned me round / Himself, and trusted not unto my hands / So far as not to blind me with his own.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "\"Turn thyself round, and keep thine eyes close shut,\nFor if the Gorgon appear, and thou shouldst see it,\nNo more returning upward would there be.\"\n\nThus said the Master; and he turned me round\nHimself, and trusted not unto my hands\nSo far as not to blind me with his own.\n\nO ye who have undistempered intellects,\nObserve the doctrine that conceals itself\nBeneath the veil of the mysterious verses!"
+    },
+    {
+      "id": "p07",
+      "file": "dante9-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A blast of light and wind tears across the marsh, scattering the souls.",
+      "shot": "Wide shot.",
+      "light": "Golden light in storm.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And now there came across the turbid waves / The clangour of a sound with terror fraught, / Because of which both of the margins trembled;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even as the frogs before the hostile serpent / Across the water scatter all abroad, / Until each one is huddled in the earth.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "And now there came across the turbid waves\nThe clangour of a sound with terror fraught,\nBecause of which both of the margins trembled;\n\nNot otherwise it was than of a wind\nImpetuous on account of adverse heats,\nThat smites the forest, and, without restraint,\n\nThe branches rends, beats down, and bears away;\nRight onward, laden with dust, it goes superb,\nAnd puts to flight the wild beasts and the shepherds.\n\nMine eyes he loosed, and said: \"Direct the nerve\nOf vision now along that ancient foam,\nThere yonder where that smoke is most intense.\"\n\nEven as the frogs before the hostile serpent\nAcross the water scatter all abroad,\nUntil each one is huddled in the earth."
+    },
+    {
+      "id": "p08",
+      "file": "dante9-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "An angel in white walks across the Styx, souls fleeing in the water around him.",
+      "shot": "Wide shot.",
+      "light": "Holy light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "More than a thousand ruined souls I saw, / Thus fleeing from before one who on foot / Was passing o'er the Styx with soles unwet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "From off his face he fanned that unctuous air, / Waving his left hand oft in front of him, / And only with that anguish seemed he weary.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "More than a thousand ruined souls I saw,\nThus fleeing from before one who on foot\nWas passing o'er the Styx with soles unwet.\n\nFrom off his face he fanned that unctuous air,\nWaving his left hand oft in front of him,\nAnd only with that anguish seemed he weary.\n\nWell I perceived one sent from Heaven was he,\nAnd to the Master turned; and he made sign\nThat I should quiet stand, and bow before him."
+    },
+    {
+      "id": "p09",
+      "file": "dante9-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The angel touches the gate with a little rod and it bursts open; Dante and Virgil watch.",
+      "shot": "Wide shot.",
+      "light": "Holy light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ah! how disdainful he appeared to me! / He reached the gate, and with a little rod / He opened it, for there was no resistance.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“O banished out of Heaven, people despised!” / Thus he began upon the horrid threshold; / “Whence is this arrogance within you couched?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "Ah! how disdainful he appeared to me!\nHe reached the gate, and with a little rod\nHe opened it, for there was no resistance.\n\n\"O banished out of Heaven, people despised!\"\nThus he began upon the horrid threshold;\n\"Whence is this arrogance within you couched?\n\nWherefore recalcitrate against that will,\nFrom which the end can never be cut off,\nAnd which has many times increased your pain?\n\nWhat helpeth it to butt against the fates?\nYour Cerberus, if you remember well,\nFor that still bears his chin and gullet peeled."
+    },
+    {
+      "id": "p10",
+      "file": "dante9-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The angel walks back over the bridge; the poets head for the open gate.",
+      "shot": "Wide shot.",
+      "light": "Red fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then he returned along the miry road, / And spake no word to us, but had the look / Of one whom other care constrains and goads",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And we our feet directed tow'rds the city, / After those holy words all confident.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "Then he returned along the miry road,\nAnd spake no word to us, but had the look\nOf one whom other care constrains and goads\n\nThan that of him who in his presence is;\nAnd we our feet directed tow'rds the city,\nAfter those holy words all confident.\n\nWithin we entered without any contest;\nAnd I, who inclination had to see\nWhat the condition such a fortress holds,"
+    },
+    {
+      "id": "p11",
+      "file": "dante9-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Inside the gate: a plain of open tombs with fire burning in each.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Soon as I was within, cast round mine eye, / And see on every hand an ample plain, / Full of distress and torment terrible.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For flames between the sepulchres were scattered, / By which they so intensely heated were, / That iron more so asks not any art.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "Soon as I was within, cast round mine eye,\nAnd see on every hand an ample plain,\nFull of distress and torment terrible.\n\nEven as at Arles, where stagnant grows the Rhone,\nEven as at Pola near to the Quarnaro,\nThat shuts in Italy and bathes its borders,\n\nThe sepulchres make all the place uneven;\nSo likewise did they there on every side,\nSaving that there the manner was more bitter;\n\nFor flames between the sepulchres were scattered,\nBy which they so intensely heated were,\nThat iron more so asks not any art.\n\nAll of their coverings uplifted were,\nAnd from them issued forth such dire laments,\nSooth seemed they of the wretched and tormented."
+    },
+    {
+      "id": "p12",
+      "file": "dante9-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante and Virgil walk between the burning tombs; Virgil gestures at them.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I: “My Master, what are all those people / Who, having sepulture within those tombs, / Make themselves audible by doleful sighs?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And he to me: “Here are the Heresiarchs, / With their disciples of all sects, and much / More than thou thinkest laden are the tombs.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "And I: \"My Master, what are all those people\nWho, having sepulture within those tombs,\nMake themselves audible by doleful sighs?\"\n\nAnd he to me: \"Here are the Heresiarchs,\nWith their disciples of all sects, and much\nMore than thou thinkest laden are the tombs.\n\nHere like together with its like is buried;\nAnd more and less the monuments are heated.\"\nAnd when he to the right had turned, we passed\n\nBetween the torments and high parapets."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}

@@ -1,0 +1,464 @@
+{
+  "slug": "odyssey-sirens",
+  "title": "The Sirens",
+  "series": "The Odyssey, Book XII",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "circe": "Circe"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-sirens",
+  "blurb": "Circe warns Odysseus of the Sirens, whose song draws sailors to their deaths. He stops his crew's ears with wax and has himself lashed to the mast, so that he alone can hear them sing.",
+  "work": "The Odyssey",
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Wax",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Song",
+      "start": "p06"
+    }
+  ],
+  "ambient": null,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "sirens-p01.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Circe points out to sea and gives Odysseus a lump of wax.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘First you will come to the Sirens who enchant all who come near them.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Stop your men’s ears with wax that none of them may hear; but if you like you can listen yourself.’",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "\"'So far so good,' said she, when I had ended my story, 'and now pay attention to what I am about to tell you—heaven itself, indeed, will recall it to your recollection. First you will come to the Sirens who enchant all who come near them. If any one unwarily draws in too close and hears the singing of the Sirens, his wife and children will never welcome him home again, for they sit in a green field and warble him to death with the sweetness of their song. There is a great heap of dead men's bones lying all around, with the flesh still rotting off them. Therefore pass these Sirens by, and stop your men's ears with wax that none of them may hear; but if you like you can listen yourself, for you may get the men to bind you as you stand upright on a cross piece half way up the mast, and they must lash the rope's ends to the mast itself, that you may have the pleasure of listening. If you beg and pray the men to unloose you, then they must bind you faster.\n\n\"Then, being much troubled in mind, I said to my men, 'My friends, it is not right that one or two of us alone should know the prophecies that Circe has made me, I will therefore tell you about them, so that whether we live or die we may do so with our eyes open. First she said we were to keep clear of the Sirens, who sit and sing most beautifully in a field of flowers; but she said I might hear them myself so long as no one else did. Therefore, take me and bind me to the crosspiece half way up the mast; bind me as I stand upright, with a bond so fast that I cannot possibly break away, and lash the rope's ends to the mast itself. If I beg and pray you to set me free, then bind me more tightly still.'"
+    },
+    {
+      "id": "p02",
+      "file": "sirens-p02.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The ship lies on a glassy sea, its reflection perfect below it.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I had hardly finished telling everything to the men before we reached the island of the two Sirens, for the wind had been very favourable.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then all of a sudden it fell dead calm; there was not a breath of wind nor a ripple upon the water.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "\"I had hardly finished telling everything to the men before we reached the island of the two Sirens, for the wind had been very favourable. Then all of a sudden it fell dead calm; there was not a breath of wind nor a ripple upon the water, so the men furled the sails and stowed them; then taking to their oars they whitened the water with the foam they raised in rowing. Meanwhile I took a large wheel of wax and cut it up small with my sword."
+    },
+    {
+      "id": "p03",
+      "file": "sirens-p03.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus kneels on deck kneading a lump of wax, a bowl of honeycomb beside him.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I kneaded the wax in my strong hands till it became soft, which it soon did between the kneading and the rays of the sun-god son of Hyperion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "Then I kneaded the wax in my strong hands till it became soft, which it soon did between the kneading and the rays of the sun-god son of Hyperion."
+    },
+    {
+      "id": "p04",
+      "file": "sirens-p04.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus presses wax into a sailor's ear.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I stopped the ears of all my men,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "Then I stopped the ears of all my men,"
+    },
+    {
+      "id": "p05",
+      "file": "sirens-p05.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Two sailors lash Odysseus to the mast.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "and they bound me hands and feet to the mast as I stood upright on the cross piece; but they went on rowing themselves.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "and they bound me hands and feet to the mast as I stood upright on the cross piece; but they went on rowing themselves."
+    },
+    {
+      "id": "p06",
+      "file": "sirens-p06.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The Sirens' meadow: poppies and white flowers growing over skulls and bones.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When we had got within earshot of the land, and the ship was going at a good rate, the Sirens saw that we were getting in shore and began with their singing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "When we had got within earshot of the land, and the ship was going at a good rate, the Sirens saw that we were getting in shore and began with their singing."
+    },
+    {
+      "id": "p07",
+      "file": "sirens-p07.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Two Sirens, bird-bodied with women's heads, sing from the rocks.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Come here,’ they sang, ‘renowned Odysseus, honour to the Achaean name, and listen to our two voices.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘We know all the ills that the gods laid upon the Argives and Trojans before Troy, and can tell you everything that is going to happen over the whole world.’",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "\"'Come here,' they sang, 'renowned Odysseus, honour to the Achaean name, and listen to our two voices. No one ever sailed past us without staying to hear the enchanting sweetness of our song—and he who listens will go on his way not only charmed, but wiser, for we know all the ills that the gods laid upon the Argives and Trojans before Troy, and can tell you everything that is going to happen over the whole world.'"
+    },
+    {
+      "id": "p08",
+      "file": "sirens-p08.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus strains against the ropes, reaching towards the song; a deafened rower pulls on.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They sang these words most musically, and as I longed to hear them further I made signs by frowning to my men that they should set me free;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "\"They sang these words most musically, and as I longed to hear them further I made signs by frowning to my men that they should set me free;"
+    },
+    {
+      "id": "p09",
+      "file": "sirens-p09.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Two sailors haul the ropes tighter round Odysseus at the mast.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "but they quickened their stroke, and Eurylochus and Perimedes bound me with still stronger bonds",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "but they quickened their stroke, and Eurylochus and Perimedes bound me with still stronger bonds"
+    },
+    {
+      "id": "p10",
+      "file": "sirens-p10.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The rowers bend hard to their oars.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "sirens-p11.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The ship is small on a wide sea, the Sirens' island far behind.",
+      "shot": "Very wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "till we had got out of hearing of the Sirens’ voices.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "till we had got out of hearing of the Sirens' voices."
+    },
+    {
+      "id": "p12",
+      "file": "sirens-p12.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The crew untie Odysseus and pull the wax from their ears.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then my men took the wax from their ears and unbound me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "Then my men took the wax from their ears and unbound me."
+    }
+  ],
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp",
+  "sampler": true
+}
