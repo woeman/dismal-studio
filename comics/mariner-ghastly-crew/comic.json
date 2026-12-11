@@ -1,0 +1,509 @@
+{
+  "slug": "mariner-ghastly-crew",
+  "title": "The Ghastly Crew",
+  "series": "The Rime of the Ancient Mariner, Part V",
+  "author": "Samuel Taylor Coleridge",
+  "source": "Coleridge's text, as published in his lifetime",
+  "style": "Luminous, storm-tossed seascapes",
+  "speakers": {
+    "mariner": "The Mariner"
+  },
+  "voices": {
+    "narrator": "The Mariner, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/mariner-ghastly-crew",
+  "blurb": "Sleep, then rain. The dead crew rise to work the ropes, a troop of spirits sings round the mast, and something nine fathoms down drives the ship along.",
+  "work": "The Rime of the Ancient Mariner",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "wash",
+    "colours": {
+      "bg": "#081216",
+      "bg2": "#14262b",
+      "ink": "#e6ecea",
+      "muted": "#8fa5a3",
+      "accent": "#d9a35a",
+      "captionBg": "#f1e9d6",
+      "captionInk": "#1d2426",
+      "captionEdge": "#3b4a4c",
+      "bubbleBg": "#fbf8f0",
+      "bubbleInk": "#151b1d",
+      "bubbleEdge": "#1d2426",
+      "panelBg": "#18292d"
+    },
+    "fonts": {
+      "title": "Cormorant Garamond",
+      "caption": "Cormorant Garamond",
+      "speech": "Alegreya",
+      "inscription": "Cormorant Garamond",
+      "sfx": "Cormorant Garamond"
+    },
+    "tagline": "Luminous, storm-tossed seas",
+    "motif": "moon"
+  },
+  "parts": [
+    {
+      "title": "Part V",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "mariner5-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner sleeps against a coil of rope on deck under a crescent moon; dead sailors lie beyond.",
+      "shot": "Low wide shot of the deck.",
+      "light": "Moonlight.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Oh sleep! it is a gentle thing, / Beloved from pole to pole! / To Mary Queen the praise be given! / She sent the gentle sleep from Heaven, / That slid into my soul.",
+          "box": {
+            "band": "top",
+            "x": 50,
+            "w": 47
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "mariner5-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner kneels in the rain among overflowing buckets, face and hands raised.",
+      "shot": "Medium wide shot.",
+      "light": "Rain and a shaft of light.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The silly buckets on the deck, / That had so long remained, / I dreamt that they were filled with dew; / And when I awoke, it rained.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 30
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My lips were wet, my throat was cold, / My garments all were dank; / Sure I had drunken in my dreams, / And still my body drank.",
+          "box": {
+            "band": "bottom",
+            "x": 66,
+            "w": 32
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "mariner5-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner staggers across the deck as wind-streaks whip through the rigging and the thin sails.",
+      "shot": "Wide shot of the deck.",
+      "light": "Storm light.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I moved, and could not feel my limbs: / I was so light—almost / I thought that I had died in sleep, / And was a blessed ghost.",
+          "box": {
+            "band": "top",
+            "x": 50,
+            "w": 47
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And soon I heard a roaring wind: / It did not come anear; / But with its sound it shook the sails, / That were so thin and sere.",
+          "box": {
+            "band": "bottom",
+            "x": 55,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "mariner5-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Lightning pours from a split black cloud on to the sea beside the ship.",
+      "shot": "Very wide seascape.",
+      "light": "Lightning.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The thick black cloud was cleft, and still / The Moon was at its side: / Like waters shot from some high crag, / The lightning fell with never a jag, / A river steep and wide.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The loud wind never reached the ship, / Yet now the ship moved on! / Beneath the lightning and the Moon / The dead men gave a groan.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "mariner5-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The dead sailors rise stiffly from the deck, blank-eyed, as the Mariner shrinks back.",
+      "shot": "Wide shot of the deck.",
+      "light": "Storm light.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They groaned, they stirred, they all uprose, / Nor spake, nor moved their eyes; / It had been strange, even in a dream, / To have seen those dead men rise.",
+          "box": {
+            "band": "top",
+            "x": 30,
+            "w": 66
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "mariner5-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner hauls a rope beside his dead nephew while dead men climb the rigging.",
+      "shot": "Medium wide shot.",
+      "light": "Grey dawn.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The mariners all 'gan work the ropes, / Where they were wont to do: / They raised their limbs like lifeless tools— / We were a ghastly crew.",
+          "box": {
+            "band": "top",
+            "x": 48,
+            "w": 34
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The body of my brother's son, / Stood by me, knee to knee: / The body and I pulled at one rope, / But he said nought to me.",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "mariner5-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At dawn the dead lie down again and bright spirits rise from them round the mast; the Mariner watches.",
+      "shot": "Wide shot of the deck.",
+      "light": "Sunrise.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For when it dawned—they dropped their arms, / And clustered round the mast; / Sweet sounds rose slowly through their mouths, / And from their bodies passed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 24
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "mariner5-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A choir of winged spirits sings round the mast and over the bow.",
+      "shot": "Wide shot.",
+      "light": "Sun shafts.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Around, around, flew each sweet sound, / Then darted to the Sun; / Slowly the sounds came back again, / Now mixed, now one by one.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And now 'twas like all instruments, / Now like a lonely flute; / And now it is an angel's song, / That makes the Heavens be mute.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 34
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "mariner5-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship glides alone over a flat, bright sea.",
+      "shot": "Wide seascape.",
+      "light": "Noon haze.",
+      "quietZone": "top-right and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It ceased; yet still the sails made on / A pleasant noise till noon, / A noise like of a hidden brook / In the leafy month of June, / That to the sleeping woods all night / Singeth a quiet tune.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Till noon we quietly sailed on, / Yet never a breeze did breathe: / Slowly and smoothly went the ship, / Moved onward from beneath.",
+          "box": {
+            "band": "bottom",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "mariner5-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Below the waterline a hooded white spirit pushes the ship's keel along.",
+      "shot": "Split above and below water.",
+      "light": "Light from above.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Under the keel nine fathom deep, / From the land of mist and snow, / The spirit slid: and it was he / That made the ship to go.",
+          "box": {
+            "band": "top",
+            "x": 62,
+            "w": 36
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The sails at noon left off their tune, / And the ship stood still also.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "mariner5-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship lurches and the Mariner is flung flat on the deck.",
+      "shot": "Wide shot of the deck.",
+      "light": "Storm light and spray.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then like a pawing horse let go, / She made a sudden bound: / It flung the blood into my head, / And I fell down in a swound.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "mariner5-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Two spirits, one dark and one shining, hover over the Mariner as he lies senseless.",
+      "shot": "Wide shot of the deck.",
+      "light": "Starlight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Is it he?” quoth one, “Is this the man? / By him who died on cross, / With his cruel bow he laid full low, / The harmless Albatross.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 35
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The other was a softer voice, / As soft as honey-dew: / Quoth he, “The man hath penance done, / And penance more will do.”",
+          "box": {
+            "band": "bottom",
+            "x": 50,
+            "w": 48
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
