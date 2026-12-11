@@ -1,0 +1,506 @@
+{
+  "slug": "odyssey-scylla",
+  "title": "Scylla and Charybdis",
+  "series": "The Odyssey, Book XII",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "circe": "Circe"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-scylla",
+  "blurb": "Circe warns of two rocks: the six-headed Scylla on one, the whirlpool Charybdis under the other. Odysseus steers close to Scylla and loses six men. Later, shipwrecked and alone, he drifts back to the whirlpool and hangs from a fig tree to survive it.",
+  "work": "The Odyssey",
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. Scylla",
+      "start": "p01"
+    },
+    {
+      "title": "II. Charybdis",
+      "start": "p08"
+    }
+  ],
+  "ambient": null,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "scylla-p01.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "A ship rows through a narrow strait between a towering cliff with a cave and a low rock with a fig tree above a whirlpool.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Of these two rocks the one reaches heaven and its peak is lost in a dark cloud.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘You will find the other rock lie lower, but they are so close together that there is not more than a bow-shot between them.’",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "\"'Of these two rocks the one reaches heaven and its peak is lost in a dark cloud. This never leaves it, so that the top is never clear not even in summer and early autumn. No man though he had twenty hands and twenty feet could get a foothold on it and climb it, for it runs sheer up, as smooth as though it had been polished. In the middle of it there is a large cavern, looking West and turned towards Erebus; you must take your ship this way, but the cave is so high up that not even the stoutest archer could send an arrow into it. Inside it Scylla sits and yelps with a voice that you might take to be that of a young hound, but in truth she is a dreadful monster and no one—not even a god—could face her without being terror-struck. She has twelve mis-shapen feet, and six necks of the most prodigious length; and at the end of each neck she has a frightful head with three rows of teeth in each, all set very close together, so that they would crunch any one to death in a moment, and she sits deep within her shady cell thrusting out her heads and peering all round the rock, fishing for dolphins or dogfish or any larger monster that she can catch, of the thousands with which Amphitrite teems. No ship ever yet got past her without losing some men, for she shoots out all her heads at once, and carries off a man in each mouth."
+    },
+    {
+      "id": "p02",
+      "file": "scylla-p02.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The whirlpool of Charybdis spins beneath a fig tree on the rock.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘A large fig tree in full leaf grows upon it, and under it lies the sucking whirlpool of Charybdis.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘Three times in the day does she vomit forth her waters, and three times she sucks them down again.’",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "\"'You will find the other rock lie lower, but they are so close together that there is not more than a bow-shot between them. [A large fig tree in full leaf grows upon it], and under it lies the sucking whirlpool of Charybdis. Three times in the day does she vomit forth her waters, and three times she sucks them down again; see that you be not there when she is sucking, for if you are, Poseidon himself could not save you;"
+    },
+    {
+      "id": "p03",
+      "file": "scylla-p03.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The ship rows close under the cliff and its dark cave.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "‘You must hug the Scylla side and drive ship by as fast as you can, for you had better lose six men than your whole crew.’",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "you must hug the Scylla side and drive ship by as fast as you can, for you had better lose six men than your whole crew.'"
+    },
+    {
+      "id": "p04",
+      "file": "scylla-p04.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus straps on his breastplate in the bows, two spears ready; a ghostly Circe raises a hand to stop him.",
+      "shot": "Medium shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In one thing only did I disobey Circe’s strict instructions—I put on my armour.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then seizing two strong spears I took my stand on the ship’s bows, for it was there that I expected first to see the monster of the rock.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "\"So they did as I told them; but I said nothing about the awful monster Scylla, for I knew the men would not go on rowing if I did, but would huddle together in the hold. In one thing only did I disobey Circe's strict instructions—I put on my armour. Then seizing two strong spears I took my stand on the ship's bows, for it was there that I expected first to see the monster of the rock, who was to do my men so much harm; but I could not make her out anywhere, though I strained my eyes with looking the gloomy rock all over and over."
+    },
+    {
+      "id": "p05",
+      "file": "scylla-p05.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Six long necks with dogs' heads shoot from the cave down at the ship.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then we entered the Straits in great fear of mind, for on the one hand was Scylla, and on the other dread Charybdis kept sucking up the salt water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Scylla pounced down suddenly upon us and snatched up my six best men.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "\"Then we entered the Straits in great fear of mind, for on the one hand was Scylla, and on the other dread Charybdis kept sucking up the salt water. As she vomited it up, it was like the water in a cauldron when it is boiling over upon a great fire, and the spray reached the top of the rocks on either side. When she began to suck again, we could see the water all inside whirling round and round, and it made a deafening sound as it broke against the rocks. We could see the bottom of the whirlpool all black with sand and mud, and the men were at their wits ends for fear. While we were taken up with this, and were expecting each moment to be our last, Scylla pounced down suddenly upon us and snatched up my six best men."
+    },
+    {
+      "id": "p06",
+      "file": "scylla-p06.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Six men are carried high into the air in the monster's jaws, the ship small below.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In a moment I saw their hands and feet ever so high above me, struggling in the air as Scylla was carrying them off, and I heard them call out my name in one last despairing cry.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This was the most sickening sight that I saw throughout all my voyages.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "I was looking at once after both ship and men, and in a moment I saw their hands and feet ever so high above me, struggling in the air as Scylla was carrying them off, and I heard them call out my name in one last despairing cry. As a fisherman, seated, spear in hand, upon some jutting rock throws bait into the water to deceive the poor little fishes, and spears them with the ox's horn with which his spear is shod, throwing them gasping on to the land as he catches them one by one—even so did Scylla land these panting creatures on her rock and munch them up at the mouth of her den, while they screamed and stretched out their hands to me in their mortal agony. This was the most sickening sight that I saw throughout all my voyages."
+    },
+    {
+      "id": "p07",
+      "file": "scylla-p07.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "The ship rows on hard, Odysseus at the stern, the rocks behind.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When we had passed the Wandering rocks, with Scylla and terrible Charybdis, we reached the noble island of the sun-god.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "\"When we had passed the [Wandering] rocks, with Scylla and terrible Charybdis, we reached the noble island of the sun-god, where were the goodly cattle and sheep belonging to the sun Hyperion."
+    },
+    {
+      "id": "p08",
+      "file": "scylla-p08.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Later: Odysseus alone, astride a lashed mast and keel, drifting on the sea.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With this I lashed the mast and keel together, and getting astride of them was carried wherever the winds chose to take me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was borne along by the waves all night, and by sunrise had reached the rock of Scylla, and the whirlpool.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "\"I stuck to the ship till the sea knocked her sides from her keel (which drifted about by itself) and struck the mast out of her in the direction of the keel; but there was a backstay of stout ox-thong still hanging about it, and with this I lashed the mast and keel together, and getting astride of them was carried wherever the winds chose to take me."
+    },
+    {
+      "id": "p09",
+      "file": "scylla-p09.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Thrown up by the whirlpool, Odysseus reaches for the fig tree.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She was then sucking down the salt sea water, but I was carried aloft toward the fig tree, which I caught hold of and clung on to like a bat.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "\"[The gale from the West had now spent its force, and the wind got into the South again, which frightened me lest I should be taken back to the terrible whirlpool of Charybdis. This indeed was what actually happened, for I was borne along by the waves all night, and by sunrise had reached the rock of Scylla, and the whirlpool. She was then sucking down the salt sea water, but I was carried aloft toward the fig tree, which I caught hold of and clung on to like a bat. I could not plant my feet anywhere so as to stand securely, for the roots were a long way off and the boughs that overshadowed the whole pool were too high, too vast, and too far apart for me to reach them;"
+    },
+    {
+      "id": "p10",
+      "file": "scylla-p10.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus hangs from a branch of the fig tree over the whirlpool.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So I hung patiently on, waiting till the pool should discharge my mast and raft again—and a very long while it seemed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "so I hung patiently on, waiting till the pool should discharge my mast and raft again—and a very long while it seemed. A jury-man is not more glad to get home to supper, after having been long detained in court by troublesome cases, than I was to see my raft beginning to work its way out of the whirlpool again."
+    },
+    {
+      "id": "p11",
+      "file": "scylla-p11.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus drops from the tree towards his raft as the whirlpool spits it out.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At last I let go with my hands and feet, and fell heavily into the sea, hard by my raft on to which I then got, and began to row with my hands.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "At last I let go with my hands and feet, and fell heavily into the sea, hard by my raft on to which I then got, and began to row with my hands. As for Scylla, the father of gods and men would not let her get further sight of me—otherwise I should have certainly been lost.]"
+    },
+    {
+      "id": "p12",
+      "file": "scylla-p12.png",
+      "shape": "wide",
+      "aspect": "1:1",
+      "see": "Odysseus lies exhausted on his raft on a calm sea.",
+      "shot": "Wide shot.",
+      "light": "Flat black ground.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Hence I was carried along for nine days till on the tenth night the gods stranded me on the Ogygian island, where dwells the great and powerful goddess Calypso.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 60
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1600,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "\"Hence I was carried along for nine days till on the tenth night the gods stranded me on the Ogygian island, where dwells the great and powerful goddess Calypso."
+    }
+  ],
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp",
+  "sampler": true
+}
