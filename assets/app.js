@@ -520,27 +520,57 @@
         const dist = Math.hypot((tx - cx) / rx, (ty - cy) / ry);
         if (dist < 1.05) return;
         const spread = clamp(.32 * (Math.min(rx, ry) / Math.max(rx, ry)) + .12, .14, .34);
-        const pt = (a, k) => [cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k];
+        const box = el.classList.contains("tall");
+        const kf = (a) => box ? Math.min(1 / Math.max(Math.abs(Math.cos(a)), Math.abs(Math.sin(a))), 1.25) : 1;
+        const pt = (a, k) => [cx + Math.cos(a) * rx * k * kf(a), cy + Math.sin(a) * ry * k * kf(a)];
         const [x1, y1] = pt(ang - spread, .985), [x2, y2] = pt(ang + spread, .985);
+        const [o1x, o1y] = pt(ang - spread, 1.015), [o2x, o2y] = pt(ang + spread, 1.015);
         const [i1x, i1y] = pt(ang - spread * .8, .86), [i2x, i2y] = pt(ang + spread * .8, .86);
         const bend = .22;
         const mx = (x1 + tx) / 2 + (ty - y1) * bend * .3, my = (y1 + ty) / 2 - (tx - x1) * bend * .3;
         const nx = (x2 + tx) / 2 + (ty - y2) * bend * .3, ny = (y2 + ty) / 2 - (tx - x2) * bend * .3;
         const i = el.style.getPropertyValue("--i");
         u += `<path style="--i:${i}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Q${nx.toFixed(1)} ${ny.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)} Z"/>`;
-        o += `<path style="--i:${i}" d="M${i1x.toFixed(1)} ${i1y.toFixed(1)} L${x1.toFixed(1)} ${y1.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Q${nx.toFixed(1)} ${ny.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)} L${i2x.toFixed(1)} ${i2y.toFixed(1)} Z" transform="translate(0 0)"/>`;
+        o += `<path style="--i:${i}" d="M${i1x.toFixed(1)} ${i1y.toFixed(1)} L${o1x.toFixed(1)} ${o1y.toFixed(1)} L${o2x.toFixed(1)} ${o2y.toFixed(1)} L${i2x.toFixed(1)} ${i2y.toFixed(1)} Z"/>`;
       });
       under.innerHTML = u; over.innerHTML = o;
     }
-    /* Keep bubbles from sitting on top of each other when text is large */
+    /* Fit the bubbles. An oval too tall for its words is widened, or squared off if it still is.
+       No bubble may sit on another: later ones move down, in reading order. If that runs them
+       off the bottom of the panel, the speech text steps down in size until they fit. */
     function separate(fig) {
+      const ov = fig.querySelector(".overlay");
       const bubbles = $$(".bubble", fig);
-      bubbles.forEach((b) => (b.style.marginTop = "0px"));
-      for (let i = 1; i < bubbles.length; i++) {
-        const a = bubbles[i - 1], b = bubbles[i];
-        const overlapX = !(a.offsetLeft + a.offsetWidth < b.offsetLeft || b.offsetLeft + b.offsetWidth < a.offsetLeft);
-        const need = a.offsetTop + a.offsetHeight - b.offsetTop + 6;
-        if (overlapX && need > 0) b.style.marginTop = need + "px";
+      if (!ov || !bubbles.length) return;
+      const W = ov.clientWidth, H = ov.clientHeight;
+      if (!W || !H) return;
+      const gap = 6;
+      for (let fit = 1; ; fit = Math.round((fit - .06) * 100) / 100) {
+        ov.style.setProperty("--fit", fit);
+        bubbles.forEach((b) => { b.style.marginTop = "0px"; b.style.width = ""; b.style.left = ""; b.classList.remove("tall"); });
+        bubbles.forEach((b) => {
+          if (b.offsetHeight <= b.offsetWidth * .6) return;
+          const w = Math.min(W * .92, b.offsetWidth * 1.4);
+          b.style.width = w + "px";
+          b.style.left = clamp(b.offsetLeft, W * .04, W * .96 - w) + "px";
+          if (b.offsetHeight > b.offsetWidth * .6) b.classList.add("tall");
+        });
+        const placed = [];
+        let bottom = 0;
+        bubbles.forEach((b) => {
+          const l = b.offsetLeft, w = b.offsetWidth, h = b.offsetHeight, base = b.offsetTop;
+          let t = base, moved = true;
+          while (moved) {
+            moved = false;
+            for (const r of placed) {
+              if (l < r.l + r.w + gap && r.l < l + w + gap && t < r.t + r.h + gap && r.t < t + h + gap) { t = r.t + r.h + gap; moved = true; }
+            }
+          }
+          if (t !== base) b.style.marginTop = (t - base) + "px";
+          placed.push({ l, t, w, h });
+          bottom = Math.max(bottom, t + h);
+        });
+        if (bottom <= H - 4 || fit <= .7) break;
       }
     }
     function layout(fig) { separate(fig); drawTails(fig); }
@@ -661,7 +691,7 @@
       if (comic.theme && comic.theme.atmosphere === "embers") document.documentElement.style.setProperty("--depth", p.toFixed(3));
       const where = $(".where");
       const n = el.classList.contains("panel") ? +el.dataset.n : 0;
-      if (where) { if (n) where.innerHTML = `Panel <b>${n}</b> of ${comic.panels.length}`; where.classList.toggle("hide", !n); }
+      if (where) { if (n) flashWhere(where, n); else where.classList.add("hide"); }
       if (n) { current = el.id; $$(".drawer a[data-panel]").forEach((a) => a.classList.toggle("here", a.dataset.panel === current)); }
       const finished = i === pages.length - 1;
       if (current) store.set("place:" + comic.slug, { panel: finished ? comic.panels[0].id : current, finished, at: Date.now() });
@@ -706,6 +736,14 @@
       quietUntil = performance.now() + 1200;
       scrollTo({ top: y, behavior: smooth && !reduceMotion() ? "smooth" : "auto" });
     }
+    let whereN = 0, whereT = 0;
+    function flashWhere(where, n) {
+      whereN = n;
+      where.innerHTML = `Panel <b>${n}</b> of ${comic.panels.length}`;
+      where.classList.remove("hide");
+      clearTimeout(whereT);
+      whereT = setTimeout(() => where.classList.add("hide"), 1500);
+    }
     function onScroll() {
       if (body.dataset.view !== "read" || !comic || paged()) return;
       const max = document.documentElement.scrollHeight - innerHeight;
@@ -723,7 +761,7 @@
       lastY = scrollY;
       if (best) {
         const n = +best.dataset.n;
-        if (where) { where.innerHTML = `Panel <b>${n}</b> of ${comic.panels.length}`; where.classList.toggle("hide", scrollY < 120); }
+        if (where) { if (scrollY < 120) where.classList.add("hide"); else if (n !== whereN) flashWhere(where, n); }
         if (best.id !== current) {
           current = best.id;
           $$(".drawer a[data-panel]").forEach((a) => a.classList.toggle("here", a.dataset.panel === current));
