@@ -1,0 +1,542 @@
+{
+  "slug": "dante-blood",
+  "title": "The River of Blood",
+  "series": "Inferno, Canto XII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-blood",
+  "blurb": "Past the raging Minotaur and down a landslide, the poets reach a river of boiling blood where the violent are kept under by centaurs with bows. Chiron lends them Nessus to carry Dante across.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante12-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante clambers down a great landslide of broken rock, reaching for Virgil's hand; fire glows in the chasm.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The place where to descend the bank we came / Was alpine, and from what was there, moreover, / Of such a kind that every eye would shun it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even such was the descent of that ravine, / And on the border of the broken chasm / The infamy of Crete was stretched along,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "The place where to descend the bank we came\nWas alpine, and from what was there, moreover,\nOf such a kind that every eye would shun it.\n\nSuch as that ruin is which in the flank\nSmote, on this side of Trent, the Adige,\nEither by earthquake or by failing stay,\n\nFor from the mountain's top, from which it moved,\nUnto the plain the cliff is shattered so,\nSome path 'twould give to him who was above;\n\nEven such was the descent of that ravine,\nAnd on the border of the broken chasm\nThe infamy of Crete was stretched along,"
+    },
+    {
+      "id": "p02",
+      "file": "dante12-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Minotaur, a huge bull-headed man, bars the way; Virgil faces it down.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Who was conceived in the fictitious cow; / And when he us beheld, he bit himself, / Even as one whom anger racks within.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Get thee gone, beast, for this one cometh not / Instructed by thy sister, but he comes / In order to behold your punishments.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "Who was conceived in the fictitious cow;\nAnd when he us beheld, he bit himself,\nEven as one whom anger racks within.\n\nMy Sage towards him shouted: \"Peradventure\nThou think'st that here may be the Duke of Athens,\nWho in the world above brought death to thee?\n\nGet thee gone, beast, for this one cometh not\nInstructed by thy sister, but he comes\nIn order to behold your punishments."
+    },
+    {
+      "id": "p03",
+      "file": "dante12-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Minotaur thrashes in rage on the cliff while Virgil sends Dante running past.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As is that bull who breaks loose at the moment / In which he has received the mortal blow, / Who cannot walk, but staggers here and there,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Minotaur beheld I do the like; / And he, the wary, cried: “Run to the passage; / While he wroth, 'tis well thou shouldst descend.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "As is that bull who breaks loose at the moment\nIn which he has received the mortal blow,\nWho cannot walk, but staggers here and there,\n\nThe Minotaur beheld I do the like;\nAnd he, the wary, cried: \"Run to the passage;\nWhile he wroth, 'tis well thou shouldst descend.\"\n\nThus down we took our way o'er that discharge\nOf stones, which oftentimes did move themselves\nBeneath my feet, from the unwonted burden.\n\nThoughtful I went; and he said: \"Thou art thinking\nPerhaps upon this ruin, which is guarded\nBy that brute anger which just now I quenched."
+    },
+    {
+      "id": "p04",
+      "file": "dante12-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil points up at the fallen rock; a vision of Christ in light shows the earthquake that broke it.",
+      "shot": "Wide shot.",
+      "light": "Firelight and a pale light above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Now will I have thee know, the other time / I here descended to the nether Hell, / This precipice had not yet fallen down.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But truly, if I well discern, a little / Before His coming who the mighty spoil / Bore off from Dis, in the supernal circle,”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "Now will I have thee know, the other time\nI here descended to the nether Hell,\nThis precipice had not yet fallen down.\n\nBut truly, if I well discern, a little\nBefore His coming who the mighty spoil\nBore off from Dis, in the supernal circle,\n\nUpon all sides the deep and loathsome valley\nTrembled so, that I thought the Universe\nWas thrilled with love, by which there are who think\n\nThe world ofttimes converted into chaos;\nAnd at that moment this primeval crag\nBoth here and elsewhere made such overthrow."
+    },
+    {
+      "id": "p05",
+      "file": "dante12-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From a ledge the poets look down on a winding river of boiling blood.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But fix thine eyes below; for draweth near / The river of blood, within which boiling is / Whoe'er by violence doth injure others.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw an ample moat bent like a bow, / As one which all the plain encompasses, / Conformable to what my Guide had said.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "But fix thine eyes below; for draweth near\nThe river of blood, within which boiling is\nWhoe'er by violence doth injure others.\"\n\nO blind cupidity, O wrath insane,\nThat spurs us onward so in our short life,\nAnd in the eternal then so badly steeps us!\n\nI saw an ample moat bent like a bow,\nAs one which all the plain encompasses,\nConformable to what my Guide had said."
+    },
+    {
+      "id": "p06",
+      "file": "dante12-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Centaurs with bows gallop along the bank of the blood river, souls struggling in it.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And between this and the embankment's foot / Centaurs in file were running, armed with arrows, / As in the world they used the chase to follow.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "And between this and the embankment's foot\nCentaurs in file were running, armed with arrows,\nAs in the world they used the chase to follow."
+    },
+    {
+      "id": "p07",
+      "file": "dante12-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Three centaurs break away towards the poets, one drawing his bow.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Beholding us descend, each one stood still, / And from the squadron three detached themselves, / With bows and arrows in advance selected;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And from afar one cried: “Unto what torment / Come ye, who down the hillside are descending? / Tell us from there; if not, I draw the bow.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Beholding us descend, each one stood still,\nAnd from the squadron three detached themselves,\nWith bows and arrows in advance selected;\n\nAnd from afar one cried: \"Unto what torment\nCome ye, who down the hillside are descending?\nTell us from there; if not, I draw the bow.\"\n\nMy Master said: \"Our answer will we make\nTo Chiron, near you there; in evil hour,\nThat will of thine was evermore so hasty.\"\n\nThen touched he me, and said: \"This one is Nessus,\nWho perished for the lovely Dejanira,\nAnd for himself, himself did vengeance take.\n\nAnd he in the midst, who at his breast is gazing,\nIs the great Chiron, who brought up Achilles;\nThat other Pholus is, who was so wrathful.\n\nThousands and thousands go about the moat\nShooting with shafts whatever soul emerges\nOut of the blood, more than his crime allots."
+    },
+    {
+      "id": "p08",
+      "file": "dante12-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Chiron, old and grey, pushes his beard back with the notch of an arrow, eyeing Dante.",
+      "shot": "Close-up.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Near we approached unto those monsters fleet; / Chiron an arrow took, and with the notch / Backward upon his jaws he put his beard.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Are you ware / That he behind moveth whate'er he touches? / Thus are not wont to do the feet of dead men.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "Near we approached unto those monsters fleet;\nChiron an arrow took, and with the notch\nBackward upon his jaws he put his beard.\n\nAfter he had uncovered his great mouth,\nHe said to his companions: \"Are you ware\nThat he behind moveth whate'er he touches?"
+    },
+    {
+      "id": "p09",
+      "file": "dante12-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil stands at Chiron's breast and speaks up to him; Dante waits behind.",
+      "shot": "Medium shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And my good Guide, who now was at his breast, / Where the two natures are together joined,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Replied: “Indeed he lives, and thus alone / Me it behoves to show him the dark valley; / Necessity, and not delight, impels us.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "Thus are not wont to do the feet of dead men.\"\nAnd my good Guide, who now was at his breast,\nWhere the two natures are together joined,\n\nReplied: \"Indeed he lives, and thus alone\nMe it behoves to show him the dark valley;\nNecessity, and not delight, impels us.\n\nSome one withdrew from singing Halleluja,\nWho unto me committed this new office;\nNo thief is he, nor I a thievish spirit.\n\nBut by that virtue through which I am moving\nMy steps along this savage thoroughfare,\nGive us some one of thine, to be with us,"
+    },
+    {
+      "id": "p10",
+      "file": "dante12-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Chiron turns and sends Nessus to guide the poets.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“And who may carry this one on his back; / For 'tis no spirit that can walk the air.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Upon his right breast Chiron wheeled about, / And said to Nessus: “Turn and do thou guide them, / And warn aside, if other band may meet you.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "And who may show us where to pass the ford,\nAnd who may carry this one on his back;\nFor 'tis no spirit that can walk the air.\"\n\nUpon his right breast Chiron wheeled about,\nAnd said to Nessus: \"Turn and do thou guide them,\nAnd warn aside, if other band may meet you."
+    },
+    {
+      "id": "p11",
+      "file": "dante12-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante rides on Nessus's back through the boiling blood; Virgil goes ahead.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We with our faithful escort onward moved / Along the brink of the vermilion boiling, / Wherein the boiled were uttering loud laments.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "We with our faithful escort onward moved\nAlong the brink of the vermilion boiling,\nWherein the boiled were uttering loud laments."
+    },
+    {
+      "id": "p12",
+      "file": "dante12-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Nessus points out crowned tyrants sunk in blood up to their eyebrows.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "People I saw within up to the eyebrows, / And the great Centaur said: “Tyrants are these, / Who dealt in bloodshed and in pillaging.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus ever more and more grew shallower / That blood, so that the feet alone it covered; / And there across the moat our passage was.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "People I saw within up to the eyebrows,\nAnd the great Centaur said: \"Tyrants are these,\nWho dealt in bloodshed and in pillaging.\n\nHere they lament their pitiless mischiefs; here\nIs Alexander, and fierce Dionysius\nWho upon Sicily brought dolorous years.\n\nThat forehead there which has the hair so black\nIs Azzolin; and the other who is blond,\nObizzo is of Esti, who, in truth,\n\nUp in the world was by his stepson slain.\"\nThen turned I to the Poet; and he said,\n\"Now he be first to thee, and second I.\"\n\nA little farther on the Centaur stopped\nAbove a folk, who far down as the throat\nSeemed from that boiling stream to issue forth.\n\nA shade he showed us on one side alone,\nSaying: \"He cleft asunder in God's bosom\nThe heart that still upon the Thames is honoured.\"\n\nThen people saw I, who from out the river\nLifted their heads and also all the chest;\nAnd many among these I recognised.\n\nThus ever more and more grew shallower\nThat blood, so that the feet alone it covered;\nAnd there across the moat our passage was.\n\n\"Even as thou here upon this side beholdest\nThe boiling stream, that aye diminishes,\"\nThe Centaur said, \"I wish thee to believe\n\nThat on this other more and more declines\nIts bed, until it reunites itself\nWhere it behoveth tyranny to groan.\n\nJustice divine, upon this side, is goading\nThat Attila, who was a scourge on earth,\nAnd Pyrrhus, and Sextus; and for ever milks\n\nThe tears which with the boiling it unseals\nIn Rinier da Corneto and Rinier Pazzo,\nWho made upon the highways so much war.\"\n\nThen back he turned, and passed again the ford."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
