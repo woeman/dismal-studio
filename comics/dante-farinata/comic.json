@@ -1,0 +1,554 @@
+{
+  "slug": "dante-farinata",
+  "title": "Farinata",
+  "series": "Inferno, Canto X",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "farinata": "Farinata",
+    "cavalcante": "Cavalcante"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-farinata",
+  "blurb": "Among the open, burning tombs of the heretics, a proud Florentine rises to the waist and asks Dante who his ancestors were. Old political enemies trade blows in words, and a weeping father asks after his son.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto X",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante10-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil leads Dante along a narrow path between the city wall and the open, burning tombs.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now onward goes, along a narrow path / Between the torments and the city wall, / My Master, and I follow at his back.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“The people who are lying in these tombs, / Might they be seen? already are uplifted / The covers all, and no one keepeth guard.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "Now onward goes, along a narrow path\nBetween the torments and the city wall,\nMy Master, and I follow at his back.\n\n\"O power supreme, that through these impious circles\nTurnest me,\" I began, \"as pleases thee,\nSpeak to me, and my longings satisfy;\n\nThe people who are lying in these tombs,\nMight they be seen? already are uplifted\nThe covers all, and no one keepeth guard.\"\n\nAnd he to me: \"They all will be closed up\nWhen from Jehoshaphat they shall return\nHere with the bodies they have left above.\n\nTheir cemetery have upon this side\nWith Epicurus all his followers,\nWho with the body mortal make the soul;\n\nBut in the question thou dost put to me,\nWithin here shalt thou soon be satisfied,\nAnd likewise in the wish thou keepest silent.\"\n\nAnd I: \"Good Leader, I but keep concealed\nFrom thee my heart, that I may speak the less,\nNor only now hast thou thereto disposed me."
+    },
+    {
+      "id": "p02",
+      "file": "dante10-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A voice from a blazing tomb; Dante presses close against Virgil.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“O Tuscan, thou who through the city of fire / Goest alive, thus speaking modestly, / Be pleased to stay thy footsteps in this place.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Upon a sudden issued forth this sound / From out one of the tombs; wherefore I pressed, / Fearing, a little nearer to my Leader.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "\"O Tuscan, thou who through the city of fire\nGoest alive, thus speaking modestly,\nBe pleased to stay thy footsteps in this place.\n\nThy mode of speaking makes thee manifest\nA native of that noble fatherland,\nTo which perhaps I too molestful was.\"\n\nUpon a sudden issued forth this sound\nFrom out one of the tombs; wherefore I pressed,\nFearing, a little nearer to my Leader."
+    },
+    {
+      "id": "p03",
+      "file": "dante10-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Farinata, in armour, stands up out of his burning tomb.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And unto me he said: “Turn thee; what dost thou? / Behold there Farinata who has risen; / From the waist upwards wholly shalt thou see him.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I had already fixed mine eyes on his, / And he uprose erect with breast and front / E'en as if Hell he had in great despite.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "And unto me he said: \"Turn thee; what dost thou?\nBehold there Farinata who has risen;\nFrom the waist upwards wholly shalt thou see him.\"\n\nI had already fixed mine eyes on his,\nAnd he uprose erect with breast and front\nE'en as if Hell he had in great despite.\n\nAnd with courageous hands and prompt my Leader\nThrust me between the sepulchres towards him,\nExclaiming, \"Let thy words explicit be."
+    },
+    {
+      "id": "p04",
+      "file": "dante10-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante faces Farinata across the tomb's edge; Farinata looks down at him.",
+      "shot": "Medium shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As soon as I was at the foot of his tomb / Somewhat he eyed me, and, as if disdainful, / Then asked of me, “Who were thine ancestors?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I, who desirous of obeying was, / Concealed it not, but all revealed to him; / Whereat he raised his brows a little upward.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "As soon as I was at the foot of his tomb\nSomewhat he eyed me, and, as if disdainful,\nThen asked of me, \"Who were thine ancestors?\"\n\nI, who desirous of obeying was,\nConcealed it not, but all revealed to him;\nWhereat he raised his brows a little upward."
+    },
+    {
+      "id": "p05",
+      "file": "dante10-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante and Farinata point at each other; a ghostly battle rides in the smoke above.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then said he: “Fiercely adverse have they been / To me, and to my fathers, and my party; / So that two several times I scattered them.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“If they were banished, they returned on all sides,” / I answered him, “the first time and the second; / But yours have not acquired that art aright.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "Then said he: \"Fiercely adverse have they been\nTo me, and to my fathers, and my party;\nSo that two several times I scattered them.\"\n\n\"If they were banished, they returned on all sides,\"\nI answered him, \"the first time and the second;\nBut yours have not acquired that art aright."
+    },
+    {
+      "id": "p06",
+      "file": "dante10-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "An old man's head rises over the tomb's edge beside Farinata.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then there uprose upon the sight, uncovered / Down to the chin, a shadow at his side; / I think that he had risen on his knees.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "Then there uprose upon the sight, uncovered\nDown to the chin, a shadow at his side;\nI think that he had risen on his knees.\n\nRound me he gazed, as if solicitude\nHe had to see if some one else were with me,\nBut after his suspicion was all spent,"
+    },
+    {
+      "id": "p07",
+      "file": "dante10-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The old man, Cavalcante, clutches his chest and weeps towards Dante.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Weeping, he said to me: “If through this blind / Prison thou goest by loftiness of genius, / Where is my son? and why is he not with thee?”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Up starting suddenly, he cried out: “How / Saidst thou, he had? Is he not still alive? / Does not the sweet light strike upon his eyes?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Weeping, he said to me: \"If through this blind\nPrison thou goest by loftiness of genius,\nWhere is my son? and why is he not with thee?\"\n\nAnd I to him: \"I come not of myself;\nHe who is waiting yonder leads me here,\nWhom in disdain perhaps your Guido had.\"\n\nHis language and the mode of punishment\nAlready unto me had read his name;\nOn that account my answer was so full.\n\nUp starting suddenly, he cried out: \"How\nSaidst thou,--he had?  Is he not still alive?\nDoes not the sweet light strike upon his eyes?"
+    },
+    {
+      "id": "p08",
+      "file": "dante10-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Cavalcante falls back into the fire; Farinata has not moved.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When he became aware of some delay, / Which I before my answer made, supine / He fell again, and forth appeared no more.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But the other, magnanimous, at whose desire / I had remained, did not his aspect change, / Neither his neck he moved, nor bent his side.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "When he became aware of some delay,\nWhich I before my answer made, supine\nHe fell again, and forth appeared no more.\n\nBut the other, magnanimous, at whose desire\nI had remained, did not his aspect change,\nNeither his neck he moved, nor bent his side."
+    },
+    {
+      "id": "p09",
+      "file": "dante10-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Farinata raises a hand; in the smoke, a lone figure walks away from a city under the moon.",
+      "shot": "Wide shot.",
+      "light": "Firelight and moonlight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“And if,” continuing his first discourse, / “They have that art,” he said, “not learned aright, / That more tormenteth me, than doth this bed.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But fifty times shall not rekindled be / The countenance of the Lady who reigns here, / Ere thou shalt know how heavy is that art;”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "\"And if,\" continuing his first discourse,\n\"They have that art,\" he said, \"not learned aright,\nThat more tormenteth me, than doth this bed.\n\nBut fifty times shall not rekindled be\nThe countenance of the Lady who reigns here,\nEre thou shalt know how heavy is that art;\n\nAnd as thou wouldst to the sweet world return,\nSay why that people is so pitiless\nAgainst my race in each one of its laws?\"\n\nWhence I to him: \"The slaughter and great carnage\nWhich have with crimson stained the Arbia, cause\nSuch orisons in our temple to be made.\"\n\nAfter his head he with a sigh had shaken,\n\"There I was not alone,\" he said, \"nor surely\nWithout a cause had with the others moved.\n\nBut there I was alone, where every one\nConsented to the laying waste of Florence,\nHe who defended her with open face.\"\n\n\"Ah! so hereafter may your seed repose,\"\nI him entreated, \"solve for me that knot,\nWhich has entangled my conceptions here.\n\nIt seems that you can see, if I hear rightly,\nBeforehand whatsoe'er time brings with it,\nAnd in the present have another mode."
+    },
+    {
+      "id": "p10",
+      "file": "dante10-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante and Farinata speak close across the burning tomb.",
+      "shot": "Medium shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“We see, like those who have imperfect sight, / The things,” he said, “that distant are from us; / So much still shines on us the Sovereign Ruler.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He said: “With more than a thousand here I lie; / Within here is the second Frederick, / And the Cardinal, and of the rest I speak not.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "\"We see, like those who have imperfect sight,\nThe things,\" he said, \"that distant are from us;\nSo much still shines on us the Sovereign Ruler.\n\nWhen they draw near, or are, is wholly vain\nOur intellect, and if none brings it to us,\nNot anything know we of your human state.\n\nHence thou canst understand, that wholly dead\nWill be our knowledge from the moment when\nThe portal of the future shall be closed.\"\n\nThen I, as if compunctious for my fault,\nSaid: \"Now, then, you will tell that fallen one,\nThat still his son is with the living joined.\n\nAnd if just now, in answering, I was dumb,\nTell him I did it because I was thinking\nAlready of the error you have solved me.\"\n\nAnd now my Master was recalling me,\nWherefore more eagerly I prayed the spirit\nThat he would tell me who was with him there.\n\nHe said: \"With more than a thousand here I lie;\nWithin here is the second Frederick,\nAnd the Cardinal, and of the rest I speak not."
+    },
+    {
+      "id": "p11",
+      "file": "dante10-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Farinata sinks back into the flames as Virgil leads Dante away.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thereon he hid himself; and I towards / The ancient poet turned my steps, reflecting / Upon that saying, which seemed hostile to me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Let memory preserve what thou hast heard / Against thyself,” that Sage commanded me,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "Thereon he hid himself; and I towards\nThe ancient poet turned my steps, reflecting\nUpon that saying, which seemed hostile to me.\n\nHe moved along; and afterward thus going,\nHe said to me, \"Why art thou so bewildered?\"\nAnd I in his inquiry satisfied him.\n\n\"Let memory preserve what thou hast heard\nAgainst thyself,\" that Sage commanded me,\n\"And now attend here;\" and he raised his finger.\n\n\"When thou shalt be before the radiance sweet\nOf her whose beauteous eyes all things behold,\nFrom her thou'lt know the journey of thy life."
+    },
+    {
+      "id": "p12",
+      "file": "dante10-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets leave the wall for a path down into a valley; green fumes rise from it.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Unto the left hand then he turned his feet; / We left the wall, and went towards the middle, / Along a path that strikes into a valley,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Which even up there unpleasant made its stench.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "Unto the left hand then he turned his feet;\nWe left the wall, and went towards the middle,\nAlong a path that strikes into a valley,\n\nWhich even up there unpleasant made its stench."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
