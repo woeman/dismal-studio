@@ -1,0 +1,468 @@
+{
+  "slug": "mariner-silent-sea",
+  "title": "The Silent Sea",
+  "series": "The Rime of the Ancient Mariner, Part II",
+  "author": "Samuel Taylor Coleridge",
+  "source": "Coleridge's text, as published in his lifetime",
+  "style": "Luminous, storm-tossed seascapes",
+  "speakers": {
+    "mariner": "The Mariner",
+    "crew": "The crew"
+  },
+  "voices": {
+    "narrator": "The Mariner, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/mariner-silent-sea",
+  "blurb": "The crew curse the Mariner, then cheer him, then sail into a silent sea where the wind dies, the water rots, and the dead bird is hung round his neck.",
+  "work": "The Rime of the Ancient Mariner",
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "wash",
+    "colours": {
+      "bg": "#081216",
+      "bg2": "#14262b",
+      "ink": "#e6ecea",
+      "muted": "#8fa5a3",
+      "accent": "#d9a35a",
+      "captionBg": "#f1e9d6",
+      "captionInk": "#1d2426",
+      "captionEdge": "#3b4a4c",
+      "bubbleBg": "#fbf8f0",
+      "bubbleInk": "#151b1d",
+      "bubbleEdge": "#1d2426",
+      "panelBg": "#18292d"
+    },
+    "fonts": {
+      "title": "Cormorant Garamond",
+      "caption": "Cormorant Garamond",
+      "speech": "Alegreya",
+      "inscription": "Cormorant Garamond",
+      "sfx": "Cormorant Garamond"
+    },
+    "tagline": "Luminous, storm-tossed seas",
+    "motif": "moon"
+  },
+  "parts": [
+    {
+      "title": "Part II",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "mariner2-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship sails on as the sun rises out of the sea through mist.",
+      "shot": "Wide shot across the water.",
+      "light": "Sunrise through mist.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Sun now rose upon the right: / Out of the sea came he, / Still hid in mist, and on the left / Went down into the sea.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "mariner2-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew turn on the Mariner, shouting and pointing; he stands by the mast.",
+      "shot": "Medium shot on deck.",
+      "light": "Grey morning light.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I had done a hellish thing, / And it would work 'em woe: / For all averred, I had killed the bird / That made the breeze to blow.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "crew",
+          "text": "Ah wretch! The bird to slay, that made the breeze to blow!",
+          "box": {
+            "x": 45,
+            "y": 3,
+            "w": 21
+          },
+          "tail": {
+            "x": 47,
+            "y": 36
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "mariner2-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Sunlight floods the deck; the crew cheer and slap the Mariner on the back.",
+      "shot": "Medium shot on deck.",
+      "light": "Bright sun breaking through.",
+      "quietZone": "top-left and top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nor dim nor red, like God's own head, / The glorious Sun uprist: / Then all averred, I had killed the bird / That brought the fog and mist.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "crew",
+          "text": "'Twas right, such birds to slay, that bring the fog and mist!",
+          "box": {
+            "x": 3,
+            "y": 3,
+            "w": 30
+          },
+          "tail": {
+            "x": 23,
+            "y": 33
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "mariner2-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship runs fast before the breeze, white foam at her bow.",
+      "shot": "Wide shot.",
+      "light": "Sun through cloud.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The fair breeze blew, the white foam flew, / The furrow followed free; / We were the first that ever burst / Into that silent sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "mariner2-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The sails hang slack; the crew sit idle on deck.",
+      "shot": "Wide shot on deck.",
+      "light": "Flat grey light.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Down dropt the breeze, the sails dropt down, / 'Twas sad as sad could be; / And we did speak only to break / The silence of the sea!",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "mariner2-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A small white sun blazes straight above the masts of the becalmed ship.",
+      "shot": "Wide shot.",
+      "light": "Harsh white sun.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All in a hot and copper sky, / The bloody Sun, at noon, / Right up above the mast did stand, / No bigger than the Moon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 34
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "mariner2-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship sits on a glassy sea, its reflection perfect beneath it.",
+      "shot": "Very wide shot.",
+      "light": "Pale haze.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Day after day, day after day, / We stuck, nor breath nor motion; / As idle as a painted ship / Upon a painted ocean.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "mariner2-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew lie parched on the cracked deck; some hang over the rail.",
+      "shot": "Wide shot on deck.",
+      "light": "Hard sun.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Water, water, every where, / And all the boards did shrink; / Water, water, every where, / Nor any drop to drink.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "mariner2-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner leans over the side; the sea below writhes with slimy, many-legged things.",
+      "shot": "High angle down the hull.",
+      "light": "Dull moonlight.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The very deep did rot: O Christ! / That ever this should be! / Yea, slimy things did crawl with legs / Upon the slimy sea.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "mariner2-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At night, pale fires dance on the water and in the rigging around the ship.",
+      "shot": "Wide shot.",
+      "light": "Ghostly flames on black water.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "About, about, in reel and rout / The death-fires danced at night; / The water, like a witch's oils, / Burnt green, and blue and white.",
+          "box": {
+            "band": "top",
+            "x": 60,
+            "w": 38
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "mariner2-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A sailor tosses in his sleep on deck; deep below the hull a pale spirit follows the ship.",
+      "shot": "Split view above and below the water.",
+      "light": "Moonlight and pale glow below.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And some in dreams assurèd were / Of the Spirit that plagued us so; / Nine fathom deep he had followed us / From the land of mist and snow.",
+          "box": {
+            "band": "top",
+            "x": 55,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "mariner2-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew seize the Mariner and hang the dead albatross around his neck.",
+      "shot": "Medium shot on deck.",
+      "light": "Hard sun.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ah! well a-day! what evil looks / Had I from old and young!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 34
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Instead of the cross, the Albatross / About my neck was hung.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}

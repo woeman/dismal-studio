@@ -1,0 +1,502 @@
+{
+  "slug": "dante-limbo",
+  "title": "Limbo",
+  "series": "Inferno, Canto IV",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-limbo",
+  "blurb": "Woken by thunder at the edge of the abyss, Dante follows a pale Virgil into Limbo, meets the four great poets, and enters the castle of the wise.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto IV",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "limbo-p01.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A thunderclap over the chasm. Dante wakes on a ledge, startled; Virgil stands over him.",
+      "shot": "Wide shot of the ledge.",
+      "light": "Red lightning over the abyss.",
+      "quietZone": "bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Broke the deep lethargy within my head / A heavy thunder, so that I upstarted, / Like to a person who by force is wakened;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p02",
+      "file": "limbo-p02.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante leans on a rock at the brink and stares down into the smoking valley; Virgil waits behind him.",
+      "shot": "Medium long shot at the edge.",
+      "light": "Fire glowing far below.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "True is it, that upon the verge I found me / Of the abysmal valley dolorous, / That gathers thunder of infinite ululations.",
+          "box": {
+            "band": "top",
+            "x": 54,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "limbo-p03.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Virgil, pale, leads the way down rough stone steps; Dante follows, afraid.",
+      "shot": "Medium shot on the steps.",
+      "light": "Small fires in the rock.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let us descend now into the blind world. I will be first, and thou shalt second be.",
+          "box": {
+            "x": 58,
+            "y": 3,
+            "w": 38
+          },
+          "tail": {
+            "x": 55,
+            "y": 27
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I, who of his colour was aware, / Said: “How shall I come, if thou art afraid, / Who'rt wont to be a comfort to my fears?”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p04",
+      "file": "limbo-p04.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The first circle: a grey valley crowded with quiet souls, men, women and mothers with infants, sighing.",
+      "shot": "Wide shot across the valley.",
+      "light": "Grey mist, distant fire.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There, as it seemed to me from listening, / Were lamentations none, but only sighs, / That tremble made the everlasting air.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p05",
+      "file": "limbo-p05.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Virgil gestures to the mothers and infants as Dante listens, hand on his heart.",
+      "shot": "Medium shot of both, crowds behind.",
+      "light": "Grey mist.",
+      "quietZone": "top-left and top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And this arose from sorrow without torment, / Which the crowds had, that many were and great, / Of infants and of women and of men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Lost are we, and are only so far punished, that without hope we live on in desire.",
+          "box": {
+            "x": 57,
+            "y": 3,
+            "w": 40
+          },
+          "tail": {
+            "x": 47,
+            "y": 38
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p06",
+      "file": "limbo-p06.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Ahead, a dome of light breaks the dark: a fire that overcomes the gloom. Dante and Virgil walk towards it.",
+      "shot": "Wide shot from behind the two poets.",
+      "light": "Golden glow ahead.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Not very far as yet our way had gone / This side the summit, when I saw a fire / That overcame a hemisphere of darkness.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p07",
+      "file": "limbo-p07.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Out of a glowing archway come four great poets, Homer first with a sword in his hand.",
+      "shot": "Medium long shot of the archway.",
+      "light": "Firelight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the mean time a voice was heard by me: / “All honour be to the pre-eminent Poet; / His shade returns again, that was departed.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Four mighty shades I saw approaching us; / Semblance had they nor sorrowful nor glad.",
+          "box": {
+            "band": "bottom",
+            "x": 54,
+            "w": 43
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p08",
+      "file": "limbo-p08.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Virgil names the four poets for Dante, who stands with them.",
+      "shot": "Medium long shot of all six.",
+      "light": "Firelight.",
+      "quietZone": "top-left and bottom-right",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "That one is Homer, Poet sovereign; he who comes next is Horace, the satirist; the third is Ovid, and the last is Lucan.",
+          "box": {
+            "x": 3,
+            "y": 3,
+            "w": 40
+          },
+          "tail": {
+            "x": 33,
+            "y": 45
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And more of honour still, much more, they did me, / In that they made me one of their own band; / So that the sixth was I, 'mid so much wit.",
+          "box": {
+            "band": "bottom",
+            "x": 52,
+            "w": 45
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p09",
+      "file": "limbo-p09.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "A great castle of seven walls rises in the dark, ringed by a stream. Six small figures stand on the bank.",
+      "shot": "Very wide shot.",
+      "light": "Torches in the walls.",
+      "quietZone": "top-right",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We came unto a noble castle's foot, / Seven times encompassed with lofty walls, / Defended round by a fair rivulet;",
+          "box": {
+            "band": "top",
+            "x": 58,
+            "w": 39
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "limbo-p10.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "The six poets walk out of a deep gateway onto green grass.",
+      "shot": "Wide shot of the gate.",
+      "light": "Braziers by the gate.",
+      "quietZone": "bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Through portals seven I entered with these Sages; / We came into a meadow of fresh verdure.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 34
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "limbo-p11.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "On the meadow, wise men sit in a circle around Aristotle on a stone seat. Dante and Virgil look on.",
+      "shot": "Wide shot of the meadow.",
+      "light": "Torchlight on the walls.",
+      "quietZone": "top-left and bottom-middle",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "People were there with solemn eyes and slow, / Of great authority in their countenance; / They spake but seldom, and with gentle voices.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Master I beheld of those who know, / Sit with his philosophic family.",
+          "box": {
+            "band": "bottom",
+            "x": 30,
+            "w": 38
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "limbo-p12.png",
+      "shape": "wide",
+      "aspect": "4:3",
+      "see": "Dante and Virgil leave down dark steps, the castle burning bright behind them.",
+      "shot": "Medium long shot from behind.",
+      "light": "Firelight above, dark below.",
+      "quietZone": "top-right and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The sixfold company in two divides; / Another way my sapient Guide conducts me / Forth from the quiet to the air that trembles;",
+          "box": {
+            "band": "top",
+            "x": 54,
+            "w": 43
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And to a place I come where nothing shines.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 40
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 1200,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
