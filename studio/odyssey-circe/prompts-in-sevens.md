@@ -174,3 +174,20 @@ Panel 27. Portrait 2:3. At the bottom of the panel Odysseus sits hunched with hi
 
 Panel 28. Landscape 3:2. Dawn on the beach. The ship is drawn up ready; a black ram and a black ewe stand tied beside it. The men sit weeping on the sand with their heads down. Behind their backs Circe walks away along the shore, drawn only as a thin pale outline, as if half invisible. No one sees her. Side-on: the ship and the two sheep at one side, the weeping men in the middle, the faint outline of Circe leaving at the other side. Keep the top quarter plain and empty for words. Greek red-figure vase style, no text.
 ```
+
+
+&
+
+
+**Where to save** (paste this at the end of every chat, after the last image)
+
+```
+Save every image you made in this chat as a PNG, with exactly these names.
+
+If you can write to GitHub: repository woeman/dismal-studio, branch art/odyssey (never main), folder source-art/odyssey-circe/
+- Reference sheets: circe-ref-circe.png, circe-ref-house.png, circe-ref-beasts.png, circe-ref-hermes.png, circe-ref-eurylochus.png
+- Panels: circe-p01.png to circe-p28.png (two digits, the panel number)
+Commit with the message "Circe: art from ChatGPT".
+
+If you can't write to GitHub: put the images, named as above, in one zip called odyssey-circe-chat-N.zip, where N is this chat (1 = reference sheets, 2 = panels 1-7, 3 = panels 8-14, 4 = panels 15-21, 5 = panels 22-28), and give me the download link.
+```

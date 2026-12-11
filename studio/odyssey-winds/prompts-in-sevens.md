@@ -173,3 +173,20 @@ Panel 27. Square 1:1. At the bow of his ship, Odysseus swings his sword down on 
 
 Panel 28. Landscape 3:2. One ship, alone and very small, rows away across a huge empty patterned sea. Behind it at the far edge stand the dark cliffs of the harbour. There is nothing else on the water. Wide and empty, the ship small at one side. Keep the top quarter plain and empty for words. Greek red-figure vase style, no text.
 ```
+
+
+&
+
+
+**Where to save** (paste this at the end of every chat, after the last image)
+
+```
+Save every image you made in this chat as a PNG, with exactly these names.
+
+If you can write to GitHub: repository woeman/dismal-studio, branch art/odyssey (never main), folder source-art/odyssey-winds/
+- Reference sheets: winds-ref-aeolus.png, winds-ref-winds.png, winds-ref-island.png, winds-ref-laestrygonians.png, winds-ref-harbour.png
+- Panels: winds-p01.png to winds-p28.png (two digits, the panel number)
+Commit with the message "The Bag of Winds: art from ChatGPT".
+
+If you can't write to GitHub: put the images, named as above, in one zip called odyssey-winds-chat-N.zip, where N is this chat (1 = reference sheets, 2 = panels 1-7, 3 = panels 8-14, 4 = panels 15-21, 5 = panels 22-28), and give me the download link.
+```
