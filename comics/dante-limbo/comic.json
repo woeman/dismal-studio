@@ -67,8 +67,9 @@
           "text": "Broke the deep lethargy within my head / A heavy thunder, so that I upstarted, / Like to a person who by force is wakened;",
           "box": {
             "band": "bottom",
-            "x": 3,
-            "w": 40
+            "x": 2,
+            "w": 36,
+            "clear": true
           }
         }
       ],
@@ -99,8 +100,9 @@
           "text": "True is it, that upon the verge I found me / Of the abysmal valley dolorous, / That gathers thunder of infinite ululations.",
           "box": {
             "band": "top",
-            "x": 54,
-            "w": 43
+            "x": 56,
+            "w": 41,
+            "clear": true
           }
         }
       ],
@@ -173,8 +175,9 @@
           "text": "There, as it seemed to me from listening, / Were lamentations none, but only sighs, / That tremble made the everlasting air.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 46
+            "x": 2,
+            "w": 56,
+            "clear": true
           }
         }
       ],
@@ -251,8 +254,9 @@
           "text": "Not very far as yet our way had gone / This side the summit, when I saw a fire / That overcame a hemisphere of darkness.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 46
+            "x": 2,
+            "w": 44,
+            "clear": true
           }
         }
       ],
@@ -477,8 +481,9 @@
           "text": "The sixfold company in two divides; / Another way my sapient Guide conducts me / Forth from the quiet to the air that trembles;",
           "box": {
             "band": "top",
-            "x": 54,
-            "w": 43
+            "x": 56,
+            "w": 41,
+            "clear": true
           }
         },
         {
@@ -487,8 +492,9 @@
           "text": "And to a place I come where nothing shines.",
           "box": {
             "band": "bottom",
-            "x": 3,
-            "w": 40
+            "x": 58,
+            "w": 39,
+            "clear": true
           }
         }
       ],

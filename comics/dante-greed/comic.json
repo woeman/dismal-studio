@@ -69,7 +69,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 44
+            "w": 40,
+            "clear": true
           }
         },
         {
@@ -111,7 +112,8 @@
           "box": {
             "band": "top",
             "x": 50,
-            "w": 47
+            "w": 47,
+            "clear": true
           }
         },
         {
@@ -237,7 +239,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 50
+            "w": 50,
+            "clear": true
           }
         }
       ],
@@ -269,7 +272,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 45
+            "w": 45,
+            "clear": true
           }
         },
         {
@@ -437,7 +441,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 55
+            "w": 55,
+            "clear": true
           }
         }
       ],
@@ -521,7 +526,8 @@
           "box": {
             "band": "bottom",
             "x": 58,
-            "w": 39
+            "w": 39,
+            "clear": true
           }
         }
       ],

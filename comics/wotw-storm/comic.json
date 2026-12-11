@@ -155,8 +155,9 @@
           "text": "Her face, I remember, was very white as we parted.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         },
         {
@@ -165,8 +166,9 @@
           "text": "Had it not been for my promise to the innkeeper, she would, I think, have urged me to stay. Would that I had!",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         }
       ],
@@ -247,8 +249,9 @@
           "text": "I saw along the western horizon a blood-red glow, which as I drew nearer, crept slowly up the sky.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         }
       ],
@@ -283,8 +286,9 @@
           "text": "At the corner of the road to Pyrford a knot of people stood with their backs to me. They said nothing to me as I passed.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -293,8 +297,9 @@
           "text": "I do not know what they knew of the things happening beyond the hill.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -329,8 +334,9 @@
           "text": "Then I heard midnight pealing out from Pyrford Church behind me,",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -339,8 +345,9 @@
           "text": "and then came the silhouette of Maybury Hill, with its tree-tops and roofs black and sharp against the red.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -440,10 +447,14 @@
           "type": "sfx",
           "text": "KRAKK",
           "box": {
-            "x": 52,
-            "y": 30,
+            "x": 30,
+            "y": 5,
             "w": 44,
-            "rotate": -6
+            "rotate": -6,
+            "phone": {
+              "x": 22,
+              "y": 4
+            }
           }
         }
       ],
@@ -477,8 +488,9 @@
           "text": "At first I took it for the wet roof of a house,",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -487,8 +499,9 @@
           "text": "but one flash following another showed it to be in swift rolling movement.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -523,8 +536,9 @@
           "text": "And this Thing I saw! How can I describe it?",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         },
         {
@@ -533,8 +547,9 @@
           "text": "A monstrous tripod, higher than many houses, striding over the young pine trees, and smashing them aside in its career.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         }
       ],
@@ -616,7 +631,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         },
         {
@@ -626,7 +642,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],
@@ -659,10 +676,14 @@
           "type": "sfx",
           "text": "CRASH",
           "box": {
-            "x": 52,
-            "y": 30,
+            "x": 30,
+            "y": 4,
             "w": 44,
-            "rotate": -6
+            "rotate": -6,
+            "phone": {
+              "x": 44,
+              "y": 2
+            }
           }
         },
         {
@@ -708,8 +729,9 @@
           "text": "By the lightning flashes I saw the black bulk of the overturned dog cart and the silhouette of the wheel still spinning slowly.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -718,8 +740,9 @@
           "text": "In another moment the colossal mechanism went striding by me.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -753,8 +776,9 @@
           "text": "Seen nearer, the Thing was incredibly strange, for it was no mere insensate machine driving on its way.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         },
         {
@@ -763,8 +787,9 @@
           "text": "The brazen hood that surmounted it moved to and fro with the inevitable suggestion of a head looking about.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 80,
+            "clear": true
           }
         }
       ],
@@ -797,10 +822,14 @@
           "type": "sfx",
           "text": "ALOO! ALOO!",
           "box": {
-            "x": 52,
-            "y": 30,
+            "x": 22,
+            "y": 5,
             "w": 44,
-            "rotate": -6
+            "rotate": -6,
+            "phone": {
+              "x": 0,
+              "y": 3
+            }
           }
         },
         {
@@ -844,8 +873,9 @@
           "text": "There in the darkness a man blundered into me and sent me reeling back.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -854,8 +884,9 @@
           "text": "He gave a cry of terror, sprang sideways, and rushed on.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -889,8 +920,9 @@
           "text": "The lightning flashed for a third time, and his face leaped upon me.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -899,8 +931,9 @@
           "text": "It was the landlord of the Spotted Dog, whose conveyance I had taken.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -936,7 +969,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         },
         {
@@ -946,7 +980,8 @@
           "box": {
             "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],
@@ -981,8 +1016,9 @@
           "text": "The window of my study looks over the trees and the railway towards Horsell Common.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -991,8 +1027,9 @@
           "text": "Across the light huge black shapes, grotesque and strange, moved busily to and fro.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -1072,8 +1109,9 @@
           "text": "Were they intelligent mechanisms? Such a thing I felt was impossible.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -1082,8 +1120,9 @@
           "text": "Or did a Martian sit within each, ruling, directing, using, much as a man's brain sits and rules in his body?",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],
@@ -1128,13 +1167,18 @@
           "speaker": "narrator",
           "text": "Hist!",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 52,
+            "y": 8,
+            "w": 30,
+            "phone": {
+              "x": 46,
+              "y": 6,
+              "w": 45
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 66,
+            "y": 52
           }
         }
       ],
@@ -1170,12 +1214,17 @@
           "text": "Who's there?",
           "box": {
             "x": 46,
-            "y": 28,
-            "w": 46
+            "y": 26,
+            "w": 46,
+            "phone": {
+              "x": 52,
+              "y": 27,
+              "w": 45
+            }
           },
           "tail": {
-            "x": 76,
-            "y": 59
+            "x": 74,
+            "y": 58
           }
         },
         {
@@ -1184,12 +1233,17 @@
           "text": "Where are you going?",
           "box": {
             "x": 8,
-            "y": 38,
-            "w": 46
+            "y": 35,
+            "w": 46,
+            "phone": {
+              "x": 3,
+              "y": 31,
+              "w": 45
+            }
           },
           "tail": {
-            "x": 33,
-            "y": 16
+            "x": 27,
+            "y": 18
           }
         },
         {
@@ -1198,12 +1252,17 @@
           "text": "God knows.",
           "box": {
             "x": 46,
-            "y": 48,
-            "w": 46
+            "y": 44,
+            "w": 46,
+            "phone": {
+              "x": 52,
+              "y": 41,
+              "w": 45
+            }
           },
           "tail": {
-            "x": 76,
-            "y": 59
+            "x": 74,
+            "y": 58
           }
         },
         {
@@ -1212,12 +1271,17 @@
           "text": "Come into the house.",
           "box": {
             "x": 8,
-            "y": 58,
-            "w": 46
+            "y": 53,
+            "w": 46,
+            "phone": {
+              "x": 3,
+              "y": 45,
+              "w": 45
+            }
           },
           "tail": {
-            "x": 33,
-            "y": 16
+            "x": 27,
+            "y": 18
           }
         }
       ],
@@ -1254,11 +1318,16 @@
           "box": {
             "x": 5,
             "y": 4,
-            "w": 46
+            "w": 46,
+            "phone": {
+              "x": 3,
+              "y": 3,
+              "w": 55
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 28,
+            "y": 62
           }
         },
         {
@@ -1350,8 +1419,9 @@
           "text": "We lit no lamp for fear of attracting the Martians, and ever and again our hands would touch upon bread or meat.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         },
         {
@@ -1360,8 +1430,9 @@
           "text": "I began to see his face, blackened and haggard, as no doubt mine was also.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 2,
+            "w": 94,
+            "clear": true
           }
         }
       ],

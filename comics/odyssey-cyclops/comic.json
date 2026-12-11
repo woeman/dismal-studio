@@ -207,10 +207,15 @@
           "box": {
             "x": 4,
             "y": 6,
-            "w": 48
+            "w": 48,
+            "phone": {
+              "x": 4,
+              "y": 3,
+              "w": 60
+            }
           },
           "tail": {
-            "x": 58,
+            "x": 30,
             "y": 46
           }
         },
@@ -257,7 +262,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         },
         {
@@ -265,9 +271,13 @@
           "text": "KRASH",
           "box": {
             "x": 56,
-            "y": 26,
+            "y": 21,
             "w": 40,
-            "rotate": -7
+            "rotate": -7,
+            "phone": {
+              "x": 40,
+              "y": 18
+            }
           }
         }
       ],
@@ -303,7 +313,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],
@@ -351,13 +362,18 @@
           "speaker": "odysseus",
           "text": "We are Achaeans on our way home from Troy. We pray you, show us hospitality.",
           "box": {
-            "x": 38,
-            "y": 24,
-            "w": 60
+            "x": 46,
+            "y": 38,
+            "w": 52,
+            "phone": {
+              "x": 44,
+              "y": 20,
+              "w": 55
+            }
           },
           "tail": {
-            "x": 77,
-            "y": 48
+            "x": 68,
+            "y": 58
           }
         }
       ],
@@ -392,11 +408,16 @@
           "box": {
             "x": 5,
             "y": 4,
-            "w": 46
+            "w": 46,
+            "phone": {
+              "x": 3,
+              "y": 2,
+              "w": 85
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 31,
+            "y": 38
           }
         }
       ],
@@ -479,7 +500,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 92,
+            "clear": true
           }
         },
         {
@@ -489,7 +511,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 92,
+            "clear": true
           }
         }
       ],
@@ -534,13 +557,18 @@
           "speaker": "polyphemus",
           "text": "Shoo, shoo!",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 43,
+            "y": 10,
+            "w": 30,
+            "phone": {
+              "x": 44,
+              "y": 6,
+              "w": 45
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 39,
+            "y": 35
           }
         }
       ],
@@ -577,7 +605,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],
@@ -613,7 +642,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],
@@ -649,7 +679,12 @@
           "box": {
             "x": 38,
             "y": 6,
-            "w": 58
+            "w": 58,
+            "phone": {
+              "x": 36,
+              "y": 1,
+              "w": 62
+            }
           },
           "tail": {
             "x": 68,
@@ -689,11 +724,16 @@
           "box": {
             "x": 5,
             "y": 4,
-            "w": 46
+            "w": 46,
+            "phone": {
+              "x": 3,
+              "y": 3,
+              "w": 56
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 30,
+            "y": 30
           }
         },
         {
@@ -701,13 +741,18 @@
           "speaker": "odysseus",
           "text": "My name is Noman.",
           "box": {
-            "x": 49,
-            "y": 21,
-            "w": 46
+            "x": 62,
+            "y": 22,
+            "w": 36,
+            "phone": {
+              "x": 62,
+              "y": 4,
+              "w": 36
+            }
           },
           "tail": {
-            "x": 77,
-            "y": 48
+            "x": 81,
+            "y": 52
           }
         }
       ],
@@ -740,13 +785,18 @@
           "speaker": "polyphemus",
           "text": "Then I will eat all Noman's comrades before Noman himself, and keep Noman for the last.",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 50,
+            "y": 8,
+            "w": 46,
+            "phone": {
+              "x": 5,
+              "y": 2,
+              "w": 90
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 80,
+            "y": 50
           }
         },
         {
@@ -793,7 +843,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 90,
+            "clear": true
           }
         }
       ],
@@ -827,10 +878,14 @@
           "type": "sfx",
           "text": "HISS",
           "box": {
-            "x": 56,
-            "y": 26,
+            "x": 55,
+            "y": 24,
             "w": 40,
-            "rotate": -7
+            "rotate": -7,
+            "phone": {
+              "x": 48,
+              "y": 10
+            }
           }
         },
         {
@@ -840,7 +895,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],
@@ -876,17 +932,22 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         },
         {
           "type": "sfx",
           "text": "AAAARGH",
           "box": {
-            "x": 56,
-            "y": 26,
+            "x": 48,
+            "y": 18,
             "w": 40,
-            "rotate": -7
+            "rotate": -7,
+            "phone": {
+              "x": 20,
+              "y": 12
+            }
           }
         }
       ],
@@ -921,13 +982,18 @@
           "text": "What ails you, Polyphemus? Surely no man is trying to kill you?",
           "offPanel": true,
           "box": {
-            "x": 5,
+            "x": 48,
             "y": 4,
-            "w": 46
+            "w": 50,
+            "phone": {
+              "x": 2,
+              "y": 1,
+              "w": 96
+            }
           },
           "tail": {
-            "x": 2,
-            "y": 10
+            "x": 82,
+            "y": 50
           }
         },
         {
@@ -935,13 +1001,18 @@
           "speaker": "polyphemus",
           "text": "Noman is killing me by fraud!",
           "box": {
-            "x": 49,
-            "y": 21,
-            "w": 46
+            "x": 3,
+            "y": 22,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 23,
+              "w": 56
+            }
           },
           "tail": {
-            "x": 77,
-            "y": 48
+            "x": 25,
+            "y": 44
           }
         }
       ],
@@ -977,13 +1048,18 @@
           "text": "If no man is attacking you, you must be ill. Pray to your father Poseidon.",
           "offPanel": true,
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 50,
+            "y": 8,
+            "w": 46,
+            "phone": {
+              "x": 38,
+              "y": 3,
+              "w": 60
+            }
           },
           "tail": {
-            "x": 2,
-            "y": 10
+            "x": 85,
+            "y": 45
           }
         },
         {
@@ -1030,7 +1106,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 92,
+            "clear": true
           }
         },
         {
@@ -1040,7 +1117,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 92,
+            "clear": true
           }
         }
       ],
@@ -1075,13 +1153,18 @@
           "speaker": "polyphemus",
           "text": "My good ram, what is it that makes you the last to leave my cave this morning?",
           "box": {
-            "x": 50,
-            "y": 5,
-            "w": 46
+            "x": 42,
+            "y": 8,
+            "w": 52,
+            "phone": {
+              "x": 2,
+              "y": 1,
+              "w": 96
+            }
           },
           "tail": {
-            "x": 32,
-            "y": 20
+            "x": 35,
+            "y": 38
           }
         }
       ],
@@ -1165,12 +1248,17 @@
           "text": "Cyclops, you should have taken better measure of your man before eating up his comrades in your cave!",
           "box": {
             "x": 5,
-            "y": 34,
-            "w": 46
+            "y": 40,
+            "w": 50,
+            "phone": {
+              "x": 5,
+              "y": 37,
+              "w": 62
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 61
+            "x": 16,
+            "y": 68
           }
         }
       ],
@@ -1203,10 +1291,14 @@
           "type": "sfx",
           "text": "KRA-KOOM",
           "box": {
-            "x": 56,
-            "y": 26,
+            "x": 5,
+            "y": 56,
             "w": 40,
-            "rotate": -7
+            "rotate": -7,
+            "phone": {
+              "x": 3,
+              "y": 39
+            }
           }
         },
         {
@@ -1214,13 +1306,18 @@
           "speaker": "men",
           "text": "Do not be mad enough to provoke this savage creature further!",
           "box": {
-            "x": 5,
-            "y": 34,
-            "w": 46
+            "x": 46,
+            "y": 40,
+            "w": 50,
+            "phone": {
+              "x": 20,
+              "y": 48,
+              "w": 78
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 61
+            "x": 70,
+            "y": 74
           }
         }
       ],
@@ -1256,12 +1353,17 @@
           "text": "Cyclops, if anyone asks who put your eye out, say it was Odysseus, son of Laertes, who lives in Ithaca!",
           "box": {
             "x": 5,
-            "y": 4,
-            "w": 46
+            "y": 3,
+            "w": 50,
+            "phone": {
+              "x": 1,
+              "y": 0,
+              "w": 98
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 16,
+            "y": 38
           }
         }
       ],
@@ -1296,11 +1398,16 @@
           "box": {
             "x": 5,
             "y": 4,
-            "w": 46
+            "w": 46,
+            "phone": {
+              "x": 30,
+              "y": 3,
+              "w": 68
+            }
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 24,
+            "y": 33
           }
         },
         {
@@ -1345,7 +1452,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 67,
+            "clear": true
           }
         }
       ],

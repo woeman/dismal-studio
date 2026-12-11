@@ -115,8 +115,9 @@
           "text": "We came to the Aeaean island, where Circe lives, a great and cunning goddess.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 58
+            "x": 2,
+            "w": 60,
+            "clear": true
           }
         },
         {
@@ -315,8 +316,9 @@
           "text": "Eurylochus hurried back to tell me about the sad fate of our comrades.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 55
+            "x": 22,
+            "w": 50,
+            "clear": true
           }
         },
         {

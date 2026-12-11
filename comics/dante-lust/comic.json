@@ -114,8 +114,8 @@
             "w": 38
           },
           "tail": {
-            "x": 66,
-            "y": 40
+            "x": 64,
+            "y": 34
           }
         },
         {
@@ -362,8 +362,9 @@
           "text": "“There is no greater sorrow / Than to be mindful of the happy time / In misery, and that thy Teacher knows.”",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 40
+            "x": 2,
+            "w": 32,
+            "clear": true
           }
         },
         {
@@ -436,8 +437,9 @@
           "text": "“Galeotto was the book and he who wrote it. / That day no farther did we read therein.”",
           "box": {
             "band": "bottom",
-            "x": 54,
-            "w": 43
+            "x": 62,
+            "w": 35,
+            "clear": true
           }
         }
       ],

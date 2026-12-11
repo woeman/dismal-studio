@@ -109,8 +109,9 @@
           "text": "Alone, alone, all, all alone, / Alone on a wide wide sea! / And never a saint took pity on / My soul in agony.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 40
+            "x": 58,
+            "w": 39,
+            "clear": true
           }
         },
         {
@@ -152,7 +153,8 @@
           "box": {
             "band": "top",
             "x": 60,
-            "w": 37
+            "w": 37,
+            "clear": true
           }
         },
         {
@@ -405,8 +407,9 @@
           "text": "Sure my kind saint took pity on me, / And I blessed them unaware.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 45
+            "x": 2,
+            "w": 42,
+            "clear": true
           }
         }
       ],
@@ -438,7 +441,8 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 40
+            "w": 40,
+            "clear": true
           }
         }
       ],
@@ -468,9 +472,10 @@
           "voice": "narrator",
           "text": "The Albatross fell off, and sank / Like lead into the sea.",
           "box": {
-            "band": "top",
+            "band": "bottom",
             "x": 3,
-            "w": 45
+            "w": 32,
+            "clear": true
           }
         }
       ],
