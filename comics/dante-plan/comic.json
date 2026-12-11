@@ -1,0 +1,502 @@
+{
+  "slug": "dante-plan",
+  "title": "The Plan of Hell",
+  "series": "Inferno, Canto XI",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-plan",
+  "blurb": "Sheltering behind a pope's tomb until they can bear the stench, Virgil explains to Dante how the rest of Hell is laid out: the violent, the fraudulent, and at the very bottom, the traitors.",
+  "work": "Inferno",
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XI",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante11-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil and Dante stop at the edge of a broken cliff; foul green fumes rise from the pit. Dante covers his face.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Upon the margin of a lofty bank / Which great rocks broken in a circle made, / We came upon a still more cruel throng;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      },
+      "passage": "Upon the margin of a lofty bank\nWhich great rocks broken in a circle made,\nWe came upon a still more cruel throng;"
+    },
+    {
+      "id": "p02",
+      "file": "dante11-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The fumes billow up over the poets, with fire below.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And there, by reason of the horrible / Excess of stench the deep abyss throws out, / We drew ourselves aside behind the cover",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      },
+      "passage": "And there, by reason of the horrible\nExcess of stench the deep abyss throws out,\nWe drew ourselves aside behind the cover"
+    },
+    {
+      "id": "p03",
+      "file": "dante11-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets shelter by a great stone tomb carved with papal keys and a mitre.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Of a great tomb, whereon I saw a writing, / Which said: “Pope Anastasius I hold, / Whom out of the right way Photinus drew.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      },
+      "passage": "Of a great tomb, whereon I saw a writing,\nWhich said: \"Pope Anastasius I hold,\nWhom out of the right way Photinus drew."
+    },
+    {
+      "id": "p04",
+      "file": "dante11-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante and Virgil sit against the tomb while the fumes drift past.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Slow it behoveth our descent to be, / So that the sense be first a little used / To the sad blast, and then we shall not heed it.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Master thus; and unto him I said, / “Some compensation find, that the time pass not / Idly;” and he: “Thou seest I think of that.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
+        }
+      },
+      "passage": "\"Slow it behoveth our descent to be,\nSo that the sense be first a little used\nTo the sad blast, and then we shall not heed it.\"\n\nThe Master thus; and unto him I said,\n\"Some compensation find, that the time pass not\nIdly;\" and he: \"Thou seest I think of that."
+    },
+    {
+      "id": "p05",
+      "file": "dante11-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil, seated, points down into the abyss as he explains; Dante listens, chin on hand.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“My son, upon the inside of these rocks,” / Began he then to say, “are three small circles, / From grade to grade, like those which thou art leaving.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Of every malice that wins hate in Heaven, / Injury is the end; and all such end / Either by force or fraud afflicteth others.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      },
+      "passage": "My son, upon the inside of these rocks,\"\nBegan he then to say, \"are three small circles,\nFrom grade to grade, like those which thou art leaving.\n\nThey all are full of spirits maledict;\nBut that hereafter sight alone suffice thee,\nHear how and wherefore they are in constraint.\n\nOf every malice that wins hate in Heaven,\nInjury is the end; and all such end\nEither by force or fraud afflicteth others.\n\nBut because fraud is man's peculiar vice,\nMore it displeases God; and so stand lowest\nThe fraudulent, and greater dole assails them."
+    },
+    {
+      "id": "p06",
+      "file": "dante11-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Far below, a ring of boiling blood circles a dark wood and a plain of fire.",
+      "shot": "Very wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“All the first circle of the Violent is; / But since force may be used against three persons, / In three rounds 'tis divided and constructed.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“To God, to ourselves, and to our neighbour can we / Use force; I say on them and on their things, / As thou shalt hear with reason manifest.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      },
+      "passage": "All the first circle of the Violent is;\nBut since force may be used against three persons,\nIn three rounds 'tis divided and constructed.\n\nTo God, to ourselves, and to our neighbour can we\nUse force; I say on them and on their things,\nAs thou shalt hear with reason manifest.\n\nA death by violence, and painful wounds,\nAre to our neighbour given; and in his substance\nRuin, and arson, and injurious levies;\n\nWhence homicides, and he who smites unjustly,\nMarauders, and freebooters, the first round\nTormenteth all in companies diverse.\n\nMan may lay violent hands upon himself\nAnd his own goods; and therefore in the second\nRound must perforce without avail repent\n\nWhoever of your world deprives himself,\nWho games, and dissipates his property,\nAnd weepeth there, where he should jocund be.\n\nViolence can be done the Deity,\nIn heart denying and blaspheming Him,\nAnd by disdaining Nature and her bounty.\n\nAnd for this reason doth the smallest round\nSeal with its signet Sodom and Cahors,\nAnd who, disdaining God, speaks from the heart."
+    },
+    {
+      "id": "p07",
+      "file": "dante11-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A great funnel of stone rings and bridges, burning, sinks into the dark.",
+      "shot": "Very wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Fraud, wherewithal is every conscience stung, / A man may practise upon him who trusts, / And him who doth no confidence imburse.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Hypocrisy, flattery, and who deals in magic, / Falsification, theft, and simony, / Panders, and barrators, and the like filth.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
+        }
+      },
+      "passage": "Fraud, wherewithal is every conscience stung,\nA man may practise upon him who trusts,\nAnd him who doth no confidence imburse.\n\nThis latter mode, it would appear, dissevers\nOnly the bond of love which Nature makes;\nWherefore within the second circle nestle\n\nHypocrisy, flattery, and who deals in magic,\nFalsification, theft, and simony,\nPanders, and barrators, and the like filth.\n\nBy the other mode, forgotten is that love\nWhich Nature makes, and what is after added,\nFrom which there is a special faith engendered."
+    },
+    {
+      "id": "p08",
+      "file": "dante11-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the very bottom, a frozen lake with a great winged figure at its centre.",
+      "shot": "Very wide shot.",
+      "light": "Cold blue light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Hence in the smallest circle, where the point is / Of the Universe, upon which Dis is seated, / Whoe'er betrays for ever is consumed.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      },
+      "passage": "Hence in the smallest circle, where the point is\nOf the Universe, upon which Dis is seated,\nWhoe'er betrays for ever is consumed.\"\n\nAnd I: \"My Master, clear enough proceeds\nThy reasoning, and full well distinguishes\nThis cavern and the people who possess it."
+    },
+    {
+      "id": "p09",
+      "file": "dante11-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante questions Virgil; ghostly shapes of storm-beaten and wrathful souls rise in the smoke.",
+      "shot": "Wide shot.",
+      "light": "Firelight in smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But tell me, those within the fat lagoon, / Whom the wind drives, and whom the rain doth beat, / And who encounter with such bitter tongues,”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Clearly wilt thou perceive why from these felons / They separated are, and why less wroth / Justice divine doth smite them with its hammer.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      },
+      "passage": "But tell me, those within the fat lagoon,\nWhom the wind drives, and whom the rain doth beat,\nAnd who encounter with such bitter tongues,\n\nWherefore are they inside of the red city\nNot punished, if God has them in his wrath,\nAnd if he has not, wherefore in such fashion?\"\n\nAnd unto me he said: \"Why wanders so\nThine intellect from that which it is wont?\nOr, sooth, thy mind where is it elsewhere looking?\n\nHast thou no recollection of those words\nWith which thine Ethics thoroughly discusses\nThe dispositions three, that Heaven abides not,--\n\nIncontinence, and Malice, and insane\nBestiality? and how Incontinence\nLess God offendeth, and less blame attracts?\n\nIf thou regardest this conclusion well,\nAnd to thy mind recallest who they are\nThat up outside are undergoing penance,\n\nClearly wilt thou perceive why from these felons\nThey separated are, and why less wroth\nJustice divine doth smite them with its hammer.\"\n\n\"O Sun, that healest all distempered vision,\nThou dost content me so, when thou resolvest,\nThat doubting pleases me no less than knowing!"
+    },
+    {
+      "id": "p10",
+      "file": "dante11-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A golden vision of field, tree and smith's forge; apart, a hooded usurer weighs coins.",
+      "shot": "Wide shot.",
+      "light": "Firelight and a warm glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“Once more a little backward turn thee,” said I, / “There where thou sayest that usury offends / Goodness divine, and disengage the knot.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“And since the usurer takes another way, / Nature herself and in her follower / Disdains he, for elsewhere he puts his hope.”",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      },
+      "passage": "Once more a little backward turn thee,\" said I,\n\"There where thou sayest that usury offends\nGoodness divine, and disengage the knot.\"\n\n\"Philosophy,\" he said, \"to him who heeds it,\nNoteth, not only in one place alone,\nAfter what manner Nature takes her course\n\nFrom Intellect Divine, and from its art;\nAnd if thy Physics carefully thou notest,\nAfter not many pages shalt thou find,\n\nThat this your art as far as possible\nFollows, as the disciple doth the master;\nSo that your art is, as it were, God's grandchild.\n\nFrom these two, if thou bringest to thy mind\nGenesis at the beginning, it behoves\nMankind to gain their life and to advance;\n\nAnd since the usurer takes another way,\nNature herself and in her follower\nDisdains he, for elsewhere he puts his hope."
+    },
+    {
+      "id": "p11",
+      "file": "dante11-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil stands and points to the stars of the Fishes and the Wain above the rim.",
+      "shot": "Wide shot.",
+      "light": "Starlight and fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“But follow, now, as I would fain go on, / For quivering are the Fishes on the horizon, / And the Wain wholly over Caurus lies,”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      },
+      "passage": "But follow, now, as I would fain go on,\nFor quivering are the Fishes on the horizon,\nAnd the Wain wholly over Caurus lies,"
+    },
+    {
+      "id": "p12",
+      "file": "dante11-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets set off from the tomb towards the way down.",
+      "shot": "Wide shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "“And far beyond there we descend the crag.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      },
+      "passage": "And far beyond there we descend the crag."
+    }
+  ],
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
+}
