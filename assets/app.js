@@ -497,6 +497,7 @@
           </div>
           ${bottom.length ? `<div class="cap-band bottom">${bottom.join("")}</div>` : ""}
         </div>
+        ${p.passage ? `<details class="passage"><summary>Read the passage</summary><div class="passage-text">${esc(p.passage)}</div></details>` : ""}
       </figure>`;
     }
 
@@ -609,7 +610,7 @@
       // Tap the page to show or hide the top bar, as in most reading apps
       // Page by page: tap the right side for the next panel, the left for the one before.
       $(".story").addEventListener("click", (e) => {
-        if (e.target.closest("a, button")) return;
+        if (e.target.closest("a, button, .passage")) return;
         if (dragged) { dragged = false; return; }
         if (paged()) { showPage(pageI + (e.clientX < innerWidth * .33 ? -1 : 1), e.clientX < innerWidth * .33 ? -1 : 1); return; }
         const bar = $(".bar"); if (bar) bar.classList.toggle("hide");
@@ -628,7 +629,7 @@
         touch = null;
       });
       // On a computer: drag with the mouse, or swipe sideways with two fingers on a trackpad
-      st.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse" && e.button === 0 && paged() && !e.target.closest("a, button")) drag = { x: e.clientX, y: e.clientY }; });
+      st.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse" && e.button === 0 && paged() && !e.target.closest("a, button, .passage")) drag = { x: e.clientX, y: e.clientY }; });
       st.addEventListener("pointermove", (e) => { if (drag && Math.abs(e.clientX - drag.x) > 8) st.classList.add("dragging"); });
       addEventListener("pointerup", onDragEnd);
       st.addEventListener("dragstart", (e) => { if (paged()) e.preventDefault(); });
@@ -705,7 +706,7 @@
     function onKey(e) {
       if (body.dataset.view !== "read" || !comic || e.altKey || e.ctrlKey || e.metaKey) return;
       if ($(".sheet.open, .drawer.open")) return;
-      if (e.target.closest && e.target.closest("input, textarea, select, button")) { if (e.key === " " || e.key === "Enter") return; }
+      if (e.target.closest && e.target.closest("input, textarea, select, button, summary")) { if (e.key === " " || e.key === "Enter") return; }
       const fwd = ["ArrowRight", "PageDown"], back = ["ArrowLeft", "PageUp"];
       if (paged()) { fwd.push("ArrowDown", " "); back.push("ArrowUp"); }
       if (paged() && (e.key === "Home" || e.key === "End")) { e.preventDefault(); showPage(e.key === "Home" ? 0 : pages.length - 1); return; }
