@@ -1,0 +1,11 @@
+{
+ "about": "Short rotating AI disclosures for the shelf footer. assets/ai-line.js shows one per visit. Every line must say 'AI' outright (tools/check-ai-lines.mjs checks this) and stay footer-short. The About page keeps its full plain explanation.",
+ "sets": {
+  "footer": [
+   "Artwork made with AI",
+   "Pictures painted by AI, words set by hand",
+   "AI held the brush; we held the red pen",
+   "Every panel drawn by AI, then fussed over by a human"
+  ]
+ }
+}

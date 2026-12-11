@@ -279,7 +279,7 @@
         ${originalsHTML(list)}
         <footer class="shelf-foot">
           <nav><a class="btn" href="#/about">About these comics</a><button class="btn" type="button" data-open="settings">Settings</button></nav>
-          <p>${esc(STUDIO)} · Stories from the public domain, plus our own originals · Artwork made with AI</p>
+          <p>${esc(STUDIO)} · Stories from the public domain, plus our own originals · <span data-ai-line="footer">Artwork made with AI</span></p>
         </footer>
       </div>`;
     bindCommon();
@@ -425,6 +425,8 @@
   }
   function bindCommon() {
     main.addEventListener("click", onMainClick);
+    // The shelf footer's AI note rotates: one short line per visit from assets/ai-lines.json.
+    window.aiLine?.apply(main);
   }
   function onMainClick(e) {
     const o = e.target.closest("[data-open]");
