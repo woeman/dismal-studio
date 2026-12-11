@@ -548,7 +548,7 @@ body[data-mode="page"] .story .panels { display: contents; }
 body[data-mode="page"] .story > .opening, body[data-mode="page"] .story > .ending, body[data-mode="page"] .story .panel { display: none; grid-area: 1 / 1; margin: 0; }
 body[data-mode="page"] .story .on { display: flex; flex-direction: column; justify-content: center; min-height: 100%; }
 body[data-mode="page"] .story .opening.on, body[data-mode="page"] .story .ending.on { align-items: center; }
-body[data-mode="page"] .panel.on .panel-inner { width: min(var(--col), 100%, calc((100svh - 190px) * var(--arn, 1.5))); margin: 0 auto; }
+body[data-mode="page"] .panel.on .panel-inner, body[data-mode="page"] .panel.on .passage { width: min(var(--col), 100%, calc((100svh - 190px) * var(--arn, 1.5))); margin-left: auto; margin-right: auto; }
 body[data-mode="page"] .bar.hide { transform: none; opacity: 1; }
 body[data-motion="on"][data-mode="page"] .story .from-right { animation: pgR .38s var(--ease) both; }
 body[data-motion="on"][data-mode="page"] .story .from-left { animation: pgL .38s var(--ease) both; }
@@ -624,3 +624,14 @@ body[data-mode="page"] .story.dragging { cursor: grabbing; }
   .shelf-pair { gap: 0 10px !important; }
   .pair-vs { padding-bottom: 120px; }
 }
+
+/* Read the passage: the stretch of the original text that a panel tells, folded away under it */
+.passage { margin-top: .9em; }
+.passage summary { display: inline-flex; align-items: center; gap: .45em; cursor: pointer; list-style: none; font-family: var(--f-ui); font-size: 15px; letter-spacing: .04em;
+  color: var(--muted); padding: .3em 0; -webkit-tap-highlight-color: transparent; transition: color .2s; }
+.passage summary::-webkit-details-marker { display: none; }
+.passage summary::before { content: "▸"; font-size: .8em; transition: transform .2s var(--ease); }
+.passage[open] summary::before { transform: rotate(90deg); }
+.passage summary:hover, .passage[open] summary { color: var(--accent); }
+.passage-text { white-space: pre-line; font-family: var(--f-caption); font-size: 16.5px; line-height: 1.55; margin: .5em 0 0; padding: .9em 1.1em;
+  border-left: 2px solid var(--accent); background: rgba(255,255,255,.035); border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink); max-width: 40em; }
