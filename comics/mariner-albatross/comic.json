@@ -1,12 +1,13 @@
 {
   "slug": "mariner-albatross",
   "title": "The Albatross",
-  "series": "The Rime of the Ancient Mariner, Parts I to III",
+  "series": "The Rime of the Ancient Mariner",
   "author": "Samuel Taylor Coleridge",
   "source": "Coleridge's text, as published in his lifetime",
   "style": "Luminous, storm-tossed seascapes",
   "speakers": {
     "mariner": "The Mariner",
+    "guest": "The Wedding-Guest",
     "lifeindeath": "Life-in-Death"
   },
   "voices": {
@@ -14,7 +15,7 @@
   },
   "formatVersion": 1,
   "artFolder": "source-art/mariner-albatross",
-  "blurb": "A ship is driven into the ice at the bottom of the world. An albatross leads it out. Then the Mariner raises his crossbow.",
+  "blurb": "An old sailor stops a wedding guest at the church door. He tells of an albatross, a crossbow, and a ship of the dead.",
   "work": "The Rime of the Ancient Mariner",
   "theme": {
     "atmosphere": "fog",
@@ -45,7 +46,7 @@
   },
   "parts": [
     {
-      "title": "The Rime of the Ancient Mariner, Parts I to III",
+      "title": "The Rime of the Ancient Mariner",
       "start": "p01"
     }
   ],
@@ -55,34 +56,87 @@
       "id": "p01",
       "file": "mariner-p01.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "The ship drives south with masts slanting hard over, sails strained, through huge black waves under a storm sky.",
-      "shot": "Long shot from the side, low to the water.",
-      "light": "ICE palette beginning: black storm, white spray.",
-      "quietZone": "top",
+      "aspect": "16:9",
+      "see": "At a church door, a wild old sailor with a long grey beard grips the arm of a young wedding guest in a top hat. The wedding party is inside.",
+      "shot": "Medium long shot on the church steps.",
+      "light": "Storm light, candles inside the church.",
+      "quietZone": "bottom",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "And now the STORM-BLAST came, and he / Was tyrannous and strong: / He struck with his o'ertaking wings, / And chased south along.",
+          "text": "It is an ancient Mariner, / And he stoppeth one of three. / 'By thy long grey beard and glittering eye, / Now wherefore stopp'st thou me?'",
           "box": {
-            "band": "top",
+            "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mariner",
+          "text": "There was a ship,",
+          "box": {
+            "x": 3,
+            "y": 5,
+            "w": 26
+          },
+          "tail": {
+            "x": 33,
+            "y": 34
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p01-800.webp",
+          "1600": "panels/p01-1600.webp"
+        }
+      }
     },
     {
       "id": "p02",
       "file": "mariner-p02.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "Towering icebergs glowing emerald green rise on both sides; the ship is tiny between them in falling snow.",
-      "shot": "Extreme long shot from high up.",
-      "light": "ICE palette: glowing green ice, white mist.",
-      "quietZone": "top",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A tall ship sails out of the harbour past the lighthouse while a crowd on the quay waves it off.",
+      "shot": "Wide shot from the harbour wall.",
+      "light": "Sun breaking through cloud.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The ship was cheered, the harbour cleared, / Merrily did we drop / Below the kirk, below the hill, / Below the lighthouse top.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p02-800.webp",
+          "1600": "panels/p02-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p03",
+      "file": "mariner-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ship heels over in a storm, driven towards towering cliffs of ice.",
+      "shot": "Wide shot.",
+      "light": "Storm light on the ice.",
+      "quietZone": "top-left",
       "words": [
         {
           "type": "caption",
@@ -91,136 +145,122 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 44
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p03-800.webp",
+          "1600": "panels/p03-1600.webp"
+        }
+      }
     },
     {
-      "id": "p03",
-      "file": "mariner-p03.png",
+      "id": "p04",
+      "file": "mariner-p04.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "The albatross glides out of the fog towards the ship; sailors on deck wave their caps and cheer.",
-      "shot": "Medium long shot from the deck.",
-      "light": "ICE palette: white fog, soft light.",
+      "aspect": "16:9",
+      "see": "The albatross glides in over the icy deck; the crew wave their caps and cheer.",
+      "shot": "Wide shot from the rigging.",
+      "light": "Sun through cloud over the ice.",
       "quietZone": "top-left",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "At length did cross an Albatross: / Thorough the fog it came; / As if it had been a Christian soul, / We hailed it in God's name.",
+          "text": "At length did cross an Albatross, / Thorough the fog it came; / As if it had been a Christian soul, / We hailed it in God's name.",
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 44
           }
         }
       ],
-      "media": null
-    },
-    {
-      "id": "p04",
-      "file": "mariner-p04.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "The albatross perches on a rope high in the rigging at night, wrapped in white fog under a pale moon.",
-      "shot": "Medium shot looking up into the rigging.",
-      "light": "ICE palette at night: white moon glow in fog.",
-      "quietZone": "bottom",
-      "words": [
-        {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "In mist or cloud, on mast or shroud, / It perched for vespers nine; / Whiles all the night, through fog-smoke white, / Glimmered the white Moon-shine.",
-          "box": {
-            "band": "bottom",
-            "x": 30,
-            "w": 67
-          }
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p04-800.webp",
+          "1600": "panels/p04-1600.webp"
         }
-      ],
-      "media": null
+      }
     },
     {
       "id": "p05",
       "file": "mariner-p05.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Close on the Mariner on the moonlit deck, raising his crossbow and aiming upwards, his face cold and blank.",
-      "shot": "Close-up from slightly below.",
-      "light": "Cold white moonlight, deep shadow.",
-      "quietZone": "top",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner raises his crossbow at the albatross overhead while the crew cry out.",
+      "shot": "Medium long shot on deck.",
+      "light": "Grey storm light.",
+      "quietZone": "top-left",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "With my cross-bow / I shot the ALBATROSS.",
+          "text": "'God save thee, ancient Mariner! / From the fiends, that plague thee thus! / Why look'st thou so?' With my cross-bow / I shot the ALBATROSS.",
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
+            "w": 46
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p05-800.webp",
+          "1600": "panels/p05-1600.webp"
+        }
+      }
     },
     {
       "id": "p06",
       "file": "mariner-p06.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "Dead calm. The ship sits motionless on a flat, glassy sea. A small, hot red sun hangs straight above the mast in a copper sky.",
-      "shot": "Long shot, perfectly still and symmetrical.",
-      "light": "CALM palette: copper sky, blood-red sun, sickly sea.",
-      "quietZone": "top",
-      "words": [
-        {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "Day after day, day after day, / We stuck, nor breath nor motion; / As idle as a painted ship / Upon a painted ocean.",
-          "box": {
-            "band": "top",
-            "x": 3,
-            "w": 67
-          }
-        }
-      ],
-      "media": null
-    },
-    {
-      "id": "p07",
-      "file": "mariner-p07.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "Sailors slumped on the deck in the heat with cracked lips; dried, gaping deck planks; a dry water barrel; the glassy sea beyond.",
-      "shot": "Medium shot on the deck.",
-      "light": "CALM palette: harsh copper light.",
-      "quietZone": "bottom",
+      "aspect": "16:9",
+      "see": "Becalmed. The crew lie slumped on the deck around a dry barrel under a blazing sun.",
+      "shot": "Wide shot on deck.",
+      "light": "Hard white sun.",
+      "quietZone": "top-right",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
           "text": "Water, water, every where, / And all the boards did shrink; / Water, water, every where, / Nor any drop to drink.",
           "box": {
-            "band": "bottom",
-            "x": 30,
-            "w": 67
+            "band": "top",
+            "x": 52,
+            "w": 45
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p06-800.webp",
+          "1600": "panels/p06-1600.webp"
+        }
+      }
     },
     {
-      "id": "p08",
-      "file": "mariner-p08.png",
-      "shape": "square",
-      "aspect": "1:1",
-      "see": "The crew glare at the Mariner with hatred. The dead albatross hangs round his neck on a rope.",
-      "shot": "Medium close shot on the Mariner, crew faces around him.",
-      "light": "CALM palette.",
-      "quietZone": "top",
+      "id": "p07",
+      "file": "mariner-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The crew close in on the Mariner, pointing at him in anger; he clutches the dead albatross.",
+      "shot": "Medium shot on deck.",
+      "light": "Hard sun.",
+      "quietZone": "top-left",
       "words": [
         {
           "type": "caption",
@@ -229,100 +269,38 @@
           "box": {
             "band": "top",
             "x": 3,
-            "w": 67
-          }
-        }
-      ],
-      "media": null
-    },
-    {
-      "id": "p09",
-      "file": "mariner-p09.png",
-      "shape": "wide",
-      "aspect": "3:2",
-      "see": "The Mariner at the rail, biting his own arm, pointing west to a tiny speck on the horizon. Sailors behind him lift their heads.",
-      "shot": "Medium long shot along the rail.",
-      "light": "CALM palette, late afternoon.",
-      "quietZone": "top",
-      "words": [
-        {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "When looking westward, I beheld / A something in the sky.",
-          "box": {
-            "band": "top",
-            "x": 3,
-            "w": 67
-          }
-        },
-        {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "I bit my arm, I sucked the blood, / And cried,",
-          "box": {
-            "band": "top",
-            "x": 3,
-            "w": 67
-          }
-        },
-        {
-          "type": "speech",
-          "speaker": "mariner",
-          "text": "A sail! a sail!",
-          "box": {
-            "x": 5,
-            "y": 4,
             "w": 46
-          },
-          "tail": {
-            "x": 23,
-            "y": 31
           }
         }
       ],
-      "media": null
-    },
-    {
-      "id": "p10",
-      "file": "mariner-p10.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "The spectre ship drifts in front of the huge setting sun; the sun shines through its bare ribs like the bars of a prison grate.",
-      "shot": "Long shot, ship centred on the sun.",
-      "light": "CALM palette at its fiercest: blazing copper and red.",
-      "quietZone": "top",
-      "words": [
-        {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And straight the Sun was flecked with bars, / (Heaven's Mother send us grace!) / As if through a dungeon-grate he peered, / With broad and burning face.",
-          "box": {
-            "band": "top",
-            "x": 3,
-            "w": 67
-          }
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p07-800.webp",
+          "1600": "panels/p07-1600.webp"
         }
-      ],
-      "media": null
+      }
     },
     {
-      "id": "p11",
-      "file": "mariner-p11.png",
+      "id": "p08",
+      "file": "mariner-p08.png",
       "shape": "wide",
-      "aspect": "3:2",
-      "see": "The spectre ship alongside. On its deck the golden-haired woman and Death kneel over a pair of dice. She throws her arms up in triumph.",
-      "shot": "Medium shot across the gap between the ships.",
-      "light": "Last red light of sunset.",
-      "quietZone": "top",
+      "aspect": "16:9",
+      "see": "A ragged spectre ship sails across the sun. On its deck Death and a pale woman throw dice.",
+      "shot": "Wide shot across the water.",
+      "light": "The sun blazing through the rigging.",
+      "quietZone": "top-right and bottom",
       "words": [
         {
           "type": "caption",
           "voice": "narrator",
           "text": "The naked hulk alongside came, / And the twain were casting dice;",
           "box": {
-            "band": "top",
+            "band": "bottom",
             "x": 3,
-            "w": 67
+            "w": 46
           }
         },
         {
@@ -330,27 +308,35 @@
           "speaker": "lifeindeath",
           "text": "The game is done! I've won! I've won!",
           "box": {
-            "x": 5,
-            "y": 4,
-            "w": 46
+            "x": 62,
+            "y": 5,
+            "w": 34
           },
           "tail": {
-            "x": 23,
-            "y": 31
+            "x": 58,
+            "y": 46
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p08-800.webp",
+          "1600": "panels/p08-1600.webp"
+        }
+      }
     },
     {
-      "id": "p12",
-      "file": "mariner-p12.png",
-      "shape": "tall",
-      "aspect": "2:3",
-      "see": "Night. A thin horned moon with one bright star in its lower tip. One by one, the sailors fall dead on the deck; only the Mariner stands.",
-      "shot": "High shot looking down the deck.",
-      "light": "NIGHT palette: deep blue, silver moonlight.",
-      "quietZone": "top",
+      "id": "p09",
+      "file": "mariner-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Under the moon, the crew lie dead on the deck. The Mariner stands alone among them, the albatross at his neck.",
+      "shot": "Wide shot on deck.",
+      "light": "Moonlight.",
+      "quietZone": "top-right",
       "words": [
         {
           "type": "caption",
@@ -358,13 +344,136 @@
           "text": "Four times fifty living men, / (And I heard nor sigh nor groan) / With heavy thump, a lifeless lump, / They dropped down one by one.",
           "box": {
             "band": "top",
-            "x": 3,
-            "w": 67
+            "x": 52,
+            "w": 45
           }
         }
       ],
-      "media": null
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p09-800.webp",
+          "1600": "panels/p09-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p10",
+      "file": "mariner-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The Mariner leans over the rail, arms out to glowing water snakes; the albatross falls from his neck into the sea.",
+      "shot": "Medium shot at the rail.",
+      "light": "Moonlight and pale glowing snakes.",
+      "quietZone": "top-middle and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A spring of love gushed from my heart, / And I blessed them unaware.",
+          "box": {
+            "band": "top",
+            "x": 40,
+            "w": 42
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Albatross fell off, and sank / Like lead into the sea.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 42
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p10-800.webp",
+          "1600": "panels/p10-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p11",
+      "file": "mariner-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The dead crew haul on the ropes and climb the rigging. The Mariner stands apart, staring.",
+      "shot": "Wide shot on deck.",
+      "light": "Cold light through cloud.",
+      "quietZone": "top-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The mariners all 'gan work the ropes, / Where they were wont to do; / They raised their limbs like lifeless tools, / We were a ghastly crew.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p11-800.webp",
+          "1600": "panels/p11-1600.webp"
+        }
+      }
+    },
+    {
+      "id": "p12",
+      "file": "mariner-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "On a harbour wall, the old Mariner sits telling his tale; the wedding guest listens, shaken.",
+      "shot": "Medium shot on the quay.",
+      "light": "Evening light, ships in the harbour.",
+      "quietZone": "top-left and bottom-left",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He prayeth best, who loveth best / All things both great and small; / For the dear God who loveth us, / He made and loveth all.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A sadder and a wiser man, / He rose the morrow morn.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 44
+          }
+        }
+      ],
+      "media": null,
+      "art": {
+        "width": 1600,
+        "height": 900,
+        "files": {
+          "800": "panels/p12-800.webp",
+          "1600": "panels/p12-1600.webp"
+        }
+      }
     }
   ],
-  "ambient": null
+  "ambient": null,
+  "cover": "cover.webp",
+  "coverSmall": "cover-600.webp"
 }
