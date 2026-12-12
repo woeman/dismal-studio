@@ -13,6 +13,7 @@
     "narrator": "Odysseus, telling the tale"
   },
   "formatVersion": 1,
+  "livingPanels": true,
   "artFolder": "source-art/odyssey-giants",
   "blurb": "In a harbour ringed with cliffs, Odysseus's scouts meet a girl fetching water, and then her parents. The giants come down to the shore with rocks and spears, and only one ship gets away.",
   "work": "The Odyssey",
@@ -95,7 +96,12 @@
           "1600": "panels/p01-1600.webp"
         }
       },
-      "passage": "Thence we sailed sadly on till the men were worn out with long and fruitless rowing, for there was no longer any wind to help them. Six days, night and day did we toil, and on the seventh day we reached the rocky stronghold of Lamus—Telepylus, the city of the Laestrygonians, where the shepherd who is driving in his sheep and goats [to be milked] salutes him who is driving out his flock [to feed] and this last answers the salute. In that country a man who could do without sleep might earn double wages, one as a herdsman of cattle, and another as a shepherd, for they work much the same by night as they do by day."
+      "passage": "Thence we sailed sadly on till the men were worn out with long and fruitless rowing, for there was no longer any wind to help them. Six days, night and day did we toil, and on the seventh day we reached the rocky stronghold of Lamus—Telepylus, the city of the Laestrygonians, where the shepherd who is driving in his sheep and goats [to be milked] salutes him who is driving out his flock [to feed] and this last answers the salute. In that country a man who could do without sleep might earn double wages, one as a herdsman of cattle, and another as a shepherd, for they work much the same by night as they do by day.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 80], [104, 80], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[36, 58], [40, 46], [62, 27], [90, 27], [98, 64], [92, 80], [38, 80]], "pivot": [66, 79], "deg": 1},
+        {"kind": "rock", "poly": [[2, 64], [6, 54], [30, 52], [35, 68], [33, 78], [2, 78]], "pivot": [18, 77], "deg": 1.6, "delay": -1.3}
+      ]
     },
     {
       "id": "p02",
@@ -137,7 +143,11 @@
           "1600": "panels/p02-1600.webp"
         }
       },
-      "passage": "\"When we reached the harbour we found it land-locked under steep cliffs, with a narrow entrance between two headlands. My captains took all their ships inside, and made them fast close to one another, for there was never so much as a breath of wind inside, but it was always dead calm. I kept my own ship outside, and moored it to a rock at the very end of the point;"
+      "passage": "\"When we reached the harbour we found it land-locked under steep cliffs, with a narrow entrance between two headlands. My captains took all their ships inside, and made them fast close to one another, for there was never so much as a breath of wind inside, but it was always dead calm. I kept my own ship outside, and moored it to a rock at the very end of the point;",
+      "fx": [
+        {"kind": "water", "poly": [[12, 52], [62, 52], [62, 104], [12, 104]], "amp": 0.6},
+        {"kind": "water", "poly": [[75, 64], [104, 64], [104, 104], [75, 104]], "amp": 0.6}
+      ]
     },
     {
       "id": "p03",
@@ -329,7 +339,10 @@
           "1600": "panels/p07-1600.webp"
         }
       },
-      "passage": "But Antiphates raised a hue-and-cry after them, and thousands of sturdy Laestrygonians sprang up from every quarter—ogres, not men."
+      "passage": "But Antiphates raised a hue-and-cry after them, and thousands of sturdy Laestrygonians sprang up from every quarter—ogres, not men.",
+      "fx": [
+        {"kind": "water", "poly": [[58, 76], [104, 76], [104, 104], [-4, 104], [-4, 90], [58, 90]]}
+      ]
     },
     {
       "id": "p08",
@@ -361,7 +374,10 @@
           "1600": "panels/p08-1600.webp"
         }
       },
-      "passage": "They threw vast rocks at us from the cliffs as though they had been mere stones, and I heard the horrid sound of the ships crunching up against one another, and"
+      "passage": "They threw vast rocks at us from the cliffs as though they had been mere stones, and I heard the horrid sound of the ships crunching up against one another, and",
+      "fx": [
+        {"kind": "water", "poly": [[28, 62], [104, 62], [104, 104], [-4, 104], [-4, 90], [28, 90]], "amp": 2, "speed": 1.6}
+      ]
     },
     {
       "id": "p09",
@@ -393,7 +409,10 @@
           "1600": "panels/p09-1600.webp"
         }
       },
-      "passage": "the death cries of my men, as the Laestrygonians speared them like fishes and took them home to eat them."
+      "passage": "the death cries of my men, as the Laestrygonians speared them like fishes and took them home to eat them.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 82], [104, 82], [104, 104], [-4, 104]], "amp": 1.6, "speed": 1.5}
+      ]
     },
     {
       "id": "p10",
@@ -425,7 +444,11 @@
           "1600": "panels/p10-1600.webp"
         }
       },
-      "passage": "While they were thus killing my men within the harbour I drew my sword, cut the cable of my own ship, and told my men to row with all their might if they too would not fare like the rest;"
+      "passage": "While they were thus killing my men within the harbour I drew my sword, cut the cable of my own ship, and told my men to row with all their might if they too would not fare like the rest;",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 84], [104, 84], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[0, 55], [12, 29], [45, 29], [70, 60], [66, 80], [58, 84], [0, 84]], "pivot": [35, 84], "deg": 0.8}
+      ]
     },
     {
       "id": "p11",
@@ -457,7 +480,11 @@
           "1600": "panels/p11-1600.webp"
         }
       },
-      "passage": "so they laid out for their lives, and we were thankful enough when we got into open water out of reach of the rocks they hurled at us."
+      "passage": "so they laid out for their lives, and we were thankful enough when we got into open water out of reach of the rocks they hurled at us.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 80], [104, 80], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[25, 60], [28, 47], [42, 37], [65, 36], [86, 62], [80, 80], [28, 80]], "pivot": [55, 80], "deg": 1.2}
+      ]
     },
     {
       "id": "p12",
@@ -490,7 +517,11 @@
           "1600": "panels/p12-1600.webp"
         }
       },
-      "passage": "As for the others there was not one of them left."
+      "passage": "As for the others there was not one of them left.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 50], [104, 50], [104, 104], [-4, 104]], "amp": 0.8, "speed": 0.8},
+        {"kind": "rock", "poly": [[69, 43], [91, 43], [91, 59], [69, 59]], "pivot": [80, 58], "deg": 1.5}
+      ]
     }
   ],
   "cover": "cover.webp",

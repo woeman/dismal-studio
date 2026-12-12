@@ -15,6 +15,7 @@
     "narrator": "Odysseus, telling the tale"
   },
   "formatVersion": 1,
+  "livingPanels": true,
   "artFolder": "source-art/odyssey-cyclops",
   "blurb": "Odysseus and twelve men walk into the wrong cave. To escape the one-eyed giant, he will need wine, a sharpened stake, a false name and a very large ram.",
   "work": "The Odyssey",
@@ -136,7 +137,14 @@
           "1536": "panels/p01-1536.webp"
         }
       },
-      "passage": "\"We sailed hence, always in much distress, till we came to the land of the lawless and inhuman Cyclopes. Now the Cyclopes neither plant nor plough, but trust in providence, and live on such wheat, barley, and grapes as grow wild without any kind of tillage, and their wild grapes yield them wine as the sun and the rain may grow them. They have no laws nor assemblies of the people, but live in caves on the tops of high mountains; each is lord and master in his family, and they take no account of their neighbours.\n\n\"Now off their harbour there lies a wooded and fertile island not quite close to the land of the Cyclopes, but still not far. It is over-run with wild goats, that breed there in great numbers and are never disturbed by foot of man; for sportsmen—who as a rule will suffer so much hardship in forest or among mountain precipices—do not go there, nor yet again is it ever ploughed or fed down, but it lies a wilderness untilled and unsown from year to year, and has no living thing upon it but only goats. For the Cyclopes have no ships, nor yet shipwrights who could make ships for them; they cannot therefore go from city to city, or sail over the sea to one another's country as people who have ships can do; if they had had these they would have colonised the island, for it is a very good one, and would yield everything in due season. There are meadows that in some places come right down to the sea shore, well watered and full of luscious grass; grapes would do there excellently; there is level land for ploughing, and it would always yield heavily at harvest time, for the soil is deep. There is a good harbour where no cables are wanted, nor yet anchors, nor need a ship be moored, but all one has to do is to beach one's vessel and stay there till the wind becomes fair for putting out to sea again. At the head of the harbour there is a spring of clear water coming out of a cave, and there are poplars growing all round it.\n\n\"Here we entered, but so dark was the night that some god must have brought us in, for there was nothing whatever to be seen. A thick mist hung all round our ships; the moon was hidden behind a mass of clouds so that no one could have seen the island if he had looked for it, nor were there any breakers to tell us we were close in shore before we found ourselves upon the land itself; when, however, we had beached the ships, we took down the sails, went ashore and camped upon the beach till daybreak.\n\n\"When the child of morning, rosy-fingered Dawn appeared, we admired the island and wandered all over it, while the nymphs Zeus's daughters roused the wild goats that we might get some meat for our dinner. On this we fetched our spears and bows and arrows from the ships, and dividing ourselves into three bands began to shoot the goats. Heaven sent us excellent sport; I had twelve ships with me, and each ship got nine goats, while my own ship had ten; thus through the livelong day to the going down of the sun we ate and drank our fill, and we had plenty of wine left, for each one of us had taken many jars full when we sacked the city of the Cicons, and this had not yet run out. While we were feasting we kept turning our eyes towards the land of the Cyclopes, which was hard by, and saw the smoke of their stubble fires. We could almost fancy we heard their voices and the bleating of their sheep and goats, but when the sun went down and it came on dark, we camped down upon the beach, and next morning I called a council.\n\n\"'Stay here, my brave fellows,' said I, 'all the rest of you, while I go with my ship and exploit these people myself: I want to see if they are uncivilised savages, or a hospitable and humane race.'"
+      "passage": "\"We sailed hence, always in much distress, till we came to the land of the lawless and inhuman Cyclopes. Now the Cyclopes neither plant nor plough, but trust in providence, and live on such wheat, barley, and grapes as grow wild without any kind of tillage, and their wild grapes yield them wine as the sun and the rain may grow them. They have no laws nor assemblies of the people, but live in caves on the tops of high mountains; each is lord and master in his family, and they take no account of their neighbours.\n\n\"Now off their harbour there lies a wooded and fertile island not quite close to the land of the Cyclopes, but still not far. It is over-run with wild goats, that breed there in great numbers and are never disturbed by foot of man; for sportsmen—who as a rule will suffer so much hardship in forest or among mountain precipices—do not go there, nor yet again is it ever ploughed or fed down, but it lies a wilderness untilled and unsown from year to year, and has no living thing upon it but only goats. For the Cyclopes have no ships, nor yet shipwrights who could make ships for them; they cannot therefore go from city to city, or sail over the sea to one another's country as people who have ships can do; if they had had these they would have colonised the island, for it is a very good one, and would yield everything in due season. There are meadows that in some places come right down to the sea shore, well watered and full of luscious grass; grapes would do there excellently; there is level land for ploughing, and it would always yield heavily at harvest time, for the soil is deep. There is a good harbour where no cables are wanted, nor yet anchors, nor need a ship be moored, but all one has to do is to beach one's vessel and stay there till the wind becomes fair for putting out to sea again. At the head of the harbour there is a spring of clear water coming out of a cave, and there are poplars growing all round it.\n\n\"Here we entered, but so dark was the night that some god must have brought us in, for there was nothing whatever to be seen. A thick mist hung all round our ships; the moon was hidden behind a mass of clouds so that no one could have seen the island if he had looked for it, nor were there any breakers to tell us we were close in shore before we found ourselves upon the land itself; when, however, we had beached the ships, we took down the sails, went ashore and camped upon the beach till daybreak.\n\n\"When the child of morning, rosy-fingered Dawn appeared, we admired the island and wandered all over it, while the nymphs Zeus's daughters roused the wild goats that we might get some meat for our dinner. On this we fetched our spears and bows and arrows from the ships, and dividing ourselves into three bands began to shoot the goats. Heaven sent us excellent sport; I had twelve ships with me, and each ship got nine goats, while my own ship had ten; thus through the livelong day to the going down of the sun we ate and drank our fill, and we had plenty of wine left, for each one of us had taken many jars full when we sacked the city of the Cicons, and this had not yet run out. While we were feasting we kept turning our eyes towards the land of the Cyclopes, which was hard by, and saw the smoke of their stubble fires. We could almost fancy we heard their voices and the bleating of their sheep and goats, but when the sun went down and it came on dark, we camped down upon the beach, and next morning I called a council.\n\n\"'Stay here, my brave fellows,' said I, 'all the rest of you, while I go with my ship and exploit these people myself: I want to see if they are uncivilised savages, or a hospitable and humane race.'",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 52], [104, 52], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[10, 66], [19, 44], [31, 44], [43, 66], [40, 76], [12, 77]], "pivot": [27, 74], "deg": 1.4},
+        {"kind": "smoke", "poly": [[27.5, 33], [32.5, 33], [32.5, 42.5], [27.5, 42.5]], "pivot": [30, 42.5], "deg": 7},
+        {"kind": "smoke", "poly": [[75, 37], [80, 37], [80, 46], [75, 46]], "pivot": [77.5, 46], "deg": 7, "delay": -1.2},
+        {"kind": "smoke", "poly": [[87.5, 36], [92.5, 36], [92.5, 45], [87.5, 45]], "pivot": [90, 45], "deg": 7, "delay": -2.1}
+      ]
     },
     {
       "id": "p02",
@@ -386,7 +394,10 @@
           "1254": "panels/p06-1254.webp"
         }
       },
-      "passage": "\"'Strangers, who are you? Where do sail from? Are you traders, or do you sail the sea as rovers, with your hands against every man, and every man's hand against you?'\n\n\"We were frightened out of our senses by his loud voice and monstrous form, but I managed to say, 'We are Achaeans on our way home from Troy, but by the will of Zeus, and stress of weather, we have been driven far out of our course. We are the people of Agamemnon, son of Atreus, who has won infinite renown throughout the whole world, by sacking so great a city and killing so many people. We therefore humbly pray you to show us some hospitality, and otherwise make us such presents as visitors may reasonably expect. May your excellency fear the wrath of heaven, for we are your suppliants, and Zeus takes all respectable travellers under his protection, for he is the avenger of all suppliants and foreigners in distress.'"
+      "passage": "\"'Strangers, who are you? Where do sail from? Are you traders, or do you sail the sea as rovers, with your hands against every man, and every man's hand against you?'\n\n\"We were frightened out of our senses by his loud voice and monstrous form, but I managed to say, 'We are Achaeans on our way home from Troy, but by the will of Zeus, and stress of weather, we have been driven far out of our course. We are the people of Agamemnon, son of Atreus, who has won infinite renown throughout the whole world, by sacking so great a city and killing so many people. We therefore humbly pray you to show us some hospitality, and otherwise make us such presents as visitors may reasonably expect. May your excellency fear the wrath of heaven, for we are your suppliants, and Zeus takes all respectable travellers under his protection, for he is the avenger of all suppliants and foreigners in distress.'",
+      "fx": [
+        {"kind": "fire", "poly": [[45, 79], [58, 79], [58, 96], [45, 96]], "origin": [51, 96]}
+      ]
     },
     {
       "id": "p07",
@@ -619,7 +630,10 @@
           "1254": "panels/p11-1254.webp"
         }
       },
-      "passage": "so I was left to scheme some way of taking my revenge and covering myself with glory."
+      "passage": "so I was left to scheme some way of taking my revenge and covering myself with glory.",
+      "fx": [
+        {"kind": "fire", "poly": [[88, 63], [100, 63], [100, 83], [88, 83]], "origin": [94, 84]}
+      ]
     },
     {
       "id": "p12",
@@ -701,7 +715,10 @@
           "1254": "panels/p13-1254.webp"
         }
       },
-      "passage": "\"'Look here, Cyclops,' said I, you have been eating a great deal of man's flesh, so take this and drink some wine, that you may see what kind of liquor we had on board my ship. I was bringing it to you as a drink-offering, in the hope that you would take compassion upon me and further me on my way home, whereas all you do is to go on ramping and raving most intolerably. You ought to be ashamed of yourself; how can you expect people to come see you any more if you treat them in this way?'"
+      "passage": "\"'Look here, Cyclops,' said I, you have been eating a great deal of man's flesh, so take this and drink some wine, that you may see what kind of liquor we had on board my ship. I was bringing it to you as a drink-offering, in the hope that you would take compassion upon me and further me on my way home, whereas all you do is to go on ramping and raving most intolerably. You ought to be ashamed of yourself; how can you expect people to come see you any more if you treat them in this way?'",
+      "fx": [
+        {"kind": "fire", "poly": [[15, 88], [25, 88], [25, 96], [15, 96]], "origin": [20, 96], "amp": 0.6}
+      ]
     },
     {
       "id": "p14",
@@ -765,7 +782,11 @@
           "1254": "panels/p14-1254.webp"
         }
       },
-      "passage": "\"He then took the cup and drank. He was so delighted with the taste of the wine that he begged me for another bowl full. 'Be so kind,' he said, 'as to give me some more, and tell me your name at once. I want to make you a present that you will be glad to have. We have wine even in this country, for our soil grows grapes and the sun ripens them, but this drinks like Nectar and Ambrosia all in one.'\n\n\"I then gave him some more; three times did I fill the bowl for him, and three times did he drain it without thought or heed; then, when I saw that the wine had got into his head, I said to him as plausibly as I could: 'Cyclops, you ask my name and I will tell it you; give me, therefore, the present you promised me; my name is Noman; this is what my father and mother and my friends have always called me.'"
+      "passage": "\"He then took the cup and drank. He was so delighted with the taste of the wine that he begged me for another bowl full. 'Be so kind,' he said, 'as to give me some more, and tell me your name at once. I want to make you a present that you will be glad to have. We have wine even in this country, for our soil grows grapes and the sun ripens them, but this drinks like Nectar and Ambrosia all in one.'\n\n\"I then gave him some more; three times did I fill the bowl for him, and three times did he drain it without thought or heed; then, when I saw that the wine had got into his head, I said to him as plausibly as I could: 'Cyclops, you ask my name and I will tell it you; give me, therefore, the present you promised me; my name is Noman; this is what my father and mother and my friends have always called me.'",
+      "fx": [
+        {"kind": "lines", "poly": [[62, 32], [76, 32], [76, 46], [62, 46]], "amp": 0.8},
+        {"kind": "lines", "poly": [[0, 25], [13, 25], [13, 36], [0, 36]], "amp": 0.8, "delay": -0.4}
+      ]
     },
     {
       "id": "p15",
@@ -857,7 +878,10 @@
           "1536": "panels/p16-1536.webp"
         }
       },
-      "passage": "\"As he spoke he reeled, and fell sprawling face upwards on the ground. His great neck hung heavily backwards and a deep sleep took hold upon him. Presently he turned sick, and threw up both wine and the gobbets of human flesh on which he had been gorging, for he was very drunk. Then I thrust the beam of wood far into the embers to heat it, and encouraged my men lest any of them should turn faint-hearted. When the wood, green though it was, was about to blaze, I drew it out of the fire glowing with heat, and my men gathered round me, for heaven had filled their hearts with courage. We drove the sharp end of the beam into the monster's eye, and bearing upon it with all my weight I kept turning it round and round as though I were boring a hole in a ship's plank with an auger, which two men with a wheel and strap can keep on turning as long as they choose. Even thus did we bore the red hot beam into his eye, till the boiling blood bubbled all over it as we worked it round and round, so that the steam from the burning eyeball scalded his eyelids and eyebrows, and the roots of the eye sputtered in the fire."
+      "passage": "\"As he spoke he reeled, and fell sprawling face upwards on the ground. His great neck hung heavily backwards and a deep sleep took hold upon him. Presently he turned sick, and threw up both wine and the gobbets of human flesh on which he had been gorging, for he was very drunk. Then I thrust the beam of wood far into the embers to heat it, and encouraged my men lest any of them should turn faint-hearted. When the wood, green though it was, was about to blaze, I drew it out of the fire glowing with heat, and my men gathered round me, for heaven had filled their hearts with courage. We drove the sharp end of the beam into the monster's eye, and bearing upon it with all my weight I kept turning it round and round as though I were boring a hole in a ship's plank with an auger, which two men with a wheel and strap can keep on turning as long as they choose. Even thus did we bore the red hot beam into his eye, till the boiling blood bubbled all over it as we worked it round and round, so that the steam from the burning eyeball scalded his eyelids and eyebrows, and the roots of the eye sputtered in the fire.",
+      "fx": [
+        {"kind": "fire", "poly": [[83, 50], [100, 50], [100, 87], [83, 87]], "origin": [92, 87]}
+      ]
     },
     {
       "id": "p17",
@@ -909,7 +933,10 @@
           "1536": "panels/p17-1536.webp"
         }
       },
-      "passage": "As a blacksmith plunges an axe or hatchet into cold water to temper it—for it is this that gives strength to the iron—and it makes a great hiss as he does so, even thus did the Cyclops' eye hiss round the beam of olive wood, and"
+      "passage": "As a blacksmith plunges an axe or hatchet into cold water to temper it—for it is this that gives strength to the iron—and it makes a great hiss as he does so, even thus did the Cyclops' eye hiss round the beam of olive wood, and",
+      "fx": [
+        {"kind": "steam", "at": [85, 46]}
+      ]
     },
     {
       "id": "p18",
@@ -1025,7 +1052,10 @@
           "1254": "panels/p19-1254.webp"
         }
       },
-      "passage": "\"'What ails you, Polyphemus,' said they, 'that you make such a noise, breaking the stillness of the night, and preventing us from being able to sleep? Surely no man is carrying off your sheep? Surely no man is trying to kill you either by fraud or by force?'\n\n\"But Polyphemus shouted to them from inside the cave, 'Noman is killing me by fraud; no man is killing me by force.'"
+      "passage": "\"'What ails you, Polyphemus,' said they, 'that you make such a noise, breaking the stillness of the night, and preventing us from being able to sleep? Surely no man is carrying off your sheep? Surely no man is trying to kill you either by fraud or by force?'\n\n\"But Polyphemus shouted to them from inside the cave, 'Noman is killing me by fraud; no man is killing me by force.'",
+      "fx": [
+        {"kind": "fire", "poly": [[9, 78], [18, 78], [18, 93], [9, 93]], "origin": [14, 93]}
+      ]
     },
     {
       "id": "p20",
@@ -1177,7 +1207,11 @@
           "1536": "panels/p22-1536.webp"
         }
       },
-      "passage": "\"'My good ram, what is it that makes you the last to leave my cave this morning? You are not wont to let the ewes go before you, but lead the mob with a run whether to flowery mead or bubbling fountain, and are the first to come home again at night; but now you lag last of all. Is it because you know your master has lost his eye, and are sorry because that wicked Noman and his horrid crew has got him down in his drink and blinded him? But I will have his life yet. If you could understand and talk, you would tell me where the wretch is hiding, and I would dash his brains upon the ground till they flew all over the cave. I should thus have some satisfaction for the harm this no-good Noman has done me.'"
+      "passage": "\"'My good ram, what is it that makes you the last to leave my cave this morning? You are not wont to let the ewes go before you, but lead the mob with a run whether to flowery mead or bubbling fountain, and are the first to come home again at night; but now you lag last of all. Is it because you know your master has lost his eye, and are sorry because that wicked Noman and his horrid crew has got him down in his drink and blinded him? But I will have his life yet. If you could understand and talk, you would tell me where the wretch is hiding, and I would dash his brains upon the ground till they flew all over the cave. I should thus have some satisfaction for the harm this no-good Noman has done me.'",
+      "fx": [
+        {"kind": "fire", "poly": [[9, 77], [18, 77], [18, 91], [9, 91]], "origin": [14, 91]},
+        {"kind": "water", "poly": [[80, 86], [104, 86], [104, 104], [80, 104]], "amp": 0.6}
+      ]
     },
     {
       "id": "p23",
@@ -1225,7 +1259,10 @@
           "1536": "panels/p23-1536.webp"
         }
       },
-      "passage": "\"As he spoke he drove the ram outside, but when we were a little way out from the cave and yards, I first got from under the ram's belly, and then freed my comrades; as for the sheep, which were very fat, by constantly heading them in the right direction we managed to drive them down to the ship. The crew rejoiced greatly at seeing those of us who had escaped death, but wept for the others whom the Cyclops had killed. However, I made signs to them by nodding and frowning that they were to hush their crying, and told them to get all the sheep on board at once and put out to sea; so they went aboard, took their places, and smote the grey sea with their oars. Then, when I had got as far out as my voice would reach, I began to jeer at the Cyclops."
+      "passage": "\"As he spoke he drove the ram outside, but when we were a little way out from the cave and yards, I first got from under the ram's belly, and then freed my comrades; as for the sheep, which were very fat, by constantly heading them in the right direction we managed to drive them down to the ship. The crew rejoiced greatly at seeing those of us who had escaped death, but wept for the others whom the Cyclops had killed. However, I made signs to them by nodding and frowning that they were to hush their crying, and told them to get all the sheep on board at once and put out to sea; so they went aboard, took their places, and smote the grey sea with their oars. Then, when I had got as far out as my voice would reach, I began to jeer at the Cyclops.",
+      "fx": [
+        {"kind": "water", "poly": [[45, 87], [104, 86], [104, 104], [45, 104]]}
+      ]
     },
     {
       "id": "p24",
@@ -1271,7 +1308,11 @@
           "1024": "panels/p24-1024.webp"
         }
       },
-      "passage": "\"'Cyclops,' said I, 'you should have taken better measure of your man before eating up his comrades in your cave. You wretch, eat up your visitors in your own house? You might have known that your sin would find you out, and now Zeus and the other gods have punished you.'\n\n\"He got more and more furious as he heard me, so he tore the top from off a high mountain, and flung it just in front of my ship so that it was within a little of hitting the end of the rudder. The sea quaked as the rock fell into it, and the wash of the wave it raised carried us back towards the mainland, and forced us towards the shore. But I snatched up a long pole and kept the ship off, making signs to my men by nodding my head, that they must row for their lives, whereon they laid out with a will. When we had got twice as far as we were before, I was for jeering at the Cyclops again, but the men begged and prayed of me to hold my tongue."
+      "passage": "\"'Cyclops,' said I, 'you should have taken better measure of your man before eating up his comrades in your cave. You wretch, eat up your visitors in your own house? You might have known that your sin would find you out, and now Zeus and the other gods have punished you.'\n\n\"He got more and more furious as he heard me, so he tore the top from off a high mountain, and flung it just in front of my ship so that it was within a little of hitting the end of the rudder. The sea quaked as the rock fell into it, and the wash of the wave it raised carried us back towards the mainland, and forced us towards the shore. But I snatched up a long pole and kept the ship off, making signs to my men by nodding my head, that they must row for their lives, whereon they laid out with a will. When we had got twice as far as we were before, I was for jeering at the Cyclops again, but the men begged and prayed of me to hold my tongue.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 88], [104, 88], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[3, 72], [12, 66], [30, 60], [80, 60], [97, 72], [95, 86], [70, 89], [5, 89]], "pivot": [50, 88], "deg": 1.3}
+      ]
     },
     {
       "id": "p25",
@@ -1330,7 +1371,12 @@
           "1024": "panels/p25-1024.webp"
         }
       },
-      "passage": "\"'Do not,' they exclaimed, 'be mad enough to provoke this savage creature further; he has thrown one rock at us already which drove us back again to the mainland, and we made sure it had been the death of us; if he had then heard any further sound of voices he would have pounded our heads and our ship's timbers into a jelly with the rugged rocks he would have heaved at us, for he can throw them a long way.'"
+      "passage": "\"'Do not,' they exclaimed, 'be mad enough to provoke this savage creature further; he has thrown one rock at us already which drove us back again to the mainland, and we made sure it had been the death of us; if he had then heard any further sound of voices he would have pounded our heads and our ship's timbers into a jelly with the rugged rocks he would have heaved at us, for he can throw them a long way.'",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 85], [104, 85], [104, 104], [-4, 104]], "amp": 1.5, "speed": 1.4},
+        {"kind": "water", "poly": [[-4, 66], [12, 64], [29, 70], [29, 96], [-4, 96]], "amp": 1.6, "speed": 1.7},
+        {"kind": "rock", "poly": [[33, 70], [50, 62], [96, 63], [97, 82], [60, 86], [35, 84]], "pivot": [65, 84], "deg": 1.8, "speed": 1.4}
+      ]
     },
     {
       "id": "p26",
@@ -1376,7 +1422,11 @@
           "1536": "panels/p26-1536.webp"
         }
       },
-      "passage": "\"But I would not listen to them, and shouted out to him in my rage, 'Cyclops, if any one asks you who it was that put your eye out and spoiled your beauty, say it was the valiant warrior Odysseus, son of Laertes, who lives in Ithaca.'\n\n\"On this he groaned, and cried out, 'Alas, alas, then the old prophecy about me is coming true. There was a prophet here, at one time, a man both brave and of great stature, Telemus son of Eurymus, who was an excellent seer, and did all the prophesying for the Cyclopes till he grew old; he told me that all this would happen to me some day, and said I should lose my sight by the hand of Odysseus. I have been all along expecting some one of imposing presence and superhuman strength, whereas he turns out to be a little insignificant weakling, who has managed to blind my eye by taking advantage of me in my drink; come here, then, Odysseus, that I may make you presents to show my hospitality, and urge Poseidon to help you forward on your journey—for Poseidon and I are father and son. He, if he so will, shall heal me, which no one else neither god nor man can do.'\n\n\"Then I said, 'I wish I could be as sure of killing you outright and sending you down to the house of Hades, as I am that it will take more than Poseidon to cure that eye of yours.'"
+      "passage": "\"But I would not listen to them, and shouted out to him in my rage, 'Cyclops, if any one asks you who it was that put your eye out and spoiled your beauty, say it was the valiant warrior Odysseus, son of Laertes, who lives in Ithaca.'\n\n\"On this he groaned, and cried out, 'Alas, alas, then the old prophecy about me is coming true. There was a prophet here, at one time, a man both brave and of great stature, Telemus son of Eurymus, who was an excellent seer, and did all the prophesying for the Cyclopes till he grew old; he told me that all this would happen to me some day, and said I should lose my sight by the hand of Odysseus. I have been all along expecting some one of imposing presence and superhuman strength, whereas he turns out to be a little insignificant weakling, who has managed to blind my eye by taking advantage of me in my drink; come here, then, Odysseus, that I may make you presents to show my hospitality, and urge Poseidon to help you forward on your journey—for Poseidon and I are father and son. He, if he so will, shall heal me, which no one else neither god nor man can do.'\n\n\"Then I said, 'I wish I could be as sure of killing you outright and sending you down to the house of Hades, as I am that it will take more than Poseidon to cure that eye of yours.'",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 91], [104, 91], [104, 104], [-4, 104]], "amp": 1.1},
+        {"kind": "rock", "poly": [[-2, 40], [102, 38], [102, 92], [-2, 92]], "pivot": [50, 96], "deg": 0.6}
+      ]
     },
     {
       "id": "p27",
@@ -1430,7 +1480,10 @@
           "1024": "panels/p27-1024.webp"
         }
       },
-      "passage": "\"On this he lifted up his hands to the firmament of heaven and prayed, saying, 'Hear me, great Poseidon; if I am indeed your own true begotten son, grant that Odysseus may never reach his home alive; or if he must get back to his friends at last, let him do so late and in sore plight after losing all his men [let him reach his home in another man's ship and find trouble in his house.']\n\n\"Thus did he pray, and Poseidon heard his prayer. Then he picked up a rock much larger than the first, swung it aloft and hurled it with prodigious force. It fell just short of the ship, but was within a little of hitting the end of the rudder. The sea quaked as the rock fell into it, and the wash of the wave it raised drove us onwards on our way towards the shore of the island.\n\n\"When at last we got to the island where we had left the rest of our ships, we found our comrades lamenting us, and anxiously awaiting our return. We ran our vessel upon the sands and got out of her on to the sea shore; we also landed the Cyclops' sheep, and divided them equitably amongst us so that none might have reason to complain. As for the ram, my companions agreed that I should have it as an extra share; so I sacrificed it on the sea shore, and burned its thigh bones to Zeus, who is the lord of all. But he heeded not my sacrifice, and only thought how he might destroy both my ships and my comrades."
+      "passage": "\"On this he lifted up his hands to the firmament of heaven and prayed, saying, 'Hear me, great Poseidon; if I am indeed your own true begotten son, grant that Odysseus may never reach his home alive; or if he must get back to his friends at last, let him do so late and in sore plight after losing all his men [let him reach his home in another man's ship and find trouble in his house.']\n\n\"Thus did he pray, and Poseidon heard his prayer. Then he picked up a rock much larger than the first, swung it aloft and hurled it with prodigious force. It fell just short of the ship, but was within a little of hitting the end of the rudder. The sea quaked as the rock fell into it, and the wash of the wave it raised drove us onwards on our way towards the shore of the island.\n\n\"When at last we got to the island where we had left the rest of our ships, we found our comrades lamenting us, and anxiously awaiting our return. We ran our vessel upon the sands and got out of her on to the sea shore; we also landed the Cyclops' sheep, and divided them equitably amongst us so that none might have reason to complain. As for the ram, my companions agreed that I should have it as an extra share; so I sacrificed it on the sea shore, and burned its thigh bones to Zeus, who is the lord of all. But he heeded not my sacrifice, and only thought how he might destroy both my ships and my comrades.",
+      "fx": [
+        {"kind": "water", "poly": [[38, 50], [104, 48], [104, 104], [-4, 104], [-4, 80], [18, 77], [30, 63]], "amp": 1.6, "speed": 1.3}
+      ]
     },
     {
       "id": "p28",
@@ -1466,7 +1519,11 @@
           "1536": "panels/p28-1536.webp"
         }
       },
-      "passage": "\"Thus through the livelong day to the going down of the sun we feasted our fill on meat and drink, but when the sun went down and it came on dark, we camped upon the beach. When the child of morning rosy-fingered Dawn appeared, I bade my men on board and loose the hawsers. Then they took their places and smote the grey sea with their oars; so we sailed on with sorrow in our hearts, but glad to have escaped death though we had lost our comrades."
+      "passage": "\"Thus through the livelong day to the going down of the sun we feasted our fill on meat and drink, but when the sun went down and it came on dark, we camped upon the beach. When the child of morning rosy-fingered Dawn appeared, I bade my men on board and loose the hawsers. Then they took their places and smote the grey sea with their oars; so we sailed on with sorrow in our hearts, but glad to have escaped death though we had lost our comrades.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 57], [104, 57], [104, 104], [-4, 104]], "amp": 0.8, "speed": 0.8},
+        {"kind": "rock", "poly": [[82, 47], [95, 47], [95, 57], [82, 57]], "pivot": [88.5, 56], "deg": 2}
+      ]
     }
   ],
   "cover": "cover.webp",

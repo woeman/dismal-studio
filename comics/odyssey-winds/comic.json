@@ -14,6 +14,7 @@
     "narrator": "Odysseus, telling the tale"
   },
   "formatVersion": 1,
+  "livingPanels": true,
   "artFolder": "source-art/odyssey-winds",
   "blurb": "Aeolus, keeper of the winds, ties every storm but one into an ox-hide sack so Odysseus can sail home. Ithaca is in sight when the crew get curious about what is in the bag.",
   "work": "The Odyssey",
@@ -138,7 +139,12 @@
           "1600": "panels/p01-1600.webp"
         }
       },
-      "passage": "\"Thence we went on to the Aeolian island where lives Aeolus son of Hippotas, dear to the immortal gods. It is an island that floats (as it were) upon the sea, iron bound with a wall that girds it. Now, Aeolus has six daughters and six lusty sons, so he made the sons marry the daughters, and they all live with their dear father and mother, feasting and enjoying every conceivable kind of luxury. All day long the atmosphere of the house is loaded with the savour of roasting meats till it groans again, yard and all; but by night they sleep on their well made bedsteads, each with his own wife between the blankets. These were the people among whom we had now come."
+      "passage": "\"Thence we went on to the Aeolian island where lives Aeolus son of Hippotas, dear to the immortal gods. It is an island that floats (as it were) upon the sea, iron bound with a wall that girds it. Now, Aeolus has six daughters and six lusty sons, so he made the sons marry the daughters, and they all live with their dear father and mother, feasting and enjoying every conceivable kind of luxury. All day long the atmosphere of the house is loaded with the savour of roasting meats till it groans again, yard and all; but by night they sleep on their well made bedsteads, each with his own wife between the blankets. These were the people among whom we had now come.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 82], [104, 82], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[2, 72], [8, 54], [24, 54], [31, 74], [29, 82], [3, 82]], "pivot": [16, 81], "deg": 1.6},
+        {"kind": "bob", "poly": [[30, 22], [100, 20], [100, 80], [30, 80]], "amp": 0.7, "deg": 0.4}
+      ]
     },
     {
       "id": "p02",
@@ -264,7 +270,11 @@
           "1600": "panels/p04-1600.webp"
         }
       },
-      "passage": "He put the sack in the ship and bound the mouth so tightly with a silver thread that not even a breath of a side-wind could blow from any quarter. The West wind which was fair for us did he alone let blow as it chose; but it all came to nothing, for we were lost through our own folly."
+      "passage": "He put the sack in the ship and bound the mouth so tightly with a silver thread that not even a breath of a side-wind could blow from any quarter. The West wind which was fair for us did he alone let blow as it chose; but it all came to nothing, for we were lost through our own folly.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 85], [104, 85], [104, 104], [-4, 104]]},
+        {"kind": "rock", "poly": [[3, 60], [12, 47], [30, 16], [82, 16], [96, 66], [92, 84], [8, 84]], "pivot": [50, 84], "deg": 1}
+      ]
     },
     {
       "id": "p05",
@@ -307,7 +317,11 @@
           "1600": "panels/p05-1600.webp"
         }
       },
-      "passage": "\"Nine days and nine nights did we sail, and"
+      "passage": "\"Nine days and nine nights did we sail, and",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 86], [104, 86], [104, 104], [-4, 104]], "amp": 0.7, "speed": 0.7},
+        {"kind": "rock", "poly": [[0, 50], [8, 32], [30, 8], [78, 8], [90, 72], [86, 86], [0, 86]], "pivot": [45, 86], "deg": 0.9, "speed": 0.7}
+      ]
     },
     {
       "id": "p06",
@@ -340,7 +354,13 @@
           "1600": "panels/p06-1600.webp"
         }
       },
-      "passage": "on the tenth day our native land showed on the horizon."
+      "passage": "on the tenth day our native land showed on the horizon.",
+      "fx": [
+        {"kind": "water", "poly": [[52, 70], [104, 70], [104, 104], [-4, 104], [-4, 92], [48, 90]]},
+        {"kind": "rock", "poly": [[0, 55], [6, 18], [42, 18], [52, 70], [48, 89], [0, 89]], "pivot": [25, 88], "deg": 1.2},
+        {"kind": "smoke", "poly": [[69, 41], [72.5, 41], [72.5, 49], [69, 49]], "pivot": [70.5, 49], "deg": 7},
+        {"kind": "smoke", "poly": [[86.5, 41], [90.0, 41], [90.0, 49], [86.5, 49]], "pivot": [88, 49], "deg": 7, "delay": -1.5}
+      ]
     },
     {
       "id": "p07",
@@ -405,7 +425,10 @@
           "1600": "panels/p08-1600.webp"
         }
       },
-      "passage": "On this the men fell to talking among themselves, and said I was bringing back gold and silver in the sack that Aeolus had given me. 'Bless my heart,' would one turn to his neighbour, saying, 'how this man gets honoured and makes friends to whatever city or country he may go. See what fine prizes he is taking home from Troy, while we, who have travelled just as far as he has, come back with hands as empty as we set out with—and now Aeolus has given him ever so much more."
+      "passage": "On this the men fell to talking among themselves, and said I was bringing back gold and silver in the sack that Aeolus had given me. 'Bless my heart,' would one turn to his neighbour, saying, 'how this man gets honoured and makes friends to whatever city or country he may go. See what fine prizes he is taking home from Troy, while we, who have travelled just as far as he has, come back with hands as empty as we set out with—and now Aeolus has given him ever so much more.",
+      "fx": [
+        {"kind": "tilt", "poly": [[53.5, 45], [61.5, 45], [61.5, 58], [53.5, 58]], "origin": [58.5, 58], "deg": 5, "feather": 0.8}
+      ]
     },
     {
       "id": "p09",
@@ -469,7 +492,11 @@
           "1600": "panels/p10-1600.webp"
         }
       },
-      "passage": "\"Thus they talked and evil counsels prevailed."
+      "passage": "\"Thus they talked and evil counsels prevailed.",
+      "fx": [
+        {"kind": "waver", "poly": [[27, 4], [60, 4], [63, 12], [62, 30], [56, 36], [34, 33], [27, 22]], "amp": 1.2, "deg": 2, "speed": 1.2},
+        {"kind": "waver", "poly": [[12, 30], [34, 30], [56, 37], [62, 40], [58, 52], [44, 58], [26, 62], [13, 56]], "amp": 1.2, "deg": 2.5, "speed": 1.4, "delay": -0.6}
+      ]
     },
     {
       "id": "p11",
@@ -511,7 +538,12 @@
           "1600": "panels/p11-1600.webp"
         }
       },
-      "passage": "They loosed the sack, whereupon the wind flew howling forth and raised a storm that carried us weeping out to sea and away from our own country. Then I awoke, and knew not whether to throw myself into the sea or to live on and make the best of it;"
+      "passage": "They loosed the sack, whereupon the wind flew howling forth and raised a storm that carried us weeping out to sea and away from our own country. Then I awoke, and knew not whether to throw myself into the sea or to live on and make the best of it;",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 22], [26, 22], [30, 70], [104, 64], [104, 104], [-4, 104]], "amp": 2.4, "speed": 1.7},
+        {"kind": "storm", "poly": [[13, 35], [45, 14], [80, 8], [100, 18], [100, 62], [80, 70], [40, 76], [15, 62]], "pivot": [56, 70], "deg": 3.5, "amp": 1.4},
+        {"kind": "rain", "amp": 0.8, "speed": 1}
+      ]
     },
     {
       "id": "p12",
