@@ -253,68 +253,185 @@
   })();
 
   /* ---------- Shelf ---------- */
-  async function viewShelf() {
-    applyTheme(null);
-    body.dataset.view = "shelf";
-    document.title = STUDIO;
+  // The shelf opens on every story at once, as a row of title pages. No story is picked for you:
+  // a fresh visit starts on a different title each time, and coming back from a story returns you to it.
+  const workKey = (w) => String(w || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  let lastWork = null; // kept only while the app is open, so a fresh visit has no favourite
+  async function loadWorks() {
     const list = await loadShelf();
     const items = await Promise.all(list.comics.map((e) => loadComic(e.slug).catch(() => null)));
     const books = items.map((c, i) => c && Object.assign(c, { soon: list.comics[i].status === "soon" })).filter(Boolean);
-    // One tab per story (the Odyssey, the Inferno, the Mariner...), each holding its parts in shelf order.
     const labels = list.tabLabels || {};
-    const groups = [];
+    const works = [];
     for (const c of books) {
       const work = c.work || c.series || c.title;
-      let g = groups.find((x) => x.work === work);
-      if (!g) groups.push(g = { work, label: labels[work] || work, books: [] });
+      let g = works.find((x) => x.work === work);
+      if (!g) works.push(g = { work, key: workKey(work), label: labels[work] || work, author: c.author, books: [] });
       g.books.push(c);
     }
-    const saved = store.get("shelfTab", null);
-    const pick = groups.some((g) => g.work === saved) ? saved : (groups[0] && groups[0].work);
-    main.innerHTML = `
-      <div class="wrap">
-        <header class="shelf-head fade-up">
+    for (const g of works) {
+      g.lead = g.books.find((c) => !c.soon && c.cover) || g.books.find((c) => !c.soon) || g.books[0];
+      g.ready = g.books.filter((c) => !c.soon).length;
+    }
+    return { list, works };
+  }
+  function shelfHead() {
+    return `<header class="shelf-head fade-up">
           <img class="studio-mark" src="assets/icons/mark.webp" alt="" width="81" height="120">
           <h1 class="studio"><span class="the">The</span>Dismal Studio</h1>
           <i class="house-divider" aria-hidden="true"></i>
           <p class="shelf-sub">Comics adapted from great stories that belong to everyone.</p>
-        </header>
-        <section aria-labelledby="shelf-label" class="fade-up" style="animation-delay:.12s">
-          <div class="rule shelf-label" id="shelf-label"><span>${esc(list.shelfTitle || "The shelf")}</span></div>
-          <div class="shelf-tabs" role="tablist" aria-label="Stories">
-            ${groups.map((g, i) => `<button type="button" class="shelf-tab" role="tab" id="tab-${i}" aria-controls="shelf-panel-${i}" aria-selected="${g.work === pick}" tabindex="${g.work === pick ? 0 : -1}" data-work="${esc(g.work)}"><span class="st-name">${esc(g.label)}</span><span class="st-count">${g.books.length}</span></button>`).join("")}
-          </div>
-          ${groups.map((g, i) => `<ul class="shelf" id="shelf-panel-${i}" role="tabpanel" aria-labelledby="tab-${i}"${g.work === pick ? "" : " hidden"}>
-            ${g.books.map((c) => c.soon
-              ? `<li><div class="book soon" aria-label="${esc(c.title)}, coming soon">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc(c.work || c.author)} · Coming soon</p></div></li>`
-              : `<li><a class="book" href="#/c/${esc(c.slug)}">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc((c.theme && c.theme.tagline) || c.author)} · ${c.panels.length} panels</p></a></li>`).join("")}
-          </ul>`).join("")}
-        </section>
-        <footer class="shelf-foot">
+        </header>`;
+  }
+  function shelfFoot() {
+    return `<footer class="shelf-foot">
           <nav><a class="btn" href="#/about">About these comics</a><button class="btn" type="button" data-open="settings">Settings</button></nav>
           <p>${esc(STUDIO)} · Stories from the public domain · Artwork made with AI</p>
-        </footer>
+        </footer>`;
+  }
+  function workArt(g, sizes) {
+    const c = g.lead, dir = `comics/${esc(c.slug)}`;
+    if (c.soon || !c.cover) return motifSVG((c.theme || {}).motif, (c.theme && c.theme.colours) || DEFAULT_THEME.colours);
+    const small = c.coverSmall ? `${dir}/${esc(c.coverSmall)}` : "";
+    return `<img class="cover-art" src="${small || `${dir}/${esc(c.cover)}`}"${small ? ` srcset="${small} 600w, ${dir}/${esc(c.cover)} 1200w" sizes="${sizes}"` : ""} alt="" decoding="async">`;
+  }
+  const partsLabel = (g) => `${g.ready} ${g.ready === 1 ? "part" : "parts"}${g.ready < g.books.length ? ` · ${g.books.length - g.ready} to come` : ""}`;
+
+  async function viewShelf() {
+    applyTheme(null);
+    body.dataset.view = "shelf";
+    document.title = STUDIO;
+    const { list, works } = await loadWorks();
+    const n = works.length;
+    const back = works.findIndex((g) => g.key === lastWork);
+    const start = back >= 0 ? back : Math.floor(Math.random() * n);
+    main.innerHTML = `
+      <div class="wrap">
+        ${shelfHead()}
+        <section aria-labelledby="shelf-label" class="fade-up" style="animation-delay:.12s">
+          <div class="rule shelf-label" id="shelf-label"><span>${esc(list.shelfTitle || "The shelf")}</span></div>
+          <div class="tshelf" role="region" aria-roledescription="carousel" aria-label="Stories">
+            <button type="button" class="ts-arrow prev" aria-label="Previous story">${ICON.back}</button>
+            <ul class="ts-track" tabindex="0" aria-label="Stories, ${n} on the shelf">
+              ${works.map((g, i) => `<li class="ts-slide" aria-roledescription="slide" aria-label="${i + 1} of ${n}: ${esc(g.label)}">
+                <a class="ts-card cover" href="#/w/${esc(g.key)}" data-motif="${esc((g.lead.theme || {}).motif || "")}" style="${coverVars(g.lead.theme)}">
+                  ${workArt(g, "(min-width: 900px) 220px, 74vw")}
+                  <div class="ts-text"><p class="ts-count">${esc(partsLabel(g))}</p><h2 class="ts-title">${esc(g.label)}</h2><p class="ts-author">${esc(g.author)}</p></div>
+                </a>
+              </li>`).join("")}
+            </ul>
+            <button type="button" class="ts-arrow next" aria-label="Next story">${ICON.back}</button>
+          </div>
+          <div class="ts-dots" role="group" aria-label="Choose a story">
+            ${works.map((g, i) => `<button type="button" class="ts-dot" data-i="${i}" aria-label="${esc(g.label)}" style="${coverVars(g.lead.theme)}">${workArt(g, "60px")}<span>${esc(g.label.replace(/^The /, ""))}</span></button>`).join("")}
+          </div>
+        </section>
+        ${shelfFoot()}
       </div>`;
     bindCommon();
-    const tabs = $$(".shelf-tab", main);
-    const choose = (j, focus) => {
-      tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === j)); t.tabIndex = k === j ? 0 : -1; });
-      $$('.shelf[role="tabpanel"]', main).forEach((u, k) => { u.hidden = k !== j; });
-      store.set("shelfTab", tabs[j].dataset.work);
-      if (focus) tabs[j].focus();
-      tabs[j].scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
-    };
-    tabs.forEach((btn, i) => {
-      btn.addEventListener("click", () => choose(i, false));
-      btn.addEventListener("keydown", (e) => {
-        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-        const j = step ? (i + step + tabs.length) % tabs.length : e.key === "Home" ? 0 : e.key === "End" ? tabs.length - 1 : -1;
-        if (j < 0) return;
-        e.preventDefault(); choose(j, true);
+    const track = $(".ts-track", main);
+    const slides = $$(".ts-slide", main);
+    const dots = $$(".ts-dot", main);
+    const prev = $(".ts-arrow.prev", main), next = $(".ts-arrow.next", main);
+    let cur = start;
+    const centreOf = (el) => el.offsetLeft + el.offsetWidth / 2 - track.clientWidth / 2;
+    // On a wide screen every title fits side by side: nothing to scroll, no title singled out.
+    const allShown = () => track.scrollWidth <= track.clientWidth + 2;
+    function mark(i) {
+      cur = i;
+      const whole = allShown();
+      main.querySelector(".tshelf").classList.toggle("whole", whole);
+      prev.hidden = next.hidden = whole;
+      slides.forEach((s, k) => s.classList.toggle("on", whole || k === i));
+      dots.forEach((d, k) => whole ? d.removeAttribute("aria-current") : d.setAttribute("aria-current", String(k === i)));
+    }
+    function go(i, smooth = true) {
+      i = (i + n) % n;
+      track.scrollTo({ left: centreOf(slides[i]), behavior: smooth && body.dataset.motion === "on" ? "smooth" : "auto" });
+      mark(i);
+    }
+    let tick = 0;
+    track.addEventListener("scroll", () => {
+      cancelAnimationFrame(tick);
+      tick = requestAnimationFrame(() => {
+        let best = 0, bestD = Infinity;
+        slides.forEach((s, k) => { const d = Math.abs(centreOf(s) - track.scrollLeft); if (d < bestD) { bestD = d; best = k; } });
+        if (best !== cur) mark(best);
       });
+    }, { passive: true });
+    prev.addEventListener("click", () => go(cur - 1));
+    next.addEventListener("click", () => go(cur + 1));
+    // Thumbnails: tap one to bring it forward, tap the one in front (or any, when all fit) to open it.
+    dots.forEach((d, i) => d.addEventListener("click", () => {
+      if (allShown() || i === cur) location.hash = `#/w/${works[i].key}`;
+      else go(i);
+    }));
+    track.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step || allShown()) return;
+      e.preventDefault(); go(cur + step);
     });
-    const cur = tabs.find((b) => b.getAttribute("aria-selected") === "true");
-    if (cur) cur.parentNode.scrollLeft = cur.offsetLeft - (cur.parentNode.clientWidth - cur.offsetWidth) / 2;
+    onShelfResize = () => { if (track.isConnected) go(cur, false); };
+    go(start, false);
+  }
+  let onShelfResize = null;
+  addEventListener("resize", () => { if (onShelfResize && body.dataset.view === "shelf") onShelfResize(); });
+
+  /* ---------- One story's parts ---------- */
+  async function viewWork(key) {
+    applyTheme(null);
+    body.dataset.view = "shelf";
+    const { works } = await loadWorks();
+    const i = works.findIndex((g) => g.key === key);
+    if (i < 0) { location.replace("#/"); return; }
+    const g = works[i], n = works.length;
+    const before = works[(i - 1 + n) % n], after = works[(i + 1) % n];
+    lastWork = g.key;
+    document.title = `${g.label} · ${STUDIO}`;
+    main.innerHTML = `
+      <a class="icon-btn back-link" href="#/" aria-label="Back to every title">${ICON.back}</a>
+      <div class="wrap work-page">
+        <header class="work-head fade-up">
+          <a class="ts-arrow work-prev" href="#/w/${esc(before.key)}" aria-label="Previous story: ${esc(before.label)}">${ICON.back}</a>
+          <div class="work-name">
+            <p class="work-count">${esc(partsLabel(g))} · ${i + 1} of ${n}</p>
+            <h1 class="work-title">${esc(g.label)}</h1>
+            <p class="work-author">${esc(g.author)}</p>
+          </div>
+          <a class="ts-arrow work-next" href="#/w/${esc(after.key)}" aria-label="Next story: ${esc(after.label)}">${ICON.back}</a>
+        </header>
+        ${(() => {
+          // One obvious next step: carry on where you stopped, or start the first part you haven't finished.
+          const ready = g.books.filter((c) => !c.soon);
+          const going = ready.find((c) => { const pl = savedPlace(c.slug); return pl && !pl.finished; });
+          const first = going || ready.find((c) => !(savedPlace(c.slug) || {}).finished) || ready[0];
+          if (!first) return "";
+          const label = going ? `Continue ${first.title}` : `Start with ${first.title}`;
+          return `<p class="work-go fade-up" style="animation-delay:.05s"><a class="btn primary" href="#/c/${esc(first.slug)}/read">${esc(label)}</a></p>`;
+        })()}
+        <p class="work-hint"><a href="#/">Every title</a><span aria-hidden="true"> · </span><span class="work-swipe">Swipe for the next story</span></p>
+        <ul class="shelf fade-up" style="animation-delay:.08s">
+          ${g.books.map((c) => c.soon
+            ? `<li><div class="book soon" aria-label="${esc(c.title)}, coming soon">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc(c.work || c.author)} · Coming soon</p></div></li>`
+            : `<li><a class="book" href="#/c/${esc(c.slug)}">${coverHTML(c)}<h2 class="book-title">${esc(c.title)}</h2><p class="book-by">${esc((c.theme && c.theme.tagline) || c.author)} · ${c.panels.length} panels</p></a></li>`).join("")}
+        </ul>
+        ${shelfFoot()}
+      </div>`;
+    bindCommon();
+    // A sideways swipe anywhere on the page moves to the next or previous story.
+    let sx = 0, sy = 0, st = 0;
+    const page = $(".work-page", main);
+    page.addEventListener("touchstart", (e) => { const t = e.touches[0]; sx = t.clientX; sy = t.clientY; st = Date.now(); }, { passive: true });
+    page.addEventListener("touchend", (e) => {
+      const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Date.now() - st < 700 && Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2) location.hash = `#/w/${(dx < 0 ? after : before).key}`;
+    }, { passive: true });
+    addEventListener("keydown", function arrows(e) {
+      if (body.dataset.view !== "shelf" || !page.isConnected) { removeEventListener("keydown", arrows); return; }
+      if (e.target.closest && e.target.closest("input, textarea, [role=dialog]")) return;
+      const step = { ArrowRight: after, ArrowLeft: before }[e.key];
+      if (step) location.hash = `#/w/${step.key}`;
+    });
   }
 
   /* ---------- Title page ---------- */
@@ -330,7 +447,7 @@
     const done = place && place.finished;
     const minutes = Math.max(2, Math.round(c.panels.reduce((s, p) => s + p.words.reduce((t, w) => t + w.text.split(/\s+/).length, 0), 0) / 200 + c.panels.length * .12));
     main.innerHTML = `
-      <a class="icon-btn back-link" href="#/" aria-label="Back to the shelf">${ICON.back}</a>
+      <a class="icon-btn back-link" href="#/w/${esc(workKey(c.work || c.series || c.title))}" aria-label="Back to the shelf">${ICON.back}</a>
       <div class="wrap title-page">
         <div class="title-grid">
           <div class="fade-up">${coverHTML(c, true)}</div>
@@ -621,7 +738,7 @@
             <i class="house-divider" aria-hidden="true"></i>
             <p class="fin">Finis</p>
             <p>${c.sampler ? "That's the end of this sampler scene. The full comic comes later." : "The end."}</p>
-            <div class="t-actions" style="margin-top:28px">${nextHTML(c)}<a class="btn" href="#/">Back to the shelf</a></div>
+            <div class="t-actions" style="margin-top:28px">${nextHTML(c)}<a class="btn" href="#/w/${esc(workKey(c.work || c.series || c.title))}">Back to the shelf</a></div>
           </footer>
         </article>
         <button class="pg prev" type="button" aria-label="Previous panel">${ICON.back}</button>
@@ -855,6 +972,7 @@
         return;
       }
       else if (parts[0] === "c" && parts[1]) await viewTitle(parts[1]);
+      else if (parts[0] === "w" && parts[1]) await viewWork(decodeURIComponent(parts[1]));
       else await viewShelf();
       scrollTo(0, 0);
       main.focus({ preventScroll: true });
