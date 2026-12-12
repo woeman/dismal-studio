@@ -8,7 +8,10 @@
   "speakers": {
     "dante": "Dante",
     "virgil": "Virgil",
-    "plutus": "Plutus"
+    "plutus": "Plutus",
+    "wasters": "The Wasters",
+    "hoarders": "The Hoarders",
+    "sullen": "The Sullen"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -65,7 +68,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "“Pape Satan, Pape Satan, Aleppe!” / Thus Plutus with his clucking voice began;",
+          "text": "Thus Plutus with his clucking voice began.",
           "box": {
             "band": "top",
             "x": 3,
@@ -74,13 +77,41 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Let not thy fear / Harm thee; for any power that he may have / Shall not prevent thy going down this crag.”",
+          "type": "speech",
+          "speaker": "plutus",
+          "text": "Pape Satan, Pape Satan, Aleppe!",
           "box": {
-            "band": "bottom",
             "x": 52,
-            "w": 45
+            "y": 1,
+            "w": 30,
+            "phone": {
+              "x": 40,
+              "y": 2,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 61,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let not thy fear harm thee; for any power that he may have shall not prevent thy going down this crag.",
+          "box": {
+            "x": 1,
+            "y": 19,
+            "w": 50,
+            "phone": {
+              "x": 1,
+              "y": 64,
+              "w": 98
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 49
           }
         }
       ],
@@ -106,14 +137,22 @@
       "quietZone": "top-right and bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Be silent, thou accursed wolf; / Consume within thyself with thine own rage.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Be silent, thou accursed wolf; consume within thyself with thine own rage.",
           "box": {
-            "band": "top",
-            "x": 50,
-            "w": 47,
-            "clear": true
+            "x": 8,
+            "y": 10,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 64
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 48
           }
         },
         {
@@ -266,14 +305,41 @@
       "quietZone": "top-left and bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "Crying, “Why keepest?” and, “Why squanderest thou?”",
+          "type": "speech",
+          "speaker": "wasters",
+          "text": "Why keepest?",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 45,
-            "clear": true
+            "x": 14,
+            "y": 26,
+            "w": 22,
+            "phone": {
+              "x": 4,
+              "y": 20,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 53
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "hoarders",
+          "text": "Why squanderest thou?",
+          "box": {
+            "x": 54,
+            "y": 26,
+            "w": 30,
+            "phone": {
+              "x": 54,
+              "y": 20,
+              "w": 44
+            }
+          },
+          "tail": {
+            "x": 64,
+            "y": 54
           }
         },
         {
@@ -309,23 +375,41 @@
       "quietZone": "top-right and bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“My Master, now declare to me / What people these are, and if all were clerks, / These shaven crowns upon the left of us.”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "My Master, now declare to me what people these are, and if all were clerks.",
           "box": {
-            "band": "top",
-            "x": 50,
-            "w": 47
+            "x": 2,
+            "y": 2,
+            "w": 48,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 98
+            }
+          },
+          "tail": {
+            "x": 42,
+            "y": 39
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Clerks those were who no hairy covering / Have on the head, and Popes and Cardinals, / In whom doth Avarice practise its excess.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Clerks those were who no hairy covering have on the head, and Popes and Cardinals, in whom doth Avarice practise its excess.",
           "box": {
-            "band": "bottom",
-            "x": 52,
-            "w": 45
+            "x": 2,
+            "y": 78,
+            "w": 66,
+            "phone": {
+              "x": 1,
+              "y": 64,
+              "w": 98
+            }
+          },
+          "tail": {
+            "x": 19,
+            "y": 38
           }
         }
       ],
@@ -351,23 +435,41 @@
       "quietZone": "top-left and bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Now canst thou, Son, behold the transient farce / Of goods that are committed unto Fortune, / For which the human race each other buffet;”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now canst thou, Son, behold the transient farce of goods that are committed unto Fortune.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 45
+            "x": 2,
+            "y": 18,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 58
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 57
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But she is blissful, and she hears it not; / Among the other primal creatures gladsome / She turns her sphere, and blissful she rejoices.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But she is blissful, and she hears it not.",
           "box": {
-            "band": "bottom",
-            "x": 52,
-            "w": 45
+            "x": 37,
+            "y": 81,
+            "w": 34,
+            "phone": {
+              "x": 40,
+              "y": 73,
+              "w": 56
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 64
           }
         }
       ],
@@ -393,13 +495,22 @@
       "quietZone": "top-right and bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Let us descend now unto greater woe; / Already sinks each star that was ascending / When I set out, and loitering is forbidden.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let us descend now unto greater woe; already sinks each star that was ascending when I set out, and loitering is forbidden.",
           "box": {
-            "band": "top",
-            "x": 48,
-            "w": 49
+            "x": 12,
+            "y": 20,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 60
+            }
+          },
+          "tail": {
+            "x": 35,
+            "y": 61
           }
         },
         {
@@ -468,23 +579,57 @@
       "quietZone": "top-left and bottom-left",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Beneath the water people are who sigh / And make this water bubble at the surface,”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Beneath the water people are who sigh and make this water bubble at the surface.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 60
+            "x": 28,
+            "y": 2,
+            "w": 46,
+            "phone": {
+              "x": 27,
+              "y": 1,
+              "w": 72
+            }
+          },
+          "offPanel": true
+        },
+        {
+          "type": "speech",
+          "speaker": "sullen",
+          "text": "We sullen were in the sweet air, which by the sun is gladdened.",
+          "box": {
+            "x": 2,
+            "y": 47,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 45,
+              "w": 60
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 44
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Fixed in the mire they say, ‘We sullen were / In the sweet air, which by the sun is gladdened, / Bearing within ourselves the sluggish reek; / Now we are sullen in this sable mire.’”",
+          "type": "speech",
+          "speaker": "sullen",
+          "text": "Now we are sullen in this sable mire.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 50
+            "x": 62,
+            "y": 78,
+            "w": 34,
+            "phone": {
+              "x": 50,
+              "y": 76,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 69
           }
         }
       ],

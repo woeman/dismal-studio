@@ -7,7 +7,9 @@
   "style": "Engraving lit by fire",
   "speakers": {
     "dante": "Dante",
-    "virgil": "Virgil"
+    "virgil": "Virgil",
+    "furies": "The Furies",
+    "angel": "The Messenger"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -104,23 +106,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“True is it, once before I here below / Was conjured by that pitiless Erictho, / Who summoned back the shades unto their bodies.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "True is it, once before I here below was conjured by that pitiless Erictho.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 52,
+            "y": 2,
+            "w": 44,
+            "phone": {
+              "x": 40,
+              "y": 1,
+              "w": 59
+            }
+          },
+          "tail": {
+            "x": 53,
+            "y": 50
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“That is the lowest region and the darkest, / And farthest from the heaven which circles all. / Well know I the way; therefore be reassured.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Well know I the way; therefore be reassured.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 58,
+            "y": 70,
+            "w": 38,
+            "phone": {
+              "x": 54,
+              "y": 52,
+              "w": 45
+            }
+          },
+          "tail": {
+            "x": 51,
+            "y": 57
           }
         }
       ],
@@ -232,11 +252,49 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "“Medusa come, so we to stone will change him!” / All shouted looking down; “in evil hour / Avenged we not on Theseus his assault!”",
+          "text": "All shouted looking down.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "furies",
+          "text": "Medusa come, so we to stone will change him!",
+          "box": {
+            "x": 3,
+            "y": 10,
+            "w": 36,
+            "phone": {
+              "x": 1,
+              "y": 2,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 42,
+            "y": 34
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "furies",
+          "text": "In evil hour avenged we not on Theseus his assault!",
+          "box": {
+            "x": 66,
+            "y": 10,
+            "w": 33,
+            "phone": {
+              "x": 64,
+              "y": 2,
+              "w": 35
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 32
           }
         }
       ],
@@ -262,13 +320,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Turn thyself round, and keep thine eyes close shut, / For if the Gorgon appear, and thou shouldst see it, / No more returning upward would there be.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Turn thyself round, and keep thine eyes close shut,",
           "box": {
-            "band": "top",
             "x": 3,
-            "w": 52
+            "y": 4,
+            "w": 34,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 46
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "for if the Gorgon appear, and thou shouldst see it, no more returning upward would there be.",
+          "box": {
+            "x": 40,
+            "y": 3,
+            "w": 36,
+            "phone": {
+              "x": 50,
+              "y": 1,
+              "w": 49
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 44
           }
         },
         {
@@ -398,9 +484,47 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "angel",
+          "text": "O banished out of Heaven, people despised!",
+          "box": {
+            "x": 28,
+            "y": 4,
+            "w": 34,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 62
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "angel",
+          "text": "Whence is this arrogance within you couched?",
+          "box": {
+            "x": 64,
+            "y": 4,
+            "w": 32,
+            "phone": {
+              "x": 50,
+              "y": 58,
+              "w": 49
+            }
+          },
+          "tail": {
+            "x": 53,
+            "y": 42
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "“O banished out of Heaven, people despised!” / Thus he began upon the horrid threshold; / “Whence is this arrogance within you couched?”",
+          "text": "Thus he began upon the horrid threshold.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -514,23 +638,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And I: “My Master, what are all those people / Who, having sepulture within those tombs, / Make themselves audible by doleful sighs?”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "My Master, what are all those people who, having sepulture within those tombs, make themselves audible by doleful sighs?",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 1,
+            "y": 1,
+            "w": 60,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 98
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 32
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And he to me: “Here are the Heresiarchs, / With their disciples of all sects, and much / More than thou thinkest laden are the tombs.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Here are the Heresiarchs, with their disciples of all sects.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 38,
+            "y": 36,
+            "w": 36,
+            "phone": {
+              "x": 37,
+              "y": 52,
+              "w": 62
+            }
+          },
+          "tail": {
+            "x": 32,
+            "y": 43
           }
         }
       ],

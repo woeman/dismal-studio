@@ -8,7 +8,8 @@
   "speakers": {
     "dante": "Dante",
     "virgil": "Virgil",
-    "minos": "Minos"
+    "minos": "Minos",
+    "francesca": "Francesca"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -109,23 +110,37 @@
           "speaker": "minos",
           "text": "Look how thou enterest, and in whom thou trustest; let not the portal's amplitude deceive thee.",
           "box": {
-            "x": 58,
-            "y": 3,
-            "w": 38
+            "x": 52,
+            "y": 2,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 1,
+              "w": 96
+            }
           },
           "tail": {
-            "x": 64,
-            "y": 34
+            "x": 61,
+            "y": 40
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And unto him my Guide: “Why criest thou too? / Do not impede his journey fate-ordained; / It is so willed there where is power to do / That which is willed; and ask no further question.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Do not impede his journey fate-ordained; it is so willed there where is power to do that which is willed.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 50
+            "x": 2,
+            "y": 8,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 56
+            }
+          },
+          "tail": {
+            "x": 35,
+            "y": 50
           }
         }
       ],
@@ -247,13 +262,22 @@
       "quietZone": "top-left",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“O Poet, willingly / Speak would I to those two, who go together, / And seem upon the wind to be so light.”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "O Poet, willingly speak would I to those two, who go together, and seem upon the wind to be so light.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 44
+            "x": 20,
+            "y": 2,
+            "w": 55,
+            "phone": {
+              "x": 36,
+              "y": 58,
+              "w": 62
+            }
+          },
+          "tail": {
+            "x": 39,
+            "y": 40
           }
         }
       ],
@@ -285,10 +309,15 @@
           "box": {
             "x": 3,
             "y": 3,
-            "w": 34
+            "w": 34,
+            "phone": {
+              "x": 1,
+              "y": 0,
+              "w": 58
+            }
           },
           "tail": {
-            "x": 36,
+            "x": 45,
             "y": 42
           }
         }
@@ -315,23 +344,41 @@
       "quietZone": "top-left and bottom-left",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Love, that on gentle heart doth swiftly seize, / Seized this man for the person beautiful / That was ta'en from me, and still the mode offends me.”",
+          "type": "speech",
+          "speaker": "francesca",
+          "text": "Love, that on gentle heart doth swiftly seize, seized this man for the person beautiful.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 46
+            "x": 1,
+            "y": 1,
+            "w": 66,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 98
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 32
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Love, that exempts no one beloved from loving, / Seized me with pleasure of this man so strongly, / That, as thou seest, it doth not yet desert me; / Love has conducted us unto one death;”",
+          "type": "speech",
+          "speaker": "francesca",
+          "text": "Love has conducted us unto one death.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 50
+            "x": 69,
+            "y": 1,
+            "w": 30,
+            "phone": {
+              "x": 40,
+              "y": 73,
+              "w": 58
+            }
+          },
+          "tail": {
+            "x": 61,
+            "y": 30
           }
         }
       ],
@@ -357,25 +404,36 @@
       "quietZone": "top-left and bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“There is no greater sorrow / Than to be mindful of the happy time / In misery, and that thy Teacher knows.”",
+          "type": "speech",
+          "speaker": "francesca",
+          "text": "There is no greater sorrow than to be mindful of the happy time in misery.",
           "box": {
-            "band": "top",
             "x": 2,
-            "w": 32,
-            "clear": true
-          }
+            "y": 2,
+            "w": 30,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 40
+            }
+          },
+          "offPanel": true
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“One day we reading were for our delight / Of Launcelot, how Love did him enthral. / Alone we were and without any fear.”",
+          "type": "speech",
+          "speaker": "francesca",
+          "text": "One day we reading were for our delight of Launcelot, how Love did him enthral.",
           "box": {
-            "band": "bottom",
-            "x": 52,
-            "w": 45
-          }
+            "x": 70,
+            "y": 62,
+            "w": 28,
+            "phone": {
+              "x": 66,
+              "y": 36,
+              "w": 33
+            }
+          },
+          "offPanel": true
         }
       ],
       "media": null,
@@ -400,14 +458,20 @@
       "quietZone": "bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“When as we read of the much-longed-for smile / Being by such a noble lover kissed, / This one, who ne'er from me shall be divided, / Kissed me upon the mouth all palpitating.”",
+          "type": "speech",
+          "speaker": "francesca",
+          "text": "This one, who ne'er from me shall be divided, kissed me upon the mouth all palpitating.",
           "box": {
-            "band": "bottom",
-            "x": 52,
-            "w": 45
-          }
+            "x": 62,
+            "y": 70,
+            "w": 36,
+            "phone": {
+              "x": 60,
+              "y": 44,
+              "w": 39
+            }
+          },
+          "offPanel": true
         }
       ],
       "media": null,
@@ -432,15 +496,20 @@
       "quietZone": "bottom-right",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Galeotto was the book and he who wrote it. / That day no farther did we read therein.”",
+          "type": "speech",
+          "speaker": "francesca",
+          "text": "Galeotto was the book and he who wrote it. That day no farther did we read therein.",
           "box": {
-            "band": "bottom",
-            "x": 62,
-            "w": 35,
-            "clear": true
-          }
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 44
+            }
+          },
+          "offPanel": true
         }
       ],
       "media": null,

@@ -9,7 +9,9 @@
     "dante": "Dante",
     "virgil": "Virgil",
     "phlegyas": "Phlegyas",
-    "argenti": "Filippo Argenti"
+    "argenti": "Filippo Argenti",
+    "wrathful": "The Wrathful",
+    "fallen": "The Fallen Angels"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -116,9 +118,28 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "phlegyas",
+          "text": "Now art thou arrived, fell soul?",
+          "box": {
+            "x": 69,
+            "y": 20,
+            "w": 29,
+            "phone": {
+              "x": 48,
+              "y": 6,
+              "w": 50
+            }
+          },
+          "tail": {
+            "x": 74,
+            "y": 55
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "Come o'er the water tow'rds us at that moment, / Under the guidance of a single pilot, / Who shouted, “Now art thou arrived, fell soul?”",
+          "text": "Come o'er the water tow'rds us at that moment, / Under the guidance of a single pilot.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -148,14 +169,36 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Phlegyas, Phlegyas, thou criest out in vain / For this once,” said my Lord; “thou shalt not have us / Longer than in the passing of the slough.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Phlegyas, Phlegyas, thou criest out in vain for this once;",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
-          }
+            "x": 2,
+            "y": 3,
+            "w": 32,
+            "phone": {
+              "x": 1,
+              "y": 2,
+              "w": 44
+            }
+          },
+          "offPanel": true
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "thou shalt not have us longer than in the passing of the slough.",
+          "box": {
+            "x": 68,
+            "y": 3,
+            "w": 30,
+            "phone": {
+              "x": 60,
+              "y": 40,
+              "w": 39
+            }
+          },
+          "offPanel": true
         }
       ],
       "media": null,
@@ -246,7 +289,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "While we were running through the dead canal, / Uprose in front of me one full of mire, / And said, “Who 'rt thou that comest ere the hour?”",
+          "text": "While we were running through the dead canal, / Uprose in front of me one full of mire.",
           "box": {
             "band": "top",
             "x": 3,
@@ -254,13 +297,60 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And I to him: “Although I come, I stay not; / But who art thou that hast become so squalid?” / “Thou seest that I am one who weeps,” he answered.",
+          "type": "speech",
+          "speaker": "argenti",
+          "text": "Who 'rt thou that comest ere the hour?",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 1,
+            "y": 8,
+            "w": 31,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 46
+            }
+          },
+          "tail": {
+            "x": 39,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "But who art thou that hast become so squalid?",
+          "box": {
+            "x": 66,
+            "y": 47,
+            "w": 32,
+            "phone": {
+              "x": 60,
+              "y": 48,
+              "w": 39
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 38
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "argenti",
+          "text": "Thou seest that I am one who weeps.",
+          "box": {
+            "x": 1,
+            "y": 62,
+            "w": 30,
+            "phone": {
+              "x": 1,
+              "y": 52,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 37,
+            "y": 57
           }
         }
       ],
@@ -288,11 +378,30 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "Then stretched he both his hands unto the boat; / Whereat my wary Master thrust him back, / Saying, “Away there with the other dogs!”",
+          "text": "Then stretched he both his hands unto the boat; / Whereat my wary Master thrust him back.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Away there with the other dogs!",
+          "box": {
+            "x": 36,
+            "y": 3,
+            "w": 30,
+            "phone": {
+              "x": 5,
+              "y": 1,
+              "w": 90
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 36
           }
         }
       ],
@@ -328,9 +437,28 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "wrathful",
+          "text": "At Philippo Argenti!",
+          "box": {
+            "x": 3,
+            "y": 12,
+            "w": 28,
+            "phone": {
+              "x": 1,
+              "y": 2,
+              "w": 50
+            }
+          },
+          "tail": {
+            "x": 38,
+            "y": 43
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "They all were shouting, “At Philippo Argenti!” / And that exasperate spirit Florentine / Turned round upon himself with his own teeth.",
+          "text": "And that exasperate spirit Florentine / Turned round upon himself with his own teeth.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -360,23 +488,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And the good Master said: “Even now, my Son, / The city draweth near whose name is Dis, / With the grave citizens, with the great throng.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Even now, my Son, the city draweth near whose name is Dis.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 52,
+            "y": 42,
+            "w": 44,
+            "phone": {
+              "x": 45,
+              "y": 2,
+              "w": 54
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 50
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And I: “Its mosques already, Master, clearly / Within there in the valley I discern / Vermilion, as if issuing from the fire”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Its mosques already, Master, clearly within there in the valley I discern.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 1,
+            "y": 48,
+            "w": 27,
+            "phone": {
+              "x": 1,
+              "y": 60,
+              "w": 70
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 57
           }
         }
       ],
@@ -412,9 +558,28 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "fallen",
+          "text": "Who is this that without death goes through the kingdom of the people dead?",
+          "box": {
+            "x": 2,
+            "y": 2,
+            "w": 34,
+            "phone": {
+              "x": 1,
+              "y": 1,
+              "w": 98
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 40
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "More than a thousand at the gates I saw / Out of the Heavens rained down, who angrily / Were saying, “Who is this that without death / Goes through the kingdom of the people dead?”",
+          "text": "More than a thousand at the gates I saw / Out of the Heavens rained down.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -496,9 +661,28 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Who has denied to me the dolesome houses?",
+          "box": {
+            "x": 56,
+            "y": 64,
+            "w": 36,
+            "phone": {
+              "x": 52,
+              "y": 58,
+              "w": 47
+            }
+          },
+          "tail": {
+            "x": 53,
+            "y": 55
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "His eyes cast down, his forehead shorn had he / Of all its boldness, and he said, with sighs, / “Who has denied to me the dolesome houses?”",
+          "text": "His eyes cast down, his forehead shorn had he / Of all its boldness, and he said, with sighs.",
           "box": {
             "band": "bottom",
             "x": 3,

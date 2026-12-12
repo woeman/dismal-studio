@@ -7,7 +7,10 @@
   "style": "Engraving lit by fire",
   "speakers": {
     "dante": "Dante",
-    "virgil": "Virgil"
+    "virgil": "Virgil",
+    "trunk": "The Trunk",
+    "lano": "Lano",
+    "bush": "The Bush"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -178,13 +181,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "Therefore the Master said: “If thou break off / Some little spray from any of these trees, / The thoughts thou hast will wholly be made vain.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "If thou break off some little spray from any of these trees, the thoughts thou hast will wholly be made vain.",
           "box": {
-            "band": "bottom",
             "x": 3,
-            "w": 52
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 29,
+            "y": 48
           }
         }
       ],
@@ -212,11 +224,30 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "Then stretched I forth my hand a little forward, / And plucked a branchlet off from a great thorn; / And the trunk cried, “Why dost thou mangle me?”",
+          "text": "Then stretched I forth my hand a little forward, / And plucked a branchlet off from a great thorn.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "Why dost thou mangle me?",
+          "box": {
+            "x": 66,
+            "y": 6,
+            "w": 28,
+            "phone": {
+              "x": 64,
+              "y": 4,
+              "w": 34
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 38
           }
         }
       ],
@@ -244,11 +275,30 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "After it had become embrowned with blood, / It recommenced its cry: “Why dost thou rend me? / Hast thou no spirit of pity whatsoever?”",
+          "text": "After it had become embrowned with blood, / It recommenced its cry.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "Why dost thou rend me? Hast thou no spirit of pity whatsoever?",
+          "box": {
+            "x": 72,
+            "y": 4,
+            "w": 26,
+            "phone": {
+              "x": 58,
+              "y": 58,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 67,
+            "y": 47
           }
         },
         {
@@ -284,23 +334,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“I am the one who both keys had in keeping / Of Frederick's heart, and turned them to and fro / So softly in unlocking and in locking,”",
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "I am the one who both keys had in keeping of Frederick's heart.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 64,
+            "y": 3,
+            "w": 34,
+            "phone": {
+              "x": 62,
+              "y": 3,
+              "w": 36
+            }
+          },
+          "tail": {
+            "x": 59,
+            "y": 38
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“That from his secrets most men I withheld; / Fidelity I bore the glorious office / So great, I lost thereby my sleep and pulses.”",
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "Fidelity I bore the glorious office so great, I lost thereby my sleep and pulses.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 64,
+            "y": 55,
+            "w": 34,
+            "phone": {
+              "x": 62,
+              "y": 50,
+              "w": 36
+            }
+          },
+          "tail": {
+            "x": 59,
+            "y": 62
           }
         }
       ],
@@ -326,23 +394,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“The courtesan who never from the dwelling / Of Caesar turned aside her strumpet eyes, / Death universal and the vice of courts,”",
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "The courtesan who never from the dwelling of Caesar turned aside her strumpet eyes…",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 52,
+            "y": 3,
+            "w": 46,
+            "phone": {
+              "x": 50,
+              "y": 2,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 42
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Inflamed against me all the other minds, / And they, inflamed, did so inflame Augustus, / That my glad honours turned to dismal mournings.”",
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "Inflamed against me all the other minds, and they, inflamed, did so inflame Augustus, that my glad honours turned to dismal mournings.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 52,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 50,
+              "y": 50,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 58
           }
         }
       ],
@@ -368,23 +454,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“My spirit, in disdainful exultation, / Thinking by dying to escape disdain, / Made me unjust against myself, the just.”",
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "My spirit, in disdainful exultation, thinking by dying to escape disdain, made me unjust against myself, the just.",
           "box": {
-            "band": "top",
             "x": 3,
-            "w": 52
+            "y": 3,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 47
+            }
+          },
+          "tail": {
+            "x": 55,
+            "y": 40
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“I, by the roots unwonted of this wood, / Do swear to you that never broke I faith / Unto my lord, who was so worthy of honour;”",
+          "type": "speech",
+          "speaker": "trunk",
+          "text": "I, by the roots unwonted of this wood, do swear to you that never broke I faith unto my lord.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 72,
+            "y": 34,
+            "w": 26,
+            "phone": {
+              "x": 56,
+              "y": 58,
+              "w": 42
+            }
+          },
+          "tail": {
+            "x": 68,
+            "y": 52
           }
         }
       ],
@@ -420,13 +524,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "He who was in advance: “Now help, Death, help!”",
+          "type": "speech",
+          "speaker": "lano",
+          "text": "Now help, Death, help!",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 38,
+            "y": 12,
+            "w": 24,
+            "phone": {
+              "x": 40,
+              "y": 4,
+              "w": 36
+            }
+          },
+          "tail": {
+            "x": 59,
+            "y": 48
           }
         }
       ],
@@ -504,13 +617,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Gather them up beneath the dismal bush;”",
+          "type": "speech",
+          "speaker": "bush",
+          "text": "Gather them up beneath the dismal bush.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 54,
+            "y": 24,
+            "w": 36,
+            "phone": {
+              "x": 52,
+              "y": 8,
+              "w": 46
+            }
+          },
+          "tail": {
+            "x": 55,
+            "y": 62
           }
         }
       ],

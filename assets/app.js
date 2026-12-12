@@ -639,7 +639,9 @@
       </figure>`;
     }
 
-    /* Bubble tails: drawn as a curved wedge from the oval's edge to the speaker */
+    /* Bubble tails: a short curved wedge from the bubble's edge towards the speaker.
+       The tail always shows, never runs further than a short way across the picture,
+       and leaves a boxed bubble from a straight side, clear of its rounded corners. */
     function drawTails(fig) {
       const p = comic.panels.find((x) => x.id === fig.id);
       if (!p) return;
@@ -648,6 +650,8 @@
       if (!W || !H) return;
       const under = ov.querySelector(".tails.under"), over = ov.querySelector(".tails.over");
       under.setAttribute("viewBox", `0 0 ${W} ${H}`); over.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      const s = Math.min(W, H), minLen = Math.max(12, s * .05), maxLen = Math.max(minLen + 6, s * .15);
+      const f = (n) => n.toFixed(1);
       let u = "", o = "";
       $$(".bubble", ov).forEach((el) => {
         const w = p.words[+el.dataset.w];
@@ -655,22 +659,45 @@
         const bx = el.offsetLeft, by = el.offsetTop, bw = el.offsetWidth, bh = el.offsetHeight;
         const cx = bx + bw / 2, cy = by + bh / 2, rx = bw / 2, ry = bh / 2;
         const tx = w.tail.x / 100 * W, ty = w.tail.y / 100 * H;
-        const ang = Math.atan2((ty - cy) / ry, (tx - cx) / rx);
-        const dist = Math.hypot((tx - cx) / rx, (ty - cy) / ry);
-        if (dist < 1.05) return;
-        const spread = clamp(.32 * (Math.min(rx, ry) / Math.max(rx, ry)) + .12, .14, .34);
         const box = el.classList.contains("tall");
-        const kf = (a) => box ? Math.min(1 / Math.max(Math.abs(Math.cos(a)), Math.abs(Math.sin(a))), 1.25) : 1;
-        const pt = (a, k) => [cx + Math.cos(a) * rx * k * kf(a), cy + Math.sin(a) * ry * k * kf(a)];
-        const [x1, y1] = pt(ang - spread, .985), [x2, y2] = pt(ang + spread, .985);
-        const [o1x, o1y] = pt(ang - spread, 1.015), [o2x, o2y] = pt(ang + spread, 1.015);
-        const [i1x, i1y] = pt(ang - spread * .8, .86), [i2x, i2y] = pt(ang + spread * .8, .86);
-        const bend = .22;
-        const mx = (x1 + tx) / 2 + (ty - y1) * bend * .3, my = (y1 + ty) / 2 - (tx - x1) * bend * .3;
-        const nx = (x2 + tx) / 2 + (ty - y2) * bend * .3, ny = (y2 + ty) / 2 - (tx - x2) * bend * .3;
+        const hw = clamp(Math.min(bw, bh) * .11, 6, 12);      /* half the width of the tail where it leaves the bubble */
+        let ex, ey, nx, ny;                                     /* where the tail leaves the bubble, and the outward normal there */
+        if (box) {
+          const r = parseFloat(getComputedStyle(el).borderTopLeftRadius) || 16;
+          const dx = tx - cx, dy = ty - cy;
+          /* leave from the side that faces the speaker; a speaker level with the bubble takes a side, otherwise the top or bottom */
+          const side = Math.abs(dy) - ry > Math.abs(dx) - rx ? (dy > 0 ? "b" : "t") : (dx > 0 ? "r" : "l");
+          if (side === "b" || side === "t") {
+            ey = side === "b" ? by + bh : by; nx = 0; ny = side === "b" ? 1 : -1;
+            ex = clamp(tx, bx + r + hw, bx + bw - r - hw);
+            if (bw < 2 * (r + hw)) ex = cx;
+          } else {
+            ex = side === "r" ? bx + bw : bx; ny = 0; nx = side === "r" ? 1 : -1;
+            ey = clamp(ty, by + r + hw, by + bh - r - hw);
+            if (bh < 2 * (r + hw)) ey = cy;
+          }
+        } else {
+          let a = Math.atan2((ty - cy) / ry, (tx - cx) / rx);
+          ex = cx + Math.cos(a) * rx; ey = cy + Math.sin(a) * ry;
+          nx = Math.cos(a) / rx; ny = Math.sin(a) / ry;
+          const k = Math.hypot(nx, ny); nx /= k; ny /= k;
+        }
+        /* point at the speaker, but never back into the bubble */
+        let dx = tx - ex, dy = ty - ey, d = Math.hypot(dx, dy);
+        if (!d || dx * nx + dy * ny < d * .25) { dx = nx; dy = ny; d = 1; }
+        dx /= d; dy /= d;
+        const len = clamp(Math.hypot(tx - ex, ty - ey), minLen, maxLen);
+        const px = ex + dx * len, py = ey + dy * len;            /* the tip */
+        const qx = -ny, qy = nx;                                 /* along the bubble's edge */
+        const x1 = ex - qx * hw - nx * 3, y1 = ey - qy * hw - ny * 3, x2 = ex + qx * hw - nx * 3, y2 = ey + qy * hw - ny * 3;
+        const bend = .18;                                        /* a slight curve, like a drawn tail */
+        const m1x = (x1 + px) / 2 + (py - y1) * bend * .3, m1y = (y1 + py) / 2 - (px - x1) * bend * .3;
+        const m2x = (x2 + px) / 2 + (py - y2) * bend * .3, m2y = (y2 + py) / 2 - (px - x2) * bend * .3;
         const i = el.style.getPropertyValue("--i");
-        u += `<path style="--i:${i}" d="M${x1.toFixed(1)} ${y1.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)} Q${nx.toFixed(1)} ${ny.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)} Z"/>`;
-        o += `<path style="--i:${i}" d="M${i1x.toFixed(1)} ${i1y.toFixed(1)} L${o1x.toFixed(1)} ${o1y.toFixed(1)} L${o2x.toFixed(1)} ${o2y.toFixed(1)} L${i2x.toFixed(1)} ${i2y.toFixed(1)} Z"/>`;
+        u += `<path style="--i:${i}" d="M${f(x1)} ${f(y1)} Q${f(m1x)} ${f(m1y)} ${f(px)} ${f(py)} Q${f(m2x)} ${f(m2y)} ${f(x2)} ${f(y2)} Z"/>`;
+        /* a patch of bubble colour over the bubble's own border, so the tail joins it without a line */
+        const iw = hw - 1.5, ox = nx * 1.5, oy = ny * 1.5, inx = nx * 6, iny = ny * 6;
+        o += `<path style="--i:${i}" d="M${f(ex - qx * iw - inx)} ${f(ey - qy * iw - iny)} L${f(ex - qx * iw + ox)} ${f(ey - qy * iw + oy)} L${f(ex + qx * iw + ox)} ${f(ey + qy * iw + oy)} L${f(ex + qx * iw - inx)} ${f(ey + qy * iw - iny)} Z"/>`;
       });
       under.innerHTML = u; over.innerHTML = o;
     }

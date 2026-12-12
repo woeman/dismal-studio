@@ -328,13 +328,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“O thou that art conducted through this Hell,” / He said to me, “recall me, if thou canst; / Thyself wast made before I was unmade.”",
+          "type": "speech",
+          "speaker": "ciacco",
+          "text": "O thou that art conducted through this Hell, recall me, if thou canst; thyself wast made before I was unmade.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 48
+            "x": 44,
+            "y": 18,
+            "w": 38,
+            "phone": {
+              "x": 44,
+              "y": 2,
+              "w": 55
+            }
+          },
+          "tail": {
+            "x": 64,
+            "y": 57
           }
         }
       ],
@@ -360,23 +369,41 @@
       "quietZone": "top-right and bottom-left",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“You citizens were wont to call me Ciacco; / For the pernicious sin of gluttony / I, as thou seest, am battered by this rain.”",
+          "type": "speech",
+          "speaker": "ciacco",
+          "text": "You citizens were wont to call me Ciacco.",
           "box": {
-            "band": "top",
+            "x": 75,
+            "y": 33,
+            "w": 24,
+            "phone": {
+              "x": 52,
+              "y": 24,
+              "w": 46
+            }
+          },
+          "tail": {
             "x": 72,
-            "w": 26
+            "y": 56
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“They, after long contention, / Will come to bloodshed; and the rustic party / Will drive the other out with much offence.”",
+          "type": "speech",
+          "speaker": "ciacco",
+          "text": "They, after long contention, will come to bloodshed.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 48
+            "x": 2,
+            "y": 82,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 71,
+              "w": 60
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 62
           }
         }
       ],
@@ -402,23 +429,41 @@
       "quietZone": "top-right and bottom-left",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“The just are two, and are not understood there; / Envy and Arrogance and Avarice / Are the three sparks that have all hearts enkindled.”",
+          "type": "speech",
+          "speaker": "ciacco",
+          "text": "Envy and Arrogance and Avarice are the three sparks that have all hearts enkindled.",
           "box": {
-            "band": "top",
-            "x": 52,
-            "w": 45
+            "x": 50,
+            "y": 6,
+            "w": 48,
+            "phone": {
+              "x": 47,
+              "y": 1,
+              "w": 52
+            }
+          },
+          "tail": {
+            "x": 61,
+            "y": 50
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But when thou art again in the sweet world, / I pray thee to the mind of others bring me; / No more I tell thee and no more I answer.”",
+          "type": "speech",
+          "speaker": "ciacco",
+          "text": "No more I tell thee and no more I answer.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 40
+            "x": 62,
+            "y": 80,
+            "w": 36,
+            "phone": {
+              "x": 50,
+              "y": 74,
+              "w": 49
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 60
           }
         }
       ],
@@ -454,13 +499,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And the Guide said to me: “He wakes no more / This side the sound of the angelic trumpet…”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "He wakes no more this side the sound of the angelic trumpet.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 46
+            "x": 47,
+            "y": 6,
+            "w": 33,
+            "phone": {
+              "x": 46,
+              "y": 3,
+              "w": 52
+            }
+          },
+          "tail": {
+            "x": 45,
+            "y": 26
           }
         }
       ],

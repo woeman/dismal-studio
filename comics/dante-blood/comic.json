@@ -7,7 +7,9 @@
   "style": "Engraving lit by fire",
   "speakers": {
     "dante": "Dante",
-    "virgil": "Virgil"
+    "virgil": "Virgil",
+    "nessus": "Nessus",
+    "chiron": "Chiron"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -114,13 +116,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Get thee gone, beast, for this one cometh not / Instructed by thy sister, but he comes / In order to behold your punishments.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Get thee gone, beast, for this one cometh not instructed by thy sister, but he comes in order to behold your punishments.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 3,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 58,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 46
           }
         }
       ],
@@ -158,11 +169,30 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "The Minotaur beheld I do the like; / And he, the wary, cried: “Run to the passage; / While he wroth, 'tis well thou shouldst descend.”",
+          "text": "The Minotaur beheld I do the like.",
           "box": {
             "band": "bottom",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Run to the passage; while he wroth, 'tis well thou shouldst descend.",
+          "box": {
+            "x": 3,
+            "y": 10,
+            "w": 40,
+            "phone": {
+              "x": 1,
+              "y": 2,
+              "w": 53
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 53
           }
         }
       ],
@@ -188,23 +218,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Now will I have thee know, the other time / I here descended to the nether Hell, / This precipice had not yet fallen down.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "The other time I here descended to the nether Hell, this precipice had not yet fallen down.",
           "box": {
-            "band": "top",
             "x": 3,
-            "w": 52
+            "y": 3,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 50
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 45
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But truly, if I well discern, a little / Before His coming who the mighty spoil / Bore off from Dis, in the supernal circle,”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But truly, if I well discern, a little before His coming who the mighty spoil bore off from Dis…",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 64,
+            "y": 30,
+            "w": 34,
+            "phone": {
+              "x": 52,
+              "y": 52,
+              "w": 46
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 52
           }
         }
       ],
@@ -230,13 +278,22 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But fix thine eyes below; for draweth near / The river of blood, within which boiling is / Whoe'er by violence doth injure others.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But fix thine eyes below; for draweth near the river of blood, within which boiling is whoe'er by violence doth injure others.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 34,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 32,
+              "y": 3,
+              "w": 66
+            }
+          },
+          "tail": {
+            "x": 31,
+            "y": 36
           }
         },
         {
@@ -314,9 +371,28 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "nessus",
+          "text": "Unto what torment come ye, who down the hillside are descending? Tell us from there; if not, I draw the bow.",
+          "box": {
+            "x": 3,
+            "y": 3,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 37
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "And from afar one cried: “Unto what torment / Come ye, who down the hillside are descending? / Tell us from there; if not, I draw the bow.”",
+          "text": "And from afar one cried.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -356,13 +432,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Are you ware / That he behind moveth whate'er he touches? / Thus are not wont to do the feet of dead men.”",
+          "type": "speech",
+          "speaker": "chiron",
+          "text": "Are you ware that he behind moveth whate'er he touches? Thus are not wont to do the feet of dead men.",
           "box": {
-            "band": "bottom",
             "x": 3,
-            "w": 52
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 3,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 22
           }
         }
       ],
@@ -390,7 +475,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "And my good Guide, who now was at his breast, / Where the two natures are together joined,",
+          "text": "And my good Guide, who now was at his breast, / Where the two natures are together joined, / Replied.",
           "box": {
             "band": "top",
             "x": 3,
@@ -398,13 +483,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "Replied: “Indeed he lives, and thus alone / Me it behoves to show him the dark valley; / Necessity, and not delight, impels us.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Indeed he lives, and thus alone me it behoves to show him the dark valley; necessity, and not delight, impels us.",
           "box": {
-            "band": "bottom",
             "x": 3,
-            "w": 52
+            "y": 2,
+            "w": 52,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 56
           }
         }
       ],
@@ -430,19 +524,47 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“And who may carry this one on his back; / For 'tis no spirit that can walk the air.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "And who may carry this one on his back; for 'tis no spirit that can walk the air.",
           "box": {
-            "band": "top",
             "x": 3,
-            "w": 52
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 15,
+            "y": 47
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "chiron",
+          "text": "Turn and do thou guide them, and warn aside, if other band may meet you.",
+          "box": {
+            "x": 55,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 52,
+              "y": 60,
+              "w": 46
+            }
+          },
+          "tail": {
+            "x": 53,
+            "y": 40
           }
         },
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "Upon his right breast Chiron wheeled about, / And said to Nessus: “Turn and do thou guide them, / And warn aside, if other band may meet you.”",
+          "text": "Upon his right breast Chiron wheeled about, / And said to Nessus.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -506,11 +628,30 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "People I saw within up to the eyebrows, / And the great Centaur said: “Tyrants are these, / Who dealt in bloodshed and in pillaging.”",
+          "text": "People I saw within up to the eyebrows.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nessus",
+          "text": "Tyrants are these, who dealt in bloodshed and in pillaging.",
+          "box": {
+            "x": 2,
+            "y": 3,
+            "w": 27,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 31,
+            "y": 19
           }
         },
         {
