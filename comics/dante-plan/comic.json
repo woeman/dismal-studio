@@ -158,23 +158,60 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Slow it behoveth our descent to be, / So that the sense be first a little used / To the sad blast, and then we shall not heed it.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Slow it behoveth our descent to be, so that the sense be first a little used to the sad blast, and then we shall not heed it.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 22,
+            "y": 3,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 70
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 48
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "The Master thus; and unto him I said, / “Some compensation find, that the time pass not / Idly;” and he: “Thou seest I think of that.”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Some compensation find, that the time pass not idly.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 30,
+            "w": 26,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 32
+            }
+          },
+          "tail": {
+            "x": 29,
+            "y": 56
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Thou seest I think of that.",
+          "box": {
+            "x": 50,
+            "y": 38,
+            "w": 22,
+            "phone": {
+              "x": 52,
+              "y": 44,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 41,
+            "y": 52
           }
         }
       ],
@@ -200,23 +237,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“My son, upon the inside of these rocks,” / Began he then to say, “are three small circles, / From grade to grade, like those which thou art leaving.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "My son, upon the inside of these rocks are three small circles, from grade to grade.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 2,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 60
+            }
+          },
+          "tail": {
+            "x": 25,
+            "y": 45
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Of every malice that wins hate in Heaven, / Injury is the end; and all such end / Either by force or fraud afflicteth others.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Of every malice that wins hate in Heaven, injury is the end; and all such end either by force or fraud afflicteth others.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 47,
+            "y": 3,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 50
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 40
           }
         }
       ],
@@ -242,23 +297,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“All the first circle of the Violent is; / But since force may be used against three persons, / In three rounds 'tis divided and constructed.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "All the first circle of the Violent is.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 21,
+            "y": 3,
+            "w": 28,
+            "phone": {
+              "x": 20,
+              "y": 3,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 15,
+            "y": 10
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“To God, to ourselves, and to our neighbour can we / Use force; I say on them and on their things, / As thou shalt hear with reason manifest.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "To God, to ourselves, and to our neighbour can we use force; I say on them and on their things.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 21,
+            "y": 17,
+            "w": 42,
+            "phone": {
+              "x": 20,
+              "y": 26,
+              "w": 76
+            }
+          },
+          "tail": {
+            "x": 15,
+            "y": 13
           }
         }
       ],
@@ -284,23 +357,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Fraud, wherewithal is every conscience stung, / A man may practise upon him who trusts, / And him who doth no confidence imburse.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Fraud, wherewithal is every conscience stung, a man may practise upon him who trusts, and him who doth no confidence imburse.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 19,
+            "y": 2,
+            "w": 52,
+            "phone": {
+              "x": 17,
+              "y": 2,
+              "w": 80
+            }
+          },
+          "tail": {
+            "x": 14,
+            "y": 7
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Hypocrisy, flattery, and who deals in magic, / Falsification, theft, and simony, / Panders, and barrators, and the like filth.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Hypocrisy, flattery, and who deals in magic, falsification, theft, and simony, panders, and barrators, and the like filth.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 19,
+            "y": 30,
+            "w": 52,
+            "phone": {
+              "x": 17,
+              "y": 40,
+              "w": 80
+            }
+          },
+          "tail": {
+            "x": 14,
+            "y": 10
           }
         }
       ],
@@ -326,13 +417,22 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Hence in the smallest circle, where the point is / Of the Universe, upon which Dis is seated, / Whoe'er betrays for ever is consumed.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Hence in the smallest circle, where the point is of the Universe, upon which Dis is seated, whoe'er betrays for ever is consumed.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 19,
+            "y": 3,
+            "w": 46,
+            "phone": {
+              "x": 18,
+              "y": 2,
+              "w": 80
+            }
+          },
+          "tail": {
+            "x": 14,
+            "y": 16
           }
         }
       ],
@@ -358,23 +458,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But tell me, those within the fat lagoon, / Whom the wind drives, and whom the rain doth beat, / And who encounter with such bitter tongues,”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "But tell me, those within the fat lagoon, whom the wind drives, and whom the rain doth beat…",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 19,
+            "y": 3,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 62
+            }
+          },
+          "tail": {
+            "x": 45,
+            "y": 43
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Clearly wilt thou perceive why from these felons / They separated are, and why less wroth / Justice divine doth smite them with its hammer.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Clearly wilt thou perceive why from these felons they separated are, and why less wroth justice divine doth smite them with its hammer.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 56,
+            "w": 30,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 54
+            }
+          },
+          "tail": {
+            "x": 29,
+            "y": 46
           }
         }
       ],
@@ -400,23 +518,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“Once more a little backward turn thee,” said I, / “There where thou sayest that usury offends / Goodness divine, and disengage the knot.”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Once more a little backward turn thee, there where thou sayest that usury offends goodness divine.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 52,
+            "y": 3,
+            "w": 29,
+            "phone": {
+              "x": 46,
+              "y": 28,
+              "w": 53
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 46
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“And since the usurer takes another way, / Nature herself and in her follower / Disdains he, for elsewhere he puts his hope.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "And since the usurer takes another way, Nature herself and in her follower disdains he.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 54,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 42
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 45
           }
         }
       ],
@@ -442,13 +578,22 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But follow, now, as I would fain go on, / For quivering are the Fishes on the horizon, / And the Wain wholly over Caurus lies,”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But follow, now, as I would fain go on, for quivering are the Fishes on the horizon.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 2,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 48
+            }
+          },
+          "tail": {
+            "x": 27,
+            "y": 41
           }
         }
       ],
@@ -474,13 +619,22 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“And far beyond there we descend the crag.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "And far beyond there we descend the crag.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 48,
+            "y": 12,
+            "w": 30,
+            "phone": {
+              "x": 47,
+              "y": 8,
+              "w": 50
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 42
           }
         }
       ],

@@ -7,7 +7,8 @@
   "style": "Engraving lit by fire",
   "speakers": {
     "dante": "Dante",
-    "virgil": "Virgil"
+    "virgil": "Virgil",
+    "voice": "A Voice"
   },
   "voices": {
     "narrator": "Dante, looking back"
@@ -130,7 +131,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "“Let us descend now into the blind world,” / Began the Poet, pallid utterly; / “I will be first, and thou shalt second be.”",
+          "text": "Began the Poet, pallid utterly.",
           "box": {
             "band": "top",
             "x": 54,
@@ -138,13 +139,41 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And I, who of his colour was aware, / Said: “How shall I come, if thou art afraid, / Who'rt wont to be a comfort to my fears?”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let us descend now into the blind world. I will be first, and thou shalt second be.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 46
+            "x": 60,
+            "y": 1,
+            "w": 38,
+            "phone": {
+              "x": 61,
+              "y": 1,
+              "w": 38
+            }
+          },
+          "tail": {
+            "x": 59,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "How shall I come, if thou art afraid?",
+          "box": {
+            "x": 2,
+            "y": 14,
+            "w": 22,
+            "phone": {
+              "x": 1,
+              "y": 16,
+              "w": 24
+            }
+          },
+          "tail": {
+            "x": 27,
+            "y": 22
           }
         }
       ],
@@ -217,13 +246,18 @@
           "speaker": "virgil",
           "text": "Lost are we, and are only so far punished, that without hope we live on in desire.",
           "box": {
-            "x": 57,
-            "y": 3,
-            "w": 40
+            "x": 50,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 1,
+              "w": 96
+            }
           },
           "tail": {
-            "x": 47,
-            "y": 38
+            "x": 50,
+            "y": 43
           }
         }
       ],
@@ -284,12 +318,28 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "In the mean time a voice was heard by me: / “All honour be to the pre-eminent Poet; / His shade returns again, that was departed.”",
+          "text": "In the mean time a voice was heard by me.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 44
           }
+        },
+        {
+          "type": "speech",
+          "speaker": "voice",
+          "text": "All honour be to the pre-eminent Poet; his shade returns again, that was departed.",
+          "box": {
+            "x": 2,
+            "y": 2,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "offPanel": true
         },
         {
           "type": "caption",
@@ -330,11 +380,16 @@
           "box": {
             "x": 3,
             "y": 3,
-            "w": 40
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 1,
+              "w": 96
+            }
           },
           "tail": {
-            "x": 33,
-            "y": 45
+            "x": 38,
+            "y": 48
           }
         },
         {

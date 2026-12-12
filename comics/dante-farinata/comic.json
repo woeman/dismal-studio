@@ -74,13 +74,22 @@
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“The people who are lying in these tombs, / Might they be seen? already are uplifted / The covers all, and no one keepeth guard.”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "The people who are lying in these tombs, might they be seen?",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 48,
+            "y": 14,
+            "w": 30,
+            "phone": {
+              "x": 46,
+              "y": 8,
+              "w": 50
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 47
           }
         }
       ],
@@ -106,14 +115,20 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“O Tuscan, thou who through the city of fire / Goest alive, thus speaking modestly, / Be pleased to stay thy footsteps in this place.”",
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "O Tuscan, thou who through the city of fire goest alive, thus speaking modestly, be pleased to stay thy footsteps in this place.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
-          }
+            "x": 52,
+            "y": 4,
+            "w": 45,
+            "phone": {
+              "x": 38,
+              "y": 3,
+              "w": 60
+            }
+          },
+          "offPanel": true
         },
         {
           "type": "caption",
@@ -148,13 +163,22 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "And unto me he said: “Turn thee; what dost thou? / Behold there Farinata who has risen; / From the waist upwards wholly shalt thou see him.”",
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Turn thee; what dost thou? Behold there Farinata who has risen.",
           "box": {
-            "band": "top",
             "x": 3,
-            "w": 52
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 3,
+              "w": 52
+            }
+          },
+          "tail": {
+            "x": 31,
+            "y": 42
           }
         },
         {
@@ -192,11 +216,30 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "As soon as I was at the foot of his tomb / Somewhat he eyed me, and, as if disdainful, / Then asked of me, “Who were thine ancestors?”",
+          "text": "As soon as I was at the foot of his tomb / Somewhat he eyed me, and, as if disdainful, / Then asked of me.",
           "box": {
             "band": "top",
             "x": 3,
             "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "Who were thine ancestors?",
+          "box": {
+            "x": 34,
+            "y": 4,
+            "w": 20,
+            "phone": {
+              "x": 25,
+              "y": 3,
+              "w": 30
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 27
           }
         },
         {
@@ -232,23 +275,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "Then said he: “Fiercely adverse have they been / To me, and to my fathers, and my party; / So that two several times I scattered them.”",
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "Fiercely adverse have they been to me, and to my fathers, and my party.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 72,
+            "y": 3,
+            "w": 26,
+            "phone": {
+              "x": 50,
+              "y": 44,
+              "w": 49
+            }
+          },
+          "tail": {
+            "x": 69,
+            "y": 27
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“If they were banished, they returned on all sides,” / I answered him, “the first time and the second; / But yours have not acquired that art aright.”",
+          "type": "speech",
+          "speaker": "dante",
+          "text": "If they were banished, they returned on all sides, the first time and the second; but yours have not acquired that art aright.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 2,
+            "y": 58,
+            "w": 30,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 46
+            }
+          },
+          "tail": {
+            "x": 29,
+            "y": 43
           }
         }
       ],
@@ -308,7 +369,7 @@
         {
           "type": "caption",
           "voice": "narrator",
-          "text": "Weeping, he said to me: “If through this blind / Prison thou goest by loftiness of genius, / Where is my son? and why is he not with thee?”",
+          "text": "Weeping, he said to me.",
           "box": {
             "band": "top",
             "x": 3,
@@ -316,9 +377,47 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "cavalcante",
+          "text": "If through this blind prison thou goest by loftiness of genius, where is my son? and why is he not with thee?",
+          "box": {
+            "x": 2,
+            "y": 3,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 62
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "cavalcante",
+          "text": "How saidst thou, he had? Is he not still alive? Does not the sweet light strike upon his eyes?",
+          "box": {
+            "x": 2,
+            "y": 62,
+            "w": 30,
+            "phone": {
+              "x": 2,
+              "y": 58,
+              "w": 54
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 52
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "Up starting suddenly, he cried out: “How / Saidst thou, he had? Is he not still alive? / Does not the sweet light strike upon his eyes?”",
+          "text": "Up starting suddenly, he cried out.",
           "box": {
             "band": "bottom",
             "x": 3,
@@ -390,23 +489,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“And if,” continuing his first discourse, / “They have that art,” he said, “not learned aright, / That more tormenteth me, than doth this bed.”",
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "And if they have that art not learned aright, that more tormenteth me, than doth this bed.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 73,
+            "y": 3,
+            "w": 26,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 40
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 27
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“But fifty times shall not rekindled be / The countenance of the Lady who reigns here, / Ere thou shalt know how heavy is that art;”",
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "But fifty times shall not rekindled be the countenance of the Lady who reigns here, ere thou shalt know how heavy is that art.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 36,
+            "y": 64,
+            "w": 46,
+            "phone": {
+              "x": 34,
+              "y": 58,
+              "w": 64
+            }
+          },
+          "tail": {
+            "x": 63,
+            "y": 33
           }
         }
       ],
@@ -432,23 +549,41 @@
       "quietZone": "top",
       "words": [
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "“We see, like those who have imperfect sight, / The things,” he said, “that distant are from us; / So much still shines on us the Sovereign Ruler.”",
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "We see, like those who have imperfect sight, the things that distant are from us.",
           "box": {
-            "band": "top",
-            "x": 3,
-            "w": 52
+            "x": 68,
+            "y": 2,
+            "w": 30,
+            "phone": {
+              "x": 30,
+              "y": 48,
+              "w": 68
+            }
+          },
+          "tail": {
+            "x": 67,
+            "y": 26
           }
         },
         {
-          "type": "caption",
-          "voice": "narrator",
-          "text": "He said: “With more than a thousand here I lie; / Within here is the second Frederick, / And the Cardinal, and of the rest I speak not.”",
+          "type": "speech",
+          "speaker": "farinata",
+          "text": "With more than a thousand here I lie; within here is the second Frederick, and the Cardinal.",
           "box": {
-            "band": "bottom",
-            "x": 3,
-            "w": 52
+            "x": 66,
+            "y": 60,
+            "w": 33,
+            "phone": {
+              "x": 30,
+              "y": 74,
+              "w": 68
+            }
+          },
+          "tail": {
+            "x": 64,
+            "y": 34
           }
         }
       ],
@@ -484,9 +619,28 @@
           }
         },
         {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let memory preserve what thou hast heard against thyself.",
+          "box": {
+            "x": 3,
+            "y": 5,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 54
+            }
+          },
+          "tail": {
+            "x": 24,
+            "y": 45
+          }
+        },
+        {
           "type": "caption",
           "voice": "narrator",
-          "text": "“Let memory preserve what thou hast heard / Against thyself,” that Sage commanded me,",
+          "text": "That Sage commanded me.",
           "box": {
             "band": "bottom",
             "x": 3,
