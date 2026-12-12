@@ -1,0 +1,1169 @@
+{
+  "slug": "wotw-curate",
+  "title": "The Death of the Curate",
+  "series": "The War of the Worlds, Book Two, Chapters III to V",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "Fifteen days in the ruined house",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving in the dark",
+  "artFolder": "source-art/wotw-curate",
+  "episode": 8,
+  "parts": [
+    {
+      "title": "I. The Days of Imprisonment",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Death of the Curate",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Stillness",
+      "start": "p21"
+    }
+  ],
+  "blurb": "Two men, one peephole, and not enough food. For fifteen days the narrator and the curate are shut in the ruined house on the edge of the Martian pit, until the curate can keep silent no longer.",
+  "speakers": {
+    "narrator": "The narrator",
+    "curate": "The curate"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R10",
+      "name": "The curate",
+      "file": "wotw2-ref-curate.png"
+    },
+    {
+      "id": "R18",
+      "name": "The narrator in Book Two",
+      "file": "wotw7-ref-narrator.png"
+    },
+    {
+      "id": "R19",
+      "name": "The ruined kitchen",
+      "file": "wotw7-ref-kitchen.png"
+    },
+    {
+      "id": "R20",
+      "name": "The Martians",
+      "file": "wotw7-ref-martian.png"
+    },
+    {
+      "id": "R21",
+      "name": "The pit and the handling-machine",
+      "file": "wotw7-ref-pit.png"
+    },
+    {
+      "id": "R22",
+      "name": "The Red Weed",
+      "file": "wotw8-ref-red-weed.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "That horrible privilege",
+      "file": "wotw8-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The ruined kitchen. Under the bright triangular hole in the back wall the narrator and the curate struggle silently for the place at the peephole: the narrator half way up the heap of rubble, the curate dragging him back by the leg and shoulder, both with teeth clenched, both terrified of making a sound. Broken crockery lies all over the floor between them and us.",
+      "shot": "Wide shot across the dark kitchen, the two men grappling in the shaft of light under the hole.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We could yet struggle bitterly for that horrible privilege of sight.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We would race across the kitchen in a grotesque way between eagerness and the dread of making a noise, and strike each other, and thrust and kick, within a few inches of exposure.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "He ate more than I did",
+      "file": "wotw8-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The dark scullery. The curate sits hunched on the floor against the copper, cramming bread into his mouth with both hands, his cheeks wet with tears, an open tin and an empty bottle beside him. The narrator crouches opposite, thin and unshaven, one hand held out, pleading with him in a whisper.",
+      "shot": "Close two-shot in the cramped scullery, a chink of light across the curate's face.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He would weep for hours together,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He ate more than I did, and it was in vain I pointed out that our only chance of life was to stop in the house until the Martians had done with their pit,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Elemental things",
+      "file": "wotw8-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The narrator has the curate pinned against the scullery wall by the collar, his other fist drawn back, his face close to the curate's, furious and ashamed. The curate cringes, both hands up, eyes shut.",
+      "shot": "Close shot from the side, the two faces a hand's breadth apart, deep shadow round them.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I had, much as I loathed doing it, to resort to threats, and at last to blows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But those who have been under the shadow, who have gone down at last to elemental things, will have a wider charity.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "In the pitiless sunlight",
+      "file": "wotw8-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R21",
+        "R20",
+        "R2"
+      ],
+      "see": "The Martian pit in full daylight, seen from the peephole. Three fighting machines now stand round the rim. On the floor of the pit strange apparatus stands in orderly rows round the open cylinder; a handling-machine tends one of them; a stack of bright metal bars grows at the side; a mound of pale dust rises in one corner. Beyond the mound lie the sluggish round shapes of several Martians.",
+      "shot": "Wide shot down into the pit from its edge, the machines busy in the centre, the tall fighting machines along the far rim.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And while within we fought out our dark, dim contest of whispers, snatched food and drink, and gripping hands and blows, without, in the pitiless sunlight of that terrible June, was the strange wonder, the unfamiliar routine of the Martians in the pit.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "A bar of white aluminium",
+      "file": "wotw8-p05.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R21"
+      ],
+      "see": "Close on the handling-machine at work. Beside it stands an apparatus shaped like a tall milk can with a pear-shaped vessel rocking above it, pouring a stream of white powder into a round basin. With two spade-like hands the machine flings clay into the vessel; with a long telescopic tentacle it lifts a dazzling bar of new white metal on to a stack. Behind a mound of dust a thin thread of green smoke rises straight up into the still air.",
+      "shot": "Vertical shot from low in the pit, the machine and the apparatus filling the lower two-thirds, the thread of green smoke running up the frame.",
+      "light": "DAY, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another second it had lifted a bar of white aluminium into sight, untarnished as yet, and shining dazzlingly, and deposited it in a growing stack of bars that stood at the side of the pit.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "From this unseen receiver a little thread of green smoke rose vertically into the quiet air.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "The bats",
+      "file": "wotw8-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R21",
+        "R2"
+      ],
+      "see": "The pit at twilight. The first small stars are out. The whole pit flickers with green fire from the metal-making, throwing shifting rusty black shadows. A great mound of powder now hides the Martians. Across one corner of the pit squats a fighting machine with its legs folded short. Over and through the whole scene flit a dozen bats, quite unconcerned.",
+      "shot": "Wide shot across the pit from the peephole, the green glare in the centre, the bats dark against the evening sky.",
+      "light": "DUSK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The twilight had now come, the stars were little and faint, but the pit was illuminated by the flickering green fire that came from the aluminium-making.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Over and through it all went the bats, heeding it not at all.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "The hood did indeed contain a Martian",
+      "file": "wotw8-p07.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R20"
+      ],
+      "see": "The squatting fighting machine, close, lit from below by the green fire. Inside the open front of its hood, for the first time, the creature that drives it can be seen: an oily, leathery bulk and two great bright eyes looking down. On the machine's back hunches a cage of metal bars, and a long tentacle is reaching back over the shoulder towards it. Dim shapes move inside the cage.",
+      "shot": "Vertical low shot looking up at the machine from the pit floor, the hood and its eyes at the top third, the cage behind.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A fighting-machine, with its legs contracted, crumpled, and abbreviated, stood across the corner of the pit.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the green flames lifted I could see the oily gleam of his integument and the brightness of his eyes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "A man of considerable consequence",
+      "file": "wotw8-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2"
+      ],
+      "see": "High against the starlit sky a steel tentacle holds up a struggling man by the waist: stout, middle-aged, well dressed in a dark suit and waistcoat, his watch chain and shirt studs catching the green light, his eyes staring wide. He is alive and unhurt, and very small against the night.",
+      "shot": "Vertical shot from far below, the tentacle rising from the bottom edge, the man near the top against the stars.",
+      "light": "DARK, with GREEN",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then something—something struggling violently—was lifted high against the sky, a black, vague enigma against the starlight;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He was a stout, ruddy, middle-aged man, well dressed; three days before, he must have been walking the world, a man of considerable consequence.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "Hands over my ears",
+      "file": "wotw8-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The kitchen, lit only by a green flicker through the triangular hole. The narrator stumbles down the rubble away from the hole with both hands clamped over his ears, his face twisted. On the floor the curate crouches with his arms wrapped over his head, looking up at him as he passes.",
+      "shot": "Medium shot from the scullery doorway, the narrator coming towards us, the green-lit hole behind him.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He vanished behind the mound, and for a moment there was silence.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I slid down the rubbish, struggled to my feet, clapped my hands over my ears, and bolted into the scullery.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "A sound like heavy guns",
+      "file": "wotw8-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R21",
+        "R2"
+      ],
+      "see": "Late night. The pit lies almost deserted in bright moonlight: bars and patches of white light on the heaped earth, one fighting machine standing motionless on the far bank, a faint pale glow from a corner below. A full moon and a single planet hang in a perfectly clear sky. Everything is serene and still.",
+      "shot": "Wide still shot across the moonlit pit, two-thirds of the frame clear night sky.",
+      "light": "MOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "That night was a beautiful serenity; save for one planet, the moon seemed to have the sky to herself.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I heard quite distinctly a booming exactly like the sound of great guns. Six distinct reports I counted, and after a long interval six again. And that was all.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "The burgundy",
+      "file": "wotw8-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The scullery in near darkness. The narrator has seized a wine bottle that the curate is drinking from; the two wrestle for it, the curate clinging to it with both hands, wine spilling down his chin and collar. Other bottles and tins are scattered on the floor.",
+      "shot": "Close shot of the struggle, the bottle between the two faces.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the darkness I heard the curate drinking. I snatched in the darkness, and my fingers caught a bottle of burgundy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The bottle struck the floor and broke,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "Face to face",
+      "file": "wotw8-p12.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The scullery. The narrator sits with his back against the pantry door, the hatchet across his knees, hollow-eyed and resolute, a few small heaps of food counted out on the floor beside him. Opposite, against the far wall, sits the curate, knees drawn up, weeping, staring at the food.",
+      "shot": "Wide low shot across the stone floor, one man at each side of the frame, the food between them nearer the narrator.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I divided the food in the pantry, into rations to last us ten days.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All day and all night we sat face to face, I weary but resolute, and he weeping and complaining of his immediate hunger.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "A man insane",
+      "file": "wotw8-p13.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R10"
+      ],
+      "see": "The curate alone, close: gaunt now, unshaven, his fair hair wild, his clerical collar filthy and hanging open, his big pale eyes fixed on nothing, his lips moving. One thin shaft of light falls across half his face.",
+      "shot": "Vertical portrait, the face in the middle of the frame, darkness all round.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Slowly I began to realise the complete overthrow of his intelligence, to perceive that my sole companion in this close and sickly darkness was a man insane.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "It is just, O God!",
+      "file": "wotw8-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The curate on his knees on the scullery floor, hands clasped and raised, face turned up to the dark ceiling, speaking aloud. Behind him the narrator reaches towards his shoulder, the other hand flat in the air begging for quiet, glancing in dread at the kitchen door.",
+      "shot": "Medium shot, the kneeling curate in the foreground, the narrator behind.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "It is just, O God! On me and mine be the punishment laid. We have sinned, we have fallen short.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "The poor were trodden in the dust, and I held my peace.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "Be still!",
+      "file": "wotw8-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The curate has risen to his knees beside the copper, one arm lifted like a preacher, his mouth wide. The narrator, on the floor in front of him, has both hands out to hush him, his whole body straining with fear. The grey doorway to the kitchen stands open behind them.",
+      "shot": "Wide shot across the scullery, the curate at the right, the narrator at the left, the doorway between them.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Be still!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "I have been still too long, and now I must bear my witness. Woe unto this unfaithful city!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "The word of the Lord",
+      "file": "wotw8-p16.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The curate stands at his full height with both arms flung wide, head back, shouting at the top of his voice, lit from the kitchen doorway beside him. Below him the narrator scrambles to his feet, one hand reaching up to stop his mouth.",
+      "shot": "Vertical low shot looking up at the curate from the floor, his arms spanning the frame.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Shut up! For God's sake—",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "Speak! The word of the Lord is upon me!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "The meat chopper",
+      "file": "wotw8-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R10"
+      ],
+      "see": "The curate strides through the doorway into the kitchen, a dark figure against the light of the triangular hole beyond. In the foreground, in the dark of the scullery, the narrator's hand closes round the handle of a heavy meat chopper hanging on a nail on the wall.",
+      "shot": "Close shot of the hand and the chopper in the foreground, the curate's back receding through the doorway.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "curate",
+          "text": "I must bear my witness! I go! It has already been too long delayed.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I put out my hand and felt the meat chopper hanging to the wall.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "The butt",
+      "file": "wotw8-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R10",
+        "R19"
+      ],
+      "see": "The middle of the ruined kitchen. The curate, arms still half raised, is one step from the rubble under the bright triangular hole. Behind him the narrator has caught him up, the chopper lifted high with its blade turned back, blunt side forward, his face wild with fear. The instant before the blow.",
+      "shot": "Wide shot across the kitchen, both figures black against the shaft of light from the hole.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With one last touch of humanity I turned the blade back and struck him with the butt.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He went headlong forward and lay stretched on the ground.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "The large dark eyes",
+      "file": "wotw8-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R10",
+        "R19",
+        "R21",
+        "R20"
+      ],
+      "see": "The triangular hole is darkened: the underside of a handling-machine has come across it from outside. Through a glass plate at the edge of the machine's body two large dark eyes peer down into the kitchen. A long metal tentacle, like a steel snake, comes feeling slowly in through the hole. Below, the curate lies face down on the floor, and the narrator stands frozen over him, staring up.",
+      "shot": "Vertical shot from the floor, the narrator at the bottom, the darkened hole, the eyes and the entering tentacle at the top.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The triangular aperture in the wall was darkened.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I saw through a sort of glass plate near the edge of the body the face, as we may call it, and the large dark eyes of a Martian, peering, and then a long metallic snake of tentacle came feeling slowly through the hole.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "Dragged across the floor",
+      "file": "wotw8-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R10",
+        "R19"
+      ],
+      "see": "Seen through the crack of the scullery door: the kitchen floor, and the dark, limp shape of the curate being drawn slowly across it towards the bright triangle of sunlight by a steel tentacle coiled round him. His face is turned away. In the foreground, the edge of the door and the narrator's fingers gripping it.",
+      "shot": "Wide low shot through the narrow gap of the door, the bright hole in the far wall, the dark shape sliding towards it.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then a heavy body—I knew too well what—was dragged across the floor of the kitchen towards the opening.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "The Martians understood doors",
+      "file": "wotw8-p21.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18"
+      ],
+      "see": "Inside a coal cellar, almost black. The narrator lies half buried among coal and firewood, his knuckles pressed between his teeth, his eyes huge. The door has been opened a hand's breadth, and through it a steel tentacle thick as an elephant's trunk sways blindly to and fro, touching the wall, the coal, the ceiling, and now the heel of his boot.",
+      "shot": "Vertical shot from the back of the cellar, the narrator in the foreground at the bottom, the tentacle reaching in from the slit of the door above.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It had found the door! The Martians understood doors!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the darkness I could just see the thing—like an elephant's trunk more than anything else—waving towards me and touching and examining the wall, coals, wood and ceiling.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Once, even, it touched the heel of my boot. I was on the verge of screaming; I bit my hand.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "Every scrap",
+      "file": "wotw8-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "The pantry, stripped bare: empty shelves, an overturned tin, a broken bottle on the floor. The narrator, gaunt, filthy with coal dust, bearded, stands in the doorway holding on to the frame, looking at the empty shelves.",
+      "shot": "Medium shot from inside the pantry looking back at the narrator in the doorway.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But the pantry was empty; every scrap of food had gone.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At that discovery I despaired for the first time.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "A crimson-coloured obscurity",
+      "file": "wotw8-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R19",
+        "R22"
+      ],
+      "see": "The ruined kitchen, days later. The triangular hole is completely overgrown from outside with thick, fleshy fronds of a strange weed, so that the light coming through is stained red and falls in a red patch on the floor. The narrator, thin and bearded, stands in the middle of the room looking up at it.",
+      "shot": "Medium shot from behind the narrator, the red-choked hole glowing in the dark wall above him.",
+      "light": "GLOOM, with RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the fourteenth day I went into the kitchen, and I was surprised to find that the fronds of the red weed had grown right across the hole in the wall, turning the half-light of the place into a crimson-coloured obscurity.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "Good dog",
+      "file": "wotw8-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "Close on the overgrown hole from inside. Between the red fronds, in a small break, the nose and one bright eye of a stray dog peer in, sniffing. Below, the narrator creeps up the rubble towards it with one hand held out, gaunt and desperate.",
+      "shot": "Close shot, the dog's nose among the fronds at the top, the narrator's face and reaching hand at the bottom.",
+      "light": "GLOOM, with RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw a dog's nose peering in through a break among the ruddy fronds.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Good dog!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "Not a living thing",
+      "file": "wotw8-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R22"
+      ],
+      "see": "The pit in bright daylight, seen through a gap pushed in the red fronds. It is empty. Every machine has gone. There is only the bare circular hollow in the sand, a big mound of grey-blue powder in one corner, a few bright metal bars in another, and a crowd of black crows hopping and squabbling over something pale and half buried at the foot of the bank.",
+      "shot": "Wide shot down into the empty pit, red fronds framing the edges, the crows small in the far corner.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Except in the corner, where a multitude of crows hopped and fought over the skeletons of the dead the Martians had consumed, there was not a living thing in the pit.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All the machinery had gone.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "My chance of escape",
+      "file": "wotw8-p26.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "The narrator stands upright on the mound of rubble outside the hole, in the open air for the first time in fifteen days: a gaunt, bearded scarecrow in a filthy shirt, shading his eyes with one trembling hand. Red weed covers the rubble round his knees. Below his feet the side of the pit drops away sheer.",
+      "shot": "Vertical shot from below, the narrator against a huge bright sky, the red-covered mound under him.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Slowly I thrust myself out through the red weed, and stood upon the mound of rubble.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My chance of escape had come. I began to tremble.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "Sheen",
+      "file": "wotw8-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "What was a pleasant suburban street. Every house is wrecked but unburned: walls standing to the first floor, windows smashed, doors hanging. Over the mounds of brick, clay and gravel, and inside the roofless rooms, spreads a knee-high growth of red, cactus-shaped plants. The nearest trees are dead and brown; on farther ones a web of red creeper climbs the trunks. A thin cat slinks along a wall. On the highest mound stands the small figure of the narrator.",
+      "shot": "Wide shot along the ruined street, the narrator small on his mound at one side, the red weed everywhere.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now I stood on a mound of smashed brickwork, clay, and gravel, over which spread a multitude of red cactus-shaped plants, knee-high, without a solitary terrestrial growth to dispute their footing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The red weed grew tumultuously in their roofless rooms.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "The sweetness of the air",
+      "file": "wotw8-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "The narrator's head and shoulders from the side, face lifted to the sky, eyes closed, mouth a little open, breathing. Behind him the tops of the red weed sway in a light breeze, and beyond them is nothing but an enormous clear summer sky.",
+      "shot": "Wide close-up, the face at the left third, open sky filling the rest of the frame.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The day seemed, by contrast with my recent confinement, dazzlingly bright, the sky a glowing blue.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And oh! the sweetness of the air!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

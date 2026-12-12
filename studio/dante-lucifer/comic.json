@@ -1,0 +1,536 @@
+{
+  "slug": "dante-lucifer",
+  "title": "The Emperor of the Ice",
+  "series": "Inferno, Canto XXXIV",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-lucifer",
+  "blurb": "At the centre of the earth, a vast shape turns in the freezing fog like a windmill. It is the emperor of the dolorous kingdom, frozen to the chest, beating six great wings over the ice. The only way out of Hell is to climb down him.",
+  "work": "Inferno",
+  "order": 34,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXXIV",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante34-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "On a vast plain of ice in freezing fog, Virgil points ahead to a huge dark shape far off, turning like a windmill; Dante shelters behind him from a bitter wind.",
+      "shot": "Wide shot.",
+      "light": "Cold blue fog light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Vexilla Regis prodeunt Inferni towards us; therefore look in front of thee, if thou discernest him.",
+          "box": {
+            "x": 4,
+            "y": 56,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As, when there breathes a heavy fog, or when / Our hemisphere is darkening into night, / Appears far off a mill the wind is turning, / Methought that such a building then I saw;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"Vexilla Regis prodeunt Inferni\nTowards us; therefore look in front of thee,\"\nMy Master said, \"if thou discernest him.\"\n\nAs, when there breathes a heavy fog, or when\nOur hemisphere is darkening into night,\nAppears far off a mill the wind is turning,\n\nMethought that such a building then I saw;\nAnd, for the wind, I drew myself behind\nMy Guide, because there was no other shelter."
+    },
+    {
+      "id": "p02",
+      "file": "dante34-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets walk over ice so clear that shades show through it, wholly sealed inside like straws in glass: some lying flat, some upright, some upside down, some bent double.",
+      "shot": "Low angle across the ice.",
+      "light": "Cold blue ice light from beneath.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There where the shades were wholly covered up, / And glimmered through like unto straws in glass.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Some prone are lying, others stand erect, / This with the head, and that one with the soles; / Another, bow-like, face to feet inverts.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Now was I, and with fear in verse I put it,\nThere where the shades were wholly covered up,\nAnd glimmered through like unto straws in glass.\n\nSome prone are lying, others stand erect,\nThis with the head, and that one with the soles;\nAnother, bow-like, face to feet inverts."
+    },
+    {
+      "id": "p03",
+      "file": "dante34-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil steps aside from in front of Dante and halts him with a raised hand, revealing what lies ahead in the gloom.",
+      "shot": "Medium shot.",
+      "light": "Cold blue light, darkness ahead.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He from before me moved and made me stop,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Behold Dis, and behold the place where thou with fortitude must arm thyself.",
+          "box": {
+            "x": 52,
+            "y": 58,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 42
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When in advance so far we had proceeded,\nThat it my Master pleased to show to me\nThe creature who once had the beauteous semblance,\n\nHe from before me moved and made me stop,\nSaying: \"Behold Dis, and behold the place\nWhere thou with fortitude must arm thyself.\""
+    },
+    {
+      "id": "p04",
+      "file": "dante34-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stands rigid with terror, his face drained white and frost on his hood, neither dead nor alive.",
+      "shot": "Close on Dante.",
+      "light": "Cold blue light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "How frozen I became and powerless then, / Ask it not, Reader, for I write it not, / Because all language would be insufficient.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I did not die, and I alive remained not;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "How frozen I became and powerless then,\nAsk it not, Reader, for I write it not,\nBecause all language would be insufficient.\n\nI did not die, and I alive remained not;\nThink for thyself now, hast thou aught of wit,\nWhat I became, being of both deprived."
+    },
+    {
+      "id": "p05",
+      "file": "dante34-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Lucifer, immense beyond measure, rises from mid-chest out of the ice, a frozen mountain of a creature; the poets are specks at his feet.",
+      "shot": "Extreme low angle, the poets tiny.",
+      "light": "Cold blue light, black shadow above.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Emperor of the kingdom dolorous / From his mid-breast forth issued from the ice;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Were he as fair once, as he now is foul, / And lifted up his brow against his Maker, / Well may proceed from him all tribulation.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The Emperor of the kingdom dolorous\nFrom his mid-breast forth issued from the ice;\nAnd better with a giant I compare\n\nThan do the giants with those arms of his;\nConsider now how great must be that whole,\nWhich unto such a part conforms itself.\n\nWere he as fair once, as he now is foul,\nAnd lifted up his brow against his Maker,\nWell may proceed from him all tribulation."
+    },
+    {
+      "id": "p06",
+      "file": "dante34-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Lucifer's great head bears three faces joined at the crown: the front one red, the right one a sickly white-yellow, the left one black, all weeping.",
+      "shot": "Close on the three faces.",
+      "light": "Cold blue light, red glow on the front face.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "O, what a marvel it appeared to me, / When I beheld three faces on his head! / The one in front, and that vermilion was;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "O, what a marvel it appeared to me,\nWhen I beheld three faces on his head!\nThe one in front, and that vermilion was;\n\nTwo were the others, that were joined with this\nAbove the middle part of either shoulder,\nAnd they were joined together at the crest;\n\nAnd the right-hand one seemed 'twixt white and yellow;\nThe left was such to look upon as those\nWho come from where the Nile falls valley-ward."
+    },
+    {
+      "id": "p07",
+      "file": "dante34-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Six vast bat wings, bigger than ships' sails, beat slowly beneath the three faces, and the wind they raise freezes the whole lake.",
+      "shot": "Wide shot.",
+      "light": "Cold blue light, swirling frost.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Underneath each came forth two mighty wings, / Such as befitting were so great a bird; / Sails of the sea I never saw so large.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "No feathers had they, but as of a bat / Their fashion was; and he was waving them, / So that three winds proceeded forth therefrom.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Underneath each came forth two mighty wings,\nSuch as befitting were so great a bird;\nSails of the sea I never saw so large.\n\nNo feathers had they, but as of a bat\nTheir fashion was; and he was waving them,\nSo that three winds proceeded forth therefrom.\n\nThereby Cocytus wholly was congealed."
+    },
+    {
+      "id": "p08",
+      "file": "dante34-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From far below, the three weeping mouths are seen, each holding a small dark shape, no detail, just silhouettes against the frost; Virgil points up to the middle one.",
+      "shot": "Low angle from far below.",
+      "light": "Cold blue light, deep shadow on the mouths.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With six eyes did he weep, and down three chins / Trickled the tear-drops and the bloody drivel.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "That soul up there which has the greatest pain is Judas Iscariot; with head inside, he plies his legs without.",
+          "box": {
+            "x": 4,
+            "y": 58,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 70
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thereby Cocytus wholly was congealed.\nWith six eyes did he weep, and down three chins\nTrickled the tear-drops and the bloody drivel.\n\nAt every mouth he with his teeth was crunching\nA sinner, in the manner of a brake,\nSo that he three of them tormented thus.\n\nTo him in front the biting was as naught\nUnto the clawing, for sometimes the spine\nUtterly stripped of all the skin remained.\n\n\"That soul up there which has the greatest pain,\"\nThe Master said, \"is Judas Iscariot;\nWith head inside, he plies his legs without."
+    },
+    {
+      "id": "p09",
+      "file": "dante34-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil names the other two and turns to go; Dante clasps him round the neck as the great wings lift open above them.",
+      "shot": "Medium shot on the poets.",
+      "light": "Cold blue light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "The one who hangs from the black jowl is Brutus; see how he writhes himself, and speaks no word. And the other, who so stalwart seems, is Cassius.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 56
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But night is reascending, and 'tis time that we depart, for we have seen the whole.",
+          "box": {
+            "x": 52,
+            "y": 62,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 32,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Of the two others, who head downward are,\nThe one who hangs from the black jowl is Brutus;\nSee how he writhes himself, and speaks no word.\n\nAnd the other, who so stalwart seems, is Cassius.\nBut night is reascending, and 'tis time\nThat we depart, for we have seen the whole.\"\n\nAs seemed him good, I clasped him round the neck,\nAnd he the vantage seized of time and place,\nAnd when the wings were opened wide apart,"
+    },
+    {
+      "id": "p10",
+      "file": "dante34-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil, with Dante clinging to his back, climbs down Lucifer's shaggy flank between the thick hair and the frozen crust, panting with effort.",
+      "shot": "Medium shot.",
+      "light": "Cold blue light, dark fur.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He laid fast hold upon the shaggy sides; / From fell to fell descended downward then / Between the thick hair and the frozen crust.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Keep fast thy hold, for by such stairs as these must we perforce depart from so much evil.",
+          "box": {
+            "x": 50,
+            "y": 60,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 68,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "He laid fast hold upon the shaggy sides;\nFrom fell to fell descended downward then\nBetween the thick hair and the frozen crust.\n\nWhen we were come to where the thigh revolves\nExactly on the thickness of the haunch,\nThe Guide, with labor and with hard-drawn breath,\n\nTurned round his head where he had had his legs,\nAnd grappled to the hair, as one who mounts,\nSo that to Hell I thought we were returning.\n\n\"Keep fast thy hold, for by such stairs as these,\"\nThe Master said, panting as one fatigued,\n\"Must we perforce depart from so much evil.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante34-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In a rough natural cavern, Dante sits on a rock ledge, staring up in confusion at Lucifer's huge legs rising upside down out of the stone; Virgil stands beside him.",
+      "shot": "Wide shot, looking up.",
+      "light": "Dim grey light, uneven shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I lifted up mine eyes and thought to see / Lucifer in the same way I had left him; / And I beheld him upward hold his legs.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Where is the ice? and how is this one fixed thus upside down?",
+          "box": {
+            "x": 4,
+            "y": 58,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 74
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "When round I turned me, thou didst pass the point to which things heavy draw from every side",
+          "box": {
+            "x": 54,
+            "y": 58,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 78,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 66
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I lifted up mine eyes and thought to see\nLucifer in the same way I had left him;\nAnd I beheld him upward hold his legs.\n\nAnd if I then became disquieted,\nLet stolid people think who do not see\nWhat the point is beyond which I had passed.\n\nWhere is the ice? and how is this one fixed\nThus upside down? and how in such short time\n\nThat side thou wast, so long as I descended;\nWhen round I turned me, thou didst pass the point\nTo which things heavy draw from every side,"
+    },
+    {
+      "id": "p12",
+      "file": "dante34-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets climb a narrow, winding tunnel beside a trickling stream, Virgil first and Dante after, toward a round opening full of stars.",
+      "shot": "Wide shot, looking up the tunnel.",
+      "light": "Deep darkness opening to soft starlight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Guide and I into that hidden road / Now entered, to return to the bright world;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We mounted up, he first and I the second, / Till I beheld through a round aperture / Some of the beauteous things that Heaven doth bear; / Thence we came forth to rebehold the stars.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The Guide and I into that hidden road\nNow entered, to return to the bright world;\nAnd without care of having any rest\n\nWe mounted up, he first and I the second,\nTill I beheld through a round aperture\nSome of the beauteous things that Heaven doth bear;\n\nThence we came forth to rebehold the stars."
+    }
+  ]
+}

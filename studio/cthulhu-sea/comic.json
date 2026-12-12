@@ -1,0 +1,980 @@
+{
+  "slug": "cthulhu-sea",
+  "title": "The Madness from the Sea",
+  "series": "The Call of Cthulhu, Chapter III",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "What the sea gave back",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "author": "H. P. Lovecraft",
+  "source": "Weird Tales, February 1928",
+  "work": "The Call of Cthulhu",
+  "style": "Fine monochrome sepia engraving",
+  "artFolder": "source-art/cthulhu-sea",
+  "episode": 3,
+  "parts": [
+    {
+      "title": "I. The Derelict",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Manuscript",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Door",
+      "start": "p19"
+    }
+  ],
+  "blurb": "An old Sydney newspaper tells of a derelict yacht, one survivor and a stone idol. Thurston follows the trail to Oslo, and to a sailor's account of an island that should not exist and the door they opened there.",
+  "speakers": {
+    "narrator": "Thurston"
+  },
+  "voices": {
+    "narrator": "Thurston, from his papers",
+    "bulletin": "The Sydney Bulletin, April 18, 1925",
+    "johansen": "Johansen's narrative"
+  },
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Thurston",
+      "file": "ref-thurston.png"
+    },
+    {
+      "id": "R4",
+      "name": "The clay bas-relief",
+      "file": "ref-bas-relief.png"
+    },
+    {
+      "id": "R7",
+      "name": "Angell's tin box",
+      "file": "cthulhu3-ref-box.png"
+    },
+    {
+      "id": "R9",
+      "name": "The stone statuette",
+      "file": "cthulhu3-ref-statuette.png"
+    },
+    {
+      "id": "R12",
+      "name": "Gustaf Johansen",
+      "file": "cthulhu3-ref-johansen.png"
+    },
+    {
+      "id": "R13",
+      "name": "The steam yacht Alert",
+      "file": "cthulhu3-ref-alert.png"
+    },
+    {
+      "id": "R14",
+      "name": "R'lyeh and the great door",
+      "file": "cthulhu3-ref-rlyeh-door.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "A stray piece of shelf-paper",
+      "file": "cthulhu3-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "A dusty rear storage room of a small museum in Paterson, New Jersey, in 1926, with long wooden shelves of rough mineral specimens, each stone resting on old yellowed newspapers. Grey daylight falls from a high window. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, clean-shaven face, in a dark overcoat and felt hat, stands at the shelves and lifts one heavy stone, his eyes caught by the sheet of newspaper beneath it.",
+      "shot": "Wide shot down the length of the shelves, Thurston small at the right, the rows of stones receding to the left, dim high ceiling above.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "If heaven ever wishes to grant me a boon, it will be a total effacing of the results of a mere chance which fixed my eye on a certain stray piece of shelf-paper.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "A half-tone cut",
+      "file": "cthulhu3-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R9"
+      ],
+      "see": "Close on a yellowed, creased newspaper page lying on a wooden shelf, a few rough stones pushed to its edges. In the middle of the page is a small grainy printed picture of the stone statuette, the squat winged monster with the octopus-like head; the columns of print around it are blank grey bands, illegible.",
+      "shot": "Close shot from above, the printed picture in the centre of the page, the stones at the edges of the frame.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the Sydney Bulletin I have mentioned.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The picture was a half-tone cut of a hideous stone image almost identical with that which Legrasse had found in the swamp.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "In tow",
+      "file": "cthulhu3-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "Darling Harbour in Sydney in 1925, on a clear morning, with wharves, warehouses and cranes along the shore. A big black-hulled cargo steamer moves slowly in towards a wharf, and behind it on a long tow-line comes the Alert, a small steam yacht with a battered hull, a broken rail and brass cannon on her deck. Small crowds watch from the wharf.",
+      "shot": "Wide shot across the water, the freighter at the left, the yacht on its tow-line at the right, the harbour shore along the bottom.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "The Morrison Co.'s freighter Vigilant, bound from Valparaiso, arrived this morning at its wharf in Darling Harbour, having in tow the battled and disabled but heavily armed steam yacht Alert of Dunedin, N. Z.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "The derelict",
+      "file": "cthulhu3-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "Out on an empty ocean under a white noon glare, a rowing boat of seamen from the freighter comes alongside the drifting, battered Alert. Two seamen in caps climb over her broken rail. On her deck, near the cabin door, a still shape lies under a sailcloth with only a pair of boots showing.",
+      "shot": "Wide shot from low on the water, the yacht in the centre, the rowing boat at its side, the glaring sky above.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "On April 12th the derelict was sighted; and though apparently deserted, was found upon boarding to contain one survivor in a half-delirious condition and one man who had evidently been dead for more than a week.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "The survivor",
+      "file": "cthulhu3-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R12",
+        "R9"
+      ],
+      "see": "Gustaf Johansen after the voyage, the same sturdy Norwegian seaman but gaunt and hollow-eyed, his hair and short beard turned white, in a dark pea-coat, sits slumped against the cabin wall of the yacht, staring at nothing, half-delirious. He clutches the stone statuette tight against his chest with both arms, a larger one than Legrasse's, about a foot high. A seaman's hand reaches in from the edge of the frame to his shoulder.",
+      "shot": "Medium close shot, Johansen in the centre with the idol in his arms, the reaching hand at the left edge.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "The living man was clutching a horrible stone idol of unknown origin, about a foot in height.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "He is Gustaf Johansen, a Norwegian of some intelligence, and had been second mate of the two-masted schooner Emma of Auckland.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "Brass cannon",
+      "file": "cthulhu3-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "A story told by the survivor, on a bright open sea: the Alert, a small steam yacht, fires from the brass cannon on her deck, white gunsmoke blooming along her side. In the near foreground is the stern of the schooner Emma, a two-masted wooden sailing ship, her sailors ducking at the rail. The yacht's crew are only indistinct dark figures behind the smoke, no faces shown.",
+      "shot": "Wide shot from the schooner's stern, its rail in the lower foreground, the yacht and its smoke across the middle distance.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "Being ordered peremptorily to turn back, Capt. Collins refused; whereupon the strange crew began to fire savagely and without warning upon the schooner with a peculiarly heavy battery of brass cannon forming part of the yacht's equipment.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "The Emma's men showed fight",
+      "file": "cthulhu3-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R12",
+        "R13"
+      ],
+      "see": "Sailors from the schooner Emma swarm over the side rail of the steam yacht through thick gunsmoke, led by Gustaf Johansen, a sturdy Norwegian seaman of about forty with a broad weathered face, a short fair beard and fair hair, in a dark pea-coat, a wool jersey and a peaked mate's cap, climbing with one hand on the rail and his face set hard. Behind them the schooner lists low in the water. Beyond the rail there are only blurred dark shapes in the smoke.",
+      "shot": "Medium shot at the yacht's rail, Johansen in the centre, the sinking schooner behind at the left.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "The Emma's men showed fight, says the survivor, and though the schooner began to sink from shots beneath the waterline they managed to heave alongside their enemy and board her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "A small island",
+      "file": "cthulhu3-p08.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13"
+      ],
+      "see": "From the deck of the Alert, a few sailors stand at the bow rail looking ahead. Far off on the flat, glittering ocean, a low dark island rises on the horizon, with one tall pillar-like point at its top.",
+      "shot": "Wide shot from behind the sailors on the deck, the bow rail in the lower foreground, the island small on the horizon in the centre.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "bulletin",
+          "text": "The next day, it appears, they raised and landed on a small island, although none is known to exist in that part of the ocean.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "The unknown island",
+      "file": "cthulhu3-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, strong, clean-shaven face, in a herringbone tweed jacket, waistcoat and tie, sits at a writing table in a guest room at night, the torn-out newspaper cutting flat under the lamp before him, its print illegible. He has pushed back from the table and stares into the dark beyond the lamp, one hand still on the cutting.",
+      "shot": "Medium close shot, Thurston in the centre, the lamp and cutting in the lower foreground.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "What was the unknown island on which six of the Emma's crew had died, and about which the mate Johansen was so secretive?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Was I tottering on the brink of cosmic horrors beyond man's power to bear?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "In Dunedin",
+      "file": "cthulhu3-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "A passenger steamer comes into the harbour of Dunedin, New Zealand, in 1926: steep green hills, a town of stone and timber buildings and church spires rising from the waterfront. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, clean-shaven face, in a dark overcoat and felt hat, stands alone at the steamer's rail, looking towards the town.",
+      "shot": "Wide shot from the deck, Thurston at the left rail, the harbour and hills filling the right and centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "That evening, after a day of hurried cabling and arranging, I bade my host adieu and took a train for San Francisco.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In less than a month I was in Dunedin.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "Yellow hair turned white",
+      "file": "cthulhu3-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R12"
+      ],
+      "see": "An Auckland wharf in 1925, a passenger steamer about to sail, streamers of smoke from its funnel. At its rail stand Gustaf Johansen after the voyage, the same sturdy Norwegian seaman but gaunt and hollow-eyed, his hair and short beard turned white, in a dark pea-coat, and his wife, a plain, sad-faced woman in a dark coat and hat, both looking down at the wharf without waving.",
+      "shot": "Wide shot from the wharf, the steamer's side across the frame, Johansen and his wife small at the rail in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In Auckland I learned that Johansen had returned with yellow hair turned white after a perfunctory and inconclusive questioning at Sydney.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "The Museum at Hyde Park",
+      "file": "cthulhu3-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R9"
+      ],
+      "see": "A high, quiet museum gallery in Sydney. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, strong, clean-shaven face, in a herringbone tweed jacket, waistcoat and tie, bends close to a glass case on a stand, studying the stone statuette inside, a larger one than Legrasse's, about a foot high, on its block of illegible characters. His face is grave and fascinated.",
+      "shot": "Medium close shot, the glass case in the lower left, Thurston's face at the right looking into it.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The crouching image with its cuttlefish head, dragon body, scaly wings, and hieroglyphed pedestal, was preserved in the Museum at Hyde Park; and I studied it long and well.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "In the shadow of the Egeberg",
+      "file": "cthulhu3-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "Oslo on an autumn day in 1926: a steamer lies at neat stone wharves, and behind the old low town rises a steep wooded hill, the Egeberg, its trees half bare. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, clean-shaven face, in a dark overcoat and felt hat, walks down the gangway with a single suitcase, small among porters.",
+      "shot": "Wide shot from the wharf, the steamer at the left, Thurston small on the gangway, the hill rising behind the town at the right.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Sailing for London, I re-embarked at once for the Norwegian capital; and one autumn day landed at the trim wharves in the shadow of the Egeberg.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "A sad-faced woman in black",
+      "file": "cthulhu3-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "The doorway of a neat old building with a plastered front in a narrow street of Oslo's Old Town. Johansen's widow, a middle-aged woman in black with fair hair pinned back and a sad, tired face, holds the door half open. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, clean-shaven face, in a dark overcoat and felt hat, stands on the step with his hat in his hand, his face falling.",
+      "shot": "Medium shot from the side, the widow in the doorway at the left, Thurston on the step at the right.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A sad-faced woman in black answered my summons, and I was stung with disappointment when she told me in halting English that Gustaf Johansen was no more.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "A bundle of papers",
+      "file": "cthulhu3-p15.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R12"
+      ],
+      "see": "A narrow cobbled lane between tall old warehouses near the docks at evening. High up, a heavy bundle of papers falls from an open attic window. Below, Gustaf Johansen after the voyage, the same sturdy Norwegian seaman but gaunt and hollow-eyed, his hair and short beard turned white, in a dark pea-coat, staggers with one arm thrown up too late. At the far end of the lane two indistinct figures in seamen's caps stand watching, their faces in shadow.",
+      "shot": "Vertical shot down the lane, the attic window at the top, Johansen in the lower centre, the two far figures small behind him.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "During a walk through a narrow lane near the Gothenburg dock, a bundle of papers falling from an attic window had knocked him down.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "On the London boat",
+      "file": "cthulhu3-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "A small steamer cabin at night. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, strong, clean-shaven face, in a herringbone tweed jacket, waistcoat and tie, sits at a narrow fold-down table under a swinging oil lamp, bent over a thick bundle of handwritten pages in a seaman's hand, all illegible. A dark porthole behind him shows black water.",
+      "shot": "Medium close shot, Thurston in the centre, the manuscript in the lower foreground, the porthole at the right.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Persuading the widow that my connection with her husband's \"technical matters\" was sufficient to entitle me to his manuscript, I bore the document away and began to read it on the London boat.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "The sound of the water",
+      "file": "cthulhu3-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, strong, clean-shaven face, in a herringbone tweed jacket, waistcoat and tie, lies awake in a narrow cabin bunk at night, his face haggard, pressing a tuft of cotton wool into one ear. The handwritten manuscript lies open on his blanket. Beside his head, the dark porthole is streaked with water.",
+      "shot": "Close shot, Thurston's face and hand in the lower centre, the porthole at the right edge.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I will tell its gist enough to show why the sound of the water against the vessel's sides became so unendurable to me that I stopped my ears with cotton.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "A great stone pillar",
+      "file": "cthulhu3-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R12",
+        "R13"
+      ],
+      "see": "The steam yacht Alert alone on a flat, glittering empty ocean under a white glare. Gustaf Johansen, a sturdy Norwegian seaman of about forty with a broad weathered face, a short fair beard and fair hair, in a dark pea-coat, a wool jersey and a peaked mate's cap, stands at the bow with a hand raised to shade his eyes. Far ahead, a single great dark stone pillar sticks up out of the sea.",
+      "shot": "Wide shot from behind and above the yacht, Johansen at the bow in the lower left, the pillar on the horizon at the right.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Then, driven ahead by curiosity in their captured yacht under Johansen's command, the men sight a great stone pillar sticking out of the sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "The monolith-crowned citadel",
+      "file": "cthulhu3-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R14",
+        "R13"
+      ],
+      "see": "A coastline risen from the sea: a mud-bank and weedy, oozing masonry of colossal greenish stone blocks climbs to a citadel crowned by one huge carved monolith. A pale, distorted sun shows dimly through the haze. The small steam yacht Alert lies at anchor offshore, and a rowing boat is drawn up on the mud.",
+      "shot": "Wide shot from the sea, the yacht small at the lower left, the shore and citadel rising across the centre and right.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I suppose that only a single mountain-top, the hideous monolith-crowned citadel whereon great Cthulhu was buried, actually emerged from the waters.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Johansen and his men were awed by the cosmic majesty of this dripping Babylon of elder demons.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "No mortal staircase",
+      "file": "cthulhu3-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R12",
+        "R14"
+      ],
+      "see": "Seven sailors in jerseys, pea-coats and caps clamber up a rise of titanic slimy stone blocks, each block taller than a man, streaked with weed and green ooze. Gustaf Johansen, a sturdy Norwegian seaman of about forty with a broad weathered face, a short fair beard and fair hair, in a dark pea-coat, a wool jersey and a peaked mate's cap, is in the lead, hauling himself up over an edge. The blocks climb steeply out of sight into the haze above.",
+      "shot": "Vertical shot from below, the climbing men small in the lower half, the giant blocks rising into fog.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Johansen and his men landed at a sloping mud-bank on this monstrous Acropolis, and clambered slipperily up over titan oozy blocks which could have been no mortal staircase.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "The threshold",
+      "file": "cthulhu3-p21.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R12",
+        "R14"
+      ],
+      "see": "Two sailors climb the wet, weed-hung stone at the foot of the huge monolith. High up, Rodriguez, a lean young sailor with a black moustache and a knitted cap, has reached a ledge and turns back, one arm flung out, shouting down. Below him, Gustaf Johansen, a sturdy Norwegian seaman of about forty with a broad weathered face, a short fair beard and fair hair, in a dark pea-coat, a wool jersey and a peaked mate's cap, climbs the slick stone towards him.",
+      "shot": "Vertical shot from below, Johansen in the lower half, Rodriguez on the ledge in the middle, wet stone climbing into fog above.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "It was Rodriguez the Portuguese who climbed up the foot of the monolith and shouted of what he had found.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "The immense carved door",
+      "file": "cthulhu3-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R14",
+        "R4",
+        "R12"
+      ],
+      "see": "An immense carved stone door at the foot of the monolith, as big as a barn-end and far bigger, framed by an ornate lintel, threshold and jambs. Its whole surface bears the same carving as the clay bas-relief: the crouching winged figure with the octopus-like head. Tiny on the threshold, Johansen, Rodriguez and five other sailors stand looking up at it, and the door seems to lean at an angle no one can judge.",
+      "shot": "Wide shot from behind the men, their small figures along the bottom, the door and its carving filling the frame above them.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "The rest followed him, and looked curiously at the immense carved door with the now familiar squid-dragon bas-relief.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "It was, Johansen said, like a great barn-door.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "Balanced",
+      "file": "cthulhu3-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R14"
+      ],
+      "see": "At the lower edge of the great carved door, Briden, a big young sailor with a heavy jaw and no cap, leans with both palms flat against the stone. Far above him, Donovan, a small wiry sailor, clings spread-eagled along the carved molding. At the top of the door a thin black crack has opened where the panel tilts inward.",
+      "shot": "Square shot looking up the face of the door, Briden at the bottom, Donovan small in the middle, the black crack at the top.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Briden pushed at the stone in several places without result.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Then, very softly and slowly, the acre-great panel began to give inward at the top; and they saw that it was balanced.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "Black with a darkness",
+      "file": "cthulhu3-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R14"
+      ],
+      "see": "The great door stands open on utter blackness. At its edge, four sailors stand frozen, staring in; one, Hawkins, a thin young sailor with sharp features, has his head turned and a hand cupped to his ear. A dark smoke pours up out of the opening into the hazy sky.",
+      "shot": "Medium shot at the threshold, the sailors at the lower left, the black opening filling the right, smoke rising above.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "The aperture was black with a darkness almost material.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "The odor arising from the newly opened depths was intolerable, and at length the quick-eared Hawkins thought he heard a nasty, slopping sound down there.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "It lumbered into sight",
+      "file": "cthulhu3-p25.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R14"
+      ],
+      "see": "The black doorway towers over everything. Out of it bulges part of a vast, glistening, gelatinous green mass, too big for the frame, and one enormous clawed limb grips the carved threshold. At the very bottom of the frame, the tiny sailors turn to run.",
+      "shot": "Vertical shot from low down, the tiny men at the bottom, the claw and the green mass filling the middle, the black doorway above.",
+      "light": "DREAM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Everyone listened, and everyone was listening still when It lumbered slobberingly into sight and gropingly squeezed Its gelatinous green immensity through the black doorway into the tainted outside air of that poison city of madness.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Bolder than the storied Cyclops",
+      "file": "cthulhu3-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R13",
+        "R12"
+      ],
+      "see": "From the stern of the steam yacht Alert as she pulls away, Briden, the big young sailor, grips the rail and stares back with a wild, laughing face. Gustaf Johansen, a sturdy Norwegian seaman of about forty with a broad weathered face, a short fair beard and fair hair, in a dark pea-coat, a wool jersey and a peaked mate's cap, is at the wheel behind him, his back turned. Astern, a huge wave rises from the sea, and behind it in the haze is the dim, glistening hump of something vast in the water, with the monolith on the shore beyond.",
+      "shot": "Wide shot from the yacht's deck, Briden at the stern rail at the right, the wave and the dim mass across the left and centre.",
+      "light": "SEA",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Then, bolder than the storied Cyclops, great Cthulhu slid greasily into the water and began to pursue with vast wave-raising strokes of cosmic potency.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "Briden looked back and went mad.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "Head on",
+      "file": "cthulhu3-p27.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R12",
+        "R13"
+      ],
+      "see": "Gustaf Johansen, a sturdy Norwegian seaman of about forty with a broad weathered face, a short fair beard and fair hair, in a dark pea-coat, a wool jersey and a peaked mate's cap, stands braced at the wheel of the Alert, teeth set, driving forward. Beyond the bowsprit, out of a boiling green froth, rises something huge and dark like the stern of a ship, with the suggestion of writhing feelers in the spray, never clear. The bottom of the frame is dark deck in shadow.",
+      "shot": "Vertical shot from behind Johansen, his figure in the middle, the bowsprit and the rising dark shape filling the top, plain shadow at the bottom.",
+      "light": "SEA",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "johansen",
+          "text": "The awful squid-head with writhing feelers came nearly up to the bowsprit of the sturdy yacht, but Johansen drove on relentlessly.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "Who knows the end?",
+      "file": "cthulhu3-p28.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R7"
+      ],
+      "see": "Night in Thurston's room. On the desk under the lamp sits Angell's battered tin box, its lid closed, with the handwritten manuscript beside it. Francis Wayland Thurston, a lean man of about forty with short dark wavy hair and a grave, strong, clean-shaven face, in a herringbone tweed jacket, waistcoat and tie, sits behind it in shadow, one hand resting flat on the lid, staring at the dark window, where faint rain runs down the glass.",
+      "shot": "Close shot across the desk, the tin box in the lower centre, Thurston's face half in shadow behind it.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Who knows the end?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "What has risen may sink, and what has sunk may rise.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Loathsomeness waits and dreams in the deep, and decay spreads over the tottering cities of men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

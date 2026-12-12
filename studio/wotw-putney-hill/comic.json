@@ -1,0 +1,1320 @@
+{
+  "slug": "wotw-putney-hill",
+  "title": "The Man on Putney Hill",
+  "series": "The War of the Worlds, Book Two, Chapters VI and VII",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "We're eatable ants",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving with red weed",
+  "artFolder": "source-art/wotw-putney-hill",
+  "episode": 9,
+  "parts": [
+    {
+      "title": "I. The Work of Fifteen Days",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Man on Putney Hill",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Dreamer",
+      "start": "p22"
+    }
+  ],
+  "blurb": "The narrator climbs out into a country turned red, believing he is the last man alive. On Putney Hill he meets someone he knows, who has a plan for the future of the human race and a tunnel ten yards long.",
+  "speakers": {
+    "narrator": "The narrator",
+    "artilleryman": "The artilleryman"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R18",
+      "name": "The narrator in Book Two",
+      "file": "wotw7-ref-narrator.png"
+    },
+    {
+      "id": "R22",
+      "name": "The Red Weed",
+      "file": "wotw8-ref-red-weed.png"
+    },
+    {
+      "id": "R23",
+      "name": "The artilleryman on Putney Hill",
+      "file": "wotw9-ref-artilleryman.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "Another planet",
+      "file": "wotw9-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "The narrator, a gaunt bearded scarecrow in a filthy shirt, stands swaying on a mound of rubble and looks out over what was a London suburb. As far as he can see the ruins, gardens and roads are buried under a rolling growth of red weed; red creeper nets the dead trees; a wrecked church tower stands out of it like a rock in a red sea.",
+      "shot": "Wide shot from behind and a little above the narrator, the strange landscape stretching to the horizon.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For some time I stood tottering on the mound regardless of my safety.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I had expected to see Sheen in ruins—I found about me the landscape, weird and lurid, of another planet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "An animal among the animals",
+      "file": "wotw9-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "The narrator crouches low among the red weed like a hunted creature, only his head and shoulders showing, looking warily about him. A few feet away a wild rabbit sits up among the fronds in exactly the same attitude, looking the same way.",
+      "shot": "Close shot at the level of the weed, the man and the rabbit side by side.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I felt as a rabbit might feel returning to his burrow and suddenly confronted by the work of a dozen busy navvies digging the foundations of a house.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I felt the first inkling of a thing that presently grew quite clear in my mind, a sense of dethronement, a persuasion that I was no longer a master, but an animal among the animals, under the Martian heel.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Young onions",
+      "file": "wotw9-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "A small walled kitchen garden that the weed has not yet buried. The narrator kneels in a vegetable bed tearing young onions and small carrots out of the earth and eating them raw, dirt and all, his eyes shut. Red weed hangs over the top of the wall behind him.",
+      "shot": "Medium shot inside the garden, the kneeling man in the centre, the red-topped wall behind.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here I found some young onions, a couple of gladiolus bulbs, and a quantity of immature carrots, all of which I secured,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "An avenue of gigantic blood drops",
+      "file": "wotw9-p04.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "A suburban avenue of tall trees, every one of them hung and wrapped from root to crown with the red creeper, so that each tree is a great hanging red shape like a drop. Down the middle of the road, very small, the narrator limps away from us with a stick.",
+      "shot": "Vertical shot straight down the avenue, the red trees towering on both sides, the tiny figure in the middle.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Through scarlet and crimson trees towards Kew—it was like walking through an avenue of gigantic blood drops—possessed with two ideas: to get more food, and to limp, as soon and as far as my strength permitted, out of this accursed unearthly region of the pit.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "The red swamp",
+      "file": "wotw9-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "Where meadows used to be there is a wide, shallow, brown flood. Out of the water rise gigantic fronds of the red weed, taller than a man, and among them the roofs, chimneys and lamp-posts of drowned villas. The narrator wades knee-deep through it, pushing fronds aside, following a line of fence tops.",
+      "shot": "Wide shot across the flood, the wading figure small among the giant fronds, the drowned roofs beyond.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Directly this extraordinary growth encountered water it straightway became gigantic and of unparalleled fecundity.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The ruined villas of the Thames valley were for a time lost in this red swamp,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "As if their inhabitants slept",
+      "file": "wotw9-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18"
+      ],
+      "see": "A quiet road on the edge of a common, quite untouched: a row of neat villas with their blinds drawn and their front doors shut, clipped hedges, a milk can still on one step. No red weed here, no ruin, and no people at all. The ragged narrator stands in the middle of the road looking at them.",
+      "shot": "Wide shot along the silent row of houses, the narrator a single dark figure in the empty road.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here the scenery changed from the strange and unfamiliar to the wreckage of the familiar:",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "houses with their blinds trimly drawn and doors closed, as if they had been left for a day by the owners, or as if their inhabitants slept within.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "Over all, silence",
+      "file": "wotw9-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R22"
+      ],
+      "see": "Dusk, looking down a hill over a burned district to the river: blackened trees like posts, blackened roofless walls, and beyond them the wide sheets of the flooded river, tinged red with weed, a bridge almost lost in it. Not a light, not a movement, not a bird.",
+      "shot": "Wide still shot from the hilltop garden, the black ruins in the middle distance, the red-tinged flood beyond.",
+      "light": "DUSK, with RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The aspect of the place in the dusk was singularly desolate: blackened trees, blackened, desolate ruins, and down the hill the sheets of the flooded river, red-tinged with the weed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And over all—silence.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "The last man left alive",
+      "file": "wotw9-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18"
+      ],
+      "see": "The top of a long empty hill road at nightfall, lined with dark, shut houses. The narrator stands alone in the very middle of it, a small figure with his arms hanging, looking up at the first stars.",
+      "shot": "Vertical shot from far down the road, the small figure at the top of the hill against a huge darkening sky.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For a time I believed that mankind had been swept out of existence, and that I stood there alone, the last man left alive.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "My only trial",
+      "file": "wotw9-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A bedroom in an empty inn at night, no lamp. The narrator sits bolt upright in a made bed, still in his clothes, staring into the dark, his hands gripped together. A little grey light from the window shows his face.",
+      "shot": "Close shot from the foot of the bed, the upright figure pale against the dark room.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I stood my trial, my only trial, for that moment of wrath and fear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I found myself sitting up in bed, staring at the dark. I found myself praying that the Heat-Ray might have suddenly and painlessly struck her out of being.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "Like a rat",
+      "file": "wotw9-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18"
+      ],
+      "see": "A bright early morning on a hilltop road. The litter of the panic lies where it fell: a greengrocer's little two-wheeled cart with one wheel smashed, a tin trunk beside it, a straw hat trodden into the dried mud, an overturned horse trough. From the door of an inn the narrator creeps out, keeping close to the wall, looking up at the sky before every step.",
+      "shot": "Wide shot along the road, the abandoned cart in the foreground, the creeping figure small at the inn door.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Strange night! Strangest in this, that so soon as dawn had come, I, who had talked with God, crept out of the house like a rat leaving its hiding place",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Surely, if we have learned nothing else, this war has taught us pity—pity for those witless souls that suffer our dominion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "Their stout resolve to live",
+      "file": "wotw9-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A swampy hollow among trees at the edge of a common, the sun just up. A swarm of tiny frogs hops busily about the wet ground. The narrator has stopped and bends over them, hands on his knees, with the first faint smile he has worn in weeks.",
+      "shot": "Close shot at ground level, the little frogs in the foreground, the narrator's face above them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I came upon a busy swarm of little frogs in a swampy place among the trees. I stopped to look at them, drawing a lesson from their stout resolve to live.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "A man armed with a cutlass",
+      "file": "wotw9-p12.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "A clump of gorse and bushes on the open common. Out of it has risen a man holding a naval cutlass: filthy, his clothes caked with dried clay and green slime, black hair over his eyes, his face dark, sunken and suspicious, a red cut across his chin. He holds up his free hand, palm out. Ten yards off, the narrator has stopped.",
+      "shot": "Vertical shot from behind the narrator's shoulder, the armed man rising out of the bushes facing us.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I made a step towards it, and it rose up and became a man armed with a cutlass.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Stop! Where do you come from?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "This is my country",
+      "file": "wotw9-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "The two ragged men face each other across ten yards of open heath, both wary, like two stray dogs. The man with the cutlass sweeps his arm round to claim the whole hill behind him. The narrator stands with empty hands held a little out from his sides.",
+      "shot": "Wide side-on shot, one man at each side of the frame, the empty common and a wide sky between them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "There is no food about here. This is my country. There is only food for one. Which way are you going?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "I don't know. I have been buried in the ruins of a house thirteen or fourteen days.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "The man from Woking",
+      "file": "wotw9-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "Recognition. The man with the cutlass points straight at the narrator, his suspicious face breaking into astonishment. The narrator stares back, beginning to know him. Both are so changed, thin, bearded and filthy, that they have to look twice.",
+      "shot": "Close two-shot, the pointing finger between the two faces.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "It is you—the man from Woking. And you weren't killed at Weybridge?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "You are the artilleryman who came into my garden.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "We are lucky ones! It's not sixteen days altogether—and your hair is grey.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "Birds have shadows",
+      "file": "wotw9-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "The two men crawl on hands and knees under a thick clump of bushes. The shadow of a single rook passes over the grass beside them; the artilleryman has flinched and looked up over his shoulder at it. The narrator, behind him, has stopped dead on all fours.",
+      "shot": "Wide low shot at grass level, the two crawling men, the bird's shadow on the ground in front of them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Only a rook. One gets to know that birds have shadows these days.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "I believe they've built a flying-machine, and are learning to fly.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "It is all over with humanity.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "We're beat",
+      "file": "wotw9-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R23"
+      ],
+      "see": "The artilleryman sits in the little bower under the bushes, dappled with leaf shadow, the cutlass across his knees. He looks straight at us, perfectly calm and certain, like a man stating the time of day.",
+      "shot": "Close portrait from the front, the leaves closing in round him.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "We're down; we're beat.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "This isn't a war. It never was a war, any more than there's war between man and ants.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "Eatable ants",
+      "file": "wotw9-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "On the bare earth between the two men's boots, a busy ants' nest: lines of ants going about their work. The artilleryman points down at it with the tip of the cutlass. Above, the two men look at each other.",
+      "shot": "Close shot looking down at the ants in the foreground, the two faces above at the top of the frame.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "That's what we are now—just ants. Only—",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Yes.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "We're eatable ants.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "A man indeed",
+      "file": "wotw9-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "Under the bushes. The narrator, stirred, has seized the artilleryman's hand in both of his. The artilleryman grins, his eyes shining, delighted with himself, sitting up straighter.",
+      "shot": "Wide two-shot inside the bower, the clasped hands in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "But if that is so, what is there to live for?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "I mean that men like me are going on living—for the sake of the breed. I tell you, I'm grim set on living.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Great God! But you are a man indeed!",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "Nice roomy cages",
+      "file": "wotw9-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2"
+      ],
+      "see": "The artilleryman's vision. Under the legs of a towering fighting machine stands a huge, airy cage of metal bars, clean and roomy. Inside it, quite contented, sit rows of plump, neatly dressed city clerks and their wives, in bowler hats and bonnets, reading, eating from full plates and singing from hymn books.",
+      "shot": "Vertical shot, the cage and its comfortable prisoners in the lower two-thirds, the legs of the machine rising out of the top of the frame.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Well, the Martians will just be a godsend to these.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Nice roomy cages, fattening food, careful breeding, no worry.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "They'll wonder what people did before there were Martians to take care of them.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "Under this London",
+      "file": "wotw9-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R23"
+      ],
+      "see": "The artilleryman's vision. A great brick main sewer under London, wide and high and dry, running away into darkness. A band of lean, hard men and women move along it by lantern light, carrying rifles, spades and stacks of books; shelves of books line a side vault; at their head strides the artilleryman.",
+      "shot": "Wide shot down the length of the tunnel, the lantern-lit band in the middle distance, the brick vault arching over them.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "You see, how I mean to live is underground. I've been thinking about the drains.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "And we form a band—able-bodied, clean-minded men.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "We must make great safe places down deep, and get all the books we can;",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "Man has come back to his own",
+      "file": "wotw9-p21.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2"
+      ],
+      "see": "The artilleryman's vision. Five fighting machines stride across London in line, steam and flame bursting from the ground ahead of them, the Martians' own handling-machines scuttling away in panic. In the open hood of the nearest machine, instead of a Martian, sits a tiny human figure with his arm raised.",
+      "shot": "Vertical heroic low shot, the nearest machine towering up the frame, the others behind it, the little human driver at the very top.",
+      "light": "DAY",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Just imagine this: four or five of their fighting machines suddenly starting off—Heat-Rays right and left, and not a Martian in 'em.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Not a Martian in 'em, but men—men who have learned the way how.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "And, behold! man has come back to his own.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "The burrow",
+      "file": "wotw9-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "The coal cellar of a house. In one wall is the mouth of a rough tunnel, low and narrow, with a garden wheelbarrow and two spades beside it and a heap of earth thrown against the kitchen range. The artilleryman shows it off proudly with a sweep of his hand. The narrator bends to look in: it goes back only a few yards.",
+      "shot": "Medium shot in the cellar, the small dark tunnel mouth in the centre, the two men on either side of it.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was a burrow scarcely ten yards long, which he designed to reach to the main drain on Putney Hill—I had my first inkling of the gulf between his dreams and his powers.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Such a hole I could have dug in a day.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "One can't always work",
+      "file": "wotw9-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "In the tunnel mouth. The narrator, stripped to his shirt and sweating, leans on his spade and looks hard at the artilleryman, who has put his own spade down and stands wiping clean hands, glancing away towards the stairs.",
+      "shot": "Wide shot from inside the tunnel looking out, the narrator in the foreground, the artilleryman idle against the light of the cellar door.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Why were you walking about the common, instead of being here?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Taking the air.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "But the work?",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "Oh, one can't always work.",
+          "box": {
+            "x": 49,
+            "y": 55,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 82
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And in a flash I saw the man plain.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "From the roof",
+      "file": "wotw9-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R23",
+        "R22"
+      ],
+      "see": "The two men crouch behind the parapet of a roof and look out over London. Below, the river is a bubbling mass of red weed from bank to bank; the low ground beyond is flooded and red; red creeper swarms up the dead trees round an old palace. Nearer, the gardens of the hill are untouched, full of laburnum and may in flower. Far off a column of dense smoke rises.",
+      "shot": "Wide shot from behind the two men at the parapet, the red river and the flooded city spread out below them.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "From this position a shrubbery hid the greater portion of Putney, but we could see the river below, a bubbly mass of red weed, and the low parts of Lambeth flooded and red.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "Regent Street ablaze",
+      "file": "wotw9-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2"
+      ],
+      "see": "The artilleryman's story. A grand curving London street at night with every electric lamp blazing. Under the lights a crowd of ragged, painted, drunken men and women dance and shout, bottles in their hands, among overturned cabs. At the far end of the street, above the roofs, unnoticed by any of them, stands a fighting machine, perfectly still, looking down.",
+      "shot": "Wide shot down the bright street, the dancers in the foreground, the dark machine waiting at the end of it.",
+      "light": "GAS",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "One night last week some fools got the electric light in order, and there was all Regent Street and the Circus ablaze, crowded with painted and ragged drunkards, men and women, dancing and shouting till dawn.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "And as the day came they became aware of a fighting-machine standing near by the Langham and looking down at them.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Painted pasteboard",
+      "file": "wotw9-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R23"
+      ],
+      "see": "The dining room of the house at night, one oil lamp on the table. The artilleryman, flushed and merry, lounges with a cigar in his teeth and a champagne bottle at his elbow, slapping down a playing card. Opposite him the narrator, also with a cigar, studies his own hand of cards with complete seriousness. Empty tins and glasses crowd the table.",
+      "shot": "Medium shot across the lamplit table, the two card players facing each other, darkness behind them.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "artilleryman",
+          "text": "No. I am host today. Champagne!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Strange mind of man! that, with our species upon the edge of extermination or appalling degradation, we could sit following the chance of this painted pasteboard, and playing the \"joker\" with vivid delight.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "Mars, red and clear",
+      "file": "wotw9-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18"
+      ],
+      "see": "The roof at night. The narrator stands alone at the parapet, a cigar glowing in his hand. Before him London lies black and lightless across its valley; far off a few fires glow near the horizon and a tongue of flame flickers up; the northern hills are a darker band. High above them hangs one bright planet.",
+      "shot": "Wide shot from behind the narrator, his dark shape at one side, the black city and the single planet filling the frame.",
+      "light": "DARK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The northern hills were shrouded in darkness; the fires near Kensington glowed redly, and now and then an orange-red tongue of flame flashed up and vanished in the deep blue night.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I glanced from that to Mars, red and clear, glowing high in the west, and then gazed long and earnestly at the darkness of Hampstead and Highgate.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "Into London",
+      "file": "wotw9-p28.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18"
+      ],
+      "see": "A late moon has risen. The narrator has thrown his cigar away: it falls as a tiny spark past the edge of the roof. He stands straight now, hat on, turned towards the dark city, one hand on the parapet, his mind made up.",
+      "shot": "Vertical shot from below the parapet looking up, the narrator against the moonlit sky, the small falling spark below him.",
+      "light": "MOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I seemed a traitor to my wife and to my kind; I was filled with remorse.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I resolved to leave this strange undisciplined dreamer of great things to his drink and gluttony, and to go on into London.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

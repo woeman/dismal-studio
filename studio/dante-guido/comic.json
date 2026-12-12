@@ -1,0 +1,593 @@
+{
+  "slug": "dante-guido",
+  "title": "The Fox's Counsel",
+  "series": "Inferno, Canto XXVII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "guido": "Guido da Montefeltro",
+    "pope": "The Pope",
+    "cherub": "The Black Cherub",
+    "minos": "Minos"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-guido",
+  "blurb": "As Ulysses' flame moves off, another comes roaring up behind it, its words twisted into the crackle of fire. It burns with a soldier who became a friar, and who thinks no one will ever carry his story back to the world. So he tells Dante how a Pope's promise damned him.",
+  "work": "Inferno",
+  "order": 27,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXVII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante27-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Ulysses' tall flame drifts away along the trench; behind it a second flame comes up, roaring and sputtering, and the poets turn toward it.",
+      "shot": "Wide shot.",
+      "light": "Two flames in the dark.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Already was the flame erect and quiet, / To speak no more, and now departed from us / With the permission of the gentle Poet;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When yet another, which behind it came, / Caused us to turn our eyes upon its top / By a confused sound that issued from it.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Already was the flame erect and quiet,\nTo speak no more, and now departed from us\nWith the permission of the gentle Poet;\n\nWhen yet another, which behind it came,\nCaused us to turn our eyes upon its top\nBy a confused sound that issued from it."
+    },
+    {
+      "id": "p02",
+      "file": "dante27-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The new flame bellows; in its glow, the ghost of a great brass bull set over a fire, bellowing as if in agony.",
+      "shot": "Close on the flame.",
+      "light": "Orange flame light on brass.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the Sicilian bull (that bellowed first / With the lament of him, and that was right, / Who with his file had modulated it)",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Bellowed so with the voice of the afflicted, / That, notwithstanding it was made of brass, / Still it appeared with agony transfixed;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As the Sicilian bull (that bellowed first\nWith the lament of him, and that was right,\nWho with his file had modulated it)\n\nBellowed so with the voice of the afflicted,\nThat, notwithstanding it was made of brass,\nStill it appeared with agony transfixed;\n\nThus, by not having any way or issue\nAt first from out the fire, to its own language\nConverted were the melancholy words."
+    },
+    {
+      "id": "p03",
+      "file": "dante27-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The flame's sharp tip bends up toward Dante on the bridge, quivering like a tongue as it speaks.",
+      "shot": "Low angle up from the flame.",
+      "light": "Bright flame light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "Thou seest it irks not me, and I am burning.",
+          "box": {
+            "x": 52,
+            "y": 36,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 58
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "Say, have the Romagnuoli peace or war, for I was from the mountains there between Urbino and the yoke whence Tiber bursts.",
+          "box": {
+            "x": 4,
+            "y": 60,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 66
+          }
+        }
+      ],
+      "media": null,
+      "passage": "We heard it said: \"O thou, at whom I aim\nMy voice, and who but now wast speaking Lombard,\nSaying, 'Now go thy way, no more I urge thee,'\n\nBecause I come perchance a little late,\nTo stay and speak with me let it not irk thee;\nThou seest it irks not me, and I am burning.\n\nIf thou but lately into this blind world\nHast fallen down from that sweet Latian land,\nWherefrom I bring the whole of my transgression,\n\nSay, have the Romagnuoli peace or war,\nFor I was from the mountains there between\nUrbino and the yoke whence Tiber bursts.\""
+    },
+    {
+      "id": "p04",
+      "file": "dante27-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil touches Dante's side and nods toward the flame; Dante, bent over the edge, answers it.",
+      "shot": "Medium shot.",
+      "light": "Flame light from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Speak thou: this one a Latian is.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 34,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "O soul, that down below there art concealed, Romagna thine is not and never has been without war in the bosom of its tyrants; but open war I none have left there now.",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 54,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I still was downward bent and listening,\nWhen my Conductor touched me on the side,\nSaying: \"Speak thou: this one a Latian is.\"\n\nAnd I, who had beforehand my reply\nIn readiness, forthwith began to speak:\n\"O soul, that down below there art concealed,\n\nRomagna thine is not and never has been\nWithout war in the bosom of its tyrants;\nBut open war I none have left there now."
+    },
+    {
+      "id": "p05",
+      "file": "dante27-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante kneels at the edge of the bridge, asking; the flame roars and sways its point this way and that.",
+      "shot": "Medium shot.",
+      "light": "Flame light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Now I entreat thee tell us who thou art; be not more stubborn than the rest have been, so may thy name hold front there in the world.",
+          "box": {
+            "x": 4,
+            "y": 32,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 56,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "After the fire a little more had roared / In its own fashion, the sharp point it moved / This way and that, and then gave forth such breath:",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Now I entreat thee tell us who thou art;\nBe not more stubborn than the rest have been,\nSo may thy name hold front there in the world.\"\n\nAfter the fire a little more had roared\nIn its own fashion, the sharp point it moved\nThis way and that, and then gave forth such breath:"
+    },
+    {
+      "id": "p06",
+      "file": "dante27-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Close on the flame, its tip bowed low and secretive, as though leaning in to whisper.",
+      "shot": "Close on the flame.",
+      "light": "Low, flickering flame light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "If I believed that my reply were made to one who to the world would e'er return, this flame without more flickering would stand still; but inasmuch as never from this depth did any one return, without the fear of infamy I answer,",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 50,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"If I believed that my reply were made\nTo one who to the world would e'er return,\nThis flame without more flickering would stand still;\n\nBut inasmuch as never from this depth\nDid any one return, if I hear true,\nWithout the fear of infamy I answer,"
+    },
+    {
+      "id": "p07",
+      "file": "dante27-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In the flame's glow, a vision: an armoured warlord with the cunning face of a fox, then the same man in a friar's brown habit with a rope cord at his waist.",
+      "shot": "Close on the flame.",
+      "light": "Flame light, the vision in amber.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "I was a man of arms, then Cordelier, believing thus begirt to make amends;",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "The deeds I did were not those of a lion, but a fox.",
+          "box": {
+            "x": 56,
+            "y": 60,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I was a man of arms, then Cordelier,\nBelieving thus begirt to make amends;\nAnd truly my belief had been fulfilled\n\nBut for the High Priest, whom may ill betide,\nWho put me back into my former sins;\nAnd how and wherefore I will have thee hear.\n\nWhile I was still the form of bone and pulp\nMy mother gave to me, the deeds I did\nWere not those of a lion, but a fox."
+    },
+    {
+      "id": "p08",
+      "file": "dante27-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision of the old friar before a proud Pope on a gilded throne in the Lateran palace; the Pope holds up two great keys.",
+      "shot": "Wide shot.",
+      "light": "Flame light, gold of the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Counsel he asked of me, and I was silent, / Because his words appeared inebriate.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "pope",
+          "text": "Be not thy heart afraid; henceforth I thee absolve; and thou instruct me how to raze Palestrina to the ground.",
+          "box": {
+            "x": 52,
+            "y": 36,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "To cure him of the fever of his pride.\nCounsel he asked of me, and I was silent,\nBecause his words appeared inebriate.\n\nAnd then he said: 'Be not thy heart afraid;\nHenceforth I thee absolve; and thou instruct me\nHow to raze Palestrina to the ground.\n\nHeaven have I power to lock and to unlock,\nAs thou dost know; therefore the keys are two,\nThe which my predecessor held not dear.'"
+    },
+    {
+      "id": "p09",
+      "file": "dante27-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In the vision the friar bows and whispers his advice into the Pope's ear; behind them, a walled hill town under a darkening sky.",
+      "shot": "Medium shot.",
+      "light": "Flame light, the vision in shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "Father, since thou washest me of that sin into which I now must fall, the promise long with the fulfilment short will make thee triumph in thy lofty seat.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then urged me on his weighty arguments\nThere, where my silence was the worst advice;\nAnd said I: 'Father, since thou washest me\n\nOf that sin into which I now must fall,\nThe promise long with the fulfilment short\nWill make thee triumph in thy lofty seat.'"
+    },
+    {
+      "id": "p10",
+      "file": "dante27-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision of the friar's deathbed: Saint Francis in a brown habit reaches for his soul, but a black-winged demon swoops down and blocks him.",
+      "shot": "Wide shot.",
+      "light": "Pale holy light against black wings.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "guido",
+          "text": "Francis came afterward, when I was dead, for me;",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "cherub",
+          "text": "Take him not; do me no wrong; he must come down among my servitors, because he gave the fraudulent advice.",
+          "box": {
+            "x": 52,
+            "y": 54,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Francis came afterward, when I was dead,\nFor me; but one of the black Cherubim\nSaid to him: 'Take him not; do me no wrong;\n\nHe must come down among my servitors,\nBecause he gave the fraudulent advice\nFrom which time forth I have been at his hair;"
+    },
+    {
+      "id": "p11",
+      "file": "dante27-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The demon seizes the friar's soul by the hair and grins down at him; the soul shudders.",
+      "shot": "Close on the demon.",
+      "light": "Pale light fading to black.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "cherub",
+          "text": "For who repents not cannot be absolved, nor can one both repent and will at once, because of the contradiction which consents not.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "cherub",
+          "text": "Peradventure thou didst not think that I was a logician!",
+          "box": {
+            "x": 54,
+            "y": 58,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "For who repents not cannot be absolved,\nNor can one both repent and will at once,\nBecause of the contradiction which consents not.'\n\nO miserable me! how I did shudder\nWhen he seized on me, saying: 'Peradventure\nThou didst not think that I was a logician!'"
+    },
+    {
+      "id": "p12",
+      "file": "dante27-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The flame turns away, writhing and flapping its pointed tip; faint in its glow, the coiled serpent tail of Minos fades. The poets climb on toward the next arch.",
+      "shot": "Wide shot.",
+      "light": "Fading flame light into darkness.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "minos",
+          "text": "Of the thievish fire a culprit this.",
+          "box": {
+            "x": 56,
+            "y": 40,
+            "w": 34,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When it had thus completed its recital, / The flame departed uttering lamentations, / Writhing and flapping its sharp-pointed horn.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Onward we passed, both I and my Conductor, / Up o'er the crag above another arch, / Which the moat covers, where is paid the fee / By those who, sowing discord, win their burden.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "He bore me unto Minos, who entwined\nEight times his tail about his stubborn back,\nAnd after he had bitten it in great rage,\n\nSaid: 'Of the thievish fire a culprit this';\nWherefore, here where thou seest, am I lost,\nAnd vested thus in going I bemoan me.\"\n\nWhen it had thus completed its recital,\nThe flame departed uttering lamentations,\nWrithing and flapping its sharp-pointed horn.\n\nOnward we passed, both I and my Conductor,\nUp o'er the crag above another arch,\nWhich the moat covers, where is paid the fee\n\nBy those who, sowing discord, win their burden."
+    }
+  ]
+}

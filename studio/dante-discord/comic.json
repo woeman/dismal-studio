@@ -1,0 +1,517 @@
+{
+  "slug": "dante-discord",
+  "title": "The Sowers of Discord",
+  "series": "Inferno, Canto XXVIII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "pier": "Pier da Medicina",
+    "mosca": "Mosca",
+    "bertran": "Bertran de Born"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-discord",
+  "blurb": "In the ninth ditch walk those who split families, cities and faiths apart, and a demon with a sword splits them in turn. Dante says no tongue could tell what he saw there. One by one the maimed come up to the bridge to send word back to the living.",
+  "work": "Inferno",
+  "order": 28,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXVIII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante28-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante and Virgil on a stone bridge over a deep trench filled with smoke, a long file of grey-shrouded shades trudging below; Dante's hand is at his brow as if he cannot bear to look.",
+      "shot": "Wide shot.",
+      "light": "Smoky red glow from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Who ever could, e'en with untrammelled words, / Tell of the blood and of the wounds in full / Which now I saw, by many times narrating?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Who ever could, e'en with untrammelled words,\nTell of the blood and of the wounds in full\nWhich now I saw, by many times narrating?\n\nEach tongue would for a certainty fall short\nBy reason of our speech and memory,\nThat have small room to comprehend so much."
+    },
+    {
+      "id": "p02",
+      "file": "dante28-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Across the dark sky, a ghostly vision of ancient battlefields: Roman legions, armoured knights, broken banners and a field of fallen spears, fading into smoke.",
+      "shot": "Wide shot.",
+      "light": "Pale ghostly light over red smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "If were again assembled all the people / Which formerly upon the fateful land / Of Puglia were lamenting for their blood",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "If were again assembled all the people\nWhich formerly upon the fateful land\nOf Puglia were lamenting for their blood\n\nShed by the Romans and the lingering war\nThat of the rings made such illustrious spoils,\nAs Livy has recorded, who errs not,"
+    },
+    {
+      "id": "p03",
+      "file": "dante28-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Down in the trench the shades shuffle in an endless circle, stooped, clutching their sides and faces; at a bend in the shadows waits a devil with a great curved sword.",
+      "shot": "High wide shot.",
+      "light": "Red glow and deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And one his limb transpierced, and one lopped off, / Should show, it would be nothing to compare / With the disgusting mode of the ninth Bolgia.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "With those who felt the agony of blows\nBy making counterstand to Robert Guiscard,\nAnd all the rest, whose bones are gathered still\n\nAt Ceperano, where a renegade\nWas each Apulian, and at Tagliacozzo,\nWhere without arms the old Alardo conquered,\n\nAnd one his limb transpierced, and one lopped off,\nShould show, it would be nothing to compare\nWith the disgusting mode of the ninth Bolgia."
+    },
+    {
+      "id": "p04",
+      "file": "dante28-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A shade stops in the file and stares up at Dante, one hand clasped at his throat, the ruined side of his face lost in deep shadow.",
+      "shot": "Medium shot.",
+      "light": "Red glow, half his face in shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Another one, who had his throat pierced through, / And nose cut off close underneath the brows, / And had no longer but a single ear,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Another one, who had his throat pierced through,\nAnd nose cut off close underneath the brows,\nAnd had no longer but a single ear,\n\nStaying to look in wonder with the others,\nBefore the others did his gullet open,\nWhich outwardly was red in every part,"
+    },
+    {
+      "id": "p05",
+      "file": "dante28-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Pier da Medicina looks up at Dante with recognition; behind him a faint vision of a green plain sloping away under a gentle sky.",
+      "shot": "Low angle up at the bridge.",
+      "light": "Red glow, the vision in soft green.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "pier",
+          "text": "O thou, whom guilt doth not condemn, and whom I once saw up in Latian land, unless too great similitude deceive me, call to remembrance Pier da Medicina, if e'er thou see again the lovely plain that from Vercelli slopes to Marcabò,",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 50,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And said: \"O thou, whom guilt doth not condemn,\nAnd whom I once saw up in Latian land,\nUnless too great similitude deceive me,\n\nCall to remembrance Pier da Medicina,\nIf e'er thou see again the lovely plain\nThat from Vercelli slopes to Marcabò,"
+    },
+    {
+      "id": "p06",
+      "file": "dante28-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision behind Pier: two men in fine cloaks thrown from a small boat into a stormy sea off a coastal town, while a one-eyed lord watches from the shore.",
+      "shot": "Wide shot.",
+      "light": "Storm grey and red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "pier",
+          "text": "Make it known to the best two of Fano, to Messer Guido and Angiolello likewise, that if foreseeing here be not in vain, cast over from their vessel shall they be, and drowned near unto the Cattolica, by the betrayal of a tyrant fell.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 50,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And make it known to the best two of Fano,\nTo Messer Guido and Angiolello likewise,\nThat if foreseeing here be not in vain,\n\nCast over from their vessel shall they be,\nAnd drowned near unto the Cattolica,\nBy the betrayal of a tyrant fell.\n\nBetween the isles of Cyprus and Majorca\nNeptune ne'er yet beheld so great a crime,\nNeither of pirates nor Argolic people."
+    },
+    {
+      "id": "p07",
+      "file": "dante28-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante leans down asking; Pier grabs the jaw of a silent companion beside him and forces his mouth open, the companion's face turned away into shadow.",
+      "shot": "Medium shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Show to me and declare, if thou wouldst have me bear up news of thee, who is this person of the bitter vision.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "pier",
+          "text": "This is he, and he speaks not.",
+          "box": {
+            "x": 56,
+            "y": 50,
+            "w": 32,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And I to him: \"Show to me and declare,\nIf thou wouldst have me bear up news of thee,\nWho is this person of the bitter vision.\"\n\nThen did he lay his hand upon the jaw\nOf one of his companions, and his mouth\nOped, crying: \"This is he, and he speaks not."
+    },
+    {
+      "id": "p08",
+      "file": "dante28-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Curio stands mute and bewildered, face turned away in shadow; behind him a ghostly vision of Julius Caesar on horseback at the bank of a river, an army at his back.",
+      "shot": "Medium shot.",
+      "light": "Red glow, the vision in pale silver.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "pier",
+          "text": "This one, being banished, every doubt submerged in Caesar by affirming the forearmed always with detriment allowed delay.",
+          "box": {
+            "x": 52,
+            "y": 34,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 54
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "O how bewildered unto me appeared, / With tongue asunder in his windpipe slit, / Curio, who in speaking was so bold!",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "This one, being banished, every doubt submerged\nIn Caesar by affirming the forearmed\nAlways with detriment allowed delay.\"\n\nO how bewildered unto me appeared,\nWith tongue asunder in his windpipe slit,\nCurio, who in speaking was so bold!"
+    },
+    {
+      "id": "p09",
+      "file": "dante28-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Another shade pushes forward with both arms raised high, the ends of his arms lost in smoke and shadow, his face dark, crying out.",
+      "shot": "Low angle up at the shade.",
+      "light": "Red glow, thick smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And one, who both his hands dissevered had, / The stumps uplifting through the murky air,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mosca",
+          "text": "Thou shalt remember Mosca also, who said, alas! 'A thing done has an end!' Which was an ill seed for the Tuscan people.",
+          "box": {
+            "x": 52,
+            "y": 36,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And one, who both his hands dissevered had,\nThe stumps uplifting through the murky air,\nSo that the blood made horrible his face,\n\nCried out: \"Thou shalt remember Mosca also,\nWho said, alas! 'A thing done has an end!'\nWhich was an ill seed for the Tuscan people\";"
+    },
+    {
+      "id": "p10",
+      "file": "dante28-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante answers coldly; Mosca reels away into the crowd like a man gone mad with grief, while Dante stays, staring at something further down the trench.",
+      "shot": "Wide shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "And death unto thy race,",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 30,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 24,
+            "y": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whence he, accumulating woe on woe, / Departed, like a person sad and crazed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But I remained to look upon the crowd; / And saw a thing which I should be afraid, / Without some further proof, even to recount,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"And death unto thy race,\" thereto I added;\nWhence he, accumulating woe on woe,\nDeparted, like a person sad and crazed.\n\nBut I remained to look upon the crowd;\nAnd saw a thing which I should be afraid,\nWithout some further proof, even to recount,\n\nIf it were not that conscience reassures me,\nThat good companion which emboldens man\nBeneath the hauberk of its feeling pure."
+    },
+    {
+      "id": "p11",
+      "file": "dante28-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A tall dark silhouette walks out of the smoke like the others, holding up a round dark shape by the hair, swinging from its hand like a lantern that glows faintly; no detail, only shape.",
+      "shot": "Wide shot, silhouette.",
+      "light": "Backlit by red smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I truly saw, and still I seem to see it, / A trunk without a head walk in like manner / As walked the others of the mournful herd.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And by the hair it held the head dissevered, / Hung from the hand in fashion of a lantern,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I truly saw, and still I seem to see it,\nA trunk without a head walk in like manner\nAs walked the others of the mournful herd.\n\nAnd by the hair it held the head dissevered,\nHung from the hand in fashion of a lantern,\nAnd that upon us gazed and said: \"O me!\"\n\nIt of itself made to itself a lamp,\nAnd they were two in one, and one in two;\nHow that can be, He knows who so ordains it."
+    },
+    {
+      "id": "p12",
+      "file": "dante28-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the bridge's foot the dark silhouette of Bertran de Born lifts the lantern-shape high toward the poets; Dante and Virgil recoil above.",
+      "shot": "Low angle up at the bridge, silhouette.",
+      "light": "Red smoke behind, a faint glow in the lantern-shape.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "bertran",
+          "text": "Behold now the sore penalty, thou, who dost breathing go the dead beholding; behold if any be as great as this.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "bertran",
+          "text": "Know that Bertram de Born am I, the same who gave to the Young King the evil comfort.",
+          "box": {
+            "x": 54,
+            "y": 30,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "bertran",
+          "text": "Because I parted persons so united, parted do I now bear my brain, alas! Thus is observed in me the counterpoise.",
+          "box": {
+            "x": 54,
+            "y": 62,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Which were: \"Behold now the sore penalty,\nThou, who dost breathing go the dead beholding;\nBehold if any be as great as this.\n\nAnd so that thou may carry news of me,\nKnow that Bertram de Born am I, the same\nWho gave to the Young King the evil comfort.\n\nI made the father and the son rebellious;\nAchitophel not more with Absalom\nAnd David did with his accursed goadings.\n\nBecause I parted persons so united,\nParted do I now bear my brain, alas!\nFrom its beginning, which is in this trunk.\n\nThus is observed in me the counterpoise.\""
+    }
+  ]
+}

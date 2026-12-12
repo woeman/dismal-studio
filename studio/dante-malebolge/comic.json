@@ -1,0 +1,547 @@
+{
+  "slug": "dante-malebolge",
+  "title": "Malebolge",
+  "series": "Inferno, Canto XVIII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "venedico": "Venedico",
+    "demon": "A Demon",
+    "alessio": "Alessio"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-malebolge",
+  "blurb": "Set down by Geryon, the poets reach Malebolge: ten stone ditches ringed round a pit, home of the fraudulent. Horned demons whip panders and seducers along the first ditch, where Dante recognises a Bolognese noble and Virgil points out a fallen king. In the next ditch, the flatterers wallow in filth.",
+  "work": "Inferno",
+  "order": 18,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XVIII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante18-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vast bowl of iron-grey stone seen from high above: ten deep concentric ditches ring a dark central well, spanned by rough stone bridges like spokes. Two tiny figures, Dante and Virgil, stand on the outer rim.",
+      "shot": "Extreme wide shot from above.",
+      "light": "Dull ember glow rising from the ditches.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There is a place in Hell called Malebolge, / Wholly of stone and of an iron color, / As is the circle that around it turns.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Right in the middle of the field malign / There yawns a well exceeding wide and deep,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "There is a place in Hell called Malebolge,\nWholly of stone and of an iron color,\nAs is the circle that around it turns.\n\nRight in the middle of the field malign\nThere yawns a well exceeding wide and deep,\nOf which its place the structure will recount.\n\nRound, then, is that enclosure which remains\nBetween the well and foot of the high, hard bank,\nAnd has distinct in valleys ten its bottom."
+    },
+    {
+      "id": "p02",
+      "file": "dante18-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The great winged shape of Geryon sweeps away into the dark as Virgil leads Dante left along the rim, past the first stone bridge arching over a ditch like a castle drawbridge.",
+      "shot": "Wide shot.",
+      "light": "Ember glow, cold grey stone.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Within this place, down shaken from the back / Of Geryon, we found us; and the Poet / Held to the left, and I moved on behind.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Just such an image those presented there;\nAnd as about such strongholds from their gates\nUnto the outer bank are little bridges,\n\nSo from the precipice's base did crags\nProject, which intersected dikes and moats,\nUnto the well that truncates and collects them.\n\nWithin this place, down shaken from the back\nOf Geryon, we found us; and the Poet\nHeld to the left, and I moved on behind."
+    },
+    {
+      "id": "p03",
+      "file": "dante18-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Down in the first ditch two files of ragged grey-shrouded souls trudge in opposite directions, while horned demons with long whips lash them from behind.",
+      "shot": "Wide shot, looking down into the ditch.",
+      "light": "Red glow from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Upon my right hand I beheld new anguish, / New torments, and new wielders of the lash, / Wherewith the foremost Bolgia was replete.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This side and that, along the livid stone / Beheld I horned demons with great scourges, / Who cruelly were beating them behind.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Upon my right hand I beheld new anguish,\nNew torments, and new wielders of the lash,\nWherewith the foremost Bolgia was replete.\n\nDown at the bottom were the sinners naked;\nThis side the middle came they facing us,\nBeyond it, with us, but with greater steps;\n\nEven as the Romans, for the mighty host,\nThe year of Jubilee, upon the bridge,\nHave chosen a mode to pass the people over;\n\nFor all upon one side towards the Castle\nTheir faces have, and go unto Saint Peter's;\nOn the other side they go towards the Mountain.\n\nThis side and that, along the livid stone\nBeheld I horned demons with great scourges,\nWho cruelly were beating them behind."
+    },
+    {
+      "id": "p04",
+      "file": "dante18-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A horned demon cracks his whip and a cluster of shrouded souls leap forward high-kneed in panic, scrambling away before the second blow can land.",
+      "shot": "Medium shot.",
+      "light": "Red glow, whip caught in a flash of light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ah me! how they did make them lift their legs / At the first blows! and sooth not any one / The second waited for, nor for the third.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Ah me! how they did make them lift their legs\nAt the first blows! and sooth not any one\nThe second waited for, nor for the third.\n\nWhile I was going on, mine eyes by one\nEncountered were; and straight I said: \"Already\nWith sight of this one I am not unfed.\""
+    },
+    {
+      "id": "p05",
+      "file": "dante18-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stops on the bank and points at one scourged soul in the passing file, who ducks his face away into his grey shroud; Virgil waits a step behind.",
+      "shot": "Medium shot.",
+      "light": "Red glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And he, the scourged one, thought to hide himself, / Lowering his face, but little it availed him;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Thou that castest down thine eyes, if false are not the features which thou bearest, thou art Venedico Caccianimico; but what doth bring thee to such pungent sauces?",
+          "box": {
+            "x": 56,
+            "y": 30,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Therefore I stayed my feet to make him out,\nAnd with me the sweet Guide came to a stand,\nAnd to my going somewhat back assented;\n\nAnd he, the scourged one, thought to hide himself,\nLowering his face, but little it availed him;\nFor said I: \"Thou that castest down thine eyes,\n\nIf false are not the features which thou bearest,\nThou art Venedico Caccianimico;\nBut what doth bring thee to such pungent sauces?\""
+    },
+    {
+      "id": "p06",
+      "file": "dante18-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Venedico, a hunched Bolognese noble in rags, speaks with shame to Dante; behind him in smoke, a faint vision of a young woman led by the hand towards a marquis's palace.",
+      "shot": "Close on Venedico.",
+      "light": "Red glow, a pale glow in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "venedico",
+          "text": "Unwillingly I tell it.",
+          "box": {
+            "x": 54,
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "venedico",
+          "text": "I was the one who the fair Ghisola induced to grant the wishes of the Marquis, howe'er the shameless story may be told.",
+          "box": {
+            "x": 4,
+            "y": 52,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And he to me: \"Unwillingly I tell it;\nBut forces me thine utterance distinct,\nWhich makes me recollect the ancient world.\n\nI was the one who the fair Ghisola\nInduced to grant the wishes of the Marquis,\nHowe'er the shameless story may be told.\n\nNot the sole Bolognese am I who weeps here;\nNay, rather is this place so full of them,\nThat not so many tongues today are taught\n\n'Twixt Reno and Savena to say sipa;\nAnd if thereof thou wishest pledge or proof,\nBring to thy mind our avaricious heart.\""
+    },
+    {
+      "id": "p07",
+      "file": "dante18-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A horned demon lashes Venedico across the back, driving him on with the file, and leers over his shoulder at him.",
+      "shot": "Medium shot.",
+      "light": "Red glow, whip flash.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While speaking in this manner, with his scourge / A demon smote him, and said:",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "demon",
+          "text": "Get thee gone Pander, there are no women here for coin.",
+          "box": {
+            "x": 56,
+            "y": 34,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 58
+          }
+        }
+      ],
+      "media": null,
+      "passage": "While speaking in this manner, with his scourge\nA demon smote him, and said: \"Get thee gone\nPander, there are no women here for coin.\"\n\nI joined myself again unto mine Escort;\nThereafterward with footsteps few we came\nTo where a crag projected from the bank."
+    },
+    {
+      "id": "p08",
+      "file": "dante18-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets stand on the crown of an old stone arch over the ditch, looking down at a second file of scourged souls coming towards them along the far side.",
+      "shot": "Wide shot from the bridge.",
+      "light": "Ember glow from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "From the old bridge we looked upon the train / Which tow'rds us came upon the other border, / And which the scourges in like manner smite.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Wait, and see that on thee strike the vision of those others evil-born.",
+          "box": {
+            "x": 56,
+            "y": 46,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "This very easily did we ascend,\nAnd turning to the right along its ridge,\nFrom those eternal circles we departed.\n\nWhen we were there, where it is hollowed out\nBeneath, to give a passage to the scourged,\nThe Guide said: \"Wait, and see that on thee strike\n\nThe vision of those others evil-born,\nOf whom thou hast not yet beheld the faces,\nBecause together with us they have gone.\"\n\nFrom the old bridge we looked upon the train\nWhich tow'rds us came upon the other border,\nAnd which the scourges in like manner smite."
+    },
+    {
+      "id": "p09",
+      "file": "dante18-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Among the whipped, one tall soul walks upright and dry-eyed with a kingly bearing, a ragged grey cloak worn like a royal mantle; faint behind him, the ghost of a Greek ship and a golden fleece.",
+      "shot": "Low angle up at Jason.",
+      "light": "Red glow and a faint gold shimmer.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "See that tall one who is coming, and for his pain seems not to shed a tear; still what a royal aspect he retains! That Jason is.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "There did he leave her pregnant and forlorn; such sin unto such punishment condemns him, and also for Medea is vengeance done.",
+          "box": {
+            "x": 52,
+            "y": 54,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And the good Master, without my inquiring,\nSaid to me: \"See that tall one who is coming,\nAnd for his pain seems not to shed a tear;\n\nStill what a royal aspect he retains!\nThat Jason is, who by his heart and cunning\nThe Colchians of the Ram made destitute.\n\nHe by the isle of Lemnos passed along\nAfter the daring women pitiless\nHad unto death devoted all their males.\n\nThere with his tokens and with ornate words\nDid he deceive Hypsipyle, the maiden\nWho first, herself, had all the rest deceived.\n\nThere did he leave her pregnant and forlorn;\nSuch sin unto such punishment condemns him,\nAnd also for Medea is vengeance done."
+    },
+    {
+      "id": "p10",
+      "file": "dante18-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From a high arch the poets look into the second ditch, its walls crusted with foul mould and fumes rising; far below, souls sunk to the chest in black sludge beat themselves with their palms.",
+      "shot": "High angle, looking down.",
+      "light": "Sickly greenish murk.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we heard people, who are making moan / In the next Bolgia, snorting with their muzzles, / And with their palms beating upon themselves.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw a people smothered in a filth / That out of human privies seemed to flow;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "We were already where the narrow path\nCrosses athwart the second dike, and forms\nOf that a buttress for another arch.\n\nThence we heard people, who are making moan\nIn the next Bolgia, snorting with their muzzles,\nAnd with their palms beating upon themselves.\n\nThe margins were encrusted with a mould\nBy exhalation from below, that sticks there,\nAnd with the eyes and nostrils wages war.\n\nThe bottom is so deep, no place suffices\nTo give us sight of it, without ascending\nThe arch's back, where most the crag impends.\n\nThither we came, and thence down in the moat\nI saw a people smothered in a filth\nThat out of human privies seemed to flow;"
+    },
+    {
+      "id": "p11",
+      "file": "dante18-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A soul whose head is plastered dark with filth glares up at Dante and slaps at his own skull in rage; Dante leans over the edge of the arch, peering down.",
+      "shot": "Close on the sinner, looking up.",
+      "light": "Sickly murk, faint light from above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "alessio",
+          "text": "Wherefore art thou so eager to look at me more than the other foul ones?",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And he thereon, belaboring his pumpkin:",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "alessio",
+          "text": "The flatteries have submerged me here below, wherewith my tongue was never surfeited.",
+          "box": {
+            "x": 54,
+            "y": 40,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And whilst below there with mine eye I search,\nI saw one with his head so foul with ordure,\nIt was not clear if he were clerk or layman.\n\nHe screamed to me: \"Wherefore art thou so eager\nTo look at me more than the other foul ones?\"\nAnd I to him: \"Because, if I remember,\n\nI have already seen thee with dry hair,\nAnd thou 'rt Alessio Interminei of Lucca;\nTherefore I eye thee more than all the others.\"\n\nAnd he thereon, belaboring his pumpkin:\n\"The flatteries have submerged me here below,\nWherewith my tongue was never surfeited.\""
+    },
+    {
+      "id": "p12",
+      "file": "dante18-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil points down past the arch at a dishevelled woman in a filthy grey shroud, crouching and scratching at herself in the sludge; Dante leans forward to look, and Virgil is already turning away.",
+      "shot": "Wide shot from the arch.",
+      "light": "Sickly murk, ember glow on the poets.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Of that uncleanly and dishevelled drab, / Who there doth scratch herself with filthy nails, / And crouches now, and now on foot is standing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Thaïs the harlot is it. And herewith let our sight be satisfied.",
+          "box": {
+            "x": 56,
+            "y": 44,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then said to me the Guide: \"See that thou thrust\nThy visage somewhat farther in advance,\nThat with thine eyes thou well the face attain\n\nOf that uncleanly and dishevelled drab,\nWho there doth scratch herself with filthy nails,\nAnd crouches now, and now on foot is standing.\n\nThaïs the harlot is it, who replied\nUnto her paramour, when he said, 'Have I\nGreat gratitude from thee?'—'Nay, marvellous';\n\nAnd herewith let our sight be satisfied.\""
+    }
+  ]
+}

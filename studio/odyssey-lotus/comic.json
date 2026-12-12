@@ -1,0 +1,974 @@
+{
+  "slug": "odyssey-lotus",
+  "title": "The Lotus-Eaters",
+  "series": "The Odyssey, Book IX",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "alcinous": "Alcinous"
+  },
+  "voices": {
+    "narrator": "Odysseus, telling the tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-lotus",
+  "blurb": "At a king's feast a nameless guest praises the bard and the laden tables, then tells who he is and where he lives. Then he tells where the gods have driven him, beginning with a raid that went wrong and a shore where men forget their homes.",
+  "work": "The Odyssey",
+  "order": 5,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Feast",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Cicons",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Lotus",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R3",
+      "name": "The crew",
+      "file": "odyssey-ref-crew.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R8",
+      "name": "The winds and the sack",
+      "file": "winds-ref-winds.png"
+    },
+    {
+      "id": "R37",
+      "name": "Alcinous and Arete",
+      "file": "nausicaa-ref-king-queen.png"
+    },
+    {
+      "id": "R39",
+      "name": "Odysseus among the Phaeacians",
+      "file": "nausicaa-ref-odysseus.png"
+    },
+    {
+      "id": "R40",
+      "name": "Demodocus the bard",
+      "file": "nausicaa-ref-bard.png"
+    },
+    {
+      "id": "R60",
+      "name": "The Cicons",
+      "file": "lotus-ref-cicons.png"
+    },
+    {
+      "id": "R61",
+      "name": "The Lotus-eaters and their land",
+      "file": "lotus-ref-lotus-eaters.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "lotus-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R37",
+        "R39",
+        "R40"
+      ],
+      "see": "The great hall of King Alcinous at night, lit by torches on stands. Odysseus, bare-headed and bearded, has risen to his feet among the seated feasters and speaks with one hand held out towards the blind bard Demodocus, who sits against a column with his lyre. King Alcinous and Queen Arete sit at the head of the hall.",
+      "shot": "Side-on and wide: the long tables and guests across the picture, Odysseus standing in the middle, the bard at one side, the king and queen at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "King Alcinous, it is a good thing to hear a bard with such a divine voice as this man has.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "lotus-p02.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R37",
+        "R40"
+      ],
+      "see": "The feast in the great hall: guests sitting in orderly rows along long tables loaded with bread and roast meats, all turned to listen to Demodocus the blind bard, who plays his lyre against the column. A young cup-bearer fills a guest's cup from a jug.",
+      "shot": "Side-on and wide: the rows of listening guests and laden tables across the picture, the cup-bearer in the middle, the bard at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "There is nothing better or more delightful than when a whole people make merry together, with the guests sitting orderly to listen.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "This is indeed as fair a sight as a man can see.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "lotus-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Odysseus, standing, turns from the bard to King Alcinous, his face grave and tired. Alcinous, grey-bearded, leans forward on his seat, waiting.",
+      "shot": "Side-on, Odysseus standing at one side, the seated king at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Now, however, since you are inclined to ask the story of my sorrows, and rekindle my own sad memories in respect of them,",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "lotus-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R39"
+      ],
+      "see": "Close on Odysseus, bare-headed: a strong bearded face, eyes lowered and wet, one hand resting on his breast.",
+      "shot": "Close-up, profile, head and shoulders.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I do not know how to begin, nor yet how to continue and conclude my tale, for the hand of heaven has been laid heavily upon me.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "lotus-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Odysseus, standing, opens both hands towards King Alcinous and Queen Arete, who sit side by side listening. A torch burns on a stand between them.",
+      "shot": "Side-on, Odysseus standing at one side, the king and queen seated at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Firstly, then, I will tell you my name that you too may know it, and one day, if I outlive this time of sorrow, may become my guests though I live so far away from all of you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "lotus-p06.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R39"
+      ],
+      "see": "Odysseus stands up at full height in the middle of the hall, bare-headed, one hand on his breast. Below him, small, the seated guests turn their faces up to him.",
+      "shot": "Tall: Odysseus standing full length in the middle, the heads of the listeners along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am Odysseus son of Laertes, renowned among mankind for all manner of subtlety, so that my fame ascends to heaven.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "lotus-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A memory, drawn in thin pale cream outline only: a rocky island low on a sea of curling waves, with one high forested mountain, goats on its slopes, and a small house with smoke rising from its roof.",
+      "shot": "Side-on and wide: the island across the middle, the mountain at one side, sea along the bottom. All in pale outline.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I live in Ithaca, where there is a high mountain called Neritum, covered with forests.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It is a rugged island, but it breeds brave men, and my eyes know none that they better love to look upon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "lotus-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Odysseus sits again beside Alcinous and speaks quietly, looking past him into the dark. The king listens, still.",
+      "shot": "Side-on, the two men seated close, Odysseus at one side, the king at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "There is nothing dearer to a man than his own country and his parents, and however splendid a home he may have in a foreign country, if it be far from father or mother, he does not care about it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "lotus-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Odysseus leans forward on his seat, hands open, beginning his story. Around him the feasters have fallen silent, cups forgotten in their hands.",
+      "shot": "Side-on, Odysseus leaning forward at one side, two or three silent listeners at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Now, however, I will tell you of the many hazardous adventures which by Zeus's will I met with on my return from Troy.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "lotus-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "A memory of the sailing from Troy, drawn in thin pale cream outline only: a line of black ships with square sails set, rowing out from a long beach across rows of curling waves. On the shore behind them the walls and towers of Troy burn, smoke rising into the sky. Odysseus in his pointed felt cap stands in the stern of the leading ship.",
+      "shot": "Side-on and very wide: the burning city at one edge, the ships stretching across the sea towards the other edge. All in pale outline.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "lotus-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Ships drawn up on a beach below a walled hill town. Smoke rises from inside the walls. Odysseus's men come down the slope towards the ships driving sheep and oxen and carrying jars and bundles; Odysseus in his felt cap leads them with his spear.",
+      "shot": "Side-on: the town on its hill at one side, the men coming down across the middle, the beached ships at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I had set sail thence the wind took me first to Ismarus, which is the city of the Cicons.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There I sacked the town and put the people to the sword.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "lotus-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "see": "Evening on the beach, round a fire where sheep are roasting. Two of the men, laughing, lift wine cups and wave Odysseus away. Odysseus stands over them pointing urgently back to the ships.",
+      "shot": "Side-on, Odysseus standing and pointing at one side, the two seated drinkers by the fire at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I then said that we had better make off at once, but my men very foolishly would not obey me, so they staid there drinking much wine and killing great numbers of sheep and oxen on the sea shore.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "lotus-p13.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R60"
+      ],
+      "see": "Night on a high hill inland. A Cicon warrior in a crested helmet stands on the summit with one arm raised, shouting into the dark. Far below, up the slope, a long line of torches and armed men with spears is climbing towards him.",
+      "shot": "Tall: the shouting warrior at the top of the hill in the upper middle, the torch-lit line winding up from the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Meanwhile the Cicons cried out for help to other Cicons who lived inland.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "These were more in number, and stronger, and they were more skilled in the art of war.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "lotus-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R60"
+      ],
+      "see": "Dawn on a plain by the sea. The whole plain is filled with Cicon warriors on foot and in two-horse chariots, so many and so close that their crests and spears stand together like a field of leaves.",
+      "shot": "Wide and side-on: rank behind rank of the Cicon host from edge to edge, a strip of sea at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the morning, therefore, they came as thick as leaves and bloom in summer, and the hand of heaven was against us, so that we were hard pressed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "lotus-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R60"
+      ],
+      "see": "The battle by the ships, as on a vase: a line of Odysseus's men behind round shields, spears levelled, facing a line of Cicons with spears and chariots. Odysseus in his felt cap is in the front of his line. Spears cross in the air; no one is shown wounded.",
+      "shot": "Side-on and balanced: Odysseus's line at one side with the ships behind, the Cicons at the other side, the crossing spears in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They set the battle in array near the ships, and the hosts aimed their bronze-shod spears at one another.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So long as the day waxed and it was still morning, we held our own against them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "lotus-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Sunset. Odysseus stands in the stern of a ship that is already afloat and reaches down to haul a last man up over the side. The low sun is a plain disc behind them.",
+      "shot": "Side-on, close on the stern: Odysseus leaning down, the man climbing up, the sun behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the sun went down, towards the time when men loose their oxen, the Cicons got the better of us, and we lost half a dozen men from every ship we had.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "lotus-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Out at sea. Odysseus stands at the stern with both hands cupped to his mouth, calling back across the water towards the shore. The men at the oars sit with bowed heads.",
+      "shot": "Side-on, Odysseus calling at one side, the bowed rowers along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence we sailed onward with sorrow in our hearts, but glad to have escaped death.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nor did we leave till we had thrice invoked each one of the poor fellows who had perished by the hands of the Cicons.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "lotus-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R6",
+        "R8"
+      ],
+      "see": "The North wind, a winged man with puffed cheeks, flies down out of a black sky and blows on a single ship. The ship heels over on great curling waves, its sail bellying and tearing.",
+      "shot": "Tall: the wind figure large in the top half, the small heeling ship in the middle, waves below it.",
+      "light": "Flat vase colours.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Zeus raised the North wind against us till it blew a hurricane, so that land and sky were hidden in thick clouds, and night sprang forth out of the heavens.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "lotus-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "The ships in the storm with bare masts, their torn sails taken down. The men pull at the oars with all their strength towards a dark shore. Odysseus in his felt cap stands at the steering oar.",
+      "shot": "Side-on and wide: the rowing ships across the waves, the shore at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We let the ships run before the gale, but the force of the wind tore our sails to tatters, so we took them down for fear of shipwreck, and rowed our hardest towards the land.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "lotus-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Morning on a beach after the storm. Worn-out men, some still lying on the sand, haul on ropes to raise a ship's mast, which rises straight up towards the sky. Odysseus in his felt cap pulls on a rope with them.",
+      "shot": "Tall: the rising mast running up the middle of the picture, the hauling men and the beached ship along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There we lay two days and two nights suffering much alike from toil and distress of mind, but on the morning of the third day we again raised our masts, set sail, and took our places.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "lotus-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R6"
+      ],
+      "see": "A single ship being driven out past a great rocky headland, its sail full, the waves running the wrong way. Odysseus in his felt cap stands at the stern looking back over his shoulder at the headland and the land beyond it, homeward.",
+      "shot": "Side-on and wide: the headland at one edge, the ship being carried towards the open sea at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I should have got home at that time unharmed had not the North wind and the currents been against me as I was doubling Cape Malea, and set me off my course hard by the island of Cythera.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "lotus-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R6"
+      ],
+      "see": "One small ship alone on endless rows of curling waves, under a night sky full of stars and a thin crescent moon. No land anywhere.",
+      "shot": "Tall: the ship small near the bottom, the empty waves and the high starry sky above it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was driven thence by foul winds for a space of nine days upon the sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "lotus-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R61"
+      ],
+      "see": "Noon. The ships come in to a calm, warm shore. Along the beach and up the low hills grow lotus trees and great flowers, and among them a few gentle people sit at ease, watching the ships arrive without alarm.",
+      "shot": "Side-on and wide: the ships at one edge, the flowering shore across the rest of the picture.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the tenth day we reached the land of the Lotus-eaters, who live on a food that comes from a kind of flower.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "lotus-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3"
+      ],
+      "see": "On the beach beside the ships, Odysseus in his felt cap points inland. Two of his men and a third, an older man with a herald's staff, set off up the shore.",
+      "shot": "Side-on, Odysseus pointing at one side, the three men walking away towards the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they had eaten and drunk I sent two of my company to see what manner of men the people of the place might be, and they had a third man under them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "lotus-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R3",
+        "R61"
+      ],
+      "see": "Under the lotus trees, the smiling Lotus-eaters, unarmed and in soft robes, offer the three sailors flowers and fruit from baskets. One sailor has already taken a fruit and lifts it to his mouth.",
+      "shot": "Side-on and wide: the three sailors at one side, the Lotus-eaters and their trees across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They started at once, and went about among the Lotus-eaters, who did them no hurt, but gave them to eat of the lotus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "lotus-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R3",
+        "R61"
+      ],
+      "see": "Close on one of the sailors lying back against a lotus tree, a half-eaten fruit in his hand, eyes half closed, smiling, his spear dropped in the grass beside him.",
+      "shot": "Close-up, side-on, the sailor's head and shoulders against the tree trunk.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Those who ate of it left off caring about home, and did not even want to go back and say what had happened to them, but were for staying and munching lotus with the Lotus-eaters without thinking further of their return.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "lotus-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "On the deck of a ship, Odysseus in his felt cap is tying a weeping sailor to the bench with a rope while another bound man reaches back towards the shore, crying.",
+      "shot": "Side-on, Odysseus bending over the bench, the two weeping men at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nevertheless, though they wept bitterly I forced them back to the ships and made them fast under the benches.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I told the rest to go on board at once, lest any of them should taste of the lotus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "lotus-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R3",
+        "R6"
+      ],
+      "see": "Dawn. The ships row across a calm sea. Ahead lies a wooded island, and beyond it a high, wild coast of mountains with cave mouths, where thin columns of smoke rise from the hilltops. Odysseus in his felt cap stands in the bow, looking at it.",
+      "shot": "Side-on and wide: the ships at one edge, Odysseus in the leading bow, the island and the smoking mountains filling the far side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So they took their places and smote the grey sea with their oars.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We sailed hence, always in much distress.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

@@ -1,0 +1,1308 @@
+{
+  "slug": "odyssey-pylos",
+  "title": "Nestor and Menelaus",
+  "series": "The Odyssey, Books III and IV",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "telemachus": "Telemachus",
+    "mentor": "Athena, as Mentor",
+    "nestor": "Nestor",
+    "menelaus": "Menelaus",
+    "helen": "Helen",
+    "idothea": "Idothea",
+    "proteus": "Proteus",
+    "noemon": "Noemon",
+    "antinous": "Antinous",
+    "medon": "Medon",
+    "penelope": "Penelope",
+    "eurycleia": "Eurycleia",
+    "iphthime": "The vision, as Iphthime"
+  },
+  "voices": {
+    "narrator": "The poet",
+    "second": "Menelaus, telling his tale"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-pylos",
+  "blurb": "Telemachus sails to the old kings who fought beside his father, and in Sparta hears at last where Odysseus is. At home, the suitors launch a ship to kill him on his way back.",
+  "work": "The Odyssey",
+  "order": 67,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. Pylos",
+      "start": "p01"
+    },
+    {
+      "title": "II. Sparta",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Ambush",
+      "start": "p22"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R1",
+      "name": "Odysseus",
+      "file": "odyssey-ref-odysseus.png"
+    },
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R31",
+      "name": "Calypso's cave",
+      "file": "calypso-ref-cave.png"
+    },
+    {
+      "id": "R45",
+      "name": "Telemachus",
+      "file": "beggar-ref-telemachus.png"
+    },
+    {
+      "id": "R47",
+      "name": "Penelope",
+      "file": "stranger-ref-penelope.png"
+    },
+    {
+      "id": "R48",
+      "name": "The house of Odysseus",
+      "file": "stranger-ref-house.png"
+    },
+    {
+      "id": "R49",
+      "name": "The suitors",
+      "file": "stranger-ref-suitors.png"
+    },
+    {
+      "id": "R52",
+      "name": "Eurycleia",
+      "file": "stranger-ref-eurycleia.png"
+    },
+    {
+      "id": "R63",
+      "name": "Athena as Mentor",
+      "file": "tele-ref-mentor.png"
+    },
+    {
+      "id": "R64",
+      "name": "Nestor and Pisistratus",
+      "file": "pylos-ref-nestor.png"
+    },
+    {
+      "id": "R65",
+      "name": "The beach at Pylos",
+      "file": "pylos-ref-beach.png"
+    },
+    {
+      "id": "R66",
+      "name": "Menelaus",
+      "file": "pylos-ref-menelaus.png"
+    },
+    {
+      "id": "R67",
+      "name": "Helen and her maids",
+      "file": "pylos-ref-helen.png"
+    },
+    {
+      "id": "R68",
+      "name": "The palace of Menelaus",
+      "file": "pylos-ref-palace.png"
+    },
+    {
+      "id": "R69",
+      "name": "Proteus, Idothea and the seals",
+      "file": "pylos-ref-proteus.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "pylos-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R65"
+      ],
+      "see": "Sunrise over the sea. A ship with its sail furled lies at anchor off a long sandy beach. On the beach a great crowd of men stands in groups round many altar fires, with black bulls waiting beside them and thin columns of smoke rising straight up.",
+      "shot": "Side-on and very wide: the ship small at one edge, the beach and the crowds across the rest, the waves along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the sun was rising from the fair sea, they reached Pylos the city of Neleus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now the people of Pylos were gathered on the sea shore to offer sacrifice of black bulls to Poseidon lord of the Earthquake.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "pylos-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R63"
+      ],
+      "see": "On the sand below the ship, old Mentor walks ahead with his staff, turning back to speak. Telemachus follows a step behind, hanging back, one hand raised uncertainly.",
+      "shot": "Side-on, the two walking figures, Mentor ahead at one side, Telemachus behind at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "mentor",
+          "text": "Telemachus, you must not be in the least shy or nervous; so go straight up to Nestor that we may see what he has got to tell us.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "But how, Mentor, dare I go up to Nestor, and how am I to address him?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "pylos-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R63",
+        "R64",
+        "R65"
+      ],
+      "see": "The feast on the beach. Old Nestor sits among his sons by a fire where young men turn meat on long spits. His son Pisistratus, a young man of Telemachus's age, holds out his hand to the two strangers and shows them to soft sheepskins spread on the sand.",
+      "shot": "Side-on and wide: Nestor and his sons at the fire on one side, Pisistratus in the middle, Mentor and Telemachus arriving at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There they found Nestor sitting with his sons, while his company round him were busy getting dinner ready.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nestor's son Pisistratus at once offered his hand to each of them, and seated them on some soft sheepskins that were lying on the sands near his father.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "pylos-p04.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R63",
+        "R64"
+      ],
+      "see": "Mentor stands and lifts a golden cup high in both hands, praying, wine pouring from it on to the sand. Pisistratus, who handed it to him, watches respectfully; old Nestor looks on from his seat.",
+      "shot": "Side-on, Mentor standing tall in the middle with the raised cup, Pisistratus and Nestor smaller at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "mentor",
+          "text": "O thou that encirclest the earth, vouchsafe to grant the prayers of thy servants that call upon thee.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "pylos-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R64"
+      ],
+      "see": "After the meal. Nestor, white-bearded, leans forward on his seat with his sceptre, questioning. Telemachus, seated opposite on his sheepskin, sits up straight and answers boldly.",
+      "shot": "Side-on, the old king at one side, the young man at the other, facing each other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nestor",
+          "text": "Who, then, sir strangers, are you? Are you traders? or do you sail the seas as rovers with your hand against every man, and every man's hand against you?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "I seek news of my unhappy father Odysseus, who is said to have sacked the town of Troy in company with yourself.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "pylos-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R64"
+      ],
+      "see": "Close on old Nestor peering hard into Telemachus's face, one hand lifted in wonder. Telemachus holds still under his gaze.",
+      "shot": "Close-up, side-on, the two heads facing each other, Nestor's larger and nearer.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nestor",
+          "text": "There was no one who could compare with your father in subtlety—if indeed you are his son—I can hardly believe my eyes—and you talk just like him too.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "pylos-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R64"
+      ],
+      "see": "Nestor sits telling a story, one hand raised. Behind him, drawn in thin pale cream outline only, a young man, Orestes, stands tall in a palace doorway with a lowered sword, and an empty throne lies tipped over beside him. Telemachus listens with his fists clenched on his knees.",
+      "shot": "Side-on and wide: Nestor at one side, the pale outline story across the middle, Telemachus at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nestor",
+          "text": "See what a good thing it is for a man to leave a son behind him to do as Orestes did, who killed false Aegisthus the murderer of his noble father.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Would that heaven might grant me to do like vengeance on the insolence of the wicked suitors, who are ill treating me and plotting my ruin.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "pylos-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R45",
+        "R63",
+        "R64"
+      ],
+      "see": "Dusk on the beach, shown by the fires and a crescent moon. Where Mentor was standing, an eagle rises with spread wings, high over the heads of the feasters. Below, the whole company look up amazed, and old Nestor takes Telemachus by the hand.",
+      "shot": "Tall: the eagle near the top, the upturned faces across the middle, Nestor and Telemachus hand in hand at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When she had thus spoken, she flew away in the form of an eagle, and all marvelled as they beheld it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nestor",
+          "text": "My friend, I see that you are going to be a great hero some day, since the gods wait upon you thus while you are still so young.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "pylos-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R64"
+      ],
+      "see": "Morning. A light two-horse chariot races out of the gate of a hilltop citadel into open country. Pisistratus stands driving, the reins in one hand and a whip in the other; Telemachus stands beside him holding the rail.",
+      "shot": "Side-on and wide: the citadel small at one edge, the galloping horses and chariot across the middle, open fields ahead.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Telemachus got into the chariot, while Pisistratus gathered up the reins and took his seat beside him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He lashed the horses on and they flew forward nothing loth into the open country.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "pylos-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R64",
+        "R66",
+        "R68"
+      ],
+      "see": "The great hall of Menelaus at Sparta during a wedding feast: tall columns, walls set with bronze, gold, silver and ivory, a bard with a lyre and two tumblers turning cartwheels between the tables. Telemachus and Pisistratus, washed and in fresh cloaks, stand gazing up. Menelaus, on a high carved seat, stretches out a hand to them.",
+      "shot": "Side-on and wide: the two young men small at one side, the shining hall and feast across the middle, Menelaus enthroned at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Telemachus and Pisistratus were astonished when they saw it, for its splendour was as that of the sun and moon.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "menelaus",
+          "text": "Fall to, and welcome; when you have done supper I shall ask who you are.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "pylos-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R64",
+        "R66"
+      ],
+      "see": "At table, Menelaus, red-bearded, speaks with his eyes cast down in grief. Beside him Telemachus holds up his cloak with both hands to hide his face. Pisistratus glances at his friend.",
+      "shot": "Side-on, Menelaus at one side, Telemachus behind his cloak in the middle, Pisistratus at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "menelaus",
+          "text": "His old father, his long-suffering wife Penelope, and his son Telemachus, whom he left behind him an infant in arms, are plunged in grief on his account.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Tears fell from his eyes as he heard him thus mentioned, so that he held his cloak before his face with both hands.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "pylos-p12.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R67",
+        "R68"
+      ],
+      "see": "Helen comes down a stair from her high room, tall and beautiful in a long fine robe, a light veil over her hair. Three maids follow her: one carries a chair, one a soft folded rug, and one a little silver work-box that runs on wheels.",
+      "shot": "Tall: Helen descending through the middle, the three maids following on the steps above her.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While he was thus in two minds Helen came down from her high vaulted and perfumed room, looking as lovely as Artemis herself.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Adraste brought her a seat, Alcippe a soft woollen rug while Phylo fetched her the silver work-box.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "pylos-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R66",
+        "R67"
+      ],
+      "see": "Helen sits with her feet on a footstool and her spindle forgotten in her lap, staring at Telemachus. Menelaus turns to her and nods. Telemachus looks down, shy.",
+      "shot": "Side-on, Helen seated at one side, Menelaus in the middle, Telemachus at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "helen",
+          "text": "Never yet have I seen either man or woman so like somebody else as this young man is like Telemachus, whom Odysseus left as a baby behind him.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "menelaus",
+          "text": "His hands and feet are just like Odysseus; so is his hair, with the shape of his head and the expression of his eyes.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "pylos-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R67"
+      ],
+      "see": "Helen stands alone at a great mixing bowl, and from a small carved box she lets fall a pinch of dried herb into the wine. Her face is calm and secret.",
+      "shot": "Close, side-on: Helen, the box in her hand and the mixing bowl on its stand.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Zeus's daughter Helen drugged the wine with an herb that banishes all care, sorrow, and ill humour.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whoever drinks wine thus drugged cannot shed a single tear all the rest of the day.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "pylos-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R67"
+      ],
+      "see": "A memory, drawn in thin pale cream outline only: inside the walls of Troy, a man dressed in rags with a stick slips along a street like a beggar. From a doorway a beautiful veiled woman, Helen, has stopped and is looking straight at him; she knows him.",
+      "shot": "Side-on and wide: the city wall along the top, the ragged man walking across the middle, Helen in her doorway at one side. All in pale outline.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "helen",
+          "text": "He dressed himself all in rags, and entered the enemy's city looking like a menial or a beggar.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "helen",
+          "text": "I alone recognised him and began to question him, but he was too cunning for me.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "pylos-p16.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R66",
+        "R67"
+      ],
+      "see": "A memory, drawn in thin pale cream outline only: a huge wooden horse on wheels at night. Its side is shown cut away, and inside, crouched in a row, sit armed warriors; one of them, Odysseus, claps both hands over the mouth of the man beside him. Outside, a woman, Helen, lays her palm on the horse's flank.",
+      "shot": "Tall: the great horse filling the picture, the warriors inside its body in the middle, Helen small at its feet. All in pale outline.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "menelaus",
+          "text": "Three times did you go all round our hiding place and pat it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "menelaus",
+          "text": "Odysseus held us all in check, so we sat quite still, all except Anticlus, who was beginning to answer you, when Odysseus clapped his two brawny hands over his mouth.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "pylos-p17.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R66"
+      ],
+      "see": "Morning. Menelaus, now dressed with his sword at his shoulder, sits beside Telemachus. Telemachus speaks earnestly; Menelaus has half risen in anger, one fist clenched.",
+      "shot": "Side-on, the two seated men facing each other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "I am being eaten out of house and home; my house is full of miscreants who keep killing great numbers of my sheep and oxen.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "menelaus",
+          "text": "So these cowards would usurp a brave man's bed?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "pylos-p18.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R66",
+        "R69"
+      ],
+      "see": "Menelaus's tale, drawn solid like the rest. A flat island shore in Egypt with ships drawn up on the sand and their sails furled. Far off, thin starving sailors fish with hooks from the rocks. Menelaus sits alone, head bowed. Out of the waves beside him rises Idothea, a sea goddess, speaking to him.",
+      "shot": "Side-on and wide: the ships and fishermen small at one side, Menelaus and Idothea large at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "second",
+          "text": "Here the gods becalmed me twenty days without so much as a breath of fair wind to help me forward.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "idothea",
+          "text": "There is an old immortal who lives under the sea hereabouts and whose name is Proteus.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "idothea",
+          "text": "If you can snare him and hold him tight, he will tell you about your voyage.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "pylos-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R66",
+        "R69"
+      ],
+      "see": "Noon on the beach. Hundreds of seals bask on the sand in rows. Among them lie four men, Menelaus and three companions, each hidden under a fresh seal skin with only his face showing. Out of the sea walks an old man with a long wet beard, Proteus, pointing at each seal in turn as he counts them.",
+      "shot": "Side-on and wide: Proteus walking in from the waves at one side, the rows of seals and the four hidden men across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "second",
+          "text": "Then she dug four pits for us to lie in, and threw a seal skin over each of us.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "second",
+          "text": "At noon the old man of the sea came up too, and when he had found his fat seals he went over them and counted them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "pylos-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R66",
+        "R69"
+      ],
+      "see": "Four men cling with all their strength to a struggling shape on the sand. The old man is changing as they hold him: out of his body rise, overlapping, the head of a maned lion, the coils of a great serpent, a leopard, a wild boar, a spout of running water and the branches of a tree.",
+      "shot": "Tall: the changing shapes rising up the middle, the four gripping men round them at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "second",
+          "text": "Then we rushed upon him with a shout and seized him; on which he began at once with his old tricks, and changed himself first into a lion with a great mane;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "second",
+          "text": "then all of a sudden he became a dragon, a leopard, a wild boar; the next moment he was running water, and then again directly he was a tree.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "pylos-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R31",
+        "R66",
+        "R69"
+      ],
+      "see": "Proteus, back in his own shape, sits on the sand, worn out, and speaks. Menelaus kneels before him, listening. Above them, drawn in thin pale cream outline only, a small vision: a man in a pointed cap sits alone on a rock by the sea, head in hand, with a cave hung with vines behind him.",
+      "shot": "Side-on, Proteus and Menelaus at the bottom, the pale vision small in the upper middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "proteus",
+          "text": "The third man is Odysseus who dwells in Ithaca. I can see him in an island sorrowing bitterly in the house of the nymph Calypso, who is keeping him prisoner,",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "proteus",
+          "text": "and he cannot reach his home for he has no ships nor sailors to take him over the sea.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "pylos-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R48",
+        "R49"
+      ],
+      "see": "Ithaca. On the levelled ground in front of the house of Odysseus the suitors throw discs and spears at a mark. Antinous and Eurymachus sit together at one side. A young townsman in a plain cloak, Noemon, has come up to Antinous with a question; Antinous's face has gone hard.",
+      "shot": "Side-on and wide: the games across most of the picture, Noemon and the two seated leaders at one side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "noemon",
+          "text": "Have we any idea, Antinous, on what day Telemachus returns from Pylos? He has a ship of mine, and I want it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They were astounded when they heard this, for they had made sure that Telemachus had not gone to the city of Neleus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "pylos-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R49"
+      ],
+      "see": "Antinous stands in the middle of the seated suitors, one hand flung out, glaring. The others lean in to listen.",
+      "shot": "Side-on, Antinous standing, the suitors seated round him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His heart was black with rage, and his eyes flashed fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "Find me a ship, therefore, with a crew of twenty men, and I will lie in wait for him in the straits between Ithaca and Samos.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "pylos-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47"
+      ],
+      "see": "The threshold of Penelope's upstairs room. Medon, a grey-haired household herald with a staff, stands in the doorway with bad news. Penelope, veiled, has risen from her seat, one hand pressed to her breast.",
+      "shot": "Side-on, Medon in the doorway at one side, Penelope at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "medon",
+          "text": "They are going to try and murder Telemachus as he is coming home from Pylos and Lacedaemon.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Why did my son leave me? What business had he to go sailing off in ships that make long voyages over the ocean like sea-horses?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "pylos-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R52"
+      ],
+      "see": "Penelope lies flung down on the floor of her room, weeping. Her maids, old and young, kneel round her crying too. Old Eurycleia kneels closest, holding out her hands, confessing.",
+      "shot": "Side-on and wide: Penelope along the floor in the middle, the maids round her, Eurycleia at her head.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She could only fling herself on the floor of her own room and cry; whereon all the maids in the house, both old and young, gathered round her and began to cry too.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eurycleia",
+          "text": "I knew all about it, but he made me take my solemn oath that I would not tell you anything.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "pylos-p26.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R47"
+      ],
+      "see": "Night, one small lamp. Penelope lies asleep on her bed. Through a small hole in the door, drawn in thin pale cream outline only, floats the vision of a woman who looks like Penelope's sister, and it hovers over her head.",
+      "shot": "Tall: the door and the floating vision in the upper half, the sleeping Penelope at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Athena bethought her of another matter, and made a vision in the likeness of Penelope's sister Iphthime.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "iphthime",
+          "text": "You are asleep, Penelope: the gods who live at ease will not suffer you to weep and be so sad. Your son has done them no wrong, so he will yet come back to you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "pylos-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47"
+      ],
+      "see": "Close on Penelope asleep, her face lifted towards the pale outline vision bending over her. The vision turns its face away.",
+      "shot": "Close-up, side-on, the two heads, Penelope solid below, the vision pale above.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Tell me also about that other unhappy one—is he still alive, or is he already dead and in the house of Hades?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "iphthime",
+          "text": "I shall not tell you for certain whether he is alive or dead, and there is no use in idle conversation.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "pylos-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R49"
+      ],
+      "see": "Night, with a crescent moon and stars. A small rocky islet in the middle of a channel between two dark islands. In its little harbour lies a black ship with its sail furled, and on deck sit armed suitors with spears, all watching the empty sea.",
+      "shot": "Side-on and wide: the two dark islands at the edges, the islet and the waiting ship in the middle, the waves along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Meantime the suitors went on board and sailed their ways over the sea, intent on murdering Telemachus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now there is a rocky islet called Asteris, of no great size, in mid channel between Ithaca and Samos. Here then the Achaeans placed themselves in ambush.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

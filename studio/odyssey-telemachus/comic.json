@@ -1,0 +1,1122 @@
+{
+  "slug": "odyssey-telemachus",
+  "title": "Telemachus",
+  "series": "The Odyssey, Books I and II",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "telemachus": "Telemachus",
+    "athena": "Athena",
+    "mentes": "Athena, as Mentes",
+    "mentor": "Athena, as Mentor",
+    "penelope": "Penelope",
+    "antinous": "Antinous",
+    "eurycleia": "Eurycleia"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-telemachus",
+  "blurb": "For twenty years strangers have eaten the house of Odysseus bare, and his son has only watched. Then a stranger comes to the gate with a spear and tells him to go and look for his father.",
+  "work": "The Odyssey",
+  "order": 65,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Stranger",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Bard",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Assembly",
+      "start": "p20"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R6",
+      "name": "The ship and sea",
+      "file": "odyssey-ref-ship.png"
+    },
+    {
+      "id": "R28",
+      "name": "Zeus",
+      "file": "cattle-ref-zeus.png"
+    },
+    {
+      "id": "R33",
+      "name": "Athena",
+      "file": "calypso-ref-athena.png"
+    },
+    {
+      "id": "R45",
+      "name": "Telemachus",
+      "file": "beggar-ref-telemachus.png"
+    },
+    {
+      "id": "R47",
+      "name": "Penelope",
+      "file": "stranger-ref-penelope.png"
+    },
+    {
+      "id": "R48",
+      "name": "The house of Odysseus",
+      "file": "stranger-ref-house.png"
+    },
+    {
+      "id": "R49",
+      "name": "The suitors",
+      "file": "stranger-ref-suitors.png"
+    },
+    {
+      "id": "R52",
+      "name": "Eurycleia",
+      "file": "stranger-ref-eurycleia.png"
+    },
+    {
+      "id": "R62",
+      "name": "Athena as Mentes",
+      "file": "tele-ref-mentes.png"
+    },
+    {
+      "id": "R63",
+      "name": "Athena as Mentor",
+      "file": "tele-ref-mentor.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "tele-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6"
+      ],
+      "see": "Dawn over an endless sea of curling waves, and far off a single small ship with one square sail. Above the sea, drawn in thin pale cream outline only, a seated Muse in a long robe leans forward with a lyre, as if beginning a song.",
+      "shot": "Side-on and very wide: the tiny ship low at one side, the pale Muse large across the upper middle, the waves along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Tell me, O Muse, of that ingenious hero who travelled far and wide after he had sacked the famous town of Troy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Many cities did he visit, and many were the nations with whose manners and customs he was acquainted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "tele-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R28",
+        "R33"
+      ],
+      "see": "On Olympus, Zeus, bearded and enthroned with his sceptre, listens. Athena stands before him in her crested helmet with her spear, one hand stretched out to him, pleading.",
+      "shot": "Side-on, Zeus seated at one side, Athena standing at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "It is for Odysseus that my heart bleeds.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "He is tired of life, and thinks of nothing but how he may once more see the smoke of his own chimneys.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "tele-p03.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33"
+      ],
+      "see": "Athena darts head-first down from a mountain peak, golden sandals on her feet and the bronze-shod spear held out before her, her snake-edged cape streaming behind. Far below, small, lies an island with a great house on it.",
+      "shot": "Tall: the mountain peak at the top edge, Athena diving through the middle, the little island at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So saying she bound on her glittering golden sandals, imperishable, with which she can fly like the wind over land or sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "tele-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R48",
+        "R49",
+        "R62"
+      ],
+      "see": "The gateway of the house of Odysseus by day. Athena, disguised as Mentes, a grey-bearded sea-captain with a bronze spear, stands waiting at the gate. In front of the house the young suitors lounge on ox-hides playing draughts while servants mix wine and carry meat.",
+      "shot": "Side-on and wide: Mentes at the gate at one edge, the sprawling suitors across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There she found the lordly suitors seated on hides of the oxen which they had killed and eaten, and playing draughts in front of the house.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "tele-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R49"
+      ],
+      "see": "Telemachus, a young man not yet twenty, sits apart among the noisy suitors with his chin on his fist, not eating, staring at nothing. Around him the suitors laugh and drink.",
+      "shot": "Side-on: the suitors across the picture, Telemachus still and silent in the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He was sitting moodily among the suitors thinking about his brave father, and how he would send them flying out of the house, if he were to come to his own again and be honoured as in days gone by.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "tele-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R62"
+      ],
+      "see": "At the gate Telemachus takes the stranger Mentes by the right hand and reaches with his other hand to take his spear.",
+      "shot": "Side-on, the two men face to face at the gate.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He took her right hand in his own, and bade her give him her spear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Welcome to our house, and when you have partaken of food you shall tell us what you have come for.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "tele-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R48",
+        "R49",
+        "R62"
+      ],
+      "see": "The hall at evening, crowded with feasting suitors. A bard, Phemius, an anxious man with a lyre, has been pushed forward to play. At the far side, away from the noise, Telemachus and Mentes sit at a small table of their own.",
+      "shot": "Side-on and wide: the feasting suitors and the bard across most of the picture, the two quiet figures at one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As soon as they had had enough to eat and drink they wanted music and dancing, which are the crowning embellishments of a banquet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "tele-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R62"
+      ],
+      "see": "Close on Telemachus leaning his head close to the stranger's, speaking low and bitterly behind his hand. Mentes listens, grave.",
+      "shot": "Close-up, side-on, the two heads almost touching.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Singing comes cheap to those who do not pay for it, and all this is done at the cost of one whose bones lie rotting in some wilderness or grinding to powder in the surf.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "tele-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R62"
+      ],
+      "see": "Mentes sits upright, one hand on his knee, speaking with calm certainty. Telemachus looks at him, wanting to believe.",
+      "shot": "Side-on, the two seated men facing each other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "mentes",
+          "text": "I am Mentes, son of Anchialus, and I am King of the Taphians.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mentes",
+          "text": "He is a man of such resource that even though he were in chains of iron he would find some means of getting home again.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "tele-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R62"
+      ],
+      "see": "Mentes studies Telemachus's face closely. Telemachus looks down and away, unsure of himself.",
+      "shot": "Side-on, Mentes leaning in at one side, Telemachus turning away at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "mentes",
+          "text": "You are indeed wonderfully like him about the head and eyes.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "My mother tells me I am son to Odysseus, but it is a wise child that knows his own father.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "tele-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R62"
+      ],
+      "see": "Mentes has risen to go and holds Telemachus by the shoulder, pointing away over the sea. Telemachus stands straighter than before.",
+      "shot": "Side-on, the two standing, Mentes pointing out of the picture.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "mentes",
+          "text": "First go to Pylos and ask Nestor; thence go on to Sparta and visit Menelaus, for he got home last of all the Achaeans.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "mentes",
+          "text": "Show your mettle, then, and make yourself a name in story.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "tele-p12.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R45"
+      ],
+      "see": "A great bird flies up through the smoke-hole in the roof of the hall. Below, Telemachus stands alone by the empty seat with his face turned up after it, amazed.",
+      "shot": "Tall: the bird near the top, the roof beams across the middle, Telemachus standing at the bottom looking up.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With these words she flew away like a bird into the air, but she had given Telemachus courage, and had made him think more than ever about his father.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "tele-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R48",
+        "R49"
+      ],
+      "see": "In the hall the bard Phemius sings and the suitors sit silent and rapt. On the great staircase at one side Penelope has come down with a maid on either side of her and stands by a pillar, holding her veil before her face, weeping.",
+      "shot": "Side-on and wide: Penelope and her maids on the stair at one edge, the singer in the middle, the still suitors at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Phemius was still singing, and his hearers sat rapt in silence as he told the sad tale of the return from Troy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She held a veil, moreover, before her face, and was weeping bitterly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "tele-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47"
+      ],
+      "see": "Close on Penelope, a dignified woman of about forty, lowering her veil to speak to the bard, her eyes wet.",
+      "shot": "Close-up, profile, Penelope's head and veiled shoulders, one hand holding the veil.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Phemius, you know many another feat of gods and heroes, such as poets love to celebrate.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Cease this sad tale, for it breaks my sorrowful heart, and reminds me of my lost husband whom I mourn ever without ceasing.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "tele-p15.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R45",
+        "R47"
+      ],
+      "see": "Telemachus stands at the foot of the staircase, upright, one arm pointing his mother back up the stairs. Penelope, on a step above him, turns to look at her son as if seeing him for the first time.",
+      "shot": "Tall: Penelope on the stair in the upper half, Telemachus standing at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Go, then, within the house and busy yourself with your daily duties, your loom, your distaff, and the ordering of your servants; for speech is man's matter, and mine above all others.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "tele-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47"
+      ],
+      "see": "Penelope's upstairs room at night, one lamp burning. Penelope lies on her couch weeping, two maids beside her. Above her, drawn in thin pale cream outline, Athena bends and lets fall sleep from her open hand.",
+      "shot": "Side-on and wide: the couch along the bottom, the maids at one side, the pale goddess over the sleeper.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She went wondering back into the house, and laid her son's saying in her heart.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then, going upstairs with her handmaids into her room, she mourned her dear husband till Athena shed sweet sleep over her eyes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "tele-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R49"
+      ],
+      "see": "Telemachus stands in the middle of the hall facing the suitors. The suitors sit with angry, startled faces; Antinous, the tallest and boldest, glares at him.",
+      "shot": "Side-on: Telemachus at one side, the row of suitors and Antinous at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Shameless and insolent suitors, let us feast at our pleasure now, and let there be no brawling.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The suitors bit their lips as they heard him, and marvelled at the boldness of his speech.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "tele-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45"
+      ],
+      "see": "Telemachus lies awake in his room high in a tower, covered with a woollen fleece, his eyes open in the dark. His shirt hangs folded on a peg by the bed.",
+      "shot": "Side-on, the bed along the bottom, Telemachus lying with his face turned up.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Telemachus as he lay covered with a woollen fleece kept thinking all night through of his intended voyage and of the counsel that Athena had given him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "tele-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45"
+      ],
+      "see": "Dawn. Telemachus strides out of the house with a spear in his hand and a sword at his shoulder, two hounds trotting at his heels.",
+      "shot": "Side-on and wide: the doorway at one edge, Telemachus and his hounds walking across the picture.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now when the child of morning, rosy-fingered Dawn, appeared Telemachus rose and dressed himself.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He bound his sandals on to his comely feet, girded his sword about his shoulder, and left his room looking like an immortal god.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "tele-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45",
+        "R49"
+      ],
+      "see": "The open-air assembly of Ithaca, the old men on stone seats and the suitors among the crowd. In the middle Telemachus has flung the herald's staff down on the ground and stands with his hands over his face, weeping.",
+      "shot": "Side-on and wide: the seated crowd across the picture, Telemachus standing alone in the open middle, the staff at his feet.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "No estate can stand such recklessness; we have now no Odysseus to ward off harm from our doors, and I cannot hold my own against them.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With this Telemachus dashed his staff to the ground and burst into tears.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "tele-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R49"
+      ],
+      "see": "Antinous rises from his seat in the assembly, sneering, one hand flung out towards the house.",
+      "shot": "Side-on, Antinous standing, the edge of the crowd behind him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "It is your mother's fault not ours, for she is a very artful woman.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "She set up a great tambour frame in her room, and began to work on an enormous piece of fine needlework.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "tele-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R47"
+      ],
+      "see": "A memory, in thin pale cream outline only: at night, by a single torch, Penelope stands at a tall upright loom, picking out the threads of a great half-woven cloth with her fingers.",
+      "shot": "Tall: the high loom filling the picture, the torch at one side, Penelope standing at its foot. All in pale outline.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "We could see her working on her great web all day long, but at night she would unpick the stitches again by torchlight.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "She fooled us in this way for three years and we never found her out.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "tele-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45"
+      ],
+      "see": "Two great eagles wheel side by side above the assembly with their wings spread wide. Below, the whole crowd, and Telemachus among them, look up in wonder.",
+      "shot": "Side-on and wide: the eagles across the upper middle, the upturned faces of the crowd along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As he spoke Zeus sent two eagles from the top of the mountain, and they flew on and on with the wind, sailing side by side in their own lordly flight.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "tele-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R45"
+      ],
+      "see": "Evening on a lonely beach. Telemachus kneels at the edge of the grey waves, washing his hands in the sea, his face lifted in prayer.",
+      "shot": "Side-on and wide: the long empty beach, the small kneeling figure at the water's edge, the waves along the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Telemachus went all alone by the sea side, washed his hands in the grey waves, and prayed to Athena.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Hear me, you god who visited me yesterday, and bade me sail the seas in search of my father.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "tele-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R63"
+      ],
+      "see": "On the beach Athena, disguised as old Mentor, a white-bearded friend of the family with a staff, has come up beside Telemachus and lays a hand on his shoulder. Telemachus rises from his knees.",
+      "shot": "Side-on, Mentor standing at one side, Telemachus rising at the other, the sea behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "mentor",
+          "text": "Telemachus, if you are made of the same stuff as your father you will be neither fool nor coward henceforward, for Odysseus never broke his word nor left his work half done.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "tele-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R52"
+      ],
+      "see": "The store-room, lined with tall wine jars and chests. Old Eurycleia, white-haired and bent, holds Telemachus by both arms and weeps; he gently stands firm.",
+      "shot": "Side-on, the old nurse and the young man in the middle, wine jars along the wall behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurycleia",
+          "text": "My dear child, what ever can have put such notion as that into your head?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "eurycleia",
+          "text": "Stay where you are among your own people, and do not go wandering and worrying your life out on the barren ocean.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "tele-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R6",
+        "R45",
+        "R63"
+      ],
+      "see": "Night at sea. The ship runs before the wind with its white sail full, foam at its bow. Mentor sits in the stern and Telemachus beside him, looking ahead; the young crew sit along the benches.",
+      "shot": "Side-on and wide: the whole ship across the picture, moving from one edge towards the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the sail bellied out with the wind, the ship flew through the deep blue water, and the foam hissed against her bows as she sped onward.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "tele-p28.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R6"
+      ],
+      "see": "The same ship, small now, alone on the curling waves under a sky full of stars and a crescent moon. Far behind it, low on the horizon, the dark shape of Ithaca.",
+      "shot": "Tall: the high starry sky, the ship small near the bottom, the island a thin dark line behind it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus, then, the ship sped on her way through the watches of the night from dark till dawn.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

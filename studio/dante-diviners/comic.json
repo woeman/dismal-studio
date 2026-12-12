@@ -1,0 +1,521 @@
+{
+  "slug": "dante-diviners",
+  "title": "The Backward Walkers",
+  "series": "Inferno, Canto XX",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-diviners",
+  "blurb": "In the fourth ditch a silent procession of souls walks backwards, their heads wrenched round on their necks. They are the fortune-tellers and sorcerers who tried to see too far ahead. Dante weeps at the sight, and Virgil has no patience for his pity.",
+  "work": "Inferno",
+  "order": 20,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XX",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante20-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante leans out from the stone arch to peer down into the fourth ditch, a deep round valley lost in gloom; Virgil stands at his shoulder.",
+      "shot": "Wide shot from behind the poets.",
+      "light": "Grey gloom, faint ember glow below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Of a new pain behoves me to make verses / And give material to the twentieth canto / Of the first song, which is of the submerged.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Of a new pain behoves me to make verses\nAnd give material to the twentieth canto\nOf the first song, which is of the submerged.\n\nI was already thoroughly disposed\nTo peer down into the uncovered depth,\nWhich bathed itself with tears of agony;"
+    },
+    {
+      "id": "p02",
+      "file": "dante20-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Far below, a long, slow procession of grey-shrouded souls winds round the circular valley in silence, heads bowed, like a church procession chanting litanies.",
+      "shot": "Extreme wide shot, high angle.",
+      "light": "Grey gloom, cold mist.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And people saw I through the circular valley, / Silent and weeping, coming at the pace / Which in this world the Litanies assume.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And people saw I through the circular valley,\nSilent and weeping, coming at the pace\nWhich in this world the Litanies assume.\n\nAs lower down my sight descended on them,\nWondrously each one seemed to be distorted\nFrom chin to the beginning of the chest;"
+    },
+    {
+      "id": "p03",
+      "file": "dante20-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Closer: every soul's head is twisted round to face backwards over its shoulders, so they must walk backwards, stumbling, tears running down their backs.",
+      "shot": "Medium shot.",
+      "light": "Cold grey light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For tow'rds the reins the countenance was turned, / And backward it behoved them to advance, / As to look forward had been taken from them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As lower down my sight descended on them,\nWondrously each one seemed to be distorted\nFrom chin to the beginning of the chest;\n\nFor tow'rds the reins the countenance was turned,\nAnd backward it behoved them to advance,\nAs to look forward had been taken from them.\n\nPerchance indeed by violence of palsy\nSomeone has been thus wholly turned awry;\nBut I ne'er saw it, nor believe it can be."
+    },
+    {
+      "id": "p04",
+      "file": "dante20-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante weeps, leaning his head against a peak of hard rock; Virgil rounds on him sternly.",
+      "shot": "Medium shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Truly I wept, leaning upon a peak / Of the hard crag, so that my Escort said / To me:",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Art thou, too, of the other fools? Here pity lives when it is wholly dead; who is a greater reprobate than he who feels compassion at the doom divine?",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 36
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As God may let thee, Reader, gather fruit\nFrom this thy reading, think now for thyself\nHow I could ever keep my face unmoistened,\n\nWhen our own image near me I beheld,\nDistorted so, the weeping of the eyes\nAlong the fissure bathed the hinder parts.\n\nTruly I wept, leaning upon a peak\nOf the hard crag, so that my Escort said\nTo me: \"Art thou, too, of the other fools?\n\nHere pity lives when it is wholly dead;\nWho is a greater reprobate than he\nWho feels compassion at the doom divine?"
+    },
+    {
+      "id": "p05",
+      "file": "dante20-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil points down at a warrior walking backwards; above him, a vision of the same man in his chariot plunging into a chasm that splits open before an army of Thebans.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, a dusty flash in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Lift up, lift up thy head, and see for whom opened the earth before the Thebans' eyes.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Because he wished to see too far before him behind he looks, and backward goes his way.",
+          "box": {
+            "x": 54,
+            "y": 54,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Lift up, lift up thy head, and see for whom\nOpened the earth before the Thebans' eyes;\nWherefore they all cried: 'Whither rushest thou,\n\nAmphiaraus? Why dost leave the war?'\nAnd downward ceased he not to fall amain\nAs far as Minos, who lays hold on all.\n\nSee, he has made a bosom of his shoulders!\nBecause he wished to see too far before him\nBehind he looks, and backward goes his way:"
+    },
+    {
+      "id": "p06",
+      "file": "dante20-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "An old blind seer walks backwards with a staff; behind him a ghostly vision of the same old man striking two coiled serpents with his rod.",
+      "shot": "Medium shot.",
+      "light": "Grey gloom, a pale green glow in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Behold Tiresias, who his semblance changed, when from a male a female he became, his members being all of them transformed.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Behold Tiresias, who his semblance changed,\nWhen from a male a female he became,\nHis members being all of them transformed;\n\nAnd afterwards was forced to strike once more\nThe two entangled serpents with his rod,\nEre he could have again his manly plumes."
+    },
+    {
+      "id": "p07",
+      "file": "dante20-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A gaunt augur shuffles backwards; behind him a vision of a cave among white marble hills, its mouth open to the stars and the sea.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, starlight in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "That Aruns is, who in the hills of Luni among the marbles white a cavern had for his abode; whence to behold the stars and sea, the view was not cut off from him.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 24,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "That Aruns is, who backs the other's belly,\nWho in the hills of Luni, there where grubs\nThe Carrarese who houses underneath,\n\nAmong the marbles white a cavern had\nFor his abode; whence to behold the stars\nAnd sea, the view was not cut off from him."
+    },
+    {
+      "id": "p08",
+      "file": "dante20-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A woman walks backwards with her long loose hair falling forward over her grey shroud; Virgil gazes at her with something like tenderness.",
+      "shot": "Medium shot.",
+      "light": "Grey gloom, soft light on her hair.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "And she there, who is covering up her breasts, which thou beholdest not, with loosened tresses, was Manto, who made quest through many lands, afterwards tarried there where I was born.",
+          "box": {
+            "x": 52,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And she there, who is covering up her breasts,\nWhich thou beholdest not, with loosened tresses,\nAnd on that side has all the hairy skin,\n\nWas Manto, who made quest through many lands,\nAfterwards tarried there where I was born;\nWhereof I would thou list to me a little.\n\nAfter her father had from life departed,\nAnd the city of Bacchus had become enslaved,\nShe a long season wandered through the world."
+    },
+    {
+      "id": "p09",
+      "file": "dante20-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision over the valley: a lake at the foot of the Alps, a river winding to a marsh, and on an island in the fen men raising the walls of a city over a grave.",
+      "shot": "Wide panoramic shot.",
+      "light": "Pale dawn light in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "There to escape all human intercourse, she with her servants stayed, her arts to practise, and lived, and left her empty body there.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 46,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 84
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "They built their city over those dead bones, and, after her who first the place selected, Mantua named it, without other omen.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 84
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Passing that way the virgin pitiless\nLand in the middle of the fen descried,\nUntilled and naked of inhabitants;\n\nThere to escape all human intercourse,\nShe with her servants stayed, her arts to practise,\nAnd lived, and left her empty body there.\n\nThe men, thereafter, who were scattered round,\nCollected in that place, which was made strong\nBy the lagoon it had on every side;\n\nThey built their city over those dead bones,\nAnd, after her who first the place selected,\nMantua named it, without other omen."
+    },
+    {
+      "id": "p10",
+      "file": "dante20-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante asks Virgil a question; below them a swarthy augur walks backwards, his long beard spilling down over his shoulders.",
+      "shot": "Medium shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "But tell me of the people who are passing, if any one noteworthy thou beholdest, for only unto that my mind reverts.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 46,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 32,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "He who from the cheek thrusts out his beard upon his swarthy shoulders… Eryphylus his name was.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And I: \"My Master, thy discourses are\nTo me so certain, and so take my faith,\nThat unto me the rest would be spent coals.\n\nBut tell me of the people who are passing,\nIf any one noteworthy thou beholdest,\nFor only unto that my mind reverts.\"\n\nThen said he to me: \"He who from the cheek\nThrusts out his beard upon his swarthy shoulders\nWas, at the time when Greece was void of males,\n\nSo that there scarce remained one in the cradle,\nAn augur, and with Calchas gave the moment,\nIn Aulis, when to sever the first cable.\n\nEryphylus his name was, and so sings\nMy lofty Tragedy in some part or other;\nThat knowest thou well, who knowest the whole of it."
+    },
+    {
+      "id": "p11",
+      "file": "dante20-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A thin wizard in a pointed cap, an astrologer and a cobbler with his awl, and a crowd of women who once span wool, all shuffle backwards past with heads twisted round.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, faint ember glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "The next, who is so slender in the flanks, was Michael Scott, who of a verity of magical illusions knew the game.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 20,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Behold the wretched ones, who left the needle, the spool and rock, and made them fortune-tellers; they wrought their magic spells with herb and image.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The next, who is so slender in the flanks,\nWas Michael Scott, who of a verity\nOf magical illusions knew the game.\n\nBehold Guido Bonatti, behold Asdente,\nWho now unto his leather and his thread\nWould fain have stuck, but he too late repents.\n\nBehold the wretched ones, who left the needle,\nThe spool and rock, and made them fortune-tellers;\nThey wrought their magic spells with herb and image."
+    },
+    {
+      "id": "p12",
+      "file": "dante20-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets walk on along the ridge, away from the procession; far beyond, a vision of the moon setting into the ocean past the towers of Seville, its face shadowed like a man bearing thorns.",
+      "shot": "Wide shot.",
+      "light": "Pale moonlight on grey stone.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But come now, for already holds the confines of both the hemispheres, and under Seville touches the ocean-wave, Cain and the thorns.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 46,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 50
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus spake he to me, and we walked the while.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But come now, for already holds the confines\nOf both the hemispheres, and under Seville\nTouches the ocean-wave, Cain and the thorns,\n\nAnd yesternight the moon was round already;\nThou shouldst remember well it did not harm thee\nFrom time to time within the forest deep.\"\n\nThus spake he to me, and we walked the while."
+    }
+  ]
+}

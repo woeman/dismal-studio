@@ -1,0 +1,612 @@
+{
+  "slug": "dante-ugolino",
+  "title": "The Tower of Hunger",
+  "series": "Inferno, Canto XXXIII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "ugolino": "Count Ugolino",
+    "anselm": "Anselm",
+    "sons": "His Sons",
+    "gaddo": "Gaddo",
+    "alberigo": "Friar Alberigo"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-ugolino",
+  "blurb": "A sinner in the ice lifts his mouth from his enemy's head to tell the cruellest story in Hell: how he and his four sons were locked in a tower and left there. Farther on, a friar frozen face-up begs Dante to clear the ice from his eyes, and lets slip a secret about what becomes of traitors.",
+  "work": "Inferno",
+  "order": 33,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXXIII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante33-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In the frozen lake, a gaunt grey-haired sinner raises his head from the bowed head of another frozen beside him and wipes his mouth on its hair, his lower face in deep shadow; Dante and Virgil stand over him.",
+      "shot": "Medium shot.",
+      "light": "Cold blue ice light, deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His mouth uplifted from his grim repast, / That sinner, wiping it upon the hair / Of the same head that he behind had wasted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "His mouth uplifted from his grim repast,\nThat sinner, wiping it upon the hair\nOf the same head that he behind had wasted.\n\nThen he began: \"Thou wilt that I renew\nThe desperate grief, which wrings my heart already\nTo think of only, ere I speak of it;"
+    },
+    {
+      "id": "p02",
+      "file": "dante33-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The sinner looks up at Dante with haunted, red-rimmed eyes; the head below him, hunched in a churchman's tattered cape, is turned away into shadow.",
+      "shot": "Close on Ugolino.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "Speaking and weeping shalt thou see together. Thou hast to know I was Count Ugolino, and this one was Ruggieri the Archbishop; now I will tell thee why I am such a neighbor.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then he began: \"Thou wilt that I renew\nThe desperate grief, which wrings my heart already\nTo think of only, ere I speak of it;\n\nBut if my words be seed that may bear fruit\nOf infamy to the traitor whom I gnaw,\nSpeaking and weeping shalt thou see together.\n\nThou hast to know I was Count Ugolino,\nAnd this one was Ruggieri the Archbishop;\nNow I will tell thee why I am such a neighbor."
+    },
+    {
+      "id": "p03",
+      "file": "dante33-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A memory: a tall stone tower at night, moonlight through one narrow slit window; inside, a father sleeps restlessly among four boys; faint in the sky, a dream of hounds chasing a wolf and its cubs over a mountain.",
+      "shot": "Wide shot.",
+      "light": "Thin moonlight, deep night.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "A narrow perforation in the mew, which bears because of me the title of Famine, had shown me through its opening many moons already, when I dreamed the evil dream which of the future rent for me the veil.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 64
+          }
+        }
+      ],
+      "media": null,
+      "passage": "A narrow perforation in the mew,\nWhich bears because of me the title of Famine,\nAnd in which others still must be locked up,\n\nHad shown me through its opening many moons\nAlready, when I dreamed the evil dream\nWhich of the future rent for me the veil.\n\nThis one appeared to me as lord and master,\nHunting the wolf and whelps upon the mountain\nFor which the Pisans cannot Lucca see."
+    },
+    {
+      "id": "p04",
+      "file": "dante33-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dawn in the cell: the four sons stir and moan for bread while the father, sitting up, turns his face toward the sound of a door being locked far below.",
+      "shot": "Wide shot inside the cell.",
+      "light": "Grey dawn through the slit window.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "Moaning amid their sleep I heard my sons who with me were, and asking after bread.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "And I heard locking up the under door of the horrible tower; whereat without a word I gazed into the faces of my sons.",
+          "box": {
+            "x": 52,
+            "y": 62,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When I before the morrow was awake,\nMoaning amid their sleep I heard my sons\nWho with me were, and asking after bread.\n\nAnd I heard locking up the under door\nOf the horrible tower; whereat without a word\nI gazed into the faces of my sons."
+    },
+    {
+      "id": "p05",
+      "file": "dante33-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The father sits still as stone, dry-eyed; his youngest son, weeping, clutches his sleeve and looks up into his face.",
+      "shot": "Close on father and son.",
+      "light": "Grey light through the slit window.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "I wept not, I within so turned to stone; they wept",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "anselm",
+          "text": "Thou dost gaze so, father, what doth ail thee?",
+          "box": {
+            "x": 54,
+            "y": 62,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 68,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I wept not, I within so turned to stone;\nThey wept; and darling little Anselm mine\nSaid: 'Thou dost gaze so, father, what doth ail thee?'\n\nStill not a tear I shed, nor answer made\nAll of that day, nor yet the night thereafter,\nUntil another sun rose on the world."
+    },
+    {
+      "id": "p06",
+      "file": "dante33-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The father presses both fists to his mouth in agony; his sons rise together and reach for him, their faces gaunt and pleading.",
+      "shot": "Medium shot.",
+      "light": "A thin glimmer of light in the cell.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "Both of my hands in agony I bit;",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 34,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "sons",
+          "text": "Father, much less pain 'twill give us if thou do eat of us; thyself didst clothe us with this poor flesh, and do thou strip it off.",
+          "box": {
+            "x": 46,
+            "y": 56,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 64,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As now a little glimmer made its way\nInto the dolorous prison, and I saw\nUpon four faces my own very aspect,\n\nBoth of my hands in agony I bit;\nAnd, thinking that I did it from desire\nOf eating, on a sudden they uprose,\n\nAnd said they: 'Father, much less pain 'twill give us\nIf thou do eat of us; thyself didst clothe us\nWith this poor flesh, and do thou strip it off.'\n\nI calmed me then, not to make them more sad.\nThat day we all were silent, and the next.\nAh! obdurate earth, wherefore didst thou not open?"
+    },
+    {
+      "id": "p07",
+      "file": "dante33-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A son lies outstretched at his father's feet on the cell floor, one hand reaching up; the other boys sag against the wall in shadow.",
+      "shot": "Medium shot.",
+      "light": "Dim grey light, deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "gaddo",
+          "text": "My father, why dost thou not help me?",
+          "box": {
+            "x": 52,
+            "y": 64,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 72
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "And there he died; and, as thou seest me, I saw the three fall one by one, between the fifth day and the sixth",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 24,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When we had come unto the fourth day, Gaddo\nThrew himself down outstretched before my feet,\nSaying, 'My father, why dost thou not help me?'\n\nAnd there he died; and, as thou seest me,\nI saw the three fall one by one, between\nThe fifth day and the sixth; whence I betook me,"
+    },
+    {
+      "id": "p08",
+      "file": "dante33-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Back in the ice, Ugolino finishes, eyes rolling wild, and bends back down over the archbishop's skull like a dog over a bone, his face sinking into shadow; Dante recoils.",
+      "shot": "Medium shot.",
+      "light": "Cold blue ice light, deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ugolino",
+          "text": "Already blind, to groping over each, and three days called them after they were dead; then hunger did what sorrow could not do.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 32,
+            "y": 50
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When he had said this, with his eyes distorted, / The wretched skull resumed he with his teeth, / Which, as a dog's, upon the bone were strong.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The fifth day and the sixth; whence I betook me,\n\nAlready blind, to groping over each,\nAnd three days called them after they were dead;\nThen hunger did what sorrow could not do.\"\n\nWhen he had said this, with his eyes distorted,\nThe wretched skull resumed he with his teeth,\nWhich, as a dog's, upon the bone were strong."
+    },
+    {
+      "id": "p09",
+      "file": "dante33-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Farther on, shades lie on their backs in the ice, faces turned up, each with a lens of frozen tears filling the hollows of the eyes; a bitter wind stirs Dante's hood.",
+      "shot": "Wide shot across the ice.",
+      "light": "Cold blue ice light, crystal glints.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We passed still farther onward, where the ice / Another people ruggedly enswathes, / Not downward turned, but all of them reversed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Because the earliest tears a cluster form, / And, in the manner of a crystal visor, / Fill all the cup beneath the eyebrow full.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "We passed still farther onward, where the ice\nAnother people ruggedly enswathes,\nNot downward turned, but all of them reversed.\n\nWeeping itself there does not let them weep,\nAnd grief that finds a barrier in the eyes\nTurns itself inward to increase the anguish;\n\nBecause the earliest tears a cluster form,\nAnd, in the manner of a crystal visor,\nFill all the cup beneath the eyebrow full."
+    },
+    {
+      "id": "p10",
+      "file": "dante33-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A shade lying face-up in the ice cries out to the poets, his eyes sealed under crusts of frozen tears; Dante kneels to answer him.",
+      "shot": "Medium shot.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "alberigo",
+          "text": "Lift from mine eyes the rigid veils, that I may vent the sorrow which impregns my heart a little, e'er the weeping recongeal.",
+          "box": {
+            "x": 50,
+            "y": 56,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 74
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "If thou wouldst have me help thee, say who thou wast; and if I free thee not, may I go to the bottom of the ice.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 32,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And one of the wretches of the frozen crust\nCried out to us: \"O souls so merciless\nThat the last post is given unto you,\n\nLift from mine eyes the rigid veils, that I\nMay vent the sorrow which impregns my heart\nA little, e'er the weeping recongeal.\"\n\nWhence I to him: \"If thou wouldst have me help thee,\nSay who thou wast; and if I free thee not,\nMay I go to the bottom of the ice.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante33-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Close on Friar Alberigo's frozen face, a monk's cowl in tatters; behind him in the ice another shade lies locked and silent.",
+      "shot": "Close on Friar Alberigo.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "alberigo",
+          "text": "I am Friar Alberigo; he am I of the fruit of the bad garden, who here a date am getting for my fig.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 60
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "O, now art thou, too, dead?",
+          "box": {
+            "x": 60,
+            "y": 4,
+            "w": 34,
+            "phone": {
+              "x": 2,
+              "y": 58,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 78,
+            "y": 22
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "alberigo",
+          "text": "Such an advantage has this Ptolomaea, that oftentimes the soul descendeth here sooner than Atropos in motion sets it. It is Ser Branca d' Oria",
+          "box": {
+            "x": 50,
+            "y": 60,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 76,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 42,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then he replied: \"I am Friar Alberigo;\nHe am I of the fruit of the bad garden,\nWho here a date am getting for my fig.\"\n\n\"O,\" said I to him, \"now art thou, too, dead?\"\nAnd he to me: \"How may my body fare\nUp in the world, no knowledge I possess.\n\nSuch an advantage has this Ptolomaea,\nThat oftentimes the soul descendeth here\nSooner than Atropos in motion sets it.\n\nThis thou shouldst know, if thou hast just come down;\nIt is Ser Branca d' Oria, and many years\nHave passed away since he was thus locked up.\""
+    },
+    {
+      "id": "p12",
+      "file": "dante33-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante rises and turns away from the pleading frozen face as Virgil leads him on; above them, a ghostly vision of a richly dressed man feasting at a table, a dark demon shape standing in his shadow.",
+      "shot": "Wide shot.",
+      "light": "Cold blue ice light, warm ghost glow above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Branca d' Oria is not dead as yet, and eats, and drinks, and sleeps, and puts on clothes.",
+          "box": {
+            "x": 56,
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 58,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And open them I did not, / And to be rude to him was courtesy.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In soul already in Cocytus bathes, / And still above in body seems alive!",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"I think,\" said I to him, \"thou dost deceive me;\nFor Branca d' Oria is not dead as yet,\nAnd eats, and drinks, and sleeps, and puts on clothes.\"\n\nBut hitherward stretch out thy hand forthwith,\nOpen mine eyes\";—and open them I did not,\nAnd to be rude to him was courtesy.\n\nAh, Genoese! ye men at variance\nWith every virtue, full of every vice!\nWherefore are ye not scattered from the world?\n\nFor with the vilest spirit of Romagna\nI found of you one such, who for his deeds\nIn soul already in Cocytus bathes,\n\nAnd still above in body seems alive!"
+    }
+  ]
+}

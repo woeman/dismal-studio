@@ -1,0 +1,496 @@
+{
+  "slug": "dante-three-florentines",
+  "title": "The Three Florentines",
+  "series": "Inferno, Canto XVI",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "florentines": "The Three Florentines",
+    "rusticucci": "Jacopo Rusticucci"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-three-florentines",
+  "blurb": "Near the roar of a great waterfall, three famous Florentines run out of the fire to ask about their city, circling Dante like wrestlers so they never stand still. Then Virgil throws Dante's cord into the abyss and waits to see what it calls up.",
+  "work": "Inferno",
+  "order": 16,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XVI",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante16-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "On the stone dike the poets hear a distant roar of falling water; out on the burning sand, three shades in grey rags break away from a passing crowd and start running towards them.",
+      "shot": "Wide shot.",
+      "light": "Fire falling over the sand, mist on the dike.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now was I where was heard the reverberation / Of water falling into the next round, / Like to that humming which the beehives make,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Now was I where was heard the reverberation\nOf water falling into the next round,\nLike to that humming which the beehives make,\n\nWhen shadows three together started forth,\nRunning, from out a company that passed\nBeneath the rain of the sharp martyrdom."
+    },
+    {
+      "id": "p02",
+      "file": "dante16-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The three run up below the dike, their bodies blackened and scorched, faces turned up to Dante as they call out.",
+      "shot": "Medium shot.",
+      "light": "Harsh firelight, their burns in deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "florentines",
+          "text": "Stop, thou; for by thy garb to us thou seemest to be someone of our depraved city.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ah me! what wounds I saw upon their limbs, / Recent and ancient by the flames burnt in! / It pains me still but to remember it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Towards us came they, and each one cried out:\n\"Stop, thou; for by thy garb to us thou seemest\nTo be someone of our depraved city.\"\n\nAh me! what wounds I saw upon their limbs,\nRecent and ancient by the flames burnt in!\nIt pains me still but to remember it."
+    },
+    {
+      "id": "p03",
+      "file": "dante16-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil halts and turns his face to Dante, holding up a hand to tell him to wait.",
+      "shot": "Two shot.",
+      "light": "Mist lit red.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now wait, to these we should be courteous.",
+          "box": {
+            "x": 52,
+            "y": 44,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "And if it were not for the fire that darts the nature of this region, I should say that haste were more becoming thee than them.",
+          "box": {
+            "x": 4,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Unto their cries my Teacher paused attentive;\nHe turned his face towards me, and \"Now wait,\"\nHe said; \"to these we should be courteous.\n\nAnd if it were not for the fire that darts\nThe nature of this region, I should say\nThat haste were more becoming thee than them.\""
+    },
+    {
+      "id": "p04",
+      "file": "dante16-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The three souls circle in a tight wheel on the sand below, like wrestlers looking for a hold, every face kept turned up towards Dante as they go round.",
+      "shot": "High angle down on the wheel.",
+      "light": "Fire flakes drifting through the shot.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As soon as we stood still, they recommenced / The old refrain, and when they overtook us, / Formed of themselves a wheel, all three of them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As soon as we stood still, they recommenced\nThe old refrain, and when they overtook us,\nFormed of themselves a wheel, all three of them.\n\nAs champions stripped and oiled are wont to do,\nWatching for their advantage and their hold,\nBefore they come to blows and thrusts between them,\n\nThus, wheeling round, did every one his visage\nDirect to me, so that in opposite wise\nHis neck and feet continual journey made."
+    },
+    {
+      "id": "p05",
+      "file": "dante16-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Jacopo Rusticucci, blistered and grim, calls up to Dante as the wheel turns, never stopping.",
+      "shot": "Close on Rusticucci.",
+      "light": "Firelight from above.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "rusticucci",
+          "text": "Let the renown of us thy mind incline to tell us who thou art, who thus securely thy living feet dost move along through Hell.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And, \"If the misery of this soft place\nBring in disdain ourselves and our entreaties,\"\nBegan one, \"and our aspect black and blistered,\n\nLet the renown of us thy mind incline\nTo tell us who thou art, who thus securely\nThy living feet dost move along through Hell."
+    },
+    {
+      "id": "p06",
+      "file": "dante16-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Rusticucci points to each of his companions in turn: a dignified man who was once a great captain, and a quiet, noble-looking elder.",
+      "shot": "Medium shot.",
+      "light": "Fire glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "rusticucci",
+          "text": "His name was Guidoguerra, and in life much did he with his wisdom and his sword. The other, who close by me treads the sand, Tegghiaio Aldobrandi is,",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "rusticucci",
+          "text": "And I, who with them on the cross am placed, Jacopo Rusticucci was; and truly my savage wife, more than aught else, doth harm me.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "He in whose footprints thou dost see me treading,\nNaked and skinless though he now may go,\nWas of a greater rank than thou dost think;\n\nHe was the grandson of the good Gualdrada;\nHis name was Guidoguerra, and in life\nMuch did he with his wisdom and his sword.\n\nThe other, who close by me treads the sand,\nTegghiaio Aldobrandi is, whose fame\nAbove there in the world should welcome be.\n\nAnd I, who with them on the cross am placed,\nJacopo Rusticucci was; and truly\nMy savage wife, more than aught else, doth harm me.\""
+    },
+    {
+      "id": "p07",
+      "file": "dante16-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante leans out over the edge of the dike towards them, longing to jump down, held back only by the falling fire.",
+      "shot": "Medium shot.",
+      "light": "Fire flakes between Dante and the souls.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Could I have been protected from the fire, / Below I should have thrown myself among them,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "I of your city am; and evermore your labors and your honorable names I with affection have retraced and heard.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 58
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Could I have been protected from the fire,\nBelow I should have thrown myself among them,\nAnd think the Teacher would have suffered it;\n\nBut as I should have burned and baked myself,\nMy terror overmastered my good will,\nWhich made me greedy of embracing them.\n\nThen I began: \"Sorrow and not disdain\nDid your condition fix within me so,\nThat tardily it wholly is stripped off,\n\nAs soon as this my Lord said unto me\nWords, on account of which I thought within me\nThat people such as you are were approaching.\n\nI of your city am; and evermore\nYour labors and your honorable names\nI with affection have retraced and heard."
+    },
+    {
+      "id": "p08",
+      "file": "dante16-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Still wheeling, Rusticucci asks anxiously after Florence, the three faces turned up together.",
+      "shot": "Medium shot.",
+      "light": "Firelight.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "rusticucci",
+          "text": "Valor and courtesy, say if they dwell within our city, as they used to do, or if they wholly have gone out of it;",
+          "box": {
+            "x": 52,
+            "y": 6,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"So may the soul for a long while conduct\nThose limbs of thine,\" did he make answer then,\n\"And so may thy renown shine after thee,\n\nValor and courtesy, say if they dwell\nWithin our city, as they used to do,\nOr if they wholly have gone out of it;\n\nFor Guglielmo Borsier, who is in torment\nWith us of late, and goes there with his comrades,\nDoth greatly mortify us with his words.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante16-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante lifts his face and cries out against Florence; below, the three look at one another, knowing it is true.",
+      "shot": "Low angle on Dante.",
+      "light": "Fire glow on his raised face.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "The new inhabitants and the sudden gains, pride and extravagance have in thee engendered, Florence, so that thou weep'st thereat already!",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And the three, taking that for my reply, / Looked at each other, as one looks at truth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"The new inhabitants and the sudden gains,\nPride and extravagance have in thee engendered,\nFlorence, so that thou weep'st thereat already!\"\n\nIn this wise I exclaimed with face uplifted;\nAnd the three, taking that for my reply,\nLooked at each other, as one looks at truth.\n\n\"If other times so little it doth cost thee,\"\nReplied they all, \"to satisfy another,\nHappy art thou, thus speaking at thy will!"
+    },
+    {
+      "id": "p10",
+      "file": "dante16-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The three break their wheel and sprint away across the burning sand, so fast their legs seem like wings.",
+      "shot": "Wide shot.",
+      "light": "Fire and smoke over the plain.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "florentines",
+          "text": "If thou escape from these dark places, and come to rebehold the beauteous stars, see that thou speak of us unto the people.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then they broke up the wheel, and in their flight / It seemed as if their agile legs were wings.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Therefore, if thou escape from these dark places,\nAnd come to rebehold the beauteous stars,\nWhen it shall pleasure thee to say, 'I was,'\n\nSee that thou speak of us unto the people.\"\nThen they broke up the wheel, and in their flight\nIt seemed as if their agile legs were wings.\n\nNot an Amen could possibly be said\nSo rapidly as they had disappeared;\nWherefore the Master deemed best to depart."
+    },
+    {
+      "id": "p11",
+      "file": "dante16-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the cliff edge, beside a thundering dark waterfall, Virgil hurls Dante's coiled cord out into the black abyss; Dante watches, puzzled.",
+      "shot": "Wide shot.",
+      "light": "Spray lit red from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whereat he turned himself to the right side, / And at a little distance from the verge, / He cast it down into that deep abyss.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thus downward from a bank precipitate,\nWe found resounding that dark-tinted water,\nSo that it soon the ear would have offended.\n\nI had a cord around about me girt,\nAnd therewithal I whilom had designed\nTo take the panther with the painted skin.\n\nAfter I this had all from me unloosed,\nAs my Conductor had commanded me,\nI reached it to him, gathered up and coiled,\n\nWhereat he turned himself to the right side,\nAnd at a little distance from the verge,\nHe cast it down into that deep abyss."
+    },
+    {
+      "id": "p12",
+      "file": "dante16-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets peer over the brink into thick darkness, where a vast, half-seen shape rises slowly towards them, limbs drawn in like a diver coming up.",
+      "shot": "High angle down into the abyss.",
+      "light": "Murky dark, a faint red glow far below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Reader, by the notes / Of this my Comedy to thee I swear, / … Athwart that dense and darksome atmosphere / I saw a figure swimming upward come, / Marvellous unto every steadfast heart,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But here I cannot; and, Reader, by the notes\nOf this my Comedy to thee I swear,\nSo may they not be void of lasting favor,\n\nAthwart that dense and darksome atmosphere\nI saw a figure swimming upward come,\nMarvellous unto every steadfast heart,\n\nEven as he returns who goeth down\nSometimes to clear an anchor, which has grappled\nReef, or aught else that in the sea is hidden,\n\nWho upward stretches, and draws in his feet."
+    }
+  ]
+}

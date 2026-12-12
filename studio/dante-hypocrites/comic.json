@@ -1,0 +1,565 @@
+{
+  "slug": "dante-hypocrites",
+  "title": "The Cloaks of Lead",
+  "series": "Inferno, Canto XXIII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "catalano": "Catalano",
+    "friars": "The Two Friars"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-hypocrites",
+  "blurb": "With the devils' tempers rising behind them, the poets flee down into the sixth ditch. There the hypocrites trudge in a slow, weeping procession, wearing cloaks that dazzle with gold outside and are solid lead within. Two friars from Bologna fall in beside them, and someone lies across the path.",
+  "work": "Inferno",
+  "order": 23,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXIII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante23-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil and Dante walk alone in single file along the dike, heads bowed like two friars on the road; far behind them, the devils squabble over the pitch.",
+      "shot": "Wide shot.",
+      "light": "Dim red sheen behind, grey ahead.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Silent, alone, and without company / We went, the one in front, the other after, / As go the Minor Friars along their way.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Silent, alone, and without company\nWe went, the one in front, the other after,\nAs go the Minor Friars along their way.\n\nUpon the fable of Aesop was directed\nMy thought, by reason of the present quarrel,\nWhere he has spoken of the frog and mouse;\n\nFor mo and issa are not more alike\nThan this one is to that, if well we couple\nEnd and beginning with a steadfast mind."
+    },
+    {
+      "id": "p02",
+      "file": "dante23-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, hair standing on end, looks back over his shoulder in terror and clutches at Virgil's cloak.",
+      "shot": "Close on Dante.",
+      "light": "Grey gloom, red glow behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I felt my hair stand all on end already / With terror, and stood backwardly intent,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Master, if thou hidest not thyself and me forthwith, of Malebranche I am in dread; we have them now behind us; I so imagine them, I already feel them.",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And even as one thought from another springs,\nSo afterward from that was born another,\nWhich the first fear within me double made.\n\nThus did I ponder: \"These on our account\nAre laughed to scorn, with injury and scoff\nSo great, that much I think it must annoy them.\n\nIf anger be engrafted on ill-will,\nThey will come after us more merciless\nThan dog upon the leveret which he seizes,\"\n\nI felt my hair stand all on end already\nWith terror, and stood backwardly intent,\nWhen said I: \"Master, if thou hidest not\n\nThyself and me forthwith, of Malebranche\nI am in dread; we have them now behind us;\nI so imagine them, I already feel them.\""
+    },
+    {
+      "id": "p03",
+      "file": "dante23-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil answers, his face mirroring Dante's fear, and looks down the slope of the bank; behind them, over the ridge, winged black devils rise into view.",
+      "shot": "Medium shot.",
+      "light": "Grey gloom, red glow behind the devils.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "If peradventure the right bank so slope that we to the next Bolgia can descend, we shall escape from the imagined chase.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I beheld them come with outstretched wings, / Not far remote, with will to seize upon us.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And he: \"If I were made of leaded glass,\nThine outward image I should not attract\nSooner to me than I imprint the inner.\n\nJust now thy thoughts came in among my own,\nWith similar attitude and similar face,\nSo that of both one counsel sole I made.\n\nIf peradventure the right bank so slope\nThat we to the next Bolgia can descend,\nWe shall escape from the imagined chase.\"\n\nNot yet he finished rendering such opinion,\nWhen I beheld them come with outstretched wings,\nNot far remote, with will to seize upon us."
+    },
+    {
+      "id": "p04",
+      "file": "dante23-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil snatches Dante up in his arms like a mother snatching her child from a burning house, and turns to the edge of the bank.",
+      "shot": "Medium shot.",
+      "light": "Red glow from the approaching devils.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My Leader on a sudden seized me up, / Even as a mother who by noise is wakened, / And close beside her sees the enkindled flames,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Who takes her son, and flies, and does not stop, / Having more care of him than of herself,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "My Leader on a sudden seized me up,\nEven as a mother who by noise is wakened,\nAnd close beside her sees the enkindled flames,\n\nWho takes her son, and flies, and does not stop,\nHaving more care of him than of herself,\nSo that she clothes her only with a shift;\n\nAnd downward from the top of the hard bank\nSupine he gave him to the pendent rock,\nThat one side of the other Bolgia walls."
+    },
+    {
+      "id": "p05",
+      "file": "dante23-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil slides on his back down the steep rock wall, holding Dante to his chest; at the top edge the winged devils arrive and halt, unable to follow.",
+      "shot": "Wide shot, looking up the slope.",
+      "light": "Grey gloom, red glow at the top.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As did my Master down along that border, / Bearing me with him on his breast away, / As his own son, and not as a companion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Hardly the bed of the ravine below / His feet had reached, ere they had reached the hill / Right over us; but he was not afraid;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Ne'er ran so swiftly water through a sluice\nTo turn the wheel of any land-built mill,\nWhen nearest to the paddles it approaches,\n\nAs did my Master down along that border,\nBearing me with him on his breast away,\nAs his own son, and not as a companion.\n\nHardly the bed of the ravine below\nHis feet had reached, ere they had reached the hill\nRight over us; but he was not afraid;\n\nFor the high Providence, which had ordained\nTo place them ministers of the fifth moat,\nThe power of thence departing took from all."
+    },
+    {
+      "id": "p06",
+      "file": "dante23-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the bottom, a slow procession of weeping souls in great hooded cloaks, gilded and dazzling outside, bent nearly double under their weight.",
+      "shot": "Wide shot.",
+      "light": "Dull gold glare on the cloaks.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A painted people there below we found, / Who went about with footsteps very slow, / Weeping and in their semblance tired and vanquished.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Without, they gilded are so that it dazzles; / But inwardly all leaden and so heavy",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "A painted people there below we found,\nWho went about with footsteps very slow,\nWeeping and in their semblance tired and vanquished.\n\nThey had on mantles with the hoods low down\nBefore their eyes, and fashioned of the cut\nThat in Cologne they for the monks are made.\n\nWithout, they gilded are so that it dazzles;\nBut inwardly all leaden and so heavy\nThat Frederick used to put them on of straw.\n\nO everlastingly fatiguing mantle!\nAgain we turned us, still to the left hand\nAlong with them, intent on their sad plaint;"
+    },
+    {
+      "id": "p07",
+      "file": "dante23-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets overtake the crawling procession; from behind, one of the cloaked figures calls out to them, a hand lifted.",
+      "shot": "Medium shot.",
+      "light": "Dull gold glare.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But owing to the weight, that weary folk / Came on so tardily, that we were new / In company at each motion of the haunch.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "catalano",
+          "text": "Stay ye your feet, ye, who so run athwart the dusky air!",
+          "box": {
+            "x": 54,
+            "y": 44,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But owing to the weight, that weary folk\nCame on so tardily, that we were new\nIn company at each motion of the haunch.\n\nWhence I unto my Leader: \"See thou find\nSomeone who may by deed or name be known,\nAnd thus in going move thine eye about.\"\n\nAnd one, who understood the Tuscan speech,\nCried to us from behind: \"Stay ye your feet,\nYe, who so run athwart the dusky air!\n\nPerhaps thou'lt have from me what thou demandest.\"\nWhereat the Leader turned him, and said: \"Wait,\nAnd then according to his pace proceed.\""
+    },
+    {
+      "id": "p08",
+      "file": "dante23-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Two cloaked friars, weighed down by their gilded lead hoods, peer sidelong at Dante's throat as he breathes, then turn to each other.",
+      "shot": "Close on the two friars.",
+      "light": "Dull gold glare.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they came up, long with an eye askance / They scanned me without uttering a word.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "friars",
+          "text": "He by the action of his throat seems living; and if they dead are, by what privilege go they uncovered by the heavy stole?",
+          "box": {
+            "x": 52,
+            "y": 44,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I stopped, and two beheld I show great haste\nOf spirit, in their faces, to be with me;\nBut the burden and the narrow way delayed them.\n\nWhen they came up, long with an eye askance\nThey scanned me without uttering a word.\nThen to each other turned, and said together:\n\n\"He by the action of his throat seems living;\nAnd if they dead are, by what privilege\nGo they uncovered by the heavy stole?\"\n\nThen said to me: \"Tuscan, who to the college\nOf miserable hypocrites art come,\nDo not disdain to tell us who thou art.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante23-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante answers the two friars; one of them speaks through tears, his heavy gilded cloak creaking.",
+      "shot": "Medium shot.",
+      "light": "Dull gold glare.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Born was I, and grew up in the great town on the fair river of Arno.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "catalano",
+          "text": "These orange cloaks are made of lead so heavy, that the weights cause in this way their balances to creak. Frati Gaudenti were we, and Bolognese.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And I to them: \"Born was I, and grew up\nIn the great town on the fair river of Arno,\nAnd with the body am I've always had.\n\nBut who are ye, in whom there trickles down\nAlong your cheeks such grief as I behold?\nAnd what pain is upon you, that so sparkles?\"\n\nAnd one replied to me: \"These orange cloaks\nAre made of lead so heavy, that the weights\nCause in this way their balances to creak.\n\nFrati Gaudenti were we, and Bolognese;\nI Catalano, and he Loderingo\nNamed, and together taken by thy city,\n\nAs the wont is to take one man alone,\nFor maintenance of its peace; and we were such\nThat still it is apparent round Gardingo.\""
+    },
+    {
+      "id": "p10",
+      "file": "dante23-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Across the path lies a bearded man in a loincloth, staked flat to the ground with arms spread, his face turned into shadow, sighing into his beard; the cloaked souls must tread over him.",
+      "shot": "High angle, looking down.",
+      "light": "Dull gold glare, deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But said no more; for to mine eyes there rushed / One crucified with three stakes on the ground.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "catalano",
+          "text": "This transfixed one, whom thou seest, counselled the Pharisees that it was meet to put one man to torture for the people.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O Friars,\" began I, \"your iniquitous …\"\nBut said no more; for to mine eyes there rushed\nOne crucified with three stakes on the ground.\n\nWhen me he saw, he writhed himself all over,\nBlowing into his beard with suspirations;\nAnd the Friar Catalan, who noticed this,\n\nSaid to me: \"This transfixed one, whom thou seest,\nCounselled the Pharisees that it was meet\nTo put one man to torture for the people.\n\nCrosswise and naked is he on the path,\nAs thou perceivest; and he needs must feel,\nWhoever passes, first how much he weighs;\n\nAnd in like mode his father-in-law is punished\nWithin this moat, and the others of the council,\nWhich for the Jews was a malignant seed.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante23-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil stands marvelling over the staked man, then turns to the friar to ask the way out; the friar points to a slope of broken rock.",
+      "shot": "Medium shot.",
+      "light": "Dull gold glare, grey beyond.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "If to the right hand any pass slope down by which we two may issue forth from here, without constraining some of the black angels.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "catalano",
+          "text": "There is a rock, that forth from the great circle proceeds, and crosses all the cruel valleys, save that at this 'tis broken, and does not bridge it.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And thereupon I saw Virgilius marvel\nO'er him who was extended on the cross\nSo vilely in eternal banishment.\n\nThen he directed to the Friar this voice:\n\"Be not displeased, if granted thee, to tell us\nIf to the right hand any pass slope down\n\nBy which we two may issue forth from here,\nWithout constraining some of the black angels\nTo come and extricate us from this deep.\"\n\nThen he made answer: \"Nearer than thou hopest\nThere is a rock, that forth from the great circle\nProceeds, and crosses all the cruel valleys,\n\nSave that at this 'tis broken, and does not bridge it;\nYou will be able to mount up the ruin,\nThat sidelong slopes and at the bottom rises.\""
+    },
+    {
+      "id": "p12",
+      "file": "dante23-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil strides away angrily up the rubble, head down; Dante hurries after him, stepping in his footprints, leaving the gilded procession behind.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, dull gold behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "The business badly he recounted who grapples with his hook the sinners yonder.",
+          "box": {
+            "x": 54,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "catalano",
+          "text": "That he's a liar and the father of lies.",
+          "box": {
+            "x": 4,
+            "y": 46,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 56,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 16,
+            "y": 50
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thereat my Leader with great strides went on, / Somewhat disturbed with anger in his looks; / Whence from the heavy-laden I departed / After the prints of his beloved feet.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The Leader stood awhile with head bowed down;\nThen said: \"The business badly he recounted\nWho grapples with his hook the sinners yonder.\"\n\nAnd the Friar: \"Many of the Devil's vices\nOnce heard I at Bologna, and among them,\nThat he's a liar and the father of lies.\"\n\nThereat my Leader with great strides went on,\nSomewhat disturbed with anger in his looks;\nWhence from the heavy-laden I departed\n\nAfter the prints of his beloved feet."
+    }
+  ]
+}

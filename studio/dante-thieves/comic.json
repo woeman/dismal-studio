@@ -1,0 +1,536 @@
+{
+  "slug": "dante-thieves",
+  "title": "The Pit of Serpents",
+  "series": "Inferno, Canto XXIV",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "vanni": "Vanni Fucci"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-thieves",
+  "blurb": "Out of the valley of the hypocrites the bridge is broken, and Virgil must haul Dante up a cliff of jagged rock until he can barely breathe. Below lies the pit of the thieves, a churning mass of serpents. One strikes a running soul, who bursts into flame, falls to ash, and rises again to give his name.",
+  "work": "Inferno",
+  "order": 24,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXIV",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante24-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the foot of a collapsed stone bridge heaped with rubble, Virgil turns to Dante with a gentle, reassuring look; behind them the grey ditch of the hypocrites fades into gloom.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, a soft glow on Virgil's face.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For as we came unto the ruined bridge, / The Leader turned to me with that sweet look / Which at the mountain's foot I first beheld.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thus did the Master fill me with alarm,\nWhen I beheld his forehead so disturbed,\nAnd to the ailment came as soon the plaster.\n\nFor as we came unto the ruined bridge,\nThe Leader turned to me with that sweet look\nWhich at the mountain's foot I first beheld."
+    },
+    {
+      "id": "p02",
+      "file": "dante24-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil braces on a huge broken rock and heaves Dante up by the arm, already pointing to the next crag above; Dante's red cloak snags on the jagged stone.",
+      "shot": "Low angle up the rockfall.",
+      "light": "Grey gloom, firelight from far below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So upward lifting me towards the summit / Of a huge rock, he scanned another crag,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "To that one grapple afterwards, but try first if 'tis such that it will hold thee.",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "His arms he opened, after some advisement\nWithin himself elected, looking first\nWell at the ruin, and laid hold of me.\n\nAnd even as he who acts and meditates,\nFor aye it seems that he provides beforehand,\nSo upward lifting me towards the summit\n\nOf a huge rock, he scanned another crag,\nSaying: \"To that one grapple afterwards,\nBut try first if 'tis such that it will hold thee.\"\n\nThis was no way for one clothed with a cloak;\nFor hardly we, he light, and I pushed upward,\nWere able to ascend from jag to jag."
+    },
+    {
+      "id": "p03",
+      "file": "dante24-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the top of the cliff Dante slumps on a rock, chest heaving; Virgil stands over him, one hand raised, urging him on.",
+      "shot": "Medium shot.",
+      "light": "Grey gloom, cold rim light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The breath was from my lungs so milked away, / When I was up, that I could go no farther, / Nay, I sat down upon my first arrival.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now it behoves thee thus to put off sloth; for sitting upon down, or under quilt, one cometh not to fame, withouten which whoso his life consumes such vestige leaveth of himself on earth, as smoke in air or in the water foam.",
+          "box": {
+            "x": 52,
+            "y": 34,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 48,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The breath was from my lungs so milked away,\nWhen I was up, that I could go no farther,\nNay, I sat down upon my first arrival.\n\n\"Now it behoves thee thus to put off sloth,\"\nMy Master said; \"for sitting upon down,\nOr under quilt, one cometh not to fame,\n\nWithouten which whoso his life consumes\nSuch vestige leaveth of himself on earth,\nAs smoke in air or in the water foam.\n\nAnd therefore raise thee up, o'ercome the anguish\nWith spirit that o'ercometh every battle,\nIf with its heavy body it sink not."
+    },
+    {
+      "id": "p04",
+      "file": "dante24-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante springs to his feet, chin up, putting on a brave face though still short of breath; ahead the crag climbs narrow and steep.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I uprose, showing myself provided / Better with breath than I did feel myself,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Go on, for I am strong and bold.",
+          "box": {
+            "x": 50,
+            "y": 40,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then I uprose, showing myself provided\nBetter with breath than I did feel myself,\nAnd said: \"Go on, for I am strong and bold.\"\n\nUpward we took our way along the crag,\nWhich jagged was, and narrow, and difficult,\nAnd more precipitous far than that before."
+    },
+    {
+      "id": "p05",
+      "file": "dante24-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "On the crest of the next arch Dante leans over the edge, peering into pitch darkness below, from which an angry, garbled voice rises.",
+      "shot": "Wide shot, over Dante's shoulder.",
+      "light": "Darkness below, faint grey above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Speaking I went, not to appear exhausted; / Whereat a voice from the next moat came forth, / Not well adapted to articulate words.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Master, see that thou arrive at the next round, and let us descend the wall; for as from hence I hear and understand not, so I look down and nothing I distinguish.",
+          "box": {
+            "x": 50,
+            "y": 40,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 58
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Speaking I went, not to appear exhausted;\nWhereat a voice from the next moat came forth,\nNot well adapted to articulate words.\n\nI know not what it said, though o'er the back\nI now was of the arch that passes there;\nBut he seemed moved to anger who was speaking.\n\nI was bent downward, but my living eyes\nCould not attain the bottom, for the dark;\nWherefore I: \"Master, see that thou arrive\n\nAt the next round, and let us descend the wall;\nFor as from hence I hear and understand not,\nSo I look down and nothing I distinguish.\""
+    },
+    {
+      "id": "p06",
+      "file": "dante24-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From the bank the poets look down into the seventh ditch: a vast, writhing floor of serpents of every monstrous kind.",
+      "shot": "High wide shot.",
+      "light": "Sickly green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I beheld therein a terrible throng / Of serpents, and of such a monstrous kind, / That the remembrance still congeals my blood.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "We from the bridge descended at its head,\nWhere it connects itself with the eighth bank,\nAnd then was manifest to me the Bolgia;\n\nAnd I beheld therein a terrible throng\nOf serpents, and of such a monstrous kind,\nThat the remembrance still congeals my blood.\n\nLet Lybia boast no longer with her sand;\nFor if Chelydri, Jaculi, and Phareae\nShe breeds, with Cenchri and with Amphisbaena,\n\nNeither so many plagues nor so malignant\nE'er showed she with all Ethiopia,\nNor with whatever on the Red Sea is!"
+    },
+    {
+      "id": "p07",
+      "file": "dante24-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Souls in ragged grey shrouds run in terror among the serpents, their hands bound behind them by coiled snakes knotted at their waists.",
+      "shot": "Wide shot.",
+      "light": "Sickly green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Among this cruel and most dismal throng / People were running naked and affrighted, / Without the hope of hole or heliotrope.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They had their hands with serpents bound behind them;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Among this cruel and most dismal throng\nPeople were running naked and affrighted,\nWithout the hope of hole or heliotrope.\n\nThey had their hands with serpents bound behind them;\nThese riveted upon their reins the tail\nAnd head, and were in front of them entwined."
+    },
+    {
+      "id": "p08",
+      "file": "dante24-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A serpent darts up and strikes a running soul at the nape of the neck; he bursts into a column of flame, the poets recoiling on the bank.",
+      "shot": "Wide shot.",
+      "light": "Sudden blaze of white-orange fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And lo! at one who was upon our side / There darted forth a serpent, which transfixed him / There where the neck is knotted to the shoulders.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nor O so quickly e'er, nor I was written, / As he took fire, and burned; and ashes wholly / Behoved it that in falling he became.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And lo! at one who was upon our side\nThere darted forth a serpent, which transfixed him\nThere where the neck is knotted to the shoulders.\n\nNor O so quickly e'er, nor I was written,\nAs he took fire, and burned; and ashes wholly\nBehoved it that in falling he became."
+    },
+    {
+      "id": "p09",
+      "file": "dante24-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A heap of grey ash swirls and draws itself back up into the shape of a man; in the drifting smoke above, the faint outline of a phoenix.",
+      "shot": "Medium shot.",
+      "light": "Embers and drifting smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And when he on the ground was thus destroyed, / The ashes drew together, and of themselves / Into himself they instantly returned.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even thus by the great sages 'tis confessed / The phoenix dies, and then is born again,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And when he on the ground was thus destroyed,\nThe ashes drew together, and of themselves\nInto himself they instantly returned.\n\nEven thus by the great sages 'tis confessed\nThe phoenix dies, and then is born again,\nWhen it approaches its five-hundredth year;"
+    },
+    {
+      "id": "p10",
+      "file": "dante24-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The remade sinner, gaunt and wild-eyed in his shroud, glares up at the poets with a brutal sneer; behind him the serpents seethe.",
+      "shot": "Low angle up at the sinner.",
+      "light": "Embers dying, green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Guide thereafter asked him who he was;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "vanni",
+          "text": "I rained from Tuscany a short time since into this cruel gorge. A bestial life, and not a human, pleased me, even as the mule I was; I'm Vanni Fucci, Beast, and Pistoia was my worthy den.",
+          "box": {
+            "x": 50,
+            "y": 36,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 58,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The Guide thereafter asked him who he was;\nWhence he replied: \"I rained from Tuscany\nA short time since into this cruel gorge.\n\nA bestial life, and not a human, pleased me,\nEven as the mule I was; I'm Vanni Fucci,\nBeast, and Pistoia was my worthy den.\"\n\nAnd I unto the Guide: \"Tell him to stir not,\nAnd ask what crime has thrust him here below,\nFor once a man of blood and wrath I saw him.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante24-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Vanni Fucci turns his face to Dante, flushed with shame; a vision behind him shows a church sacristy stripped of its silver.",
+      "shot": "Close on Vanni Fucci.",
+      "light": "Green-grey gloom, a cold gleam of silver.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And with a melancholy shame was painted.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "vanni",
+          "text": "It pains me more that thou hast caught me amid this misery where thou seest me, than when I from the other life was taken.",
+          "box": {
+            "x": 56,
+            "y": 30,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 48,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "vanni",
+          "text": "So low am I put down because I robbed the sacristy of the fair ornaments, and falsely once 'twas laid upon another;",
+          "box": {
+            "x": 4,
+            "y": 58,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 42,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And the sinner, who had heard, dissembled not,\nBut unto me directed mind and face,\nAnd with a melancholy shame was painted.\n\nThen said: \"It pains me more that thou hast caught me\nAmid this misery where thou seest me,\nThan when I from the other life was taken.\n\nWhat thou demandest I cannot deny;\nSo low am I put down because I robbed\nThe sacristy of the fair ornaments,\n\nAnd falsely once 'twas laid upon another;"
+    },
+    {
+      "id": "p12",
+      "file": "dante24-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Vanni Fucci leans close to Dante with spite in his eyes; above them a vision of storm clouds boiling over a valley, lightning striking an army in the mist.",
+      "shot": "Close on Vanni Fucci and Dante.",
+      "light": "Green-grey gloom, flashes of lightning.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "vanni",
+          "text": "Mars draws a vapor up from Val di Magra, which is with turbid clouds enveloped round, and with impetuous and bitter tempest over Campo Picen shall be the battle;",
+          "box": {
+            "x": 4,
+            "y": 6,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "vanni",
+          "text": "And this I've said that it may give thee pain.",
+          "box": {
+            "x": 56,
+            "y": 8,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 30,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thine ears to my announcement ope and hear:\nPistoia first of Neri groweth meagre;\nThen Florence doth renew her men and manners;\n\nMars draws a vapor up from Val di Magra,\nWhich is with turbid clouds enveloped round,\nAnd with impetuous and bitter tempest\n\nOver Campo Picen shall be the battle;\nWhen it shall suddenly rend the mist asunder,\nSo that each Bianco shall thereby be smitten.\n\nAnd this I've said that it may give thee pain.\""
+    }
+  ]
+}

@@ -1,0 +1,1119 @@
+{
+  "slug": "odyssey-bow",
+  "title": "The Bow",
+  "series": "The Odyssey, Books XXI and XXII",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "penelope": "Penelope",
+    "telemachus": "Telemachus",
+    "antinous": "Antinous",
+    "eurymachus": "Eurymachus",
+    "suitors": "The suitors",
+    "suitor": "A suitor"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-bow",
+  "blurb": "Twelve axes in a row, and a bow that no one in the house can string. Then the old beggar by the door asks for a turn.",
+  "work": "The Odyssey",
+  "order": 110,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Contest",
+      "start": "p01"
+    },
+    {
+      "title": "II. The String",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Reckoning",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R33",
+      "name": "Athena",
+      "file": "calypso-ref-athena.png"
+    },
+    {
+      "id": "R42",
+      "name": "The beggar",
+      "file": "beggar-ref-beggar.png"
+    },
+    {
+      "id": "R43",
+      "name": "Eumaeus and his dogs",
+      "file": "beggar-ref-eumaeus.png"
+    },
+    {
+      "id": "R45",
+      "name": "Telemachus",
+      "file": "beggar-ref-telemachus.png"
+    },
+    {
+      "id": "R47",
+      "name": "Penelope",
+      "file": "stranger-ref-penelope.png"
+    },
+    {
+      "id": "R48",
+      "name": "The house of Odysseus",
+      "file": "stranger-ref-house.png"
+    },
+    {
+      "id": "R49",
+      "name": "The suitors",
+      "file": "stranger-ref-suitors.png"
+    },
+    {
+      "id": "R52",
+      "name": "Eurycleia",
+      "file": "stranger-ref-eurycleia.png"
+    },
+    {
+      "id": "R53",
+      "name": "The bow and the axes",
+      "file": "bow-ref-bow.png"
+    },
+    {
+      "id": "R54",
+      "name": "Philoetius the cattleman",
+      "file": "bow-ref-philoetius.png"
+    },
+    {
+      "id": "R55",
+      "name": "Odysseus revealed",
+      "file": "bow-ref-odysseus.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "bow-p01.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R47",
+        "R53"
+      ],
+      "see": "A storeroom lined with chests and jars. Penelope stands on a low platform and reaches up with both hands to lift a great curved bow in its case down from a peg high on the wall. A quiver hangs beside it.",
+      "shot": "Tall: Penelope reaching up in the lower half, the bow on its peg in the upper middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She took down the bow with its bow case from the peg on which it hung.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "bow-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R53"
+      ],
+      "see": "Penelope sits on a chest with the great bow laid across her knees, half drawn out of its case, her head bowed over it, weeping.",
+      "shot": "Side-on, the seated figure and the bow.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She sat down with it on her knees, weeping bitterly as she took the bow out of its case.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "bow-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R47",
+        "R49",
+        "R53"
+      ],
+      "see": "The great hall. Penelope stands beside a tall column with her veil held before her face, a maid on each side of her, one carrying the bow, the other the quiver. All along the hall the suitors have stopped eating and turned to stare.",
+      "shot": "Side-on: Penelope and her two maids by the column at one side, the row of staring suitors across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "Listen to me, you suitors. I will bring out the mighty bow of Odysseus, and whomsoever of you shall string it most easily, and send his arrow through each one of twelve axes, him will I follow.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "bow-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R43",
+        "R45",
+        "R53"
+      ],
+      "see": "Down the middle of the hall twelve axes stand upright in one straight row, set in a shallow trench, each with a round hole in its blade, all the holes in a line. Telemachus stamps the earth firm round the last one. Eumaeus carries the bow forward in both arms, tears on his face.",
+      "shot": "Side-on: the long row of twelve axes across the middle, Telemachus at one end, Eumaeus with the bow at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She told Eumaeus to set the bow and the pieces of iron before the suitors, and Eumaeus wept as he took them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "bow-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R49",
+        "R53"
+      ],
+      "see": "A slim young suitor with soft hands strains to bend the great bow against his knee, his face twisted, the loose string dangling. The bow has not moved.",
+      "shot": "Side-on, the straining suitor and the unbent bow.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "suitor",
+          "text": "My friends, I cannot string it. Let another have it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "suitor",
+          "text": "This bow shall take the life and soul out of many a chief among us.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "bow-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R49",
+        "R53"
+      ],
+      "see": "A fire burns in a brazier. One suitor holds the bow over the flames to warm it; another rubs it with a lump of fat; a third, red in the face, heaves at it with all his weight and fails. Others wait their turn, less cheerful than before.",
+      "shot": "Side-on, the brazier in the middle, the suitors working at the bow round it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The suitors warmed the bow and again made trial of it, but they were none of them nearly strong enough to string it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "bow-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43",
+        "R54"
+      ],
+      "see": "Outside, by the courtyard gate. The beggar has pulled his rags aside from his thigh and points to a long pale scar above the knee. Eumaeus and a big cattleman, Philoetius, bend to look, mouths open.",
+      "shot": "Side-on, the beggar at one side showing his leg, the two herdsmen bending towards it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "It is I, Odysseus, who am here. See, here is the scar from the boar's tooth that ripped me when I was out hunting on Mount Parnassus.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "bow-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R43",
+        "R54"
+      ],
+      "see": "The two herdsmen have thrown their arms round the beggar from both sides, weeping, kissing his head and shoulders. He holds a finger to his lips and glances at the house door.",
+      "shot": "Side-on, the three figures in one tight group.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They both of them wept about Odysseus, threw their arms round him, and kissed his head and shoulders.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Cease your weeping, lest some one should come outside and see us.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "bow-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R49",
+        "R53"
+      ],
+      "see": "Eurymachus, the smooth suitor with the neat beard, sits by the brazier with the unstrung bow across his knees, shoulders slumped, staring at his own hands.",
+      "shot": "Side-on, Eurymachus seated with the bow.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurymachus",
+          "text": "What I feel most is the fact of our being so inferior to Odysseus in strength that we cannot string his bow. This will disgrace us in the eyes of those who are yet unborn.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "bow-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R49",
+        "R53"
+      ],
+      "see": "The beggar, on his stool by the door, holds out one open hand towards the bow. Antinous has jumped to his feet and points at him in fury; the other suitors shout and wave him down.",
+      "shot": "Side-on: the seated beggar with his hand out at one side, Antinous and the shouting suitors across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Give me the bow, that I may prove the power of my hands among you all.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "antinous",
+          "text": "Wretched creature, you have not so much as a grain of sense in your whole body.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "bow-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R47",
+        "R49"
+      ],
+      "see": "Penelope has stepped forward from her column, veil lowered, and speaks straight at Antinous with one hand raised. He looks away, sulky.",
+      "shot": "Side-on, Penelope standing at one side, Antinous at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "penelope",
+          "text": "This stranger is strong and well-built. Give him the bow, and let us see whether he can string it or no.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "bow-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R45",
+        "R47"
+      ],
+      "see": "Telemachus stands between his mother and the hall, one arm out, firmly pointing her towards the staircase. Penelope looks at her son in surprise, already turning to go.",
+      "shot": "Side-on, Telemachus in the middle, Penelope turning away towards the stairs.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "telemachus",
+          "text": "Mother, go within the house and busy yourself with your loom. This bow is a man's matter, and mine above all others, for it is I who am master here.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She went wondering back into the house.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "bow-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R43",
+        "R48",
+        "R52",
+        "R54"
+      ],
+      "see": "Three things at once. In the middle, Eumaeus lays the great bow in the beggar's hands. At one end of the hall, old Eurycleia pulls a pair of doors shut. At the other end, out in the courtyard, Philoetius ties the big gates together with a thick ship's rope.",
+      "shot": "Side-on: the nurse closing doors at one edge, Eumaeus and the beggar with the bow in the middle, the cattleman roping the gates at the other edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Eumaeus brought the bow on and placed it in the hands of Odysseus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Meanwhile Philoetius slipped quietly out and made fast the gates of the outer court.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "bow-p14.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R49",
+        "R53"
+      ],
+      "see": "The beggar, still seated, turns the bow slowly in his hands, holding it up to look along it, running a thumb over the horn. Two suitors behind him nudge each other and smirk.",
+      "shot": "Side-on, the beggar and the bow in front, the two smirking faces behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "suitors",
+          "text": "This is some tricky old bow-fancier. In such workmanlike style does the old vagabond handle it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "bow-p15.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R42",
+        "R53"
+      ],
+      "see": "Still sitting on his stool, without effort, the beggar bends the great bow against his foot and slips the loop of the string over its tip. His old arms are suddenly all muscle.",
+      "shot": "Tall: the bow curving the full height of the picture, the seated beggar bending it.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus strung it as easily as a skilled bard strings a new peg of his lyre.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "bow-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R49",
+        "R53"
+      ],
+      "see": "Close on the beggar's right hand plucking the taut bowstring with one finger. A swallow darts past above it. Behind, three suitors' faces have frozen, eyes wide.",
+      "shot": "Close-up on the hand and string, the swallow above, the frozen faces small behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He took it in his right hand to prove the string, and it sang sweetly under his touch like the twittering of a swallow.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The suitors were dismayed, and turned colour as they heard it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "TINNG",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "bow-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R42",
+        "R53"
+      ],
+      "see": "The shot. At one side the beggar, still seated, has just loosed. The arrow is flying dead level through the line of holes in the twelve axe blades, already past the last one.",
+      "shot": "Side-on, exactly level: the seated archer at one edge, the twelve axes in a row across the picture, the arrow coming out of the last.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When he had taken aim he let fly, and his arrow pierced every one of the handle-holes of the axes, from the first onwards till it had gone right through them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "bow-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R42",
+        "R45"
+      ],
+      "see": "The beggar looks sideways at Telemachus and lifts his eyebrows. Telemachus, beside his chair, has buckled on his sword and holds a long spear upright.",
+      "shot": "Side-on, the seated beggar and the armed young man standing beside him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Your guest has not disgraced you, Telemachus.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As he spoke he made a sign with his eyebrows, and Telemachus girded on his sword, grasped his spear, and stood armed beside his father's seat.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "bow-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R53",
+        "R55"
+      ],
+      "see": "Odysseus stands on the high stone threshold, upright at last, rags torn away from his shoulders and tied at his waist, the battered cap gone, the great bow in his hand. He tips the quiver and the arrows pour out at his feet.",
+      "shot": "Tall: Odysseus full length on the threshold, the doorway behind him, arrows scattered at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Odysseus tore off his rags, and sprang on to the broad pavement with his bow and his quiver full of arrows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "The mighty contest is at an end. I will now see whether Apollo will vouchsafe it to me to hit another mark which no man has yet hit.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "bow-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R49",
+        "R55"
+      ],
+      "see": "Antinous, leaning back in his chair, was lifting a two-handled gold cup to drink. An arrow has struck him at the neck. He is falling backwards, the cup flying from his hand, his foot kicking the table over, bread and meat sliding off.",
+      "shot": "Side-on: Odysseus with the bow at one edge, a long gap, Antinous falling at the other. Stylised like a vase painting, no blood.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He aimed a deadly arrow at Antinous, who was about to take up a two-handled gold cup to drink his wine. He had no thought of death.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "bow-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R48",
+        "R49"
+      ],
+      "see": "The suitors have leapt up, chairs falling. Every one of them is looking up at the wall, where a long row of empty pegs and the pale outlines of round shields show that the weapons that hung there are gone. Hands reach for nothing.",
+      "shot": "Side-on, the crowd of suitors below, the bare wall with its empty pegs above the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The suitors sprang in dismay from their seats and looked everywhere towards the walls, but there was neither shield nor spear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "bow-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R55"
+      ],
+      "see": "Close on Odysseus, an arrow on the string, glaring down the hall.",
+      "shot": "Close-up, profile, head, shoulders and the drawn bow.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Dogs, did you think that I should not come back from Troy? You have wasted my substance, and have wooed my wife while I was still living.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "You have feared neither God nor man, and now you shall die.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "bow-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R49",
+        "R55"
+      ],
+      "see": "Eurymachus has stepped out in front of the others with both hands spread, palms up, trying to smile. Behind him the suitors huddle. At the edge of the panel, the point of Odysseus's arrow.",
+      "shot": "Side-on, Eurymachus pleading in the middle, the arrow point entering from one edge.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "eurymachus",
+          "text": "If you are Odysseus, then what you have said is just. But Antinous, who was the head and front of the offending, lies low already. Spare the lives of your people.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I will not stay my hand till I have paid all of you in full.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "bow-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R49",
+        "R55"
+      ],
+      "see": "Eurymachus charges with a drawn sword, mouth open in a shout. Behind him suitors come on holding small tables up in front of them as shields. Odysseus, on the threshold, has already loosed: the arrow has reached Eurymachus's chest and he is doubling over.",
+      "shot": "Side-on: Odysseus at one edge, Eurymachus struck in the middle, the men behind tables at the other. Stylised, no blood.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With a loud cry he sprang towards Odysseus, but Odysseus instantly shot an arrow into his breast. He dropped his sword and fell doubled up over his table.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "bow-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R43",
+        "R45",
+        "R54",
+        "R55"
+      ],
+      "see": "Four men stand shoulder to shoulder in the doorway, each now with a round shield, a crested helmet and two spears: Odysseus, Telemachus, Eumaeus and Philoetius. Facing them across the hall, the crowd of suitors with swords and upturned tables.",
+      "shot": "Side-on: the four armed men in a row at one side, the crowd of suitors at the other, bare floor between.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Telemachus chose four shields, eight spears, and four brass helmets with horse-hair plumes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He brought them with all speed to his father.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "bow-p26.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33",
+        "R49"
+      ],
+      "see": "High on a roof beam sits Athena, holding out her aegis, the scaly cape with its fringe of snakes, spread wide like a banner. Far below, the suitors run for the far end of the hall in a mass, trampling each other, heads down like stampeding cattle.",
+      "shot": "Tall: Athena on the beam in the upper middle with the aegis spread, the fleeing crowd at the bottom.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then Athena from her seat on the rafter held up her deadly aegis, and the hearts of the suitors quailed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They fled to the other end of the court like a herd of cattle maddened by the gadfly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "bow-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R48",
+        "R55"
+      ],
+      "see": "Silence. The hall is wrecked: tables overturned, cups rolling. The suitors lie still in a long heap, drawn simply, one against another, like a catch of fish tipped out on a beach. Odysseus stands over them leaning on a spear, head bowed, breathing hard.",
+      "shot": "Side-on: the long heap of still figures across the bottom, Odysseus standing at one end. Stylised and quiet, no blood, no wounds.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He found them all lying in the dust. They were like fishes which fishermen have netted out of the sea, and thrown upon the beach.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even so were the suitors lying all huddled up one against the other.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "bow-p28.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R52",
+        "R55"
+      ],
+      "see": "Old Eurycleia has come in and thrown up both arms, her mouth open to cry out in triumph. Odysseus, weary, raises one flat hand to stop her. Behind them a thin line of smoke rises from a small bowl of fire on the floor.",
+      "shot": "Side-on, the nurse with her arms up at one side, Odysseus with his hand raised at the other, the smoking bowl between.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Old woman, rejoice in silence. It is an unholy thing to vaunt over dead men.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Bring me sulphur, which cleanses all pollution, and fetch fire also, that I may purify the cloisters.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

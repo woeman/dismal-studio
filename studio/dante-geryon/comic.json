@@ -1,0 +1,430 @@
+{
+  "slug": "dante-geryon",
+  "title": "Geryon",
+  "series": "Inferno, Canto XVII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "paduan": "The Paduan"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-geryon",
+  "blurb": "The thing that rises from the abyss has an honest man's face and a scorpion's tail. While Virgil bargains with it, Dante goes alone among the moneylenders, and then he must climb onto the monster's back for the drop into the dark.",
+  "work": "Inferno",
+  "order": 17,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XVII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante17-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the cliff edge Virgil points down as a monstrous shape heaves itself out of the dark and onto the stone rim; Dante stares, frozen.",
+      "shot": "Wide shot.",
+      "light": "Red glow from the abyss.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Behold the monster with the pointed tail, who cleaves the hills, and breaketh walls and weapons, behold him who infecteth all the world.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"Behold the monster with the pointed tail,\nWho cleaves the hills, and breaketh walls and weapons,\nBehold him who infecteth all the world.\"\n\nThus unto me my Guide began to say,\nAnd beckoned him that he should come to shore,\nNear to the confine of the trodden marble;"
+    },
+    {
+      "id": "p02",
+      "file": "dante17-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Geryon rests his head and chest on the rim: the kindly face of an honest bearded man on a long serpent body patterned with knots and shields, two hairy paws gripping the stone.",
+      "shot": "Close on Geryon.",
+      "light": "Glinting firelight on his scales.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The face was as the face of a just man, / Its semblance outwardly was so benign, / And of a serpent all the trunk beside.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And that uncleanly image of deceit\nCame up and thrust ashore its head and bust,\nBut on the border did not drag its tail.\n\nThe face was as the face of a just man,\nIts semblance outwardly was so benign,\nAnd of a serpent all the trunk beside.\n\nTwo paws it had, hairy unto the armpits;\nThe back, and breast, and both the sides it had\nDepicted o'er with nooses and with shields.\n\nWith colors more, groundwork or broidery\nNever in cloth did Tartars make nor Turks,\nNor were such tissues by Arachne laid."
+    },
+    {
+      "id": "p03",
+      "file": "dante17-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Behind the monster, out over the void, its long tail twists upward, ending in a forked scorpion sting.",
+      "shot": "Low angle up at the tail.",
+      "light": "Dark void, red rim light.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His tail was wholly quivering in the void, / Contorting upwards the envenomed fork, / That in the guise of scorpion armed its point.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As sometimes wherries lie upon the shore,\nThat part are in the water, part on land;\nAnd as among the guzzling Germans there,\n\nThe beaver plants himself to wage his war;\nSo that vile monster lay upon the border,\nWhich is of stone, and shutteth in the sand\n\nHis tail was wholly quivering in the void,\nContorting upwards the envenomed fork,\nThat in the guise of scorpion armed its point."
+    },
+    {
+      "id": "p04",
+      "file": "dante17-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Beside the monster Virgil sends Dante off alone towards a row of hunched figures sitting at the edge of the burning sand.",
+      "shot": "Two shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A little farther off upon the sand / A people sitting near the hollow place.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now go and see what their condition is. There let thy conversation be concise; till thou returnest I will speak with him, that he concede to us his stalwart shoulders.",
+          "box": {
+            "x": 52,
+            "y": 46,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 48,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The Guide said: \"Now perforce must turn aside\nOur way a little, even to that beast\nMalevolent, that yonder coucheth him.\"\n\nWe therefore on the right-hand side descended,\nAnd made ten steps upon the outer verge,\nCompletely to avoid the sand and flame;\n\nAnd after we are come to him, I see\nA little farther off upon the sand\nA people sitting near the hollow place.\n\nThen said to me the Master: \"So that full\nExperience of this round thou bear away,\nNow go and see what their condition is.\n\nThere let thy conversation be concise;\nTill thou returnest I will speak with him,\nThat he concede to us his stalwart shoulders.\""
+    },
+    {
+      "id": "p05",
+      "file": "dante17-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante walks alone among weeping souls in grey rags who crouch on the hot sand, swatting at falling fire with their hands like dogs pestered by flies.",
+      "shot": "Wide shot.",
+      "light": "Fire flakes and heat haze.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Out of their eyes was gushing forth their woe; / This way, that way, they helped them with their hands / Now from the flames and now from the hot soil.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thus farther still upon the outermost\nHead of that seventh circle all alone\nI went, where sat the melancholy folk.\n\nOut of their eyes was gushing forth their woe;\nThis way, that way, they helped them with their hands\nNow from the flames and now from the hot soil.\n\nNot otherwise in summer do the dogs,\nNow with the foot, now with the muzzle, when\nBy fleas, or flies, or gadflies, they are bitten."
+    },
+    {
+      "id": "p06",
+      "file": "dante17-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From each soul's neck hangs a coloured money pouch with a coat of arms, a blue lion on yellow, a white goose on red, and their eyes are fixed on them.",
+      "shot": "Close on the pouches.",
+      "light": "Firelight glinting on embroidery.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "That from the neck of each there hung a pouch, / Which certain color had, and certain blazon; / And thereupon it seems their eyes are feeding.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When I had turned mine eyes upon the faces\nOf some, on whom the dolorous fire is falling,\nNot one of them I knew; but I perceived\n\nThat from the neck of each there hung a pouch,\nWhich certain color had, and certain blazon;\nAnd thereupon it seems their eyes are feeding.\n\nAnd as I gazing round me come among them,\nUpon a yellow pouch I azure saw\nThat had the face and posture of a lion.\n\nProceeding then the current of my sight,\nAnother of them saw I, red as blood,\nDisplay a goose more white than butter is."
+    },
+    {
+      "id": "p07",
+      "file": "dante17-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A sour moneylender with a blue pregnant sow on his white pouch glares up at Dante and sticks out his tongue like an ox licking its nose.",
+      "shot": "Medium shot.",
+      "light": "Firelight from above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "paduan",
+          "text": "What dost thou in this moat? Now get thee gone; and since thou 'rt still alive, know that a neighbor of mine, Vitaliano, will have his seat here on my left-hand side.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then twisted he his mouth, and forth he thrust / His tongue, like to an ox that licks its nose.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And one, who with an azure sow and gravid\nEmblazoned had his little pouch of white,\nSaid unto me: \"What dost thou in this moat?\n\nNow get thee gone; and since thou 'rt still alive,\nKnow that a neighbor of mine, Vitaliano,\nWill have his seat here on my left-hand side.\n\nA Paduan am I with these Florentines;\nFull many a time they thunder in mine ears,\nExclaiming, 'Come the sovereign cavalier,\n\nHe who shall bring the satchel with three goats' \";\nThen twisted he his mouth, and forth he thrust\nHis tongue, like to an ox that licks its nose."
+    },
+    {
+      "id": "p08",
+      "file": "dante17-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante comes back to find Virgil already seated on the monster's back at the cliff edge, beckoning him to climb on in front.",
+      "shot": "Wide shot.",
+      "light": "Red glow from the abyss.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I found my Guide, who had already mounted / Upon the back of that wild animal,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now be both strong and bold. Now we descend by stairways such as these; mount thou in front, for I will be midway, so that the tail may have no power to harm thee.",
+          "box": {
+            "x": 52,
+            "y": 46,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And fearing lest my longer stay might vex\nHim who had warned me not to tarry long,\nBackward I turned me from those weary souls.\n\nI found my Guide, who had already mounted\nUpon the back of that wild animal,\nAnd said to me: \"Now be both strong and bold.\n\nNow we descend by stairways such as these;\nMount thou in front, for I will be midway,\nSo that the tail may have no power to harm thee.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante17-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, pale and shaking like a man with fever, sits astride the monster's huge shoulders; Virgil behind him wraps him tight in his arms.",
+      "shot": "Medium shot.",
+      "light": "Red underlight from the abyss.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I seated me upon those monstrous shoulders; / I wished to say, and yet the voice came not / As I believed, 'Take heed that thou embrace me.'",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Such as he is who has so near the ague\nOf quartan that his nails are blue already,\nAnd trembles all, but looking at the shade;\n\nEven such became I at those proffered words;\nBut shame in me his menaces produced,\nWhich maketh servant strong before good master.\n\nI seated me upon those monstrous shoulders;\nI wished to say, and yet the voice came not\nAs I believed, \"Take heed that thou embrace me.\"\n\nBut he, who other times had rescued me\nIn other peril, soon as I had mounted,\nWithin his arms encircled and sustained me,"
+    },
+    {
+      "id": "p10",
+      "file": "dante17-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Geryon backs off the ledge like a boat leaving shore and swings out into the void, tail stretched behind like an eel, paws paddling the air.",
+      "shot": "Wide shot.",
+      "light": "Black void, red glow below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now, Geryon, bestir thyself; the circles large, and the descent be little; think of the novel burden which thou hast.",
+          "box": {
+            "x": 52,
+            "y": 46,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 54,
+            "y": 56
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And that extended like an eel he moved, / And with his paws drew to himself the air.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And said: \"Now, Geryon, bestir thyself;\nThe circles large, and the descent be little;\nThink of the novel burden which thou hast.\"\n\nEven as the little vessel shoves from shore,\nBackward, still backward, so he thence withdrew;\nAnd when he wholly felt himself afloat,\n\nThere where his breast had been he turned his tail,\nAnd that extended like an eel he moved,\nAnd with his paws drew to himself the air."
+    },
+    {
+      "id": "p11",
+      "file": "dante17-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Far out in the dark, the monster spirals slowly down with the two poets clinging on its back; far below, fires flicker and smoke rises.",
+      "shot": "Very wide shot.",
+      "light": "Total dark, pinpoints of fire below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Onward he goeth, swimming slowly, slowly; / Wheels and descends, but I perceive it only / By wind upon my face and from below.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "A greater fear I do not think there was\nWhat time abandoned Phaeton the reins,\nWhereby the heavens, as still appears, were scorched;\n\nNor when the wretched Icarus his flanks\nFelt stripped of feathers by the melting wax,\nHis father crying, \"An ill way thou takest!\"\n\nThan was my own, when I perceived myself\nOn all sides in the air, and saw extinguished\nThe sight of everything but of the monster.\n\nOnward he goeth, swimming slowly, slowly;\nWheels and descends, but I perceive it only\nBy wind upon my face and from below."
+    },
+    {
+      "id": "p12",
+      "file": "dante17-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Geryon sets the poets down at the foot of a jagged rock wall and shoots away back up into the dark like an arrow.",
+      "shot": "Wide shot.",
+      "light": "Firelight from the pits below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even thus did Geryon place us on the bottom, / Close to the bases of the rough-hewn rock, / And being disencumbered of our persons, / He sped away as arrow from the string.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As falcon who has long been on the wing,\nWho, without seeing either lure or bird,\nMaketh the falconer say, \"Ah me, thou stoopest,\"\n\nDescendeth weary, whence he started swiftly,\nThorough a hundred circles, and alights\nFar from his master, sullen and disdainful;\n\nEven thus did Geryon place us on the bottom,\nClose to the bases of the rough-hewn rock,\nAnd being disencumbered of our persons,\n\nHe sped away as arrow from the string."
+    }
+  ]
+}

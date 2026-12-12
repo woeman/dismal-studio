@@ -1,0 +1,525 @@
+{
+  "slug": "dante-simoniacs",
+  "title": "Feet of Fire",
+  "series": "Inferno, Canto XIX",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "nicholas": "Pope Nicholas III"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-simoniacs",
+  "blurb": "In the third ditch the rock is pierced with round holes, and from each one a sinner's legs stick up, the soles of the feet on fire. These are the churchmen who sold holy things for gold. Virgil carries Dante down to the one who kicks the hardest, and a voice from the hole mistakes him for someone else.",
+  "work": "Inferno",
+  "order": 19,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XIX",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante19-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stands on the crown of a stone arch over the third ditch, one arm flung out in denunciation, his red-brown gown whipping; Virgil stands beside him, grave.",
+      "shot": "Low angle up at Dante.",
+      "light": "Ember glow from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "O Simon Magus, O forlorn disciples, / Ye who the things of God, which ought to be / The brides of holiness, rapaciously / For silver and for gold do prostitute,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "O Simon Magus, O forlorn disciples,\nYe who the things of God, which ought to be\nThe brides of holiness, rapaciously\n\nFor silver and for gold do prostitute,\nNow it behoves for you the trumpet sound,\nBecause in this third Bolgia ye abide."
+    },
+    {
+      "id": "p02",
+      "file": "dante19-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Looking down from the arch: the floor and walls of the ditch are livid grey stone pocked all over with identical round holes, like rows of baptismal fonts.",
+      "shot": "High angle, looking down.",
+      "light": "Cold livid light, embers in the holes.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw upon the sides and on the bottom / The livid stone with perforations filled, / All of one size, and everyone was round.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Than those that in my beautiful Saint John / Are fashioned for the place of the baptizers,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Wisdom supreme, O how great art thou showest\nIn heaven, in earth, and in the evil world,\nAnd with what justice doth thy power distribute!\n\nI saw upon the sides and on the bottom\nThe livid stone with perforations filled,\nAll of one size, and everyone was round.\n\nTo me less ample seemed they not, nor greater\nThan those that in my beautiful Saint John\nAre fashioned for the place of the baptizers,\n\nAnd one of which, not many years ago,\nI broke for someone, who was drowning in it;\nBe this a seal all men to undeceive."
+    },
+    {
+      "id": "p03",
+      "file": "dante19-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From every hole a pair of legs sticks up to the calf, the rest of the sinner hidden head-down in the rock; thin flames run along the soles of the kicking feet.",
+      "shot": "Medium shot along the rows of holes.",
+      "light": "Flickering oily flame on the soles.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Out of the mouth of each one there protruded / The feet of a transgressor, and the legs / Up to the calf, the rest within remained.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In all of them the soles were both on fire;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Out of the mouth of each one there protruded\nThe feet of a transgressor, and the legs\nUp to the calf, the rest within remained.\n\nIn all of them the soles were both on fire;\nWherefore the joints so violently quivered,\nThey would have snapped asunder withes and bands.\n\nEven as the flame of unctuous things is wont\nTo move upon the outer surface only,\nSo likewise was it there from heel to point."
+    },
+    {
+      "id": "p04",
+      "file": "dante19-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante points down at one pair of legs writhing harder than the rest, licked by a redder flame; Virgil turns to him, offering to carry him down.",
+      "shot": "Medium shot on the arch.",
+      "light": "Ember glow, a red flare below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Master, who is that one who writhes himself, more than his other comrades quivering, and whom a redder flame is sucking?",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 46,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "If thou wilt have me bear thee down there along that bank which lowest lies, from him thou'lt know his errors and himself.",
+          "box": {
+            "x": 54,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 42
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"Master, who is that one who writhes himself,\nMore than his other comrades quivering,\"\nI said, \"and whom a redder flame is sucking?\"\n\nAnd he to me: \"If thou wilt have me bear thee\nDown there along that bank which lowest lies,\nFrom him thou 'lt know his errors and himself.\"\n\nAnd I: \"What pleases thee, to me is pleasing;\nThou art my Lord, and knowest that I depart not\nFrom thy desire, and knowest what is not spoken.\""
+    },
+    {
+      "id": "p05",
+      "file": "dante19-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the bottom of the ditch Virgil sets Dante down beside the burning hole; Dante bends low over the upturned feet like a priest leaning in to hear a confession.",
+      "shot": "Medium shot.",
+      "light": "Red flame from the soles.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And the good Master yet from off his haunch / Deposed me not, till to the hole he brought me / Of him who so lamented with his shanks.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Whoe'er thou art, that standest upside down, O doleful soul, implanted like a stake, if thou canst, speak out.",
+          "box": {
+            "x": 54,
+            "y": 40,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Straightway upon the fourth dike we arrived;\nWe turned, and on the left-hand side descended\nDown to the bottom full of holes and narrow.\n\nAnd the good Master yet from off his haunch\nDeposed me not, till to the hole he brought me\nOf him who so lamented with his shanks.\n\n\"Whoe'er thou art, that standest upside down,\nO doleful soul, implanted like a stake,\"\nTo say began I, \"if thou canst, speak out.\"\n\nI stood even as the friar who is confessing\nThe false assassin, who, when he is fixed,\nRecalls him, so that death may be delayed."
+    },
+    {
+      "id": "p06",
+      "file": "dante19-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A voice booms up out of the hole and the burning feet jerk in surprise; Dante recoils, startled.",
+      "shot": "Low angle across the hole.",
+      "light": "Red flame from the soles.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nicholas",
+          "text": "Dost thou stand there already, dost thou stand there already, Boniface? By many years the record lied to me.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 72
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nicholas",
+          "text": "Art thou so early satiate with that wealth, for which thou didst not fear to take by fraud the beautiful Lady?",
+          "box": {
+            "x": 52,
+            "y": 22,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 30,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 72
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And he cried out: \"Dost thou stand there already,\nDost thou stand there already, Boniface?\nBy many years the record lied to me.\n\nArt thou so early satiate with that wealth,\nFor which thou didst not fear to take by fraud\nThe beautiful Lady, and then work her woe?\""
+    },
+    {
+      "id": "p07",
+      "file": "dante19-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stands baffled, hands half raised, mouth open; Virgil leans to his ear and murmurs.",
+      "shot": "Close on the poets.",
+      "light": "Red flame from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Such I became, as people are who stand, / Not comprehending what is answered them, / As if bemocked, and know not how to answer.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Say to him straightway, I am not he, I am not he thou thinkest.",
+          "box": {
+            "x": 56,
+            "y": 42,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 64,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Such I became, as people are who stand,\nNot comprehending what is answered them,\nAs if bemocked, and know not how to answer.\n\nThen said Virgilius: \"Say to him straightway,\nI am not he, I am not he thou thinkest.\"\nAnd I replied as was imposed on me."
+    },
+    {
+      "id": "p08",
+      "file": "dante19-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The feet twist in anguish; above the hole, in the smoke, a vision of the man in life: a pope in a great mantle and tiara, a she-bear at his side, pushing gold into the paws of her cubs.",
+      "shot": "Wide shot.",
+      "light": "Red flame and a golden glow in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whereat the spirit writhed with both his feet,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nicholas",
+          "text": "Know that I vested was with the great mantle; and truly was I son of the She-bear, so eager to advance the cubs, that wealth above, and here myself, I pocketed.",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 78
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Whereat the spirit writhed with both his feet,\nThen, sighing, with a voice of lamentation\nSaid to me: \"Then what wantest thou of me?\n\nIf who I am thou carest so much to know,\nThat thou on that account hast crossed the bank,\nKnow that I vested was with the great mantle;\n\nAnd truly was I son of the She-bear,\nSo eager to advance the cubs, that wealth\nAbove, and here myself, I pocketed.\n\nBeneath my head the others are dragged down\nWho have preceded me in simony,\nFlattened along the fissure of the rock."
+    },
+    {
+      "id": "p09",
+      "file": "dante19-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A cut-away of the rock beneath the hole: dark shapes of earlier popes pressed flat in a deep fissure; in the smoke above, a shadowy figure in a mitre approaches from the west.",
+      "shot": "Wide cut-away shot.",
+      "light": "Deep red glow in the rock.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nicholas",
+          "text": "For after him shall come of fouler deed from tow'rds the west a Pastor without law, such as befits to cover him and me.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Below there I shall likewise fall, whenever\nThat one shall come who I believed thou wast,\nWhat time the sudden question I proposed.\n\nBut longer I my feet already toast,\nAnd here have been in this way upside down,\nThan he will planted stay with reddened feet;\n\nFor after him shall come of fouler deed\nFrom tow'rds the west a Pastor without law,\nSuch as befits to cover him and me.\n\nNew Jason will he be, of whom we read\nIn Maccabees; and as his king was pliant,\nSo he who governs France shall be to this one.\""
+    },
+    {
+      "id": "p10",
+      "file": "dante19-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante straightens and speaks down into the hole with fierce dignity; behind him in the smoke, a vision of Christ calling a fisherman, who leaves his nets.",
+      "shot": "Medium shot.",
+      "light": "Red flame, a soft clear light in the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "I pray thee tell me now how great a treasure our Lord demanded of Saint Peter first, before he put the keys into his keeping? Truly he nothing asked but 'Follow me.'",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I do not know if I were here too bold,\nThat him I answered only in this metre:\n\"I pray thee tell me now how great a treasure\n\nOur Lord demanded of Saint Peter first,\nBefore he put the keys into his keeping?\nTruly he nothing asked but 'Follow me.'\n\nNor Peter nor the rest asked of Matthias\nSilver or gold, when he by lot was chosen\nUnto the place the guilty soul had lost.\n\nTherefore stay here, for thou art justly punished,\nAnd keep safe guard o'er the ill-gotten money,\nWhich caused thee to be valiant against Charles."
+    },
+    {
+      "id": "p11",
+      "file": "dante19-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante thunders down at the hole, finger pointed; the burning feet kick violently; in the smoke, a ghostly golden idol with a hundred worshippers.",
+      "shot": "Low angle up at Dante.",
+      "light": "Red flame flaring.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Ye have made yourselves a god of gold and silver; and from the idolater how differ ye, save that he one, and ye a hundred worship?",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 44
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And while I sang to him such notes as these, / Either that anger or that conscience stung him, / He struggled violently with both his feet.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Ye have made yourselves a god of gold and silver;\nAnd from the idolater how differ ye,\nSave that he one, and ye a hundred worship?\n\nAh, Constantine! of how much ill was mother,\nNot thy conversion, but that marriage-dower\nWhich the first wealthy Father took from thee!\"\n\nAnd while I sang to him such notes as these,\nEither that anger or that conscience stung him,\nHe struggled violently with both his feet."
+    },
+    {
+      "id": "p12",
+      "file": "dante19-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil, clasping Dante to his breast, has climbed to the top of the next arch and gently sets him down on the steep jagged crag; below them a new valley opens in the dark.",
+      "shot": "Wide shot.",
+      "light": "Ember glow, darkness beyond.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Therefore with both his arms he took me up, / And when he had me all upon his breast, / Remounted by the way where he descended.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There tenderly he laid his burden down, / Tenderly on the crag uneven and steep, / That would have been hard passage for the goats: / Thence was unveiled to me another valley.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I think in sooth that it my Leader pleased,\nWith such contented lip he listened ever\nUnto the sound of the true words expressed.\n\nTherefore with both his arms he took me up,\nAnd when he had me all upon his breast,\nRemounted by the way where he descended.\n\nNor did he tire to have me clasped to him;\nBut bore me to the summit of the arch\nWhich from the fourth dike to the fifth is passage.\n\nThere tenderly he laid his burden down,\nTenderly on the crag uneven and steep,\nThat would have been hard passage for the goats:\n\nThence was unveiled to me another valley."
+    }
+  ]
+}
