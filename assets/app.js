@@ -624,6 +624,28 @@
     }
     /* Lift a part of the picture onto its own canvas, over a patch in the background colour.
        On dark vase painting, dark pixels become see-through, so only the drawn figure moves. */
+    /* The region's mask as 0..1 values, blurred by r pixels (two passes of a box blur) */
+    function softEdge(md, w, h, r) {
+      let a = new Float32Array(w * h);
+      for (let i = 0; i < a.length; i++) a[i] = md[i * 4 + 3] / 255;
+      if (r < 1) return a;
+      const pass = (src, horiz) => {
+        const out = new Float32Array(src.length), n = horiz ? w : h, m = horiz ? h : w;
+        for (let j = 0; j < m; j++) {
+          const at = (k) => (horiz ? j * w + k : k * w + j);
+          let sum = 0;
+          const v = (k) => (k < 0 || k >= n ? 0 : src[at(k)]);
+          for (let k = -r; k <= r; k++) sum += v(k);
+          for (let k = 0; k < n; k++) {
+            out[at(k)] = sum / (2 * r + 1);
+            sum += v(k + r + 1) - v(k - r);
+          }
+        }
+        return out;
+      };
+      for (let t = 0; t < 2; t++) a = pass(pass(a, true), false);
+      return a;
+    }
     async function wake(fig, p) {
       if (!p || fig.dataset.fxReady || !Array.isArray(p.fx)) return;
       const lifts = $$(".fx-lift", fig);
@@ -637,8 +659,13 @@
       lifts.forEach((el) => {
         const L = p.fx[+el.dataset.fx]; if (!L) return;
         const pts = ptsOf(L), b = bbox(pts);
-        const sx = Math.round(b.x / 100 * W), sy = Math.round(b.y / 100 * H);
-        const sw = Math.max(1, Math.round(b.w / 100 * W)), sh = Math.max(1, Math.round(b.h / 100 * H));
+        const bx = Math.round(b.x / 100 * W), by = Math.round(b.y / 100 * H);
+        const bw = Math.max(1, Math.round(b.w / 100 * W)), bh = Math.max(1, Math.round(b.h / 100 * H));
+        /* Room round the region for its soft edge, kept inside the picture */
+        const r = Math.round(num(L.soft, .9) / 100 * W), pad = r * 2;
+        const sx = Math.max(0, bx - pad), sy = Math.max(0, by - pad);
+        const sw = Math.min(W, bx + bw + pad) - sx, sh = Math.min(H, by + bh + pad) - sy;
+        const place = `inset:auto;left:${(sx - bx) / bw * 100}%;top:${(sy - by) / bh * 100}%;width:${sw / bw * 100}%;height:${sh / bh * 100}%`;
         try {
           const path = (ctx) => { ctx.beginPath(); pts.forEach(([x, y], k) => ctx[k ? "lineTo" : "moveTo"](x / 100 * W - sx, y / 100 * H - sy)); ctx.closePath(); };
           const sprite = document.createElement("canvas"); sprite.width = sw; sprite.height = sh; sprite.className = "fx-sprite";
@@ -647,22 +674,28 @@
           const px = sc.getImageData(0, 0, sw, sh), d = px.data;
           const mk = document.createElement("canvas"); mk.width = sw; mk.height = sh;
           const mc = mk.getContext("2d", { willReadFrequently: true }); mc.fillStyle = "#fff"; path(mc); mc.fill();
-          const md = mc.getImageData(0, 0, sw, sh).data;
+          /* Soften the cut-out's edge, so a ship's oars fade into the moving water instead of ending in a hard line */
+          const ma = softEdge(mc.getImageData(0, 0, sw, sh).data, sw, sh, r);
           let br = 0, bg = 0, bb = 0, cnt = 0;
           const lo = num(L.lo, 34), hi = num(L.hi, 80), keep = L.keep === "all";
-          for (let q = 0; q < d.length; q += 4) {
+          for (let q = 0, i = 0; q < d.length; q += 4, i++) {
             const lum = Math.max(d[q], d[q + 1], d[q + 2]);
-            if (md[q + 3] > 200 && lum < lo * .7) { br += d[q]; bg += d[q + 1]; bb += d[q + 2]; cnt++; }
+            if (ma[i] > .8 && lum < lo * .7) { br += d[q]; bg += d[q + 1]; bb += d[q + 2]; cnt++; }
             const a = keep ? 1 : clamp((lum - lo) / (hi - lo), 0, 1);
-            d[q + 3] = Math.round(a * md[q + 3]);
+            d[q + 3] = Math.round(a * ma[i] * 255);
           }
           sc.putImageData(px, 0, 0);
           const patch = document.createElement("canvas"); patch.width = sw; patch.height = sh; patch.className = "fx-patch";
           if (L.patch !== "none") {
+            const soft = mc.createImageData(sw, sh), sd = soft.data;
+            for (let i = 0; i < ma.length; i++) { sd[i * 4] = sd[i * 4 + 1] = sd[i * 4 + 2] = 255; sd[i * 4 + 3] = Math.round(ma[i] * 255); }
+            mc.putImageData(soft, 0, 0);
             const pc = patch.getContext("2d");
             pc.fillStyle = L.patch || (cnt ? `rgb(${Math.round(br / cnt)},${Math.round(bg / cnt)},${Math.round(bb / cnt)})` : "#000");
-            path(pc); pc.fill();
+            pc.fillRect(0, 0, sw, sh);
+            pc.globalCompositeOperation = "destination-in"; pc.drawImage(mk, 0, 0);
           }
+          sprite.style.cssText = patch.style.cssText = place;
           el.prepend(patch);
           el.querySelector(".fx-mv").append(sprite);
           el.classList.add("ready");
