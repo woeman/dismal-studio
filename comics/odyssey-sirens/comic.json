@@ -13,6 +13,7 @@
     "narrator": "Odysseus, telling the tale"
   },
   "formatVersion": 1,
+  "livingPanels": true,
   "artFolder": "source-art/odyssey-sirens",
   "blurb": "Circe warns Odysseus of the Sirens, whose song draws sailors to their deaths. He stops his crew's ears with wax and has himself lashed to the mast, so that he alone can hear them sing.",
   "work": "The Odyssey",
@@ -137,7 +138,12 @@
           "1600": "panels/p02-1600.webp"
         }
       },
-      "passage": "\"I had hardly finished telling everything to the men before we reached the island of the two Sirens, for the wind had been very favourable. Then all of a sudden it fell dead calm; there was not a breath of wind nor a ripple upon the water, so the men furled the sails and stowed them; then taking to their oars they whitened the water with the foam they raised in rowing. Meanwhile I took a large wheel of wax and cut it up small with my sword."
+      "passage": "\"I had hardly finished telling everything to the men before we reached the island of the two Sirens, for the wind had been very favourable. Then all of a sudden it fell dead calm; there was not a breath of wind nor a ripple upon the water, so the men furled the sails and stowed them; then taking to their oars they whitened the water with the foam they raised in rowing. Meanwhile I took a large wheel of wax and cut it up small with my sword.",
+      "fx": [
+        {"kind": "rock", "poly": [[15, 50], [30, 14], [82, 14], [96, 52], [92, 62], [18, 62]], "pivot": [52, 62], "deg": 0.8, "speed": 0.6},
+        {"kind": "rock", "poly": [[15, 64], [92, 64], [96, 74], [82, 100], [30, 100], [15, 76]], "pivot": [52, 63], "deg": -0.8, "speed": 0.6},
+        {"kind": "water", "poly": [[-4, 58], [104, 58], [104, 66], [-4, 66]], "amp": 0.5, "speed": 0.6}
+      ]
     },
     {
       "id": "p03",
@@ -307,7 +313,10 @@
           "1600": "panels/p07-1600.webp"
         }
       },
-      "passage": "\"'Come here,' they sang, 'renowned Odysseus, honour to the Achaean name, and listen to our two voices. No one ever sailed past us without staying to hear the enchanting sweetness of our song—and he who listens will go on his way not only charmed, but wiser, for we know all the ills that the gods laid upon the Argives and Trojans before Troy, and can tell you everything that is going to happen over the whole world.'"
+      "passage": "\"'Come here,' they sang, 'renowned Odysseus, honour to the Achaean name, and listen to our two voices. No one ever sailed past us without staying to hear the enchanting sweetness of our song—and he who listens will go on his way not only charmed, but wiser, for we know all the ills that the gods laid upon the Argives and Trojans before Troy, and can tell you everything that is going to happen over the whole world.'",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 88], [104, 88], [104, 104], [-4, 104]]}
+      ]
     },
     {
       "id": "p08",
@@ -391,7 +400,10 @@
           "800": "panels/p10-800.webp",
           "1600": "panels/p10-1600.webp"
         }
-      }
+      },
+      "fx": [
+        {"kind": "water", "poly": [[-4, 79], [104, 79], [104, 104], [-4, 104]]}
+      ]
     },
     {
       "id": "p11",
@@ -423,7 +435,11 @@
           "1600": "panels/p11-1600.webp"
         }
       },
-      "passage": "till we had got out of hearing of the Sirens' voices."
+      "passage": "till we had got out of hearing of the Sirens' voices.",
+      "fx": [
+        {"kind": "water", "poly": [[-4, 30], [104, 30], [104, 104], [-4, 104]], "amp": 0.8, "speed": 0.8},
+        {"kind": "rock", "poly": [[50, 74], [60, 62], [82, 60], [96, 78], [92, 87], [52, 87]], "pivot": [72, 86], "deg": 1.5}
+      ]
     },
     {
       "id": "p12",

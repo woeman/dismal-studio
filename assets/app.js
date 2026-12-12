@@ -515,8 +515,8 @@
           <div class="preview words"><div class="caption">The words in every caption and bubble change size.</div><div class="bubble">Like this!</div></div>
         </div>
         <div class="setting"><div class="switch-row"><span class="label" id="fade-l" style="margin:0">Words fade in as each panel arrives</span><button type="button" class="switch" role="switch" data-toggle="fade" aria-labelledby="fade-l" aria-checked="${settings.fade}"></button></div></div>
-        <div class="setting"><div class="switch-row"><span class="label" id="mo-l" style="margin:0">Moving backgrounds</span><button type="button" class="switch" role="switch" data-toggle="motion" aria-labelledby="mo-l" aria-checked="${settings.motion}"></button></div>
-          <span class="hint">Embers, fog and rain either side of the page. Your device's reduce-motion setting always switches these off.</span></div>
+        <div class="setting"><div class="switch-row"><span class="label" id="mo-l" style="margin:0">Moving pictures</span><button type="button" class="switch" role="switch" data-toggle="motion" aria-labelledby="mo-l" aria-checked="${settings.motion}"></button></div>
+          <span class="hint">Embers, fog and rain either side of the page, and fire, water and sound words that move in the panels. Your device's reduce-motion setting always switches these off.</span></div>
       </section>`;
   }
 
@@ -561,6 +561,117 @@
   }
   addEventListener("keydown", (e) => { if (e.key === "Escape") closePanels(); });
 
+  /* ---------- Living panels: fire, water, smoke and things that move ----------
+     A panel's "fx" list in comic.json names parts of its picture and how they move.
+     The artwork files are never changed: each effect is a masked copy of the panel's own picture,
+     or a part of it lifted out onto a canvas over a patch of the background colour.
+     Everything stops with "Moving pictures" off or the device's reduce-motion setting,
+     and pauses while the panel is off screen. Points are percentages of the picture. */
+  const FX = (() => {
+    const LIFT = ["rock", "sway", "shake", "gesture", "ghost", "vision", "emerge", "smoke", "lines", "storm", "drift", "waver", "bob", "flash"];
+    const CLONE = ["water", "whirl", "fire", "churn", "tilt"];
+    const num = (v, d) => (v == null || isNaN(+v) ? d : +v);
+    const ptsOf = (L) => {
+      if (L.poly) return L.poly;
+      if (L.box) { const [x, y, w, h] = L.box; return [[x, y], [x + w, y], [x + w, y + h], [x, y + h]]; }
+      if (L.at && L.r) {
+        const [cx, cy] = L.at, out = [];
+        for (let k = 0; k < 28; k++) { const a = k / 28 * Math.PI * 2; out.push([+(cx + Math.cos(a) * L.r).toFixed(2), +(cy + Math.sin(a) * L.r * num(L.ry, 1)).toFixed(2)]); }
+        return out;
+      }
+      return [[0, 0], [100, 0], [100, 100], [0, 100]];
+    };
+    const bbox = (pts) => {
+      const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+      const x = Math.max(0, Math.min(...xs)), y = Math.max(0, Math.min(...ys));
+      return { x, y, w: Math.min(100, Math.max(...xs)) - x, h: Math.min(100, Math.max(...ys)) - y };
+    };
+    /* A soft-edged mask in the shape of the region, drawn as a small SVG */
+    function maskURL(pts, feather) {
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><filter id='b' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='${num(feather, 1.2)}'/></filter><polygon fill='white' filter='url(%23b)' points='${pts.map((p) => p.join(",")).join(" ")}'/></svg>`;
+      return `url("data:image/svg+xml,${svg.replace(/"/g, "'").replace(/</g, "%3C").replace(/>/g, "%3E")}")`;
+    }
+    function cloneImg(c, p) {
+      const files = Object.entries(p.art.files).map(([w, src]) => [+w, `comics/${esc(c.slug)}/${esc(src)}`]).sort((a, b) => a[0] - b[0]);
+      return `<img src="${files[0][1]}" srcset="${files.map(([w, s]) => `${s} ${w}w`).join(", ")}" sizes="(min-width: 800px) 760px, 100vw" alt="" decoding="async">`;
+    }
+    function html(c, p) {
+      if (!Array.isArray(p.fx) || !p.fx.length || !(p.art && p.art.files)) return "";
+      return p.fx.map((L, i) => {
+        const k = String(L.kind || "");
+        const pts = ptsOf(L), b = bbox(pts);
+        const vars = `--a:${num(L.amp, 1)};--s:${num(L.speed, 1)};--d:${num(L.delay, 0)}s;--ry:${num(L.ry, 1)};--deg:${num(L.deg, 2)}deg;`;
+        if (CLONE.includes(k)) {
+          const o = L.origin || L.at || (k === "fire" ? [b.x + b.w / 2, b.y + b.h] : [b.x + b.w / 2, b.y + b.h / 2]);
+          const m = maskURL(pts, L.feather);
+          let extra = "";
+          if (k === "fire") extra = `<i class="glow" style="left:${o[0]}%;top:${b.y + b.h * .6}%;width:${Math.max(b.w, b.h * .7) * 2}%"></i>` +
+            [0, 1, 2, 3].map((e) => `<i class="ember" style="left:${(b.x + b.w * (.28 + e * .15)).toFixed(2)}%;top:${(b.y + b.h * .45).toFixed(2)}%;--e:${e}"></i>`).join("");
+          return `<div class="fx fx-clone fx-${k}" aria-hidden="true" style="${vars}--ox:${o[0]}%;--oy:${o[1]}%"><div class="fx-m" style="-webkit-mask-image:${m};mask-image:${m}"><div class="fx-x">${cloneImg(c, p)}</div></div>${extra}</div>`;
+        }
+        if (LIFT.includes(k)) {
+          const pv = L.pivot || [b.x + b.w / 2, b.y + b.h];
+          const ox = b.w ? (pv[0] - b.x) / b.w * 100 : 50, oy = b.h ? (pv[1] - b.y) / b.h * 100 : 50;
+          return `<div class="fx fx-lift fx-${k}" aria-hidden="true" data-fx="${i}" style="${vars}left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%;--ox:${ox.toFixed(1)}%;--oy:${oy.toFixed(1)}%;--deg:${num(L.deg, 2)}deg"><div class="fx-mv"></div></div>`;
+        }
+        if (k === "steam") {
+          const [x, y] = L.at || [50, 50];
+          return `<div class="fx fx-steam" aria-hidden="true" style="${vars}left:${x}%;top:${y}%">${[0, 1, 2, 3, 4].map((e) => `<i style="--e:${e}"></i>`).join("")}</div>`;
+        }
+        if (k === "rain") return `<div class="fx fx-rain" aria-hidden="true" style="${vars}"></div>`;
+        return "";
+      }).join("");
+    }
+    /* Lift a part of the picture onto its own canvas, over a patch in the background colour.
+       On dark vase painting, dark pixels become see-through, so only the drawn figure moves. */
+    async function wake(fig, p) {
+      if (!p || fig.dataset.fxReady || !Array.isArray(p.fx)) return;
+      const lifts = $$(".fx-lift", fig);
+      fig.dataset.fxReady = "1";
+      if (!lifts.length) return;
+      const img = fig.querySelector(".art img");
+      if (!img) return;
+      if (!img.complete || !img.naturalWidth) await new Promise((r) => { img.addEventListener("load", r, { once: true }); img.addEventListener("error", r, { once: true }); });
+      const W = img.naturalWidth, H = img.naturalHeight;
+      if (!W || !H) return;
+      lifts.forEach((el) => {
+        const L = p.fx[+el.dataset.fx]; if (!L) return;
+        const pts = ptsOf(L), b = bbox(pts);
+        const sx = Math.round(b.x / 100 * W), sy = Math.round(b.y / 100 * H);
+        const sw = Math.max(1, Math.round(b.w / 100 * W)), sh = Math.max(1, Math.round(b.h / 100 * H));
+        try {
+          const path = (ctx) => { ctx.beginPath(); pts.forEach(([x, y], k) => ctx[k ? "lineTo" : "moveTo"](x / 100 * W - sx, y / 100 * H - sy)); ctx.closePath(); };
+          const sprite = document.createElement("canvas"); sprite.width = sw; sprite.height = sh; sprite.className = "fx-sprite";
+          const sc = sprite.getContext("2d", { willReadFrequently: true });
+          sc.drawImage(img, sx, sy, sw, sh, 0, 0, sw, sh);
+          const px = sc.getImageData(0, 0, sw, sh), d = px.data;
+          const mk = document.createElement("canvas"); mk.width = sw; mk.height = sh;
+          const mc = mk.getContext("2d", { willReadFrequently: true }); mc.fillStyle = "#fff"; path(mc); mc.fill();
+          const md = mc.getImageData(0, 0, sw, sh).data;
+          let br = 0, bg = 0, bb = 0, cnt = 0;
+          const lo = num(L.lo, 34), hi = num(L.hi, 80), keep = L.keep === "all";
+          for (let q = 0; q < d.length; q += 4) {
+            const lum = Math.max(d[q], d[q + 1], d[q + 2]);
+            if (md[q + 3] > 200 && lum < lo * .7) { br += d[q]; bg += d[q + 1]; bb += d[q + 2]; cnt++; }
+            const a = keep ? 1 : clamp((lum - lo) / (hi - lo), 0, 1);
+            d[q + 3] = Math.round(a * md[q + 3]);
+          }
+          sc.putImageData(px, 0, 0);
+          const patch = document.createElement("canvas"); patch.width = sw; patch.height = sh; patch.className = "fx-patch";
+          if (L.patch !== "none") {
+            const pc = patch.getContext("2d");
+            pc.fillStyle = L.patch || (cnt ? `rgb(${Math.round(br / cnt)},${Math.round(bg / cnt)},${Math.round(bb / cnt)})` : "#000");
+            path(pc); pc.fill();
+          }
+          el.prepend(patch);
+          el.querySelector(".fx-mv").append(sprite);
+          el.classList.add("ready");
+        } catch { el.remove(); }
+      });
+    }
+    return { html, wake };
+  })();
+
   /* ---------- The reader ---------- */
   const Reader = (() => {
     let comic = null, io = null, ro = null, saveT = 0, current = null, lastY = 0, quietUntil = 0;
@@ -594,11 +705,19 @@
       const ph = b.phone || {};
       return ["x", "y", "w"].filter((k) => ph[k] != null).map((k) => `--p${k}:${+ph[k]}%;`).join("");
     }
+    function sfxAnim(w) {
+      if (["slam", "spell", "tremble", "pop"].includes(w.anim)) return w.anim;
+      const t = String(w.text).toUpperCase();
+      if (/BOOM|KOOM|CRASH|KRASH|BANG|THUD|SMASH|CRACK/.test(t)) return "slam";
+      if (/S{2,}|HISS|SIZZ|WHOO|SHH/.test(t)) return "spell";
+      if (/AR+GH|A{3,}|ROAR|NO+|EE+/.test(t)) return "tremble";
+      return "pop";
+    }
     function speakerName(c, id) { return (c.speakers && c.speakers[id]) || id || ""; }
     function panelHTML(c, p, n) {
       const top = [], bottom = [], over = [], insc = [], topClear = [], bottomClear = [];
       let inscBox = null;
-      let order = 0;
+      let order = 0, hit = -1;
       p.words.forEach((w, wi) => {
         const b = w.box || {};
         const i = order++;
@@ -621,16 +740,22 @@
           insc.push(`<div class="inscription w${last ? " final" : ""}" style="--i:${i}">${insc.length ? "" : '<span class="sr">Carved in the stone: </span>'}${text}</div>`);
           if (!inscBox) inscBox = b;
         } else if (w.type === "sfx") {
-          over.push(`<div class="sfx w" style="--x:${b.x ?? 52}%;--y:${b.y ?? 44}%;--r:${b.rotate ?? -7}deg;${phoneVars(b)}--i:${i}"><span class="sr">Sound: </span>${text}</div>`);
+          /* In a comic with living panels each letter is its own piece, so the word can slam in, spell itself out or tremble */
+          if (!c.livingPanels) { over.push(`<div class="sfx w" style="--x:${b.x ?? 52}%;--y:${b.y ?? 44}%;--r:${b.rotate ?? -7}deg;${phoneVars(b)}--i:${i}"><span class="sr">Sound: </span>${text}</div>`); return; }
+          const anim = sfxAnim(w);
+          const letters = [...String(w.text)].map((ch, k) => `<span class="l" style="--k:${k}">${ch === " " ? "&nbsp;" : esc(ch)}</span>`).join("");
+          over.push(`<div class="sfx w" data-anim="${anim}" style="--x:${b.x ?? 52}%;--y:${b.y ?? 44}%;--r:${b.rotate ?? -7}deg;${phoneVars(b)}--i:${i};--n:${[...String(w.text)].length}"><span class="sr">Sound: ${text}</span><span class="ltrs" aria-hidden="true">${letters}</span></div>`);
+          if (anim === "slam") hit = i;
         }
       });
       if (insc.length) over.push(`<div class="insc" style="--x:${inscBox.x ?? 6}%;--y:${inscBox.y ?? 30}%;--w:${inscBox.w ?? 88}%">${insc.join("")}</div>`);
       const [aw, ah] = aspect(p).split("/").map(Number);
-      return `<figure class="panel" id="${esc(p.id)}" data-n="${n}" style="--arn:${(aw / ah).toFixed(4)}">
+      return `<figure class="panel${p.fx && p.fx.length ? " has-fx" : ""}" id="${esc(p.id)}" data-n="${n}"${hit >= 0 ? ` data-hit` : ""} style="--arn:${(aw / ah).toFixed(4)};--hit:${hit}">
         <div class="panel-inner words">
           ${top.length ? `<div class="cap-band top${topClear.every(Boolean) ? " over" : ""}">${top.join("")}</div>` : ""}
           <div class="stage" style="--ar:${aspect(p)}">
             ${artHTML(c, p, n)}
+            ${FX.html(c, p)}
             <div class="overlay"><svg class="tails under" aria-hidden="true"></svg>${over.join("")}<svg class="tails over" aria-hidden="true"></svg></div>
           </div>
           ${bottom.length ? `<div class="cap-band bottom${bottomClear.every(Boolean) ? " over" : ""}">${bottom.join("")}</div>` : ""}
@@ -738,6 +863,7 @@
       }
     }
     function layout(fig) { separate(fig); drawTails(fig); }
+    function wakePanel(fig) { if (comic && !fig.dataset.fxReady && fig.classList.contains("has-fx")) FX.wake(fig, comic.panels.find((x) => x.id === fig.id)); }
     function relayout() { $$(".panel").forEach(layout); }
 
     function render(c, startAt) {
@@ -814,7 +940,14 @@
       ro = new ResizeObserver((entries) => entries.forEach((e) => layout(e.target.closest(".panel"))));
       panels.forEach((f) => ro.observe(f.querySelector(".stage")));
       io = new IntersectionObserver((entries) => {
-        entries.forEach((e) => { if (e.isIntersecting && e.intersectionRatio > .35) e.target.classList.add("seen"); });
+        entries.forEach((e) => {
+          const el = e.target;
+          if (e.isIntersecting && e.intersectionRatio > .35) { el.classList.add("seen", "play"); wakePanel(el); }
+          /* moving parts only run while the panel is on screen, and sound words replay on the next visit */
+          el.classList.toggle("live", e.isIntersecting);
+          if (!e.isIntersecting) el.classList.remove("play");
+          else if (el.classList.contains("has-fx")) wakePanel(el);
+        });
       }, { threshold: [0, .35, .6] });
       panels.forEach((f) => io.observe(f));
       if (!settings.fade) panels.forEach((f) => f.classList.add("seen"));
@@ -840,7 +973,8 @@
       i = clamp(i, 0, pages.length - 1);
       if (i === pageI && pages[i].classList.contains("on")) return;
       const el = pages[i];
-      pages.forEach((p, k) => { p.classList.toggle("on", k === i); p.classList.remove("from-left", "from-right"); });
+      pages.forEach((p, k) => { p.classList.toggle("on", k === i); p.classList.toggle("live", k === i); p.classList.toggle("play", k === i); p.classList.remove("from-left", "from-right"); });
+      if (el.classList.contains("panel")) wakePanel(el);
       if (dir) el.classList.add(dir > 0 ? "from-right" : "from-left");
       pageI = i;
       el.classList.add("seen");
