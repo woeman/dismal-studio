@@ -1,0 +1,564 @@
+{
+  "slug": "dante-master-adam",
+  "title": "The Counterfeiter's Thirst",
+  "series": "Inferno, Canto XXX",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "aretine": "The Aretine",
+    "adam": "Master Adam",
+    "sinon": "Sinon"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-master-adam",
+  "blurb": "In the last ditch of the Eighth Circle the falsifiers lie rotting with fever, and two raving shades tear through the crowd like boars loosed from a sty. Master Adam, who forged Florence's gold florins, lies swollen and burning with a thirst he can never quench. When a liar from Troy picks a fight with him, Dante cannot stop listening.",
+  "work": "Inferno",
+  "order": 30,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXX",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante30-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil and Dante stand on the last bank of the Eighth Circle, looking down into a ditch heaped with sick, shrouded souls; in the smoke above them hangs a ghostly vision of a maddened king flinging out a hunting net.",
+      "shot": "Wide shot.",
+      "light": "Sickly green-grey haze, ember glow below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So reft of reason Athamas became, / That, seeing his own wife with children twain / Walking encumbered upon either hand, / He cried: \"Spread out the nets, that I may take / The lioness and her whelps upon the passage\";",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "So reft of reason Athamas became,\nThat, seeing his own wife with children twain\nWalking encumbered upon either hand,\n\nHe cried: \"Spread out the nets, that I may take\nThe lioness and her whelps upon the passage\";"
+    },
+    {
+      "id": "p02",
+      "file": "dante30-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A ghostly vision in the smoke: an old captive queen in rags on the shore of a burning Troy, head thrown back, howling like a dog.",
+      "shot": "Wide shot.",
+      "light": "Pale ghost light against distant fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Hecuba sad, disconsolate, and captive, / When lifeless she beheld Polyxena, / And of her Polydorus on the shore / Of ocean was the dolorous one aware, / Out of her senses like a dog she barked,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Hecuba sad, disconsolate, and captive,\nWhen lifeless she beheld Polyxena,\nAnd of her Polydorus on the shore\n\nOf ocean was the dolorous one aware,\nOut of her senses like a dog she barked,\nSo much the anguish had her mind distorted;"
+    },
+    {
+      "id": "p03",
+      "file": "dante30-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Two wild-eyed shades in ragged grey shrouds charge on all fours across the floor of the ditch, scattering the sick, while the poets watch from the bank.",
+      "shot": "Wide shot.",
+      "light": "Green-grey haze, ember glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But not of Thebes the furies nor the Trojan / Were ever seen in any one so cruel",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As I beheld two shadows pale and naked, / Who, biting, in the manner ran along / That a boar does, when from the sty turned loose.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But not of Thebes the furies nor the Trojan\nWere ever seen in any one so cruel\nIn goading beasts, and much more human members,\n\nAs I beheld two shadows pale and naked,\nWho, biting, in the manner ran along\nThat a boar does, when from the sty turned loose."
+    },
+    {
+      "id": "p04",
+      "file": "dante30-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "One mad shade leaps onto the back of a scabby sinner and drags him off across the rock by the neck, faces lost in shadow; a trembling shade near Dante points after them.",
+      "shot": "Medium shot.",
+      "light": "Haze, hard shadows.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One to Capocchio came, and by the nape / Seized with its teeth his neck, so that in dragging / It made his belly grate the solid bottom.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "aretine",
+          "text": "That mad sprite is Gianni Schicchi, and raving goes thus harrying other people.",
+          "box": {
+            "x": 50,
+            "y": 52,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "One to Capocchio came, and by the nape\nSeized with its teeth his neck, so that in dragging\nIt made his belly grate the solid bottom.\n\nAnd the Aretine, who trembling had remained,\nSaid to me: \"That mad sprite is Gianni Schicchi,\nAnd raving goes thus harrying other people.\""
+    },
+    {
+      "id": "p05",
+      "file": "dante30-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante turns to a shade swollen like a lute: a vast tight belly, thin limbs, a gaunt face, his cracked lips hanging open with thirst.",
+      "shot": "Medium shot.",
+      "light": "Fevered amber glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw one made in fashion of a lute,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The heavy dropsy, that so disproportions / The limbs with humors, which it ill concocts, / That the face corresponds not to the belly,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And after the two maniacs had passed\nOn whom I held mine eye, I turned it back\nTo look upon the other evil-born.\n\nI saw one made in fashion of a lute,\nIf he had only had the groin cut off\nJust at the point at which a man is forked.\n\nThe heavy dropsy, that so disproportions\nThe limbs with humors, which it ill concocts,\nThat the face corresponds not to the belly,\n\nCompelled him so to hold his lips apart\nAs does the hectic, who because of thirst\nOne tow'rds the chin, the other upward turns."
+    },
+    {
+      "id": "p06",
+      "file": "dante30-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Master Adam lifts his heavy head from where he lies pinned by his belly and calls up to the poets.",
+      "shot": "Close on Master Adam.",
+      "light": "Fevered amber glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "Behold, and be attentive unto the misery of Master Adam; I had while living much of what I wished, and now, alas! a drop of water crave.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O ye, who without any torment are,\nAnd why I know not, in the world of woe,\"\nHe said to us, \"behold, and be attentive\n\nUnto the misery of Master Adam;\nI had while living much of what I wished,\nAnd now, alas! a drop of water crave."
+    },
+    {
+      "id": "p07",
+      "file": "dante30-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Behind Master Adam's parched, cracked face, a cool vision shimmers: green Tuscan hills with little streams running down to a river.",
+      "shot": "Close on Master Adam, vision behind.",
+      "light": "Cool green light behind, dry amber on his face.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "The rivulets, that from the verdant hills of Cassentin descend down into Arno, making their channels to be cold and moist, ever before me stand, and not in vain; for far more doth their image dry me up",
+          "box": {
+            "x": 4,
+            "y": 3,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 58
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The rivulets, that from the verdant hills\nOf Cassentin descend down into Arno,\nMaking their channels to be cold and moist,\n\nEver before me stand, and not in vain;\nFor far more doth their image dry me up\nThan the disease which strips my face of flesh."
+    },
+    {
+      "id": "p08",
+      "file": "dante30-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A memory in smoke: a hill castle, a hidden forge, a younger Master Adam striking gold coins stamped with John the Baptist; far off, a stake burns as a dark silhouette.",
+      "shot": "Wide shot.",
+      "light": "Forge glow and distant fire.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "There is Romena, where I counterfeited the currency imprinted with the Baptist, for which I left my body burned above.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 60
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "They did induce me into coining florins, which had three carats of impurity.",
+          "box": {
+            "x": 56,
+            "y": 60,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 68,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 64
+          }
+        }
+      ],
+      "media": null,
+      "passage": "There is Romena, where I counterfeited\nThe currency imprinted with the Baptist,\nFor which I left my body burned above.\n\nFor them am I in such a family;\nThey did induce me into coining florins,\nWhich had three carats of impurity.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante30-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante points at two shades lying close beside Adam, steam rising off their feverish bodies like breath on a winter day.",
+      "shot": "Medium shot.",
+      "light": "Steam lit amber.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Who are the two poor wretches that smoke like unto a wet hand in winter, lying there close upon thy right-hand confines?",
+          "box": {
+            "x": 3,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "One the false woman is who accused Joseph, the other the false Sinon, Greek of Troy; from acute fever they send forth such reek.",
+          "box": {
+            "x": 52,
+            "y": 60,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And I to him: \"Who are the two poor wretches\nThat smoke like unto a wet hand in winter,\nLying there close upon thy right-hand confines?\"\n\n\"I found them here,\" replied he, \"when I rained\nInto this chasm, and since they have not turned,\nNor do I think they will for evermore.\n\nOne the false woman is who accused Joseph,\nThe other the false Sinon, Greek of Troy;\nFrom acute fever they send forth such reek.\""
+    },
+    {
+      "id": "p10",
+      "file": "dante30-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Sinon, a lean feverish Greek, punches Master Adam's drum-tight belly; Adam swings a heavy arm back into Sinon's face.",
+      "shot": "Medium shot.",
+      "light": "Fevered amber glow, harsh shadows.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Smote with the fist upon his hardened paunch. / It gave a sound, as if it were a drum; / And Master Adam smote him in the face,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "I have an arm unfettered for such need.",
+          "box": {
+            "x": 58,
+            "y": 62,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And one of them, who felt himself annoyed\nAt being, peradventure, named so darkly,\nSmote with the fist upon his hardened paunch.\n\nIt gave a sound, as if it were a drum;\nAnd Master Adam smote him in the face,\nWith arm that did not seem to be less hard,\n\nSaying to him: \"Although be taken from me\nAll motion, for my limbs that heavy are,\nI have an arm unfettered for such need.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante30-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Sinon and Master Adam snarl at each other nose to nose while Dante leans in, rapt; behind him Virgil turns, stern.",
+      "shot": "Wide shot.",
+      "light": "Fevered amber glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "adam",
+          "text": "Remember, perjurer, about the horse, and rueful be it thee the whole world knows it.",
+          "box": {
+            "x": 3,
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 22,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "sinon",
+          "text": "Rueful to thee the thirst be wherewith cracks thy tongue, and the putrid water that hedges so thy paunch before thine eyes.",
+          "box": {
+            "x": 44,
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 30,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Now just look, for little wants it that I quarrel with thee.",
+          "box": {
+            "x": 58,
+            "y": 64,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 84,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"Remember, perjurer, about the horse,\"\nHe made reply who had the swollen belly,\n\"And rueful be it thee the whole world knows it.\"\n\n\"Rueful to thee the thirst be wherewith cracks\nThy tongue,\" the Greek said, \"and the putrid water\nThat hedges so thy paunch before thine eyes.\"\n\nIn listening to them was I wholly fixed,\nWhen said the Master to me: \"Now just look,\nFor little wants it that I quarrel with thee.\""
+    },
+    {
+      "id": "p12",
+      "file": "dante30-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante turns to Virgil, head bowed and flushed with shame; Virgil lays a hand on his shoulder and leads him from the quarrelling sinners.",
+      "shot": "Medium shot, the poets close.",
+      "light": "Soft ember glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I turned me round towards him with such shame / That still it eddies through my memory.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Less shame doth wash away a greater fault than this of thine has been; therefore thyself disburden of all sadness",
+          "box": {
+            "x": 52,
+            "y": 46,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 34
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "For a base wish it is to wish to hear it.",
+          "box": {
+            "x": 56,
+            "y": 76,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 82,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 36
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When him I heard in anger speak to me,\nI turned me round towards him with such shame\n\n\"Less shame doth wash away a greater fault,\"\nThe Master said, \"than this of thine has been;\nTherefore thyself disburden of all sadness,\n\nAnd make account that I am aye beside thee,\nIf e'er it come to pass that fortune bring thee\nWhere there are people in a like dispute;\n\nFor a base wish it is to wish to hear it.\""
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "slug": "dante-ulysses",
+  "title": "The Last Voyage of Ulysses",
+  "series": "Inferno, Canto XXVI",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "ulysses": "Ulysses"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-ulysses",
+  "blurb": "The eighth ditch glitters with countless wandering flames, and inside each one burns a soul who gave false counsel. One flame is split at the top, for it holds two Greek heroes together. Virgil calls to it, and the voice of Ulysses tells what became of him after Troy.",
+  "work": "Inferno",
+  "order": 26,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXVI",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante26-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stands on a high stone bridge over a dark trench; in the sky above, a ghostly vision of Florence's domes and towers with great black wings spread over the city.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom, a cold glow on the vision.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Rejoice, O Florence, since thou art so great, / That over sea and land thou beatest thy wings, / And throughout Hell thy name is spread abroad!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Rejoice, O Florence, since thou art so great,\nThat over sea and land thou beatest thy wings,\nAnd throughout Hell thy name is spread abroad!\n\nAmong the thieves five citizens of thine\nLike these I found, whence shame comes unto me,\nAnd thou thereby to no great honor risest."
+    },
+    {
+      "id": "p02",
+      "file": "dante26-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil hauls Dante up a broken stair of rock, both of them scrambling on hands and feet along the bare ridge.",
+      "shot": "Low angle up the ridge.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We went our way, and up along the stairs / The bourns had made us to descend before, / Remounted my Conductor and drew me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The foot without the hand sped not at all.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "We went our way, and up along the stairs\nThe bourns had made us to descend before,\nRemounted my Conductor and drew me.\n\nAnd following the solitary path\nAmong the rocks and ridges of the crag,\nThe foot without the hand sped not at all."
+    },
+    {
+      "id": "p03",
+      "file": "dante26-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From the bridge the poets look down on a long valley filled with hundreds of drifting flames, like fireflies over a summer vineyard at dusk.",
+      "shot": "High wide shot.",
+      "light": "Hundreds of small flames in the dark.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With flames as manifold resplendent all / Was the eighth Bolgia, as I grew aware / As soon as I was where the depth appeared.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As many as the hind (who on the hill\nRests at the time when he who lights the world\nHis countenance keeps least concealed from us,\n\nWhile as the fly gives place unto the gnat)\nSeeth the glow-worms down along the valley,\nPerchance there where he ploughs and makes his vintage;\n\nWith flames as manifold resplendent all\nWas the eighth Bolgia, as I grew aware\nAs soon as I was where the depth appeared."
+    },
+    {
+      "id": "p04",
+      "file": "dante26-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Close on the flames moving slowly along the trench, each a single tongue of fire with no figure visible inside, rising like a chariot climbing into the sky.",
+      "shot": "Medium shot.",
+      "light": "Golden flame light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus each along the gorge of the intrenchment / Was moving; for not one reveals the theft, / And every flame a sinner steals away.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And such as he who with the bears avenged him\nBeheld Elijah's chariot at departing,\nWhat time the steeds to heaven erect uprose,\n\nFor with his eye he could not follow it\nSo as to see aught else than flame alone,\nEven as a little cloud ascending upward,\n\nThus each along the gorge of the intrenchment\nWas moving; for not one reveals the theft,\nAnd every flame a sinner steals away."
+    },
+    {
+      "id": "p05",
+      "file": "dante26-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante leans so far out from the bridge he must clutch a rock to keep from falling; Virgil steadies him and explains.",
+      "shot": "Medium shot.",
+      "light": "Flame light from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I stood upon the bridge uprisen to see, / So that, if I had seized not on a rock, / Down had I fallen without being pushed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Within the fires the spirits are; each swathes himself with that wherewith he burns.",
+          "box": {
+            "x": 54,
+            "y": 44,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I stood upon the bridge uprisen to see,\nSo that, if I had seized not on a rock,\nDown had I fallen without being pushed.\n\nAnd the Leader, who beheld me so attent,\nExclaimed: \"Within the fires the spirits are;\nEach swathes himself with that wherewith he burns.\""
+    },
+    {
+      "id": "p06",
+      "file": "dante26-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A single tall flame split into two horns at the top drifts closer below the bridge; Dante points to it, Virgil answers.",
+      "shot": "Wide shot.",
+      "light": "A brighter twin-horned flame.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Who is within that fire, which comes so cleft at top?",
+          "box": {
+            "x": 4,
+            "y": 40,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 54,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Within there are tormented Ulysses and Diomed, and thus together they unto vengeance run as unto wrath.",
+          "box": {
+            "x": 56,
+            "y": 30,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"My Master,\" I replied, \"by hearing thee\nI am more sure; but I surmised already\nIt might be so, and already wished to ask thee\n\nWho is within that fire, which comes so cleft\nAt top, it seems uprising from the pyre\nWhere was Eteocles with his brother placed.\"\n\nHe answered me: \"Within there are tormented\nUlysses and Diomed, and thus together\nThey unto vengeance run as unto wrath."
+    },
+    {
+      "id": "p07",
+      "file": "dante26-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Inside the glow of the twin-horned flame, a vision: the great wooden horse standing before the walls of Troy at night.",
+      "shot": "Close on the flame.",
+      "light": "Flame light, the vision in amber.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "And there within their flame do they lament the ambush of the horse, which made the door whence issued forth the Romans' gentle seed;",
+          "box": {
+            "x": 4,
+            "y": 40,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And there within their flame do they lament\nThe ambush of the horse, which made the door\nWhence issued forth the Romans' gentle seed;\n\nTherein is wept the craft, for which being dead\nDeidamia still deplores Achilles,\nAnd pain for the Palladium there is borne.\""
+    },
+    {
+      "id": "p08",
+      "file": "dante26-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante leans eagerly toward the approaching flame; Virgil holds him back with a raised hand.",
+      "shot": "Medium shot.",
+      "light": "Flame light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Thou seest that with desire I lean towards it.",
+          "box": {
+            "x": 4,
+            "y": 8,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 36
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Leave me to speak, because I have conceived that which thou wishest; for they might disdain perchance, since they were Greeks, discourse of thine.",
+          "box": {
+            "x": 54,
+            "y": 34,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 48
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"If they within those sparks possess the power\nTo speak,\" I said, \"thee, Master, much I pray,\nAnd re-pray, that the prayer be worth a thousand,\n\nThat thou make no denial of awaiting\nUntil the horned flame shall hither come;\nThou seest that with desire I lean towards it.\"\n\nAnd he to me: \"Worthy is thy entreaty\nOf much applause, and therefore I accept it;\nBut take heed that thy tongue restrain itself.\n\nLeave me to speak, because I have conceived\nThat which thou wishest; for they might disdain\nPerchance, since they were Greeks, discourse of thine.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante26-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil calls down to the twin flame; its larger horn begins to tremble and wave like a fire in the wind.",
+      "shot": "Low angle up at Virgil.",
+      "light": "Flickering flame light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "O ye, who are twofold within one fire, if I deserved of you, while I was living, do not move on, but one of you declare whither, being lost, he went away to die.",
+          "box": {
+            "x": 50,
+            "y": 36,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then of the antique flame the greater horn, / Murmuring, began to wave itself about / Even as a flame doth which the wind fatigues.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O ye, who are twofold within one fire,\nIf I deserved of you, while I was living,\nIf I deserved of you or much or little\n\nWhen in the world I wrote the lofty verses,\nDo not move on, but one of you declare\nWhither, being lost, he went away to die.\"\n\nThen of the antique flame the greater horn,\nMurmuring, began to wave itself about\nEven as a flame doth which the wind fatigues."
+    },
+    {
+      "id": "p10",
+      "file": "dante26-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In the flame's glow, a vision of the old hero Ulysses turning from his aged father, his young son and Penelope on the shore of Ithaca, to board a single ship.",
+      "shot": "Close on the flame.",
+      "light": "Flame light, the vision in sea-blue.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ulysses",
+          "text": "Nor fondness for my son, nor reverence for my old father, nor the due affection which joyous should have made Penelope, could overcome within me the desire I had to be experienced of the world, and of the vice and virtue of mankind;",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 56,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Nor fondness for my son, nor reverence\nFor my old father, nor the due affection\nWhich joyous should have made Penelope,\n\nCould overcome within me the desire\nI had to be experienced of the world,\nAnd of the vice and virtue of mankind;\n\nBut I put forth on the high open sea\nWith one sole ship, and that small company\nBy which I never had deserted been."
+    },
+    {
+      "id": "p11",
+      "file": "dante26-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision of an old ship rowed by grey-bearded sailors passing between two towering rock pillars into the open sunset sea; Ulysses stands at the bow urging them on.",
+      "shot": "Wide shot.",
+      "light": "Low red-gold sunset.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ulysses",
+          "text": "Consider ye the seed from which ye sprang; ye were not made to live like unto brutes, but for pursuit of virtue and of knowledge.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 56,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ulysses",
+          "text": "We of the oars made wings for our mad flight.",
+          "box": {
+            "x": 54,
+            "y": 62,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "'O brothers, who amid a hundred thousand\nPerils,' I said, 'have come unto the West,\nTo this so inconsiderable vigil\n\nWhich is remaining of your senses still,\nBe ye unwilling to deny the knowledge,\nFollowing the sun, of the unpeopled world.\n\nConsider ye the seed from which ye sprang;\nYe were not made to live like unto brutes,\nBut for pursuit of virtue and of knowledge.'\n\nSo eager did I render my companions,\nWith this brief exhortation, for the voyage,\nThat then I hardly could have held them back.\n\nAnd having turned our stern unto the morning,\nWe of the oars made wings for our mad flight,\nEvermore gaining on the larboard side."
+    },
+    {
+      "id": "p12",
+      "file": "dante26-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Under strange stars, a dim, impossibly high mountain rises from the sea; a whirlwind spins the tiny ship and drives its prow down into the waves.",
+      "shot": "Wide shot.",
+      "light": "Cold starlight, storm dark.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ulysses",
+          "text": "When there appeared to us a mountain, dim from distance, and it seemed to me so high as I had never any one beheld. Joyful were we, and soon it turned to weeping;",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ulysses",
+          "text": "At the fourth time it made the stern uplift, and the prow downward go, as pleased Another, until the sea above us closed again.",
+          "box": {
+            "x": 52,
+            "y": 60,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When there appeared to us a mountain, dim\nFrom distance, and it seemed to me so high\nAs I had never any one beheld.\n\nJoyful were we, and soon it turned to weeping;\nFor out of the new land a whirlwind rose,\nAnd smote upon the fore part of the ship.\n\nThree times it made it whirl with all the waters,\nAt the fourth time it made the stern uplift,\nAnd the prow downward go, as pleased Another,\n\nUntil the sea above us closed again.\""
+    }
+  ]
+}

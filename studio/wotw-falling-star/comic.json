@@ -1,0 +1,1218 @@
+{
+  "slug": "wotw-falling-star",
+  "title": "The Falling Star",
+  "series": "The War of the Worlds, Book One, Chapters I to IV",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "A pin's-head of light",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving by starlight and summer sun",
+  "artFolder": "source-art/wotw-falling-star",
+  "episode": "0a",
+  "parts": [
+    {
+      "title": "I. The Eve of the War",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Falling Star",
+      "start": "p10"
+    },
+    {
+      "title": "III. On Horsell Common",
+      "start": "p17"
+    },
+    {
+      "title": "IV. The Cylinder Opens",
+      "start": "p22"
+    }
+  ],
+  "blurb": "Through a friend's telescope a man watches a little red planet flash in the night. Weeks later something falls on Horsell Common, and by sunset on a hot summer day the whole of Woking has come to see it open.",
+  "speakers": {
+    "narrator": "The narrator",
+    "ogilvy": "Ogilvy",
+    "henderson": "Henderson",
+    "boy": "A boy",
+    "crowd": "Someone in the crowd"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R1",
+      "name": "The narrator",
+      "file": "wotw-ref-narrator.png"
+    },
+    {
+      "id": "R5",
+      "name": "The narrator's house",
+      "file": "wotw-ref-house.png"
+    },
+    {
+      "id": "R20",
+      "name": "The Martians",
+      "file": "wotw7-ref-martian.png"
+    },
+    {
+      "id": "R25",
+      "name": "The narrator's wife and his cousin",
+      "file": "wotw11-ref-wife.png"
+    },
+    {
+      "id": "R26",
+      "name": "Ogilvy, Henderson and Stent",
+      "file": "wotw0a-ref-astronomers.png"
+    },
+    {
+      "id": "R27",
+      "name": "Ogilvy's observatory",
+      "file": "wotw0a-ref-observatory.png"
+    },
+    {
+      "id": "R28",
+      "name": "The cylinder on Horsell Common",
+      "file": "wotw0a-ref-cylinder.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "Watched",
+      "file": "wotw0a-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A small English country town on a summer afternoon in the 1890s, seen from high above: a market square and a high street of brick shops with awnings, a church spire, a railway station with a train standing in it, a horse omnibus, cyclists, ladies with parasols, a boy with a hoop, men in straw boaters. Everyone is busy with their own small affairs and nobody looks up.",
+      "shot": "Very high bird's-eye view looking almost straight down, the people tiny, like creatures seen under a lens; the empty sky at the top of the frame.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "No one would have believed in the last years of the nineteenth century that this world was being watched keenly and closely by intelligences greater than man's and yet as mortal as his own.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "With infinite complacency men went to and fro over this globe about their little affairs, serene in their assurance of their empire over matter.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "A drop of water",
+      "file": "wotw0a-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [],
+      "see": "A brass Victorian microscope stands on a study desk by a sunny window, a glass slide under its lens. Beside it, drawn as a round inset as if seen down the eyepiece, a single drop of water magnified: a swarm of tiny transparent creatures swimming in it, unaware of the great eye above them.",
+      "shot": "Close still-life, the microscope on the left, the bright circle of the drop on the right.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As men busied themselves about their various concerns they were scrutinised and studied, perhaps almost as narrowly as a man with a microscope might scrutinise the transient creatures that swarm and multiply in a drop of water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Envious eyes",
+      "file": "wotw0a-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "Night on the planet Mars, drawn like a plate in a Victorian book of astronomy: a vast, flat, dry red desert under a thin, starry sky, an old dried-up sea bed, a long straight canal cut across it to the horizon, a white polar snowcap on the far edge. Low in the sky hangs one large, bright, steady star: the Earth. No creatures and no buildings are seen.",
+      "shot": "Very wide, empty, still shot across the desert, the bright Earth small and clear in the upper right.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Yet across the gulf of space, minds that are to our minds as ours are to those of the beasts that perish, intellects vast and cool and unsympathetic, regarded this Earth with envious eyes, and slowly and surely drew their plans against us.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And early in the twentieth century came the great disillusionment.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "Ogilvy",
+      "file": "wotw0a-p04.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R26",
+        "R27"
+      ],
+      "see": "A warm starlit night on a hilltop above dark woods and the lights of a sleeping village. A small domed observatory stands on the crest, its roof slit open to the sky. Up the path towards it walk two men: Ogilvy the astronomer, eager, talking with his hands, carrying a shuttered lantern, and the narrator beside him in a light summer coat and hat. Above them the sky is thick with stars, and one small reddish star stands out.",
+      "shot": "Low shot from the path, the observatory dark against the stars, the two men small below it.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The storm burst upon us six years ago now.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I might not have heard of the eruption at all had I not met Ogilvy, the well-known astronomer, at Ottershaw.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "The vigil",
+      "file": "wotw0a-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R26",
+        "R27"
+      ],
+      "see": "Inside the black observatory at night. A long brass telescope on its clockwork mounting points up through a narrow oblong slit in the domed roof, where the stars show. A shuttered lantern on the floor in one corner throws a feeble glow. The narrator sits at the eyepiece, his face lit only faintly. Ogilvy is a dim shape moving about in the darkness behind him.",
+      "shot": "Wide interior shot, almost all black, the slit of stars at the top and the small glow of the lantern at the bottom.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I still remember that vigil very distinctly: the black and silent observatory, the shadowed lantern throwing a feeble glow upon the floor in the corner, the steady ticking of the clockwork of the telescope, the little slit in the roof—an oblong profundity with the stardust streaked across it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "A pin's-head of light",
+      "file": "wotw0a-p06.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R27"
+      ],
+      "see": "The view down the telescope: a perfect circle of deep, dark sky inside the black of the frame, and in it the little round planet Mars, bright and small and still, faintly marked with stripes across it and slightly flattened from a perfect round. Near it in the field, three faint points of light.",
+      "shot": "Flat circular view filling the middle of the frame, black all round it.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Looking through the telescope, one saw a circle of deep blue and the little round planet swimming in the field.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It seemed such a little thing, so bright and small and still. So little it was, so silvery warm—a pin's-head of light!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "The Thing they were sending",
+      "file": "wotw0a-p07.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "The utter blackness of empty space, scattered with remote stars. Far off, a small, bright, round planet. Between it and us, so small it is almost lost, a single dark speck with a faint glint on it, flying straight towards us. Nothing else.",
+      "shot": "A tall, almost empty panel of black, the tiny speck at its centre.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And invisible to me because it was so remote and small, flying swiftly and steadily towards me across that incredible distance, came the Thing they were sending us, the Thing that was to bring so much struggle and calamity and death to the Earth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I never dreamed of it then as I watched; no one on Earth dreamed of that unerring missile.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "A million to one",
+      "file": "wotw0a-p08.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R26"
+      ],
+      "see": "One o'clock in the morning on a country path down the hill from the observatory. Ogilvy and the narrator walk side by side by the light of the lantern Ogilvy carries, Ogilvy waving his free hand as he talks, laughing. Below them in the dark valley lie the roofs and church towers of two sleeping villages, with only a light or two.",
+      "shot": "Medium-wide shot from beside the path, the two men in their small pool of lantern light, the dark valley spread out below.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ogilvy watched till one, and then gave it up; and we lit the lantern and walked over to his house. Down below in the darkness were Ottershaw and Chertsey and all their hundreds of people, sleeping in peace.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ogilvy",
+          "text": "The chances against anything manlike on Mars are a million to one.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "So safe and tranquil",
+      "file": "wotw0a-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R25"
+      ],
+      "see": "A warm starlit night on a suburban road. The narrator and his wife walk home arm in arm, she in a light summer dress and hat, her face young and happy, not yet worn by any grief. He points up at one bright star climbing the sky. Along the road, villas with lit upper windows. Far off, at a railway station, a tall framework of signal lamps hangs against the sky.",
+      "shot": "Wide shot from behind and to one side of the couple, the lit windows and the distant signals across the frame.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One night I went for a walk with my wife. It was starlight and I explained the signs of the Zodiac to her, and pointed out Mars, a bright dot of light creeping zenithward.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My wife pointed out to me the brightness of the red, green, and yellow signal lights hanging in a framework against the sky. It seemed so safe and tranquil.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "The first falling star",
+      "file": "wotw0a-p10.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "The small hours before dawn over a sleeping cathedral city: a long nave and a square tower, roofs, chimneys. High up in the sky a line of flame rushes across from one side to the other, leaving a long greenish streak glowing behind it. Nobody is about.",
+      "shot": "Low shot from a dark street, the roofs at the bottom, the streak of fire crossing the tall empty sky.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then came the night of the first falling star.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was seen early in the morning, rushing over Winchester eastward, a line of flame high in the atmosphere.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Albin described it as leaving a greenish streak behind it that glowed for some seconds.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "Writing in my study",
+      "file": "wotw0a-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "The narrator's study at night: books, papers and a reading lamp. The narrator sits at his desk writing, bent over his page, his back to tall French windows whose blind is up. Through the glass behind him, very small and high in the dark sky, a faint thread of light is falling. He does not look up.",
+      "shot": "Medium shot from inside the room, the lamplit desk in front, the dark windows and the tiny falling light behind.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was at home at that hour and writing in my study; and although my French windows face towards Ottershaw and the blind was up, I saw nothing of it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "Find it he did",
+      "file": "wotw0a-p12.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R26",
+        "R28"
+      ],
+      "see": "Early morning on a wide heath of heather, sand and scattered pine trees. A great crater has been blasted in the sand, with heaps of sand and gravel flung all round it and the splinters of a shattered fir tree. In it lies the top of a huge cylinder, almost buried, its round end caked with a thick, scaly grey crust like clinker. On the rim, alone, stands Ogilvy, staring down at it. Away to one side the heather is burning, and a thin smoke rises against the sunrise.",
+      "shot": "Wide shot across the pit, Ogilvy small on the far rim, the sun low behind the pines.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Find it he did, soon after dawn, and not far from the sand pits.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Thing itself lay almost entirely buried in sand, amidst the scattered splinters of a fir tree it had shivered to fragments in its descent.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "The top was rotating",
+      "file": "wotw0a-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R26",
+        "R28"
+      ],
+      "see": "Down in the pit, close to the huge round end of the cylinder, as wide as a house. Flakes of grey crust are falling from its rim and pattering on the sand. Ogilvy, hatless, stands close to it, recoiling with both hands half raised, his face struck with sudden understanding. A black mark on the edge of the circular end has moved round the rim.",
+      "shot": "Close shot from low in the pit, the curved end of the cylinder filling one side of the frame, Ogilvy small beside it.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And then he perceived that, very slowly, the circular top of the cylinder was rotating on its body.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ogilvy",
+          "text": "Good heavens! There's a man in it—men in it! Half roasted to death! Trying to escape!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "Running wildly into Woking",
+      "file": "wotw0a-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R26"
+      ],
+      "see": "A country road at six in the morning, the sun low and the shadows long. Ogilvy, hatless, covered in sand, his coat flying, runs wildly along it waving his arms. Ahead of him a wagoner on a farm waggon looks down at him and drives on without stopping. Behind, the low line of the heath and its pines.",
+      "shot": "Wide shot along the road, Ogilvy running towards us, the waggon passing him.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He stood irresolute for a moment, then turned, scrambled out of the pit, and set off running wildly into Woking.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He met a wagoner and tried to make him understand, but the tale he told and his appearance were so wild—his hat had fallen off in the pit—that the man simply drove on.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "Henderson",
+      "file": "wotw0a-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R26"
+      ],
+      "see": "A cottage garden behind wooden palings on a bright early morning. Henderson, a London journalist in his shirt sleeves, stands among his vegetables with a spade in his hand, looking up. Ogilvy, hatless and covered in sand, leans over the palings, calling to him.",
+      "shot": "Medium two-shot across the palings, Ogilvy on the left, Henderson in his garden on the right.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ogilvy",
+          "text": "Henderson, you saw that shooting star last night?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "henderson",
+          "text": "Well?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ogilvy",
+          "text": "It's out on Horsell Common now.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "henderson",
+          "text": "Good Lord! Fallen meteorite! That's good.",
+          "box": {
+            "x": 49,
+            "y": 55,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 82
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "Deaf in one ear",
+      "file": "wotw0a-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R26"
+      ],
+      "see": "The same garden a moment later. Ogilvy grips the palings and shouts, wild-eyed. Henderson stands up straight with his spade, one hand cupped behind his ear, frowning.",
+      "shot": "Closer two-shot, the palings between them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "ogilvy",
+          "text": "But it's something more than a meteorite. It's a cylinder—an artificial cylinder, man! And there's something inside.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "henderson",
+          "text": "What's that?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He was deaf in one ear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "A little crowd",
+      "file": "wotw0a-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R28"
+      ],
+      "see": "Mid-morning at the pit on the heath. About twenty people stand round the rim, staring down at the great round end of the cylinder: a couple of cyclists with their machines, a gardener, a girl carrying a baby, a butcher in his apron with his little boy, some loafers and golf caddies. Four or five boys sit on the edge with their feet dangling, throwing stones at it. The narrator has just arrived and is calling to the boys to stop.",
+      "shot": "Wide shot across the pit, the cylinder end in the foreground, the little crowd on the far rim.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I found a little crowd of perhaps twenty people surrounding the huge hole in which the cylinder lay.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were four or five boys sitting on the edge of the Pit, with their feet dangling, and amusing themselves—until I stopped them—by throwing stones at the giant mass.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "A rusty gas float",
+      "file": "wotw0a-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R28"
+      ],
+      "see": "The narrator alone down in the pit, close beside the huge cylinder, peering at it. The round end is covered in a grey, scaly crust; between the lid and the body runs a thin crack, and in the crack gleams a strange pale metal. He leans in close, one hand on his knee, curious and puzzled.",
+      "shot": "Close shot along the curve of the cylinder, the narrator's face near the gleaming crack.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It looked like a rusty gas float.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It required a certain amount of scientific education to perceive that the grey scale of the Thing was no common oxide, that the yellowish-white metal that gleamed in the crack between the lid and the cylinder had an unfamiliar hue.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "Green apples and ginger beer",
+      "file": "wotw0a-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28"
+      ],
+      "see": "The heath in the glaring heat of the afternoon, not a cloud in the sky. A large crowd now stands round the sand pits: ladies in light summer dresses with parasols, men in boaters, boys. In the road beside the pits stand several horse cabs, a basket-chaise and a fine private carriage, and a heap of bicycles. A boy with a barrow of green apples and ginger beer does a busy trade. Beyond, the flat heath is burnt black as far as the eye can see, thin streamers of smoke going straight up from it.",
+      "shot": "Very wide shot, the crowd and carriages across the middle, the blackened heath beyond.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the afternoon the appearance of the common had altered very much.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "An enterprising sweet-stuff dealer in the Chobham Road had sent up his son with a barrow-load of green apples and ginger beer.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "Stent on the cylinder",
+      "file": "wotw0a-p20.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R26",
+        "R28"
+      ],
+      "see": "In the pit. The cylinder is now dug out down most of its length, the round end standing up like a great table. On top of it stands Stent, the Astronomer Royal: a tall, fair-haired man in his shirt sleeves, his face crimson and streaming with sweat, pointing and giving orders. Below him workmen dig with spades and pickaxes. Ogilvy and Henderson stand beside them.",
+      "shot": "Low shot up at Stent on the cylinder, the workmen around its base, the rim of the pit and the watching crowd high above.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Stent was giving directions in a clear, high-pitched voice.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He was standing on the cylinder, which was now evidently much cooler; his face was crimson and streaming with perspiration, and something seemed to have irritated him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "No grip",
+      "file": "wotw0a-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R26",
+        "R28"
+      ],
+      "see": "Ogilvy, in the pit, looks up and calls to the narrator, who kneels on the rim above among the staring crowd. Behind Ogilvy, two workmen strain with crowbars against the edge of the cylinder's lid, which gives them nothing to hold on to.",
+      "shot": "Shot from in the pit looking up, Ogilvy in the foreground, the narrator above on the rim.",
+      "light": "NOON",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As soon as Ogilvy saw me among the staring crowd on the edge of the pit he called to me to come down, and asked me if I would mind going over to see Lord Hilton, the lord of the manor.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The workmen had failed to unscrew the top, as it afforded no grip to them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "A-screwin' out",
+      "file": "wotw0a-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R28"
+      ],
+      "see": "Sunset on the heath. A crowd of two or three hundred people round the pit stands out black against a pale, bright evening sky, jostling and struggling. In the foreground the narrator walks towards them, and a boy runs past him the other way, away from the pit, looking back over his shoulder.",
+      "shot": "Wide shot from the heath, the crowd a long black frieze against the sky, the boy and the narrator near us.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I returned to the common the sun was setting.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The crowd about the pit had increased, and stood out black against the lemon yellow of the sky—a couple of hundred people, perhaps.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "boy",
+          "text": "It's a-movin', a-screwin' and a-screwin' out. I don't like it. I'm a-goin' 'ome, I am.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "Keep these idiots back",
+      "file": "wotw0a-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R26",
+        "R28"
+      ],
+      "see": "The edge of the pit, packed with people shoving and craning. A young shop assistant who has been pushed in stands on the cylinder, scrambling to get out. On the rim Ogilvy turns, flushed and furious, to the narrator, both arms spread to hold the crowd back.",
+      "shot": "Medium shot on the rim, the crowd pressing from behind, the pit below.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "crowd",
+          "text": "He's fallen in the pit!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "ogilvy",
+          "text": "I say! help keep these idiots back. We don't know what's in the confounded thing, you know!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "A ringing concussion",
+      "file": "wotw0a-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28"
+      ],
+      "see": "The round end of the cylinder has screwed right out: a huge thick lid, with a long bright screw on its back, has dropped onto the gravel in the pit. Where it was, a great circular black hole now gapes in the end of the cylinder. The people on the rim lean back, startled.",
+      "shot": "Wide shot from the rim, the fallen lid in the foreground, the dark round opening beyond it.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The end of the cylinder was being screwed out from within. Nearly two feet of shining screw projected.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The lid of the cylinder fell upon the gravel with a ringing concussion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "CLANG",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "Something stirring",
+      "file": "wotw0a-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R28",
+        "R20"
+      ],
+      "see": "The round black opening in the end of the cylinder, seen close. Deep inside it, half seen in the shadow, grey shapes heave and billow; two pale round lights shine like eyes. From the middle a thin grey tentacle, as thick as a walking stick, coils out into the air.",
+      "shot": "Close shot straight into the opening, almost all black, the tentacle the only clear shape.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For a moment that circular cavity seemed perfectly black. I had the sunset in my eyes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I presently saw something stirring within the shadow: greyish billowy movements, one above another, and then two luminous disks—like eyes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Like wet leather",
+      "file": "wotw0a-p26.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R28",
+        "R20"
+      ],
+      "see": "Seen from behind the narrator, who stands petrified at the edge of the pit: a big, grey, rounded bulk, the size of a bear, is heaving itself slowly and painfully out of the opening of the cylinder, half in shadow, its wet skin glistening in the low sun. A thin tentacle grips the rim. Two large dark eyes regard him. Beyond, people run away across the heath.",
+      "shot": "Over-the-shoulder shot, the narrator dark and large in the foreground, the creature partly hidden by his shoulder and by shadow.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A big greyish rounded bulk, the size, perhaps, of a bear, was rising slowly and painfully out of the cylinder. As it bulged up and caught the light, it glistened like wet leather.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Two large dark-coloured eyes were regarding me steadfastly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "Running madly",
+      "file": "wotw0a-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "The narrator runs madly across the heather towards a clump of young pine trees, stumbling and running slantwise, his head turned back over his shoulder to the pit he cannot stop looking at. Behind him the heaped sand at the rim of the pit, dark against the low sun.",
+      "shot": "Side-on wide shot, the narrator mid-stride in the centre, the pit far behind on the left.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I turned and, running madly, made for the first group of trees, perhaps a hundred yards away; but I ran slantingly and stumbling, for I could not avert my face from these things.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "Staring at a few heaps of sand",
+      "file": "wotw0a-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28"
+      ],
+      "see": "The heath at sunset from a distance. A thin, broken ring of a hundred or more people stand far apart round the sand pits, in ditches, behind bushes, gates and hedges, all staring at a few heaps of sand. On a rise, a deserted ginger-beer barrow stands black against the burning sky. In the sand pits a row of empty cabs and carriages waits, their horses feeding from nosebags.",
+      "shot": "Very wide, very still shot, the barrow a small black shape in the centre against the sunset.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Anyone coming along the road from Chobham or Woking would have been amazed at the sight—a dwindling multitude of perhaps a hundred people or more standing in a great irregular circle, staring, staring hard at a few heaps of sand.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The barrow of ginger beer stood, a queer derelict, black against the burning sky.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

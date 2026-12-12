@@ -1,0 +1,582 @@
+{
+  "slug": "dante-falsifiers",
+  "title": "The Alchemists",
+  "series": "Inferno, Canto XXIX",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "griffolino": "Griffolino of Arezzo",
+    "capocchio": "Capocchio"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-falsifiers",
+  "blurb": "Dante can't tear his eyes from the maimed, and Virgil has to hurry him on: time is short. They come to the last ditch of the Malebolge, a vast plague-ward where forgers lie in heaps, too sick to stand. Two of them, leaning back to back and clawing at their skin, turn out to be fellow Tuscans.",
+  "work": "Inferno",
+  "order": 29,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXIX",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante29-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stands on the bridge staring back down into the trench of the maimed, tears in his eyes; Virgil, already moving on, turns and calls to him.",
+      "shot": "Medium shot.",
+      "light": "Red smoke behind, grey ahead.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The many people and the divers wounds / These eyes of mine had so inebriated, / That they were wishful to stand still and weep;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "What dost thou still gaze at? Why is thy sight still riveted down there among the mournful, mutilated shades?",
+          "box": {
+            "x": 52,
+            "y": 34,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Henceforth the time allotted us is brief, and more is to be seen than what thou seest.",
+          "box": {
+            "x": 52,
+            "y": 64,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The many people and the divers wounds\nThese eyes of mine had so inebriated,\nThat they were wishful to stand still and weep;\n\nBut said Virgilius: \"What dost thou still gaze at?\nWhy is thy sight still riveted down there\nAmong the mournful, mutilated shades?\n\nThou hast not done so at the other Bolge;\nConsider, if to count them thou believest,\nThat two-and-twenty miles the valley winds,\n\nAnd now the moon is underneath our feet;\nHenceforth the time allotted us is brief,\nAnd more is to be seen than what thou seest.\""
+    },
+    {
+      "id": "p02",
+      "file": "dante29-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Below the little bridge a shadowy shade jabs an angry finger up at Dante and glares, then turns away; Dante doesn't see it, Virgil does.",
+      "shot": "High angle down past the bridge.",
+      "light": "Red-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "I think a spirit of my blood laments the sin which down below there costs so much.",
+          "box": {
+            "x": 4,
+            "y": 34,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "For him I saw below the little bridge, pointing at thee, and threatening with his finger fiercely, and heard him called Geri del Bello.",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Meanwhile my Guide departed, and behind him\nI went, already making my reply,\nAnd superadding: \"In that cavern where\n\nI held mine eyes with such attention fixed,\nI think a spirit of my blood laments\nThe sin which down below there costs so much.\"\n\nThen said the Master: \"Be no longer broken\nThy thought from this time forward upon him;\nAttend elsewhere, and there let him remain;\n\nFor him I saw below the little bridge,\nPointing at thee, and threatening with his finger\nFiercely, and heard him called Geri del Bello."
+    },
+    {
+      "id": "p03",
+      "file": "dante29-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante walks behind Virgil along the crag, looking back over his shoulder with sorrow.",
+      "shot": "Wide shot.",
+      "light": "Grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "O my Conductor, his own violent death, which is not yet avenged for him, made him disdainful; whence he went away, as I imagine, without speaking to me, and thereby made me pity him the more.",
+          "box": {
+            "x": 4,
+            "y": 34,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 56,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O my Conductor, his own violent death,\nWhich is not yet avenged for him,\" I said,\n\"By any who is sharer in the shame,\n\nMade him disdainful; whence he went away,\nAs I imagine, without speaking to me,\nAnd thereby made me pity him the more.\""
+    },
+    {
+      "id": "p04",
+      "file": "dante29-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Above the last ditch, Dante clamps his hands over his ears as wails rise from the darkness below; Virgil stands beside him.",
+      "shot": "Medium shot.",
+      "light": "Murky grey-green gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Divers lamentings pierced me through and through, / Which with compassion had their arrows barbed, / Whereat mine ears I covered with my hands.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thus did we speak as far as the first place\nUpon the crag, which the next valley shows\nDown to the bottom, if there were more light.\n\nWhen we were now right over the last cloister\nOf Malebolge, so that its lay-brothers\nCould manifest themselves unto our sight,\n\nDivers lamentings pierced me through and through,\nWhich with compassion had their arrows barbed,\nWhereat mine ears I covered with my hands."
+    },
+    {
+      "id": "p05",
+      "file": "dante29-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Looking down into a long, fetid ditch like a vast plague hospital: mist, grey heaps of sick shades lying in rows into the distance.",
+      "shot": "High wide shot.",
+      "light": "Sickly yellow-green haze.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All the diseases in one moat were gathered, / Such was it here, and such a stench came from it / As from putrescent limbs is wont to issue.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "What pain would be, if from the hospitals\nOf Valdichiana, 'twixt July and September,\nAnd of Maremma and Sardinia\n\nAll the diseases in one moat were gathered,\nSuch was it here, and such a stench came from it\nAs from putrescent limbs is wont to issue."
+    },
+    {
+      "id": "p06",
+      "file": "dante29-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Sick shades in ragged grey shrouds lie heaped on one another along the valley floor, some on their bellies, some on their backs, others crawling; a faint ghostly swarm of ants drifts in the haze.",
+      "shot": "Wide shot.",
+      "light": "Sickly yellow-green haze.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Than was it to behold through that dark valley / The spirits languishing in divers heaps.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This on the belly, that upon the back / One of the other lay, and others crawling / Shifted themselves along the dismal road.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I do not think a sadder sight to see\nWas in Aegina the whole people sick,\n(When was the air so full of pestilence,\n\nThe animals, down to the little worm,\nAll fell, and afterwards the ancient people,\nAccording as the poets have affirmed,\n\nWere from the seed of ants restored again,)\nThan was it to behold through that dark valley\nThe spirits languishing in divers heaps.\n\nThis on the belly, that upon the back\nOne of the other lay, and others crawling\nShifted themselves along the dismal road."
+    },
+    {
+      "id": "p07",
+      "file": "dante29-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Two shades sit propped back to back, their skin rough and blotched like bark, clawing furiously at their arms; the poets pass by in silence.",
+      "shot": "Medium shot.",
+      "light": "Sickly haze, hard shadows.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw two sitting leaned against each other, / As leans in heating platter against platter, / From head to foot bespotted o'er with scabs;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As everyone was plying fast the bite / Of nails upon himself, for the great rage / Of itching which no other succor had.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I saw two sitting leaned against each other,\nAs leans in heating platter against platter,\nFrom head to foot bespotted o'er with scabs;\n\nAnd never saw I plied a currycomb\nBy stable-boy for whom his master waits,\nOr him who keeps awake unwillingly,\n\nAs everyone was plying fast the bite\nOf nails upon himself, for the great rage\nOf itching which no other succor had.\n\nAnd the nails downward with them dragged the scab,\nIn fashion as a knife the scales of bream,\nOr any other fish that has them largest."
+    },
+    {
+      "id": "p08",
+      "file": "dante29-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil bends toward one of the two scratching shades and questions him; the shade looks up, weeping.",
+      "shot": "Medium shot.",
+      "light": "Sickly haze.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "O thou, that with thy fingers dost dismail thee, and makest of them pincers now and then, tell me if any Latian is with those who are herein;",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "griffolino",
+          "text": "Latians are we, whom thou so wasted seest, both of us here. But who art thou, that questionest about us?",
+          "box": {
+            "x": 54,
+            "y": 50,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O thou, that with thy fingers dost dismail thee,\"\nBegan my Leader unto one of them,\n\"And makest of them pincers now and then,\n\nTell me if any Latian is with those\nWho are herein; so may thy nails suffice thee\nTo all eternity unto this work.\"\n\n\"Latians are we, whom thou so wasted seest,\nBoth of us here,\" one weeping made reply;\n\"But who art thou, that questionest about us?\""
+    },
+    {
+      "id": "p09",
+      "file": "dante29-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The two shades pull apart and turn, trembling, toward Dante; other sick shades nearby lift their heads to stare at the living man.",
+      "shot": "Wide shot.",
+      "light": "Sickly haze, a pale light on Dante.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "One am I who descends down with this living man from cliff to cliff, and I intend to show Hell unto him.",
+          "box": {
+            "x": 52,
+            "y": 36,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then broken was their mutual support, / And trembling each one turned himself to me, / With others who had heard him by rebound.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And said the Guide: \"One am I who descends\nDown with this living man from cliff to cliff,\nAnd I intend to show Hell unto him.\"\n\nThen broken was their mutual support,\nAnd trembling each one turned himself to me,\nWith others who had heard him by rebound."
+    },
+    {
+      "id": "p10",
+      "file": "dante29-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Griffolino speaks; behind him a vision of a man laughing as he boasts he can fly, a foolish young lord listening wide-eyed, then the shadow of a pyre.",
+      "shot": "Medium shot.",
+      "light": "Sickly haze, the vision lit by firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "griffolino",
+          "text": "I of Arezzo was, and Albert of Siena had me burned; but what I died for does not bring me here.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "griffolino",
+          "text": "For alchemy, which in the world I practised, Minos, who cannot err, has me condemned.",
+          "box": {
+            "x": 54,
+            "y": 58,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"I of Arezzo was,\" one made reply,\n\"And Albert of Siena had me burned;\nBut what I died for does not bring me here.\n\n'Tis true I said to him, speaking in jest,\nThat I could rise by flight into the air,\nAnd he who had conceit, but little wit,\n\nWould have me show to him the art; and only\nBecause no Daedalus I made him, made me\nBe burned by one who held him as his son.\n\nBut unto the last Bolgia of the ten,\nFor alchemy, which in the world I practised,\nMinos, who cannot err, has me condemned.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante29-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante turns to Virgil with a wry, mocking look; the other scabbed shade breaks in, sneering.",
+      "shot": "Medium shot.",
+      "light": "Sickly haze.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Now was ever so vain a people as the Sienese? Not for a certainty the French by far.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whereat the other leper, who had heard me, / Replied unto my speech:",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "capocchio",
+          "text": "Taking out Stricca, who knew the art of moderate expenses,",
+          "box": {
+            "x": 56,
+            "y": 34,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And to the Poet said I: \"Now was ever\nSo vain a people as the Sienese?\nNot for a certainty the French by far.\"\n\nWhereat the other leper, who had heard me,\nReplied unto my speech: \"Taking out Stricca,\nWho knew the art of moderate expenses,\n\nAnd Niccolò, who the luxurious use\nOf cloves discovered earliest of all\nWithin that garden where such seed takes root;\n\nAnd taking out the band, among whom squandered\nCaccia d' Ascian his vineyards and vast woods,\nAnd where his wit the Abbagliato proffered!"
+    },
+    {
+      "id": "p12",
+      "file": "dante29-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Capocchio lifts his blotched face into the light toward Dante with a sly grin; in the shadows behind him, the ghost of an alchemist's furnace and gleaming false gold.",
+      "shot": "Close on Capocchio.",
+      "light": "Sickly haze, a glint of false gold.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "capocchio",
+          "text": "Make sharp thine eye tow'rds me, so that my face well answer thee, and thou shalt see I am Capocchio's shade, who metals falsified by alchemy;",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 52,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 54,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "capocchio",
+          "text": "Thou must remember, if I well descry thee, how I a skilful ape of nature was.",
+          "box": {
+            "x": 54,
+            "y": 62,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 70,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But, that thou know who thus doth second thee\nAgainst the Sienese, make sharp thine eye\nTow'rds me, so that my face well answer thee,\n\nAnd thou shalt see I am Capocchio's shade,\nWho metals falsified by alchemy;\nThou must remember, if I well descry thee,\n\nHow I a skilful ape of nature was.\""
+    }
+  ]
+}

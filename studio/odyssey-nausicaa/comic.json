@@ -1,0 +1,1116 @@
+{
+  "slug": "odyssey-nausicaa",
+  "title": "Nausicaa",
+  "series": "The Odyssey, Books VI to VIII",
+  "author": "Homer",
+  "source": "Translated by Samuel Butler, 1900 (Greek names restored)",
+  "style": "Greek vase painting",
+  "speakers": {
+    "odysseus": "Odysseus",
+    "nausicaa": "Nausicaa",
+    "athena": "Athena",
+    "alcinous": "King Alcinous"
+  },
+  "voices": {
+    "narrator": "The poet"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/odyssey-nausicaa",
+  "blurb": "A princess goes to do the washing and finds a shipwrecked man in the bushes. He will not say who he is, until a song makes him weep.",
+  "work": "The Odyssey",
+  "order": 80,
+  "theme": {
+    "atmosphere": "meander",
+    "placeholder": "vase",
+    "colours": {
+      "bg": "#100906",
+      "bg2": "#24130b",
+      "ink": "#f0dcc0",
+      "muted": "#a8876a",
+      "accent": "#d2692b",
+      "captionBg": "#14100d",
+      "captionInk": "#f2dfc4",
+      "captionEdge": "#d2692b",
+      "bubbleBg": "#f6ead6",
+      "bubbleInk": "#160f0a",
+      "bubbleEdge": "#160f0a",
+      "panelBg": "#b9541f"
+    },
+    "fonts": {
+      "title": "Cinzel",
+      "caption": "Cardo",
+      "speech": "Marcellus",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "The red and black of Greek vases",
+    "motif": "ram"
+  },
+  "parts": [
+    {
+      "title": "I. The Washing Day",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Stranger",
+      "start": "p11"
+    },
+    {
+      "title": "III. The Song",
+      "start": "p19"
+    }
+  ],
+  "ambient": null,
+  "refs": [
+    {
+      "id": "R33",
+      "name": "Athena",
+      "file": "calypso-ref-athena.png"
+    },
+    {
+      "id": "R36",
+      "name": "Nausicaa and her maids",
+      "file": "nausicaa-ref-nausicaa.png"
+    },
+    {
+      "id": "R37",
+      "name": "Alcinous and Arete",
+      "file": "nausicaa-ref-king-queen.png"
+    },
+    {
+      "id": "R38",
+      "name": "The river mouth and the palace",
+      "file": "nausicaa-ref-places.png"
+    },
+    {
+      "id": "R39",
+      "name": "Odysseus among the Phaeacians",
+      "file": "nausicaa-ref-odysseus.png"
+    },
+    {
+      "id": "R40",
+      "name": "Demodocus the bard",
+      "file": "nausicaa-ref-bard.png"
+    },
+    {
+      "id": "R41",
+      "name": "The Phaeacian ship",
+      "file": "nausicaa-ref-ship.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "file": "nausicaa-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R33",
+        "R39"
+      ],
+      "see": "A thicket above a river mouth. Under two olive bushes grown together, a man lies buried in a heap of dry leaves, only his head and one arm showing, fast asleep. Athena stands over him with one hand stretched out above his eyes.",
+      "shot": "Side-on, the sleeper low under the bushes, Athena standing beside him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He crept beneath two shoots of olive that grew from a single stock, laid himself down, and heaped the leaves all round him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And Athena shed a sweet sleep upon his eyes, and made him lose all memories of his sorrows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "file": "nausicaa-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R33",
+        "R36"
+      ],
+      "see": "A bedroom. A girl, Nausicaa, sleeps on a fine bed with carved legs. Bending over her head is Athena, drawn in thin pale outline as a dream, one finger raised. Clothes lie heaped untidily on a chest.",
+      "shot": "Side-on, the bed along the bottom, the pale dream figure bending over the pillow.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Nausicaa, what can your mother have been about, to have such a lazy daughter? Here are your clothes all lying in disorder, yet you are going to be married almost immediately.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "athena",
+          "text": "Suppose, then, that we make tomorrow a washing day, and start at daybreak.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "file": "nausicaa-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36",
+        "R37"
+      ],
+      "see": "Morning, in a doorway. Nausicaa has caught her father, King Alcinous, by the arm as he goes out with his staff. She looks up at him sweetly; he smiles down at her.",
+      "shot": "Side-on, father and daughter in the doorway.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "Papa dear, could you manage to let me have a good big waggon? I want to take all our dirty clothes to the river and wash them.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "alcinous",
+          "text": "You shall have the mules, my love, and whatever else you have a mind for.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "file": "nausicaa-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R36"
+      ],
+      "see": "A four-wheeled waggon drawn by two mules rattles along a road. Nausicaa stands at the front with the reins and a whip. Behind her the waggon is piled high with folded cloth, and her maids walk and ride alongside with baskets.",
+      "shot": "Side-on procession: the mules, the waggon, the maids following.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She took the whip and reins and lashed the mules on, whereon they set off, and their hoofs clattered on the road.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "file": "nausicaa-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R36",
+        "R38"
+      ],
+      "see": "The river mouth. Stone washing pools filled by a running stream. The girls, skirts tucked up to the knee, tread the washing in the pools with their feet, laughing, racing each other. The mules graze, unharnessed.",
+      "shot": "Side-on, the row of pools with the treading girls across the middle.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They took the clothes out of the waggon, put them in the water, and vied with one another in treading them in the pits to get the dirt out.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "file": "nausicaa-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R36",
+        "R38"
+      ],
+      "see": "The washing lies spread to dry in long rows on a pebble beach. The girls, bare-headed now, play catch with a ball in a ring. Nausicaa, a head taller than the rest, has the ball raised to throw.",
+      "shot": "Side-on, the ring of girls, Nausicaa in the middle with the ball, the rows of cloth behind.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they had done dinner they threw off the veils that covered their heads and began to play at ball, while Nausicaa sang for them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "file": "nausicaa-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36"
+      ],
+      "see": "The ball sails past a maid's outstretched hands and drops into the river with a ring of ripples. The girls throw up their arms and cry out.",
+      "shot": "Side-on, the reaching maid at one side, the ball and the ripples at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The girl threw a ball at one of the maids, which missed her and fell into deep water. On this they all shouted, and the noise they made woke Odysseus.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "AIEEE!",
+          "box": {
+            "x": 56,
+            "y": 26,
+            "w": 40,
+            "rotate": -7
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "file": "nausicaa-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R39"
+      ],
+      "see": "Odysseus steps out of the thicket: gaunt, crusted with salt, hair and beard wild and matted with leaves, bare-headed. He holds a big leafy olive branch in front of him that covers him from chest to knee. His eyes are fierce with hunger.",
+      "shot": "Tall: Odysseus full length, the dark bushes behind him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He crept from under his bush, and broke off a bough covered with thick leaves to hide his nakedness.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He looked like some lion of the wilderness, for he was in great want.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "file": "nausicaa-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R36",
+        "R39"
+      ],
+      "see": "The maids scatter in every direction, running along the beach and out on to the sandbanks, veils flying. In the middle Nausicaa alone stands perfectly still, facing the wild man with his branch, who has stopped a good way off.",
+      "shot": "Side-on: Odysseus at one side, a wide gap, Nausicaa standing firm in the middle, the fleeing maids beyond her.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On seeing one so unkempt and so begrimed with salt water, the others scampered off along the spits that jutted out into the sea.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But the daughter of Alcinous stood firm.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "file": "nausicaa-p10.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36",
+        "R39"
+      ],
+      "see": "Odysseus keeps his distance. He has gone down on one knee behind his branch and holds out an open hand towards her, speaking. Nausicaa listens, head slightly tilted.",
+      "shot": "Side-on, the two figures at opposite sides, well apart.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "O queen, I implore your aid. But tell me, are you a goddess, or are you a mortal woman?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I never yet saw any one so beautiful. I dare not clasp your knees, but I am in great distress.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "file": "nausicaa-p11.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36"
+      ],
+      "see": "Close on Nausicaa, calm and kind, one hand raised a little as she answers.",
+      "shot": "Close-up, profile, head and shoulders.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "Stranger, you appear to be a sensible, well-disposed person.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "You shall not want for clothes, nor for anything else that a foreigner in distress may reasonably look for.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "file": "nausicaa-p12.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R36",
+        "R39"
+      ],
+      "see": "Nausicaa has turned to call after her maids, one hand cupped to her mouth, the other on her hip. The maids have stopped running and peer back sheepishly from behind rocks and from the sandbanks. Behind her Odysseus waits with his branch.",
+      "shot": "Side-on: Odysseus at one side, Nausicaa calling in the middle, the peeping maids at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "Stay where you are, you girls. Can you not see a man without running away from him?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "This is only some poor man who has lost his way, and we must be kind to him.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "file": "nausicaa-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36",
+        "R39"
+      ],
+      "see": "By the stream. Two maids have set down a folded tunic and cloak and a small oil flask on a rock. Odysseus, still behind his branch, politely waves them away with his free hand. The maids hide their smiles.",
+      "shot": "Side-on, Odysseus at one side, the clothes on the rock in the middle, the two maids at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Young women, please to stand a little on one side. I am ashamed to strip before a number of good looking young women.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "file": "nausicaa-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R33",
+        "R39"
+      ],
+      "see": "Odysseus transformed. Washed and oiled, in a clean tunic and a fine cloak, he sits on a rock on the beach, upright and handsome, his hair and beard now thick and curled. Behind him stands Athena, taller, both her hands held just above his head and shoulders.",
+      "shot": "Tall: Odysseus seated in the lower half, Athena standing behind and above him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Athena then made him look taller and stronger than before. She made the hair grow thick on the top of his head, and flow down in curls like hyacinth blossoms.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "file": "nausicaa-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36"
+      ],
+      "see": "Nausicaa leans close to two of her maids and whispers behind her hand, her eyes turned sideways towards something outside the picture. The maids look the same way, wide-eyed.",
+      "shot": "Side-on, the three heads close together.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "When I first saw him I thought him plain, but now his appearance is like that of the gods who dwell in heaven.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "I should like my future husband to be just such another as he is, if he would only stay here and not want to go away.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "file": "nausicaa-p16.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R36",
+        "R38",
+        "R39"
+      ],
+      "see": "The road home at sunset. Nausicaa drives the waggon, now loaded with clean folded washing. Behind it walk the maids, and among them Odysseus in his borrowed cloak. Ahead stands a walled town with the masts and curved sterns of ships along its harbour.",
+      "shot": "Side-on procession moving towards the town: waggon in front, the walkers behind, the walls and ships ahead.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "Follow briskly behind the waggon along with the maids. I am afraid of the gossip and scandal that may be set on foot against me later on.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "file": "nausicaa-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R37",
+        "R38",
+        "R39"
+      ],
+      "see": "A great hall. Queen Arete sits by the hearth with her spindle; beside her King Alcinous sits on a throne with a cup. Odysseus has gone down on his knees in front of the queen with both hands on her knees. The guests on their benches stare, cups half way to their mouths.",
+      "shot": "Side-on: the king and queen seated at one side, Odysseus kneeling before the queen, the astonished guests at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Queen Arete, in my distress I humbly pray you to help me home to my own country as soon as possible, for I have been long in trouble and away from my friends.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "file": "nausicaa-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Odysseus sits on the floor in the ashes at the edge of the hearth, head bowed. King Alcinous has risen from his throne and bends to take him by the hand.",
+      "shot": "Side-on, Odysseus low by the hearth, the king reaching down to him.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then he sat down on the hearth among the ashes, and they all held their peace.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Alcinous took Odysseus by the hand, raised him from the hearth, and bade him take the seat beside him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "file": "nausicaa-p19.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R37",
+        "R39",
+        "R40"
+      ],
+      "see": "A feast in the hall. In the middle sits a blind old bard on a silver-studded chair, holding a lyre, his face lifted. Odysseus, seated beside the king, leans forward and holds out a portion of meat on a dish towards the bard as he speaks.",
+      "shot": "Side-on: the king and Odysseus at one side, the bard with his lyre in the middle, feasters at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Demodocus, there is no one in the world whom I admire more than I do you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Now change your song, and tell us of the wooden horse, which Odysseus got by stratagem into the fort of Troy.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "file": "nausicaa-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R40"
+      ],
+      "see": "The bard sings, head back, fingers on the strings. Behind and above him his song takes shape in thin pale outline: a huge wooden horse on wheels standing inside high city walls, a trap door open in its belly, and armed men climbing down a rope out of it.",
+      "shot": "Side-on: the bard at one side, the pale vision of the horse and the walls across the rest.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He sang how the sons of the Achaeans issued from the horse, and sacked the town, breaking out from their ambuscade.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "file": "nausicaa-p21.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Odysseus has pulled a fold of his cloak up over his head and holds it across his face with one hand; his shoulders are hunched. Beside him King Alcinous has turned to look at him, concerned.",
+      "shot": "Side-on, close on the two seated men.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Odysseus was overcome as he heard him, and his cheeks were wet with tears.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "None of those present perceived his tears except Alcinous, who was sitting near him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "file": "nausicaa-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R37",
+        "R40"
+      ],
+      "see": "King Alcinous stands with one hand raised, palm out, towards the bard, who has stopped with his hand flat on the strings.",
+      "shot": "Side-on, the king standing at one side, the bard seated at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "alcinous",
+          "text": "Let Demodocus cease his song, for there are those present who do not seem to like it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "alcinous",
+          "text": "Sir, tell me the name by which your father and mother over yonder used to call you.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "file": "nausicaa-p23.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R39"
+      ],
+      "see": "Odysseus has risen to his feet in the middle of the hall and let the cloak fall back from his head. He stands straight, one hand on his chest. Every face in the hall is turned up to him.",
+      "shot": "Tall: Odysseus standing full length in the middle, small seated listeners at the bottom corners.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I am Odysseus, son of Laertes, renowned among mankind for all manner of subtlety, so that my fame ascends to heaven.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "I live in Ithaca. It is a rugged island, but it breeds brave men.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "file": "nausicaa-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R37",
+        "R39"
+      ],
+      "see": "Late night; the torches burn low. Odysseus sits telling his story with one arm stretched out. Behind him, in thin pale outline, drift small pictures of what he has seen: a great single eye, a bulging sack, a pig, a bird with a woman's head, a rock with six long necks. The king, the queen and the guests listen without moving.",
+      "shot": "Side-on: Odysseus at one side, the pale pictures drifting across the middle, the rapt listeners at the other side.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus did he speak, and they all held their peace throughout the covered cloister, enthralled by the charm of his story.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "file": "nausicaa-p25.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R36",
+        "R39"
+      ],
+      "see": "Nausicaa stands half hidden beside a tall pillar of the hall. Odysseus, passing, has stopped and turned to her. They stand a little apart.",
+      "shot": "Side-on, Nausicaa by the pillar at one side, Odysseus at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nausicaa",
+          "text": "Farewell stranger, do not forget me when you are safe at home again, for it is to me first that you owe a ransom for having saved your life.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "odysseus",
+          "text": "Nausicaa, I shall bless you as my guardian angel all my days, for it was you who saved me.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "file": "nausicaa-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R39",
+        "R41"
+      ],
+      "see": "Night, shown by a crescent moon and stars. A long, slim ship races over the sea, her rowers bent to the oars, her prow lifting like a horse's neck. On the stern deck Odysseus lies on a rug under a sheet, fast asleep. A falcon flies behind, unable to keep up.",
+      "shot": "Side-on, the ship across the whole width, the sleeper at the stern.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When they began rowing out to sea, Odysseus fell into a deep, sweet, and almost deathlike slumber.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even a falcon, swiftest of all birds, could not have kept pace with her.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "file": "nausicaa-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R39",
+        "R41"
+      ],
+      "see": "A quiet cove before dawn; one star in the sky. The ship is run up on the sand. Four sailors carry Odysseus ashore, still asleep, in his rug, as gently as a child. Others carry bronze tripods and a chest towards a big olive tree beside the mouth of a cave.",
+      "shot": "Side-on: the ship at one side, the men carrying the sleeper in the middle, the olive tree and cave at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The first thing they did was to lift Odysseus with his rug and linen sheet out of the ship, and lay him down upon the sand still fast asleep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "file": "nausicaa-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R39"
+      ],
+      "see": "Dawn. The cove is empty; far out, the ship is a speck going away. Odysseus sleeps on alone on the sand. Beside him, at the root of the great olive tree, stand bronze tripods, cauldrons and a chest. Behind rise the steep rocky hills of an island.",
+      "shot": "Side-on, the sleeper and the treasure under the olive tree at one side, the empty sea and the far ship at the other.",
+      "light": "Flat vase colours.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They put the presents all together by the root of the olive tree, and then they made the best of their way home again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

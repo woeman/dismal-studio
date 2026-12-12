@@ -1,0 +1,504 @@
+{
+  "slug": "dante-dark-wood",
+  "title": "The Dark Wood",
+  "series": "Inferno, Canto I",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-dark-wood",
+  "blurb": "Midway through his life, Dante wakes lost in a dark wood. A sunlit hill promises a way out, but three beasts bar the climb, and the last, a starving she-wolf, drives him back towards the dark. Then a hoarse shade steps out of the silence.",
+  "work": "Inferno",
+  "order": 1,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto I",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante1-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, alone in his red-brown hood and gown, stands lost among the black trunks of a dense, tangled forest at night, no path anywhere, his face full of dread.",
+      "shot": "Wide shot.",
+      "light": "Faint moonlight through black branches.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Midway upon the journey of our life / I found myself within a forest dark, / For the straightforward pathway had been lost.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Midway upon the journey of our life\nI found myself within a forest dark,\nFor the straightforward pathway had been lost.\n\nAh me! how hard a thing it is to say\nWhat was this forest savage, rough, and stern,\nWhich in the very thought renews the fear.\n\nSo bitter is it, death is little more;\nBut of the good to treat, which there I found,\nSpeak will I of the other things I saw there."
+    },
+    {
+      "id": "p02",
+      "file": "dante1-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "At the edge of the wood Dante reaches the foot of a hill and looks up: its shoulders are already gilded by the rising sun.",
+      "shot": "Low angle up the hill.",
+      "light": "First gold sunlight on the hilltop, the valley still dark.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Upward I looked, and I beheld its shoulders, / Vested already with that planet's rays / Which leadeth others right by every road.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But after I had reached a mountain's foot,\nAt that point where the valley terminated,\nWhich had with consternation pierced my heart,\n\nUpward I looked, and I beheld its shoulders,\nVested already with that planet's rays\nWhich leadeth others right by every road.\n\nThen was the fear a little quieted\nThat in my heart's lake had endured throughout\nThe night, which I had passed so piteously."
+    },
+    {
+      "id": "p03",
+      "file": "dante1-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, exhausted, turns back on the slope to stare at the dark valley he has escaped, like a half-drowned man looking back at the sea.",
+      "shot": "Over-the-shoulder shot.",
+      "light": "Dawn behind him, darkness below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And even as he, who, with distressful breath, / Forth issued from the sea upon the shore, / Turns to the water perilous and gazes;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And even as he, who, with distressful breath,\nForth issued from the sea upon the shore,\nTurns to the water perilous and gazes;\n\nSo did my soul, that still was fleeing onward,\nTurn itself back to re-behold the pass\nWhich never yet a living person left."
+    },
+    {
+      "id": "p04",
+      "file": "dante1-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Where the climb begins, a lithe spotted panther slinks across the path right in front of Dante, blocking him at every turn.",
+      "shot": "Medium shot.",
+      "light": "Pale morning light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And lo! almost where the ascent began, / A panther light and swift exceedingly, / Which with a spotted skin was covered o'er!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "After my weary body I had rested,\nThe way resumed I on the desert slope,\nSo that the firm foot ever was the lower.\n\nAnd lo! almost where the ascent began,\nA panther light and swift exceedingly,\nWhich with a spotted skin was covered o'er!\n\nAnd never moved she from before my face,\nNay, rather did impede so much my way,\nThat many times I to return had turned."
+    },
+    {
+      "id": "p05",
+      "file": "dante1-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A great maned lion comes at Dante with its head raised high, so fierce the air seems to shrink from it; Dante shrinks back.",
+      "shot": "Low angle up at the lion.",
+      "light": "Hard sunrise light behind the lion.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He seemed as if against me he were coming / With head uplifted, and with ravenous hunger, / So that it seemed the air was afraid of him;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The time was the beginning of the morning,\nAnd up the sun was mounting with those stars\nThat with him were, what time the Love Divine\n\nAt first in motion set those beauteous things;\nSo were to me occasion of good hope,\nThe variegated skin of that wild beast,\n\nThe hour of time, and the delicious season;\nBut not so much, that did not give me fear\nA lion's aspect which appeared to me.\n\nHe seemed as if against me he were coming\nWith head uplifted, and with ravenous hunger,\nSo that it seemed the air was afraid of him;"
+    },
+    {
+      "id": "p06",
+      "file": "dante1-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A gaunt, starving she-wolf, all ribs and hunger, stands on the path above Dante and stares him down.",
+      "shot": "Close on the she-wolf.",
+      "light": "Cold grey light.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And a she-wolf, that with all hungerings / Seemed to be laden in her meagreness, / And many folk has caused to live forlorn!",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And a she-wolf, that with all hungerings\nSeemed to be laden in her meagreness,\nAnd many folk has caused to live forlorn!\n\nShe brought upon me so much heaviness,\nWith the affright that from her aspect came,\nThat I the hope relinquished of the height."
+    },
+    {
+      "id": "p07",
+      "file": "dante1-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Step by step the she-wolf presses forward and Dante stumbles backwards down the slope towards the dark wood.",
+      "shot": "Wide shot.",
+      "light": "Light draining away towards the shadowed valley.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "E'en such made me that beast withouten peace, / Which, coming on against me by degrees / Thrust me back thither where the sun is silent.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And as he is who willingly acquires,\nAnd the time comes that causes him to lose,\nWho weeps in all his thoughts and is despondent,\n\nE'en such made me that beast withouten peace,\nWhich, coming on against me by degrees\nThrust me back thither where the sun is silent."
+    },
+    {
+      "id": "p08",
+      "file": "dante1-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Running downhill, Dante stops short: a grey-bearded figure in a dark Roman cloak stands silent in the empty waste. Dante throws out his hands to him.",
+      "shot": "Wide shot.",
+      "light": "Dim, dusty half-light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "While I was rushing downward to the lowland, / Before mine eyes did one present himself, / Who seemed from long-continued silence hoarse.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Have pity on me, whiche'er thou art, or shade or real man!",
+          "box": {
+            "x": 4,
+            "y": 52,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 66
+          }
+        }
+      ],
+      "media": null,
+      "passage": "While I was rushing downward to the lowland,\nBefore mine eyes did one present himself,\nWho seemed from long-continued silence hoarse.\n\nWhen I beheld him in the desert vast,\n\"Have pity on me,\" unto him I cried,\n\"Whiche'er thou art, or shade or real man!\""
+    },
+    {
+      "id": "p09",
+      "file": "dante1-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil, grave and kind, names himself with a hand on his breast; behind him, faint as a memory, burns the city of Troy.",
+      "shot": "Medium shot on Virgil.",
+      "light": "Soft grey light, distant orange glow of burning Troy.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Not man; man once I was, and both my parents were of Lombardy, and Mantuans by country both of them.",
+          "box": {
+            "x": 52,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 30
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "A Poet was I, and I sang that just Son of Anchises, who came forth from Troy.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 30,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 26
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Now, art thou that Virgilius and that fountain which spreads abroad so wide a river of speech?",
+          "box": {
+            "x": 4,
+            "y": 40,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 58,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 20,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "He answered me: \"Not man; man once I was,\nAnd both my parents were of Lombardy,\nAnd Mantuans by country both of them.\n\nSub Julio was I born, though it was late,\nAnd lived at Rome under the good Augustus,\nDuring the time of false and lying gods.\n\nA Poet was I, and I sang that just\nSon of Anchises, who came forth from Troy,\nAfter that Ilion the superb was burned.\n\nBut thou, why goest thou back to such annoyance?\nWhy climb'st thou not the Mount Delectable,\nWhich is the source and cause of every joy?\"\n\n\"Now, art thou that Virgilius and that fountain\nWhich spreads abroad so wide a river of speech?\"\nI made response to him with bashful forehead."
+    },
+    {
+      "id": "p10",
+      "file": "dante1-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante bows his head to Virgil, then points back in fear at the she-wolf waiting on the slope; Virgil sees his tears.",
+      "shot": "Two shot.",
+      "light": "Grey morning light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Thou art my master, and my author thou.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Do thou protect me from her, famous Sage, for she doth make my veins and pulses tremble.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 30,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Thee it behoves to take another road, if from this savage place thou wouldst escape.",
+          "box": {
+            "x": 56,
+            "y": 4,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 38
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O, of the other poets honor and light,\nAvail me the long study and great love\nThat have impelled me to explore thy volume!\n\nThou art my master, and my author thou,\nThou art alone the one from whom I took\nThe beautiful style that has done honor to me.\n\nBehold the beast, for which I have turned back;\nDo thou protect me from her, famous Sage,\nFor she doth make my veins and pulses tremble.\"\n\n\"Thee it behoves to take another road,\"\nResponded he, when he beheld me weeping,\n\"If from this savage place thou wouldst escape;"
+    },
+    {
+      "id": "p11",
+      "file": "dante1-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil turns and points away from the hill, down towards a dark cleft in the earth where faint fires glow; Dante listens.",
+      "shot": "Wide shot.",
+      "light": "Ember glow from the cleft below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Therefore I think and judge it for thy best thou follow me, and I will be thy guide, and lead thee hence through the eternal place,",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Where thou shalt hear the desperate lamentations, shalt see the ancient spirits disconsolate.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Therefore I think and judge it for thy best\nThou follow me, and I will be thy guide,\nAnd lead thee hence through the eternal place,\n\nWhere thou shalt hear the desperate lamentations,\nShalt see the ancient spirits disconsolate,\nWho cry out each one for the second death;\n\nAnd thou shalt see those who contented are\nWithin the fire, because they hope to come,\nWhene'er it may be, to the blessed people;\n\nTo whom, then, if thou wishest to ascend,\nA soul shall be for that than I more worthy;\nWith her at my departure I will leave thee;"
+    },
+    {
+      "id": "p12",
+      "file": "dante1-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil walks on into the gloom and Dante follows close behind him, two small figures heading into the dark.",
+      "shot": "Wide shot from behind.",
+      "light": "Last daylight behind them, darkness ahead.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Thou wouldst conduct me there where thou hast said, that I may see the portal of Saint Peter.",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then he moved on, and I behind him followed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And I to him: \"Poet, I thee entreat,\nBy that same God whom thou didst never know,\nSo that I may escape this woe and worse,\n\nThou wouldst conduct me there where thou hast said,\nThat I may see the portal of Saint Peter,\nAnd those thou makest so disconsolate.\"\n\nThen he moved on, and I behind him followed."
+    }
+  ]
+}

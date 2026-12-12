@@ -1,0 +1,542 @@
+{
+  "slug": "dante-beatrice",
+  "title": "The Lady from Heaven",
+  "series": "Inferno, Canto II",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "beatrice": "Beatrice",
+    "lucia": "Lucia"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-beatrice",
+  "blurb": "Night falls and Dante loses his nerve: he is no Aeneas, no Saint Paul, so why should he go down into Hell? To steady him, Virgil tells how he came to be sent, and who came down out of Heaven to ask him.",
+  "work": "Inferno",
+  "order": 2,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto II",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante2-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dusk on a bare hillside: Dante stands alone at the mouth of the dark valley while animals settle down to sleep around him.",
+      "shot": "Wide shot.",
+      "light": "Brown dusk, last light fading.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Day was departing, and the embrowned air / Released the animals that are on earth / From their fatigues; and I the only one / Made myself ready to sustain the war,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Day was departing, and the embrowned air\nReleased the animals that are on earth\nFrom their fatigues; and I the only one\n\nMade myself ready to sustain the war,\nBoth of the way and likewise of the woe,\nWhich memory that errs not shall retrace."
+    },
+    {
+      "id": "p02",
+      "file": "dante2-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante turns to Virgil with doubt in his face, a hand on his own chest as if weighing himself.",
+      "shot": "Two shot.",
+      "light": "Dim twilight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "O Muses, O high genius, now assist me! / O memory, that didst write down what I saw, / Here thy nobility shall be manifest!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Poet, who guidest me, regard my manhood, if it be sufficient, ere to the arduous pass thou dost confide me.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 58,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "O Muses, O high genius, now assist me!\nO memory, that didst write down what I saw,\nHere thy nobility shall be manifest!\n\nAnd I began: \"Poet, who guidest me,\nRegard my manhood, if it be sufficient,\nEre to the arduous pass thou dost confide me."
+    },
+    {
+      "id": "p03",
+      "file": "dante2-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante shakes his head; behind him in the dusk loom ghostly visions of Aeneas in armour and Saint Paul with his sword, both far greater than he.",
+      "shot": "Medium shot.",
+      "light": "Twilight with pale ghostly glow on the visions.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "But I, why thither come, or who concedes it? I not Aeneas am, I am not Paul, nor I, nor others, think me worthy of it.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Thither went afterwards the Chosen Vessel,\nTo bring back comfort thence unto that Faith,\nWhich of salvation's way is the beginning.\n\nBut I, why thither come, or who concedes it?\nI not Aeneas am, I am not Paul,\nNor I, nor others, think me worthy of it.\n\nTherefore, if I resign myself to come,\nI fear the coming may be ill-advised;\nThou 'rt wise, and knowest better than I speak.\""
+    },
+    {
+      "id": "p04",
+      "file": "dante2-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante sits down on a rock on the dark hillside, his resolve gone; Virgil stands over him, stern.",
+      "shot": "Wide shot.",
+      "light": "Night falling, cold blue.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Such I became, upon that dark hillside, / Because, in thinking, I consumed the emprise, / Which was so very prompt in the beginning.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "If I have well thy language understood, thy soul attainted is with cowardice.",
+          "box": {
+            "x": 52,
+            "y": 46,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And as he is, who unwills what he willed,\nAnd by new thoughts doth his intention change,\nSo that from his design he quite withdraws,\n\nSuch I became, upon that dark hillside,\nBecause, in thinking, I consumed the emprise,\nWhich was so very prompt in the beginning.\n\n\"If I have well thy language understood,\"\nReplied that shade of the Magnanimous,\n\"Thy soul attainted is with cowardice,\n\nWhich many times a man encumbers so,\nIt turns him back from honored enterprise,\nAs false sight doth a beast, when he is shy."
+    },
+    {
+      "id": "p05",
+      "file": "dante2-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Memory: Virgil among the pale, waiting shades of Limbo, looking up as a radiant lady descends towards him.",
+      "shot": "Wide shot.",
+      "light": "Grey Limbo light pierced by a soft radiance from above.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Among those was I who are in suspense, and a fair, saintly Lady called to me in such wise, I besought her to command me.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "That thou mayst free thee from this apprehension,\nI'll tell thee why I came, and what I heard\nAt the first moment when I grieved for thee.\n\nAmong those was I who are in suspense,\nAnd a fair, saintly Lady called to me\nIn such wise, I besought her to command me.\n\nHer eyes where shining brighter than the Star;\nAnd she began to say, gentle and low,\nWith voice angelical, in her own language:"
+    },
+    {
+      "id": "p06",
+      "file": "dante2-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Beatrice, luminous, in a pale gown and veil, speaks to Virgil, her eyes shining; she is anxious, urgent.",
+      "shot": "Medium shot on Beatrice.",
+      "light": "Soft heavenly light.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "beatrice",
+          "text": "O spirit courteous of Mantua, of whom the fame still in the world endures,",
+          "box": {
+            "x": 52,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "beatrice",
+          "text": "A friend of mine, and not the friend of fortune, upon the desert slope is so impeded upon his way, that he has turned through terror.",
+          "box": {
+            "x": 4,
+            "y": 30,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 50
+          }
+        }
+      ],
+      "media": null,
+      "passage": "'O spirit courteous of Mantua,\nOf whom the fame still in the world endures,\nAnd shall endure, long-lasting as the world;\n\nA friend of mine, and not the friend of fortune,\nUpon the desert slope is so impeded\nUpon his way, that he has turned through terror,\n\nAnd may, I fear, already be so lost,\nThat I too late have risen to his succor,\nFrom that which I have heard of him in Heaven.\n\nBestir thee now, and with thy speech ornate,\nAnd with what needful is for his release,\nAssist him so, that I may be consoled."
+    },
+    {
+      "id": "p07",
+      "file": "dante2-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Close on Beatrice, eyes bright with feeling, a hand raised as she names herself.",
+      "shot": "Close-up.",
+      "light": "Warm radiant light.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "beatrice",
+          "text": "Beatrice am I, who do bid thee go; I come from there, where I would fain return; Love moved me, which compelleth me to speak.",
+          "box": {
+            "x": 52,
+            "y": 6,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Beatrice am I, who do bid thee go;\nI come from there, where I would fain return;\nLove moved me, which compelleth me to speak.\n\nWhen I shall be in presence of my Lord,\nFull often will I praise thee unto him.'\nThen paused she, and thereafter I began:"
+    },
+    {
+      "id": "p08",
+      "file": "dante2-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil asks Beatrice why she is unafraid of Hell; she stands serene, the dim fires of the pit not touching her light.",
+      "shot": "Two shot.",
+      "light": "Her radiance against dark red below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "But the cause tell me why thou dost not shun the here descending down into this centre.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "beatrice",
+          "text": "God in his mercy such created me that misery of yours attains me not, nor any flame assails me of this burning.",
+          "box": {
+            "x": 54,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But the cause tell me why thou dost not shun\nThe here descending down into this centre,\nFrom the vast place thou burnest to return to.'\n\n'Since thou wouldst fain so inwardly discern,\nBriefly will I relate,' she answered me,\n'Why I am not afraid to enter here.\n\nOf those things only should one be afraid\nWhich have the power of doing others harm;\nOf the rest, no; because they are not fearful.\n\nGod in his mercy such created me\nThat misery of yours attains me not,\nNor any flame assails me of this burning."
+    },
+    {
+      "id": "p09",
+      "file": "dante2-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A vision of Heaven: a gentle crowned Lady of light sends Lucia hurrying to Beatrice, who sits beside the ancient Rachel.",
+      "shot": "Wide shot.",
+      "light": "Golden heavenly light.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "beatrice",
+          "text": "A gentle Lady is in Heaven, who grieves at this impediment, to which I send thee, so that stern judgment there above is broken.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "A gentle Lady is in Heaven, who grieves\nAt this impediment, to which I send thee,\nSo that stern judgment there above is broken.\n\nIn her entreaty she besought Lucìa,\nAnd said, \"Thy faithful one now stands in need\nOf thee, and unto thee I recommend him.\"\n\nLucìa, foe of all that cruel is,\nHastened away, and came unto the place\nWhere I was sitting with the ancient Rachel."
+    },
+    {
+      "id": "p10",
+      "file": "dante2-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Lucia, with a lamp, bends urgently to Beatrice and points down towards a tiny distant figure lost on a dark slope beside a flood.",
+      "shot": "Medium shot.",
+      "light": "Golden light above, darkness far below.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "lucia",
+          "text": "Beatrice, the true praise of God, why succorest thou not him, who loved thee so, for thee he issued from the vulgar herd?",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "lucia",
+          "text": "Dost thou not see the death that combats him beside that flood, where ocean has no vaunt?",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"Beatrice,\" said she, \"the true praise of God,\nWhy succorest thou not him, who loved thee so,\nFor thee he issued from the vulgar herd?\n\nDost thou not hear the pity of his plaint?\nDost thou not see the death that combats him\nBeside that flood, where ocean has no vaunt?\"\n\nNever were persons in the world so swift\nTo work their weal and to escape their woe,\nAs I, after such words as these were uttered,\n\nCame hither downward from my blessed seat,\nConfiding in thy dignified discourse,\nWhich honors thee, and those who've listened to it.'"
+    },
+    {
+      "id": "p11",
+      "file": "dante2-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Back on the hillside, Virgil challenges Dante; Dante rises from his rock and lifts his head like a flower opening in the morning sun.",
+      "shot": "Two shot.",
+      "light": "First warm light breaking through cold blue.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "What is it, then? Why, why dost thou delay? Seeing that three such Ladies benedight are caring for thee in the court of Heaven,",
+          "box": {
+            "x": 52,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 64,
+            "y": 40
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Even as the flowerets, by nocturnal chill, / Bowed down and closed, when the sun whitens them, / Uplift themselves all open on their stems;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "What is it, then? Why, why dost thou delay?\nWhy is such baseness bedded in thy heart?\nDaring and hardihood why hast thou not,\n\nSeeing that three such Ladies benedight\nAre caring for thee in the court of Heaven,\nAnd so much good my speech doth promise thee?\"\n\nEven as the flowerets, by nocturnal chill,\nBowed down and closed, when the sun whitens them,\nUplift themselves all open on their stems;\n\nSuch I became with my exhausted strength,\nAnd such good courage to my heart there coursed,\nThat I began, like an intrepid person:"
+    },
+    {
+      "id": "p12",
+      "file": "dante2-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, resolved, gestures Virgil onward; the two step down into a deep, savage ravine that opens into darkness.",
+      "shot": "Wide shot from behind.",
+      "light": "Fading daylight above, black below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Now go, for one sole will is in us both, thou Leader, and thou Lord, and Master thou.",
+          "box": {
+            "x": 52,
+            "y": 40,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus said I to him; and when he had moved, / I entered on the deep and savage way.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O she compassionate, who succored me,\nAnd courteous thou, who hast obeyed so soon\nThe words of truth which she addressed to thee!\n\nThou hast my heart so with desire disposed\nTo the adventure, with these words of thine,\nThat to my first intent I have returned.\n\nNow go, for one sole will is in us both,\nThou Leader, and thou Lord, and Master thou.\"\nThus said I to him; and when he had moved,\n\nI entered on the deep and savage way."
+    }
+  ]
+}

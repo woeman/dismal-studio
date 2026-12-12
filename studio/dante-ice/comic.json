@@ -1,0 +1,587 @@
+{
+  "slug": "dante-ice",
+  "title": "The Frozen Lake",
+  "series": "Inferno, Canto XXXII",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "voice": "A Voice in the Ice",
+    "camicion": "Camicion de' Pazzi",
+    "bocca": "Bocca",
+    "another": "Another Shade"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-ice",
+  "blurb": "At the very bottom of Hell lies a lake frozen as hard as glass, and the traitors are locked in it to the neck, their tears freezing on their faces. Dante walks among the heads, and one of them will not give his name.",
+  "work": "Inferno",
+  "order": 32,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXXII",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante32-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Far below the giant's feet, Virgil and Dante stand small at the bottom of a vast dark well, Dante still gazing up at the towering wall of rock.",
+      "shot": "Wide shot, looking up from the floor.",
+      "light": "Cold blue ice light from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "If I had rhymes both rough and stridulous, / As were appropriate to the dismal hole / Down upon which thrust all the other rocks,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When we were down within the darksome well, / Beneath the giant's feet, but lower far, / And I was scanning still the lofty wall,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "If I had rhymes both rough and stridulous,\nAs were appropriate to the dismal hole\nDown upon which thrust all the other rocks,\n\nI would press out the juice of my conception\nMore fully; but because I have them not,\nNot without fear I bring myself to speak;\n\nWhen we were down within the darksome well,\nBeneath the giant's feet, but lower far,\nAnd I was scanning still the lofty wall,"
+    },
+    {
+      "id": "p02",
+      "file": "dante32-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante spins round at a voice from his feet and finds himself standing on a frozen lake, clear and hard as glass, stretching away into the dark.",
+      "shot": "Wide shot.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "voice",
+          "text": "Look how thou steppest! Take heed thou do not trample with thy feet the heads of the tired, miserable brothers!",
+          "box": {
+            "x": 50,
+            "y": 54,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 48,
+            "y": 82
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whereat I turned me round, and saw before me / And underfoot a lake, that from the frost / The semblance had of glass, and not of water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I heard it said to me: \"Look how thou steppest!\nTake heed thou do not trample with thy feet\nThe heads of the tired, miserable brothers!\"\n\nWhereat I turned me round, and saw before me\nAnd underfoot a lake, that from the frost\nThe semblance had of glass, and not of water."
+    },
+    {
+      "id": "p03",
+      "file": "dante32-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Countless shades in grey shrouds are frozen in the ice up to their necks like frogs in a pond, blue-faced, heads bowed, teeth chattering.",
+      "shot": "Wide shot across the ice.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Livid, as far down as where shame appears, / Were the disconsolate shades within the ice, / Setting their teeth unto the note of storks.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Each one his countenance held downward bent; / From mouth the cold, from eyes the doleful heart / Among them witness of itself procures.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And as to croak the frog doth place himself\nWith muzzle out of water—when is dreaming\nOf gleaning oftentimes the peasant-girl—\n\nLivid, as far down as where shame appears,\nWere the disconsolate shades within the ice,\nSetting their teeth unto the note of storks.\n\nEach one his countenance held downward bent;\nFrom mouth the cold, from eyes the doleful heart\nAmong them witness of itself procures."
+    },
+    {
+      "id": "p04",
+      "file": "dante32-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stoops over two heads frozen so close together that their hair has tangled into one, and speaks down to them.",
+      "shot": "Medium shot, looking down.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I downward turned me, and saw two so close, / The hair upon their heads together mingled.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Ye who so strain your breasts together, tell me, who are you",
+          "box": {
+            "x": 48,
+            "y": 56,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "When round about me somewhat I had looked,\nI downward turned me, and saw two so close,\nThe hair upon their heads together mingled.\n\n\"Ye who so strain your breasts together, tell me,\"\nI said, \"who are you\"; and they bent their necks,\nAnd when to me their faces they had lifted,"
+    },
+    {
+      "id": "p05",
+      "file": "dante32-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The two brothers lift their faces; their tears freeze shut across their eyes and, in fury, they butt their heads together like two goats.",
+      "shot": "Close on the two heads.",
+      "light": "Cold blue ice light, glittering frost.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Their eyes, which first were only moist within, / Gushed o'er the eyelids, and the frost congealed / The tears between, and locked them up again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Clamp never bound together wood with wood / So strongly; whereat they, like two he-goats, / Butted together, so much wrath o'ercame them.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Their eyes, which first were only moist within,\nGushed o'er the eyelids, and the frost congealed\nThe tears between, and locked them up again.\n\nClamp never bound together wood with wood\nSo strongly; whereat they, like two he-goats,\nButted together, so much wrath o'ercame them."
+    },
+    {
+      "id": "p06",
+      "file": "dante32-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A third head nearby, its face still bowed to the ice and its ears lost in frost and shadow, mutters up at Dante.",
+      "shot": "Close on the frozen head.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "camicion",
+          "text": "They from one body came, and all Caïna thou shalt search through, and shalt not find a shade more worthy to be fixed in gelatine. Know that I Camicion de' Pazzi was",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 34,
+            "y": 64
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And one, who had by reason of the cold\nLost both his ears, still with his visage downward,\nSaid: \"Why dost thou so mirror thyself in us?\n\nIf thou desire to know who these two are,\nThe valley whence Bisenzio descends\nBelonged to them and to their father Albert.\n\nThey from one body came, and all Caïna\nThou shalt search through, and shalt not find a shade\nMore worthy to be fixed in gelatine;\n\nAnd that thou put me not to further speech,\nKnow that I Camicion de' Pazzi was,\nAnd wait Carlino to exonerate me.\""
+    },
+    {
+      "id": "p07",
+      "file": "dante32-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets walk on across the ice through a field of a thousand purple faces; Dante hugs himself, shivering in the endless dark.",
+      "shot": "Wide shot.",
+      "light": "Cold blue ice light, deep shadow ahead.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then I beheld a thousand faces, made / Purple with cold; whence o'er me comes a shudder, / And evermore will come, at frozen ponds.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And while we were advancing tow'rds the middle, / Where everything of weight unites together, / And I was shivering in the eternal shade,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then I beheld a thousand faces, made\nPurple with cold; whence o'er me comes a shudder,\nAnd evermore will come, at frozen ponds.\n\nAnd while we were advancing tow'rds the middle,\nWhere everything of weight unites together,\nAnd I was shivering in the eternal shade,"
+    },
+    {
+      "id": "p08",
+      "file": "dante32-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Walking among the heads, Dante's foot strikes one hard in the face; the head snarls up at him, weeping.",
+      "shot": "Low angle at ice level.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I know not; but in walking 'mong the heads / I struck my foot hard in the face of one.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "bocca",
+          "text": "Why dost thou trample me? Unless thou comest to increase the vengeance of Montaperti, why dost thou molest me?",
+          "box": {
+            "x": 50,
+            "y": 56,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 70
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Whether 'twere will, or destiny, or chance,\nI know not; but in walking 'mong the heads\nI struck my foot hard in the face of one.\n\nWeeping he growled: \"Why dost thou trample me?\nUnless thou comest to increase the vengeance\nOf Montaperti, why dost thou molest me?\""
+    },
+    {
+      "id": "p09",
+      "file": "dante32-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante crouches over the bowed head and questions it; the head turns its face away and spits back its refusal.",
+      "shot": "Medium shot.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Who art thou, that thus reprehendest others?",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "bocca",
+          "text": "For the reverse I long; take thyself hence, and give me no more trouble; for ill thou knowest to flatter in this hollow.",
+          "box": {
+            "x": 52,
+            "y": 56,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 76
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The Leader stopped; and to that one I said\nWho was blaspheming vehemently still:\n\"Who art thou, that thus reprehendest others?\"\n\n\"Now who art thou, that goest through Antenora\nSmiting,\" replied he, \"other people's cheeks,\nSo that, if thou wert living, 'twere too much?\"\n\n\"Living I am, and dear to thee it may be,\"\nWas my response, \"if thou demandest fame,\nThat 'mid the other notes thy name I place.\"\n\nAnd he to me: \"For the reverse I long;\nTake thyself hence, and give me no more trouble;\nFor ill thou knowest to flatter in this hollow.\""
+    },
+    {
+      "id": "p10",
+      "file": "dante32-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante grabs the head by the hair at the back and twists it in his fist; the traitor keeps his eyes clamped on the ice.",
+      "shot": "Close on Dante and the head.",
+      "light": "Cold blue ice light, hard shadows.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then by the scalp behind I seized upon him,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "It must needs be thou name thyself, or not a hair remain upon thee here.",
+          "box": {
+            "x": 4,
+            "y": 56,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "bocca",
+          "text": "Though thou strip off my hair, I will not tell thee who I am, nor show thee, if on my head a thousand times thou fall.",
+          "box": {
+            "x": 54,
+            "y": 56,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 76,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 76
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then by the scalp behind I seized upon him,\nAnd said: \"It must needs be thou name thyself,\nOr not a hair remain upon thee here.\"\n\nWhence he to me: \"Though thou strip off my hair,\nI will not tell thee who I am, nor show thee,\nIf on my head a thousand times thou fall.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante32-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante holds a torn tuft of hair as the head barks at the ice; another frozen head nearby cries out, giving away his name.",
+      "shot": "Medium shot.",
+      "light": "Cold blue ice light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I had his hair in hand already twisted, / And more than one shock of it had pulled out, / He barking, with his eyes held firmly down,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "another",
+          "text": "What doth ail thee, Bocca? Is't not enough to clatter with thy jaws, but thou must bark? what devil touches thee?",
+          "box": {
+            "x": 54,
+            "y": 56,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 80,
+            "y": 72
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Now I care not to have thee speak, accursed traitor; for unto thy shame I will report of thee veracious news.",
+          "box": {
+            "x": 4,
+            "y": 62,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 82,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I had his hair in hand already twisted,\nAnd more than one shock of it had pulled out,\nHe barking, with his eyes held firmly down,\n\nWhen cried another: \"What doth ail thee, Bocca?\nIs't not enough to clatter with thy jaws,\nBut thou must bark? what devil touches thee?\"\n\n\"Now,\" said I, \"I care not to have thee speak,\nAccursed traitor; for unto thy shame\nI will report of thee veracious news.\""
+    },
+    {
+      "id": "p12",
+      "file": "dante32-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Farther on, two heads are frozen in one hole, one hunched over the back of the other's skull like a hood, his face buried in shadow; Dante stares down at them, appalled.",
+      "shot": "Medium shot, looking down.",
+      "light": "Cold blue ice light, deep shadow on the faces.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When I beheld two frozen in one hole, / So that one head a hood was to the other;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And even as bread through hunger is devoured, / The uppermost on the other set his teeth,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "O thou, who showest by such bestial sign thy hatred against him whom thou art eating, tell me the wherefore… I in the world above repay thee for it, if that wherewith I speak be not dried up.",
+          "box": {
+            "x": 4,
+            "y": 46,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Already we had gone away from him,\nWhen I beheld two frozen in one hole,\nSo that one head a hood was to the other;\n\nAnd even as bread through hunger is devoured,\nThe uppermost on the other set his teeth,\nThere where the brain is to the nape united.\n\n\"O thou, who showest by such bestial sign\nThy hatred against him whom thou art eating,\nTell me the wherefore,\" said I, \"with this compact,\n\nThat if thou rightfully of him complain,\nIn knowing who ye are, and his transgression,\nI in the world above repay thee for it,\n\nIf that wherewith I speak be not dried up.\""
+    }
+  ]
+}

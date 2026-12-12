@@ -1,0 +1,542 @@
+{
+  "slug": "dante-brunetto",
+  "title": "The Old Teacher",
+  "series": "Inferno, Canto XV",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "brunetto": "Brunetto Latini"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-brunetto",
+  "blurb": "Walking the stone dike above the burning sand, Dante is grabbed by the hem by a scorched old man. It is Brunetto Latini, the teacher who showed him how a man becomes eternal, and he has a warning for his old pupil about Florence.",
+  "work": "Inferno",
+  "order": 15,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XV",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante15-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets walk along the top of a high stone dike beside the red stream; its mist shields them while fire falls on the sand below.",
+      "shot": "Wide shot.",
+      "light": "Mist lit red, fire flakes beyond.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Now bears us onward one of the hard margins, / And so the brooklet's mist o'ershadows it, / From fire it saves the water and the dikes.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Now bears us onward one of the hard margins,\nAnd so the brooklet's mist o'ershadows it,\nFrom fire it saves the water and the dikes.\n\nEven as the Flemings, 'twixt Cadsand and Bruges,\nFearing the flood that tow'rds them hurls itself,\nTheir bulwarks build to put the sea to flight;\n\nAnd as the Paduans along the Brenta,\nTo guard their villas and their villages,\nOr ever Chiarentana feel the heat;\n\nIn such similitude had those been made,\nAlbeit not so lofty nor so thick,\nWhoever he might be, the master made them."
+    },
+    {
+      "id": "p02",
+      "file": "dante15-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A band of souls in grey rags comes trudging along the sand below the dike, all turning to peer up at the poets.",
+      "shot": "Wide shot.",
+      "light": "Dim orange glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "When we a company of souls encountered, / Who came beside the dike, and everyone / Gazed at us, as at evening we are wont",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Now were we from the forest so remote,\nI could not have discovered where it was,\nEven if backward I had turned myself,\n\nWhen we a company of souls encountered,\nWho came beside the dike, and everyone\nGazed at us, as at evening we are wont"
+    },
+    {
+      "id": "p03",
+      "file": "dante15-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The souls squint up at Dante like old tailors threading a needle; one scorched old man reaches up and grabs the hem of Dante's gown.",
+      "shot": "Medium shot.",
+      "light": "Firelight from below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And so towards us sharpened they their brows / As an old tailor at the needle's eye.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "What a marvel!",
+          "box": {
+            "x": 56,
+            "y": 46,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "To eye each other under a new moon,\nAnd so towards us sharpened they their brows\nAs an old tailor at the needle's eye.\n\nThus scrutinised by such a family,\nBy someone I was recognized, who seized\nMy garment's hem, and cried out, \"What a marvel!\""
+    },
+    {
+      "id": "p04",
+      "file": "dante15-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante bends down to the old man's burnt face and knows him: his beloved teacher, Brunetto Latini.",
+      "shot": "Close on the two faces.",
+      "light": "Warm firelight, the old face half in shadow.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And bowing down my face unto his own, / I made reply,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Are you here, Ser Brunetto?",
+          "box": {
+            "x": 54,
+            "y": 6,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 54,
+            "y": 36
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And I, when he stretched forth his arm to me,\nOn his baked aspect fastened so mine eyes,\nThat the scorched countenance prevented not\n\nHis recognition by my intellect;\nAnd bowing down my face unto his own,\nI made reply, \"Are you here, Ser Brunetto?\""
+    },
+    {
+      "id": "p05",
+      "file": "dante15-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Brunetto clings to Dante's hem, smiling up at him with fatherly warmth; the rest of his band walk on.",
+      "shot": "Medium shot.",
+      "light": "Firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "May 't not displease thee, O my son, if a brief space with thee Brunetto Latini backward return and let the trail go on.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 36,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "Whoever of this herd a moment stops, lies then a hundred years, nor fans himself when smiteth him the fire.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And he: \"May 't not displease thee, O my son,\nIf a brief space with thee Brunetto Latini\nBackward return and let the trail go on.\"\n\nI said to him: \"With all my power I ask it;\nAnd if you wish me to sit down with you,\nI will, if he please, for I go with him.\"\n\n\"O son,\" he said, \"whoever of this herd\nA moment stops, lies then a hundred years,\nNor fans himself when smiteth him the fire.\n\nTherefore go on; I at thy skirts will come,\nAnd afterward will I rejoin my band,\nWhich goes lamenting its eternal doom.\""
+    },
+    {
+      "id": "p06",
+      "file": "dante15-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "They walk on together, Dante on the dike with his head bowed in respect, Brunetto on the sand below at his side, looking up.",
+      "shot": "Wide side-on shot.",
+      "light": "Fire flakes falling below, mist above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I did not dare to go down from the road / Level to walk with him; but my head bowed / I held as one who goeth reverently.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "What fortune or what fate before the last day leadeth thee down here? And who is this that showeth thee the way?",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I did not dare to go down from the road\nLevel to walk with him; but my head bowed\nI held as one who goeth reverently.\n\nAnd he began: \"What fortune or what fate\nBefore the last day leadeth thee down here?\nAnd who is this that showeth thee the way?\"\n\n\"Up there above us in the life serene,\"\nI answered him, \"I lost me in a valley,\nOr ever yet my age had been completed.\n\nBut yestermorn I turned my back upon it;\nThis one appeared to me, returning thither,\nAnd homeward leadeth me along this road.\""
+    },
+    {
+      "id": "p07",
+      "file": "dante15-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Brunetto points upward as if to a star, prophesying; Dante listens with shining eyes.",
+      "shot": "Two shot.",
+      "light": "Faint starlike glint above the smoke.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "If thou thy star do follow, thou canst not fail thee of a glorious port, if well I judged in the life beautiful.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And he to me: \"If thou thy star do follow,\nThou canst not fail thee of a glorious port,\nIf well I judged in the life beautiful.\n\nAnd if I had not died so prematurely,\nSeeing Heaven thus benignant unto thee,\nI would have given thee comfort in the work."
+    },
+    {
+      "id": "p08",
+      "file": "dante15-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Brunetto's face darkens as he warns of Florence; behind him, a vision of a grim hill town and a lone fig tree among bitter sorb trees.",
+      "shot": "Medium shot on Brunetto.",
+      "light": "Smoky red light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "But that ungrateful and malignant people, which of old time from Fesole descended, will make itself, for thy good deeds, thy foe; and it is right; for among crabbed sorbs it ill befits the sweet fig to bear fruit.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 50,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "One party and the other shall be hungry for thee; but far from goat shall be the grass.",
+          "box": {
+            "x": 56,
+            "y": 54,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 48,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "But that ungrateful and malignant people,\nWhich of old time from Fesole descended,\nAnd smacks still of the mountain and the granite,\n\nWill make itself, for thy good deeds, thy foe;\nAnd it is right; for among crabbed sorbs\nIt ill befits the sweet fig to bear fruit.\n\nOld rumor in the world proclaims them blind;\nA people avaricious, envious, proud;\nTake heed that of their customs thou do cleanse thee.\n\nThy fortune so much honor doth reserve thee,\nOne party and the other shall be hungry\nFor thee; but far from goat shall be the grass."
+    },
+    {
+      "id": "p09",
+      "file": "dante15-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante, moved, speaks down to his old teacher with a hand on his heart.",
+      "shot": "Close on Dante.",
+      "light": "Warm glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "For in my mind is fixed, and touches now my heart the dear and good paternal image of you, when in the world from hour to hour you taught me how a man becomes eternal;",
+          "box": {
+            "x": 52,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"If my entreaty wholly were fulfilled,\"\nReplied I to him, \"not yet would you be\nIn banishment from human nature placed;\n\nFor in my mind is fixed, and touches now\nMy heart the dear and good paternal image\nOf you, when in the world from hour to hour\n\nYou taught me how a man becomes eternal;\nAnd how much I am grateful, while I live\nBehoves that in my language be discerned."
+    },
+    {
+      "id": "p10",
+      "file": "dante15-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante speaks with defiance of Fortune; ahead, Virgil turns his head over his right shoulder to look back at him approvingly.",
+      "shot": "Wide shot.",
+      "light": "Mist and firelight.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Therefore let Fortune turn her wheel around as it may please her, and the churl his mattock.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "He listeneth well who noteth it.",
+          "box": {
+            "x": 58,
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 72,
+            "y": 34
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Such hansel is not new unto mine ears;\nTherefore let Fortune turn her wheel around\nAs it may please her, and the churl his mattock.\"\n\nMy Master thereupon on his right cheek\nDid backward turn himself, and looked at me;\nThen said: \"He listeneth well who noteth it.\""
+    },
+    {
+      "id": "p11",
+      "file": "dante15-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Walking on, Brunetto gestures back at the shuffling crowd of scholars behind him on the sand.",
+      "shot": "Wide shot.",
+      "light": "Dim orange glow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Nor speaking less on that account, I go / With Ser Brunetto, and I ask who are / His most known and most eminent companions.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "Know then, in sum, that all of them were clerks, and men of letters great and of great fame,",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 60
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Nor speaking less on that account, I go\nWith Ser Brunetto, and I ask who are\nHis most known and most eminent companions.\n\nAnd he to me: \"To know of some is well;\nOf others it were laudable to be silent,\nFor short would be the time for so much speech.\n\nKnow then, in sum, that all of them were clerks,\nAnd men of letters great and of great fame,\nIn the world tainted with the selfsame sin."
+    },
+    {
+      "id": "p12",
+      "file": "dante15-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Seeing smoke rise from a new band, Brunetto turns and runs off across the burning plain as fast as a winning racer, looking back once.",
+      "shot": "Wide shot.",
+      "light": "Smoke and fire across the plain.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "brunetto",
+          "text": "Commended unto thee be my Tesoro, in which I still live, and no more I ask.",
+          "box": {
+            "x": 52,
+            "y": 50,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 50,
+            "y": 60
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then he turned round, and seemed to be of those / Who at Verona run for the Green Mantle / Across the plain; and seemed to be among them / The one who wins, and not the one who loses.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "More would I say, but coming and discoursing\nCan be no longer; for that I behold\nNew smoke uprising yonder from the sand.\n\nA people comes with whom I may not be;\nCommended unto thee be my Tesoro,\nIn which I still live, and no more I ask.\"\n\nThen he turned round, and seemed to be of those\nWho at Verona run for the Green Mantle\nAcross the plain; and seemed to be among them\n\nThe one who wins, and not the one who loses."
+    }
+  ]
+}

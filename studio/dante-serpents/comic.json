@@ -1,0 +1,541 @@
+{
+  "slug": "dante-serpents",
+  "title": "The Changing of Shapes",
+  "series": "Inferno, Canto XXV",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "vanni": "Vanni Fucci",
+    "cacus": "Cacus",
+    "spirits": "The Three Thieves",
+    "changed": "The Serpent Made Man"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-serpents",
+  "blurb": "Vanni Fucci hurls one last insult at God, and the serpents silence him. A centaur crowned with snakes and a fire-breathing dragon gallops after him. Then three Florentine thieves arrive, and Dante watches men and serpents melt into one another and trade their very shapes.",
+  "work": "Inferno",
+  "order": 25,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXV",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante25-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Among the serpents, Vanni Fucci in his grey shroud thrusts both fists up at the black sky in a crude gesture of contempt; the poets watch from the bank above.",
+      "shot": "Low angle up at Vanni Fucci.",
+      "light": "Green-grey gloom, a cold light from above.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At the conclusion of his words, the thief / Lifted his hands aloft with both the figs,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "vanni",
+          "text": "Take that, God, for at thee I aim them.",
+          "box": {
+            "x": 50,
+            "y": 44,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "At the conclusion of his words, the thief\nLifted his hands aloft with both the figs,\nCrying: \"Take that, God, for at thee I aim them.\"\n\nFrom that time forth the serpents were my friends;\nFor one entwined itself about his neck\nAs if it said: \"I will not thou speak more\";"
+    },
+    {
+      "id": "p02",
+      "file": "dante25-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Serpents whip round Vanni Fucci's neck and arms, binding him tight so he cannot move or speak; Dante watches with grim approval.",
+      "shot": "Medium shot.",
+      "light": "Green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "From that time forth the serpents were my friends; / For one entwined itself about his neck / As if it said: I will not thou speak more;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Through all the sombre circles of this Hell, / Spirit I saw not against God so proud, / Not he who fell at Thebes down from the walls!",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "From that time forth the serpents were my friends;\nFor one entwined itself about his neck\nAs if it said: \"I will not thou speak more\";\n\nAnd round his arms another, and rebound him,\nClinching itself together so in front,\nThat with them he could not a motion make.\n\nPistoia, ah, Pistoia! why resolve not\nTo burn thyself to ashes and so perish,\nSince in ill-doing thou thy seed excellest?\n\nThrough all the sombre circles of this Hell,\nSpirit I saw not against God so proud,\nNot he who fell at Thebes down from the walls!"
+    },
+    {
+      "id": "p03",
+      "file": "dante25-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Vanni Fucci flees; a raging centaur thunders after him across the pit, its back crawling with serpents.",
+      "shot": "Wide shot.",
+      "light": "Green-grey gloom, firelight trailing the centaur.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He fled away, and spake no further word; / And I beheld a Centaur full of rage / Come crying out:",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "cacus",
+          "text": "Where is, where is the scoffer?",
+          "box": {
+            "x": 54,
+            "y": 44,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 58
+          }
+        }
+      ],
+      "media": null,
+      "passage": "He fled away, and spake no further word;\nAnd I beheld a Centaur full of rage\nCome crying out: \"Where is, where is the scoffer?\"\n\nI do not think Maremma has so many\nSerpents as he had all along his back,\nAs far as where our countenance begins."
+    },
+    {
+      "id": "p04",
+      "file": "dante25-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The centaur Cacus rears past below the poets, a winged dragon crouched on his shoulders breathing fire; Virgil points him out.",
+      "shot": "Low angle up at the centaur.",
+      "light": "Dragon fire, orange on the rocks.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Upon the shoulders, just behind the nape, / With wings wide open was a dragon lying, / And he sets fire to all that he encounters.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "That one is Cacus, who beneath the rock upon Mount Aventine created oftentimes a lake of blood.",
+          "box": {
+            "x": 4,
+            "y": 58,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 20,
+            "y": 66
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Upon the shoulders, just behind the nape,\nWith wings wide open was a dragon lying,\nAnd he sets fire to all that he encounters.\n\nMy Master said: \"That one is Cacus, who\nBeneath the rock upon Mount Aventine\nCreated oftentimes a lake of blood.\n\nHe goes not on the same road with his brothers,\nBy reason of the fraudulent theft he made\nOf the great herd, which he had near to him;\n\nWhereat his tortuous actions ceased beneath\nThe mace of Hercules, who peradventure\nGave him a hundred, and he felt not ten.\""
+    },
+    {
+      "id": "p05",
+      "file": "dante25-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Three shrouded thieves suddenly stand beneath the bridge, staring up and shouting at the startled poets.",
+      "shot": "High angle down at the three.",
+      "light": "Green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And spirits three had underneath us come, / Of which nor I aware was, nor my Leader,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "spirits",
+          "text": "Who are you?",
+          "box": {
+            "x": 56,
+            "y": 50,
+            "w": 26,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 54,
+            "y": 62
+          }
+        }
+      ],
+      "media": null,
+      "passage": "While he was speaking thus, he had passed by,\nAnd spirits three had underneath us come,\nOf which nor I aware was, nor my Leader,\n\nUntil what time they shouted: \"Who are you?\"\nOn which account our story made a halt,\nAnd then we were intent on them alone."
+    },
+    {
+      "id": "p06",
+      "file": "dante25-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante lays a finger upright from chin to nose to hush Virgil, eyes fixed on the three thieves below as one calls out for a missing friend.",
+      "shot": "Close on Dante.",
+      "light": "Green-grey gloom, a pale light on his face.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "spirits",
+          "text": "Where can Cianfa have remained?",
+          "box": {
+            "x": 56,
+            "y": 46,
+            "w": 34,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 74
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Whence I, so that the Leader might attend, / Upward from chin to nose my finger laid.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "If thou art, Reader, slow now to believe / What I shall say, it will no marvel be, / For I who saw it hardly can admit it.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I did not know them; but it came to pass,\nAs it is wont to happen by some chance,\nThat one to name the other was compelled,\n\nExclaiming: \"Where can Cianfa have remained?\"\nWhence I, so that the Leader might attend,\nUpward from chin to nose my finger laid.\n\nIf thou art, Reader, slow now to believe\nWhat I shall say, it will no marvel be,\nFor I who saw it hardly can admit it."
+    },
+    {
+      "id": "p07",
+      "file": "dante25-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A six-legged serpent springs at one of the thieves and wraps itself around him, legs and coils clamping him like ivy round a tree; his face is turned away into shadow.",
+      "shot": "Medium shot.",
+      "light": "Green-grey gloom, harsh shadows.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Behold! a serpent with six feet darts forth / In front of one, and fastens wholly on him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ivy was never fastened by its barbs / Unto a tree so, as this horrible reptile / Upon the other's limbs entwined its own.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As I was holding raised on them my brows,\nBehold! a serpent with six feet darts forth\nIn front of one, and fastens wholly on him.\n\nWith middle feet it bound him round the paunch,\nAnd with the forward ones his arms it seized;\nThen thrust its teeth through one cheek and the other;\n\nThe hindermost it stretched upon his thighs,\nAnd put its tail through in between the two,\nAnd up behind along the reins outspread it.\n\nIvy was never fastened by its barbs\nUnto a tree so, as this horrible reptile\nUpon the other's limbs entwined its own."
+    },
+    {
+      "id": "p08",
+      "file": "dante25-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Man and serpent fuse like melting wax, their colours running together; the other two thieves cry out in horror.",
+      "shot": "Medium shot.",
+      "light": "Smoky light, a brown scorch spreading.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then they stuck close, as if of heated wax / They had been made, and intermixed their color; / Nor one nor other seemed now what he was;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "spirits",
+          "text": "O me, Agnello, how thou changest! Behold, thou now art neither two nor one.",
+          "box": {
+            "x": 56,
+            "y": 44,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 66
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then they stuck close, as if of heated wax\nThey had been made, and intermixed their color;\nNor one nor other seemed now what he was;\n\nE'en as proceedeth on before the flame\nUpward along the paper a brown color,\nWhich is not black as yet, and the white dies.\n\nThe other two looked on, and each of them\nCried out: \"O me, Agnello, how thou changest!\nBehold, thou now art neither two nor one.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante25-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A single misshapen grey shape, half man and half reptile, its face lost in shadow, shuffles slowly away into the gloom.",
+      "shot": "Wide shot.",
+      "light": "Green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Every original aspect there was cancelled; / Two and yet none did the perverted image / Appear, and such departed with slow pace.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Already the two heads had one become,\nWhen there appeared to us two figures mingled\nInto one face, wherein the two were lost.\n\nOf the four lists were fashioned the two arms,\nThe thighs and legs, the belly and the chest\nMembers became that never yet were seen.\n\nEvery original aspect there was cancelled;\nTwo and yet none did the perverted image\nAppear, and such departed with slow pace."
+    },
+    {
+      "id": "p10",
+      "file": "dante25-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A small black serpent flashes like lightning at one of the two remaining thieves; he stands yawning and dazed as the snake lies before him, smoke streaming between them.",
+      "shot": "Medium shot.",
+      "light": "A lightning flash, then coiling smoke.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus did appear, coming towards the bellies / Of the two others, a small fiery serpent, / Livid and black as is a peppercorn.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He at the serpent gazed, and it at him; / One through the wound, the other through the mouth / Smoked violently, and the smoke commingled.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Even as a lizard, under the great scourge\nOf days canicular, exchanging hedge,\nLightning appeareth if the road it cross;\n\nThus did appear, coming towards the bellies\nOf the two others, a small fiery serpent,\nLivid and black as is a peppercorn.\n\nAnd in that part whereat is first received\nOur aliment, it one of them transfixed;\nThen downward fell in front of him extended.\n\nThe one transfixed looked at it, but said naught;\nNay, rather with feet motionless he yawned,\nJust as if sleep or fever had assailed him.\n\nHe at the serpent gazed, and it at him;\nOne through the wound, the other through the mouth\nSmoked violently, and the smoke commingled."
+    },
+    {
+      "id": "p11",
+      "file": "dante25-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "In a cloud of smoke the serpent rises into the shape of a man while the man sinks to the ground, stretching into a serpent; their eyes stay locked on each other.",
+      "shot": "Medium shot.",
+      "light": "Thick smoke lit from within.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He who lay prostrate thrusts his muzzle forward, / And backward draws the ears into his head, / In the same manner as the snail its horns;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The soul, which to a reptile had been changed, / Along the valley hissing takes to flight, / And after him the other speaking sputters.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "He who lay prostrate thrusts his muzzle forward,\nAnd backward draws the ears into his head,\nIn the same manner as the snail its horns;\n\nAnd so the tongue, which was entire and apt\nFor speech before, is cleft, and the bi-forked\nIn the other closes up, and the smoke ceases.\n\nThe soul, which to a reptile had been changed,\nAlong the valley hissing takes to flight,\nAnd after him the other speaking sputters."
+    },
+    {
+      "id": "p12",
+      "file": "dante25-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A serpent slithers hissing down the valley; the new-made man turns his new shoulders and spits after it, while the third thief, Puccio, stands unchanged; the poets look on, stunned.",
+      "shot": "Wide shot.",
+      "light": "Smoke clearing into green-grey gloom.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "changed",
+          "text": "I'll have Buoso run, crawling as I have done, along this road.",
+          "box": {
+            "x": 54,
+            "y": 44,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 56
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But that I plainly saw Puccio Sciancato; / And he it was who sole of three companions, / Which came in the beginning, was not changed;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The other was he whom thou, Gaville, weepest.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then did he turn upon him his new shoulders,\nAnd said to the other: \"I'll have Buoso run,\nCrawling as I have done, along this road.\"\n\nIn this way I beheld the seventh ballast\nShift and reshift, and here be my excuse\nThe novelty, if aught my pen transgress.\n\nAnd notwithstanding that mine eyes might be\nSomewhat bewildered, and my mind dismayed,\nThey could not flee away so secretly\n\nBut that I plainly saw Puccio Sciancato;\nAnd he it was who sole of three companions,\nWhich came in the beginning, was not changed;\n\nThe other was he whom thou, Gaville, weepest."
+    }
+  ]
+}

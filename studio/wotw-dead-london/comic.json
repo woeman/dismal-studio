@@ -1,0 +1,1106 @@
+{
+  "slug": "wotw-dead-london",
+  "title": "Dead London",
+  "series": "The War of the Worlds, Book Two, Chapter VIII",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "Ulla, ulla, ulla, ulla",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving at sunrise",
+  "artFolder": "source-art/wotw-dead-london",
+  "episode": 10,
+  "parts": [
+    {
+      "title": "I. The City of the Dead",
+      "start": "p01"
+    },
+    {
+      "title": "II. Ulla",
+      "start": "p11"
+    },
+    {
+      "title": "III. Primrose Hill",
+      "start": "p19"
+    }
+  ],
+  "blurb": "The narrator walks into an empty London. One sound fills it, a wailing from somewhere north of the park, and at dusk it stops. At dawn he climbs Primrose Hill to die, and finds out how the war has ended.",
+  "speakers": {},
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R14",
+      "name": "London, 1898",
+      "file": "wotw4-ref-london.png"
+    },
+    {
+      "id": "R18",
+      "name": "The narrator in Book Two",
+      "file": "wotw7-ref-narrator.png"
+    },
+    {
+      "id": "R20",
+      "name": "The Martians",
+      "file": "wotw7-ref-martian.png"
+    },
+    {
+      "id": "R21",
+      "name": "The pit and the handling-machine",
+      "file": "wotw7-ref-pit.png"
+    },
+    {
+      "id": "R22",
+      "name": "The Red Weed",
+      "file": "wotw8-ref-red-weed.png"
+    },
+    {
+      "id": "R24",
+      "name": "Primrose Hill",
+      "file": "wotw10-ref-primrose-hill.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "The bridge",
+      "file": "wotw10-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "A long stone bridge over the Thames, its roadway almost choked from parapet to parapet with a tumbling mass of red weed that has climbed up out of the river. Here and there the fronds have turned white and shrivelled in patches, as if frost-bitten. The narrator, in his soft hat and flannel shirt, picks his way across through the narrow gap that is left.",
+      "shot": "Wide shot along the bridge, the small figure in the middle of the weed, the silent town on the far bank.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The red weed was tumultuous at that time, and nearly choked the bridge roadway; but its fronds were already whitened in patches by the spreading disease that presently removed it so swiftly.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "Black as a sweep",
+      "file": "wotw10-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A street corner. A man sprawls against a wall, black from head to foot with fine black dust like a chimney sweep, a bottle in his fist, glaring up with a brutal, drunken face and swinging an arm at the narrator, who has stooped towards him and now draws back.",
+      "shot": "Medium shot at the corner, the blackened man on the ground in the foreground, the narrator stepping away.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At the corner of the lane that runs to Putney Bridge station I found a man lying. He was as black as a sweep with the black dust, alive, but helplessly and speechlessly drunk.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Horribly quiet",
+      "file": "wotw10-p03.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "A long, straight London street of shops and houses, every blind down, every door shut. The whole roadway and both pavements lie under a smooth, deep layer of fine black dust, like black snow, unmarked except for one line of footprints. The narrator walks away from us down the middle, alone.",
+      "shot": "Vertical shot straight down the street from above head height, the single trail of footprints leading to the small figure.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There was black dust along the roadway from the bridge onwards, and it grew thicker in Fulham. The streets were horribly quiet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "The noise of the burning",
+      "file": "wotw10-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "A handsome white terrace of London houses on fire from end to end: flames pour from the upper windows, a roof falls in, smoke rolls up into a clear sky. There are no firemen, no crowd, nobody at all except the narrator, who has stopped in the empty road to watch and to listen, almost gratefully.",
+      "shot": "Wide shot across the road, the burning terrace filling the frame, the single small figure in front of it.",
+      "light": "DAY, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I passed a white terrace of houses on fire; the noise of the burning was an absolute relief.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "Softened their outlines",
+      "file": "wotw10-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R14"
+      ],
+      "see": "A stretch of pavement outside shuttered shops. Under the deep black dust lie three or four long, low, rounded mounds, their shapes softened and half hidden like things under snow. A hat lies beside one. Nothing else.",
+      "shot": "Low quiet shot along the pavement, the dust-covered mounds receding, the shop shutters behind.",
+      "light": "SMOKE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They had been dead many days, so that I hurried quickly past them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The black powder covered them over, and softened their outlines.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "Like a Sunday in the City",
+      "file": "wotw10-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "A grand commercial street, clean, sunlit and utterly empty: shop after shop with shutters down, banks with their doors locked, blinds drawn in every upper window, a cab stand with no cabs, a clock stopped. The narrator walks along the middle of the road, his shadow the only thing moving.",
+      "shot": "Wide shot along the empty street in deep perspective, the lone figure small in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Where there was no black powder, it was curiously like a Sunday in the City, with the closed shops, the houses locked up and the blinds drawn, the desertion, and the stillness.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "Gold chains and a watch",
+      "file": "wotw10-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "The pavement under a jeweller's broken window. Among the splinters of glass lie several gold chains and a gold watch, shining in the sun, where a thief dropped them. The narrator's worn boots walk straight past without a pause.",
+      "shot": "Close shot at pavement level, the gold in the foreground, the passing boots beyond.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A number of gold chains and a watch lay scattered on the pavement. I did not trouble to touch them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "She seemed asleep",
+      "file": "wotw10-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R14"
+      ],
+      "see": "A doorstep in a quiet street. A ragged woman in a rusty brown dress sits in a heap against the door with her head sunk on her chest and one hand hanging over her knee, as if dozing. Beside her a large champagne bottle lies smashed, its wine a dark pool across the pavement.",
+      "shot": "Medium still shot from across the pavement, the huddled figure in the doorway.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Farther on was a tattered woman in a heap on a doorstep;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She seemed asleep, but she was dead.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "Condemned and derelict",
+      "file": "wotw10-p09.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "A broad street of tall, grand houses and public buildings, every one of them intact, shut and waiting. The afternoon light is perfectly clear, without a trace of smoke. The narrator stands still in the middle of it, head a little on one side, as if listening for something that is about to happen.",
+      "shot": "Vertical shot, the tall facades rising on both sides, the small listening figure at the bottom.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But it was not so much the stillness of death—it was the stillness of suspense, of expectation.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was a city condemned and derelict. . . .",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "The howling",
+      "file": "wotw10-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "A very wide, straight, sunlit road between huge museum buildings with towers and terracotta fronts, completely empty. The narrator has stopped dead in the middle of it and stares up the road to the north, towards a distant park, from where a sound is coming. Pigeons have risen from the roofs.",
+      "shot": "Wide shot up the long empty road, the narrator small in the foreground, the buildings like cliffs on each side.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was near South Kensington that I first heard the howling.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "Ulla, ulla, ulla, ulla",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was as if that mighty desert of houses had found a voice for its fear and solitude.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "A strange sight",
+      "file": "wotw10-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "By the iron gates of a great park. A horse omnibus lies overturned on its side across the road, its wheels in the air, its seats spilled out. In the shafts lies the clean white skeleton of the horse. The narrator stands looking at it, puzzled.",
+      "shot": "Wide shot across the road, the wrecked omnibus and the white bones in the centre, the park gates behind.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At the top, near the park gate, I came upon a strange sight—a bus overturned, and the skeleton of a horse picked clean.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "Intolerably lonely",
+      "file": "wotw10-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A stone bridge over a long lake in the park. The narrator leans on the parapet with his head down on his arms, worn out. Behind him the empty park stretches away under a hot sky; beyond the trees there is a haze of smoke.",
+      "shot": "Medium shot along the parapet, the slumped figure in the foreground, the still water beyond.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "sfx",
+          "text": "Ulla, ulla, ulla, ulla",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Why was I wandering alone in this city of the dead? Why was I alone when all London was lying in state, and in its black shroud?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I felt intolerably lonely.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "The Martian giant",
+      "file": "wotw10-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R18",
+        "R14"
+      ],
+      "see": "The top of a London street opening on a park at sunset. Far away over the dark masses of the park trees, clear against the evening sky, rises the hood of a fighting machine, standing perfectly still. The narrator has come out from between the last houses and stands looking at it, quite unafraid.",
+      "shot": "Wide shot from behind the narrator, the houses framing the sides, the distant hood small above the tree line.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw far away over the trees in the clearness of the sunset the hood of the Martian giant from which this howling proceeded.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "sfx",
+          "text": "Ulla, ulla, ulla, ulla",
+          "box": {
+            "x": 52,
+            "y": 30,
+            "w": 44,
+            "rotate": -6
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He appeared to be standing and yelling, for no reason that I could discover.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "Starving mongrels",
+      "file": "wotw10-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18"
+      ],
+      "see": "A silent residential road at dusk. A lean dog comes tearing down the middle of it with something in its jaws, swerving wide round the narrator; behind it streams a pack of a dozen starving street dogs of every size, in full cry.",
+      "shot": "Wide low shot along the road, the leading dog near us, the pack strung out behind, the narrator standing aside.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I heard a yelping chorus, and saw, first a dog with a piece of putrescent red meat in his jaws coming headlong towards me, and then a pack of starving mongrels in pursuit of him.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "This mechanical Samson",
+      "file": "wotw10-p15.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18",
+        "R21"
+      ],
+      "see": "A house has been brought down across the road in a heap of brick and timber. Lying in the wreck is a handling-machine, the great metal spider, on its side: its jointed legs crumpled, its tentacles bent, smashed and twisted, its front shattered where it drove blindly into the wall. The narrator climbs among the rubble, small beside it.",
+      "shot": "Medium shot from the road, the dead machine sprawled across the ruins in the twilight.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At first I thought a house had fallen across the road.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This mechanical Samson lying, with its tentacles bent and smashed and twisted, among the ruins it had made.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "The silence came like a thunderclap",
+      "file": "wotw10-p16.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R22"
+      ],
+      "see": "A small iron bridge over a canal at dusk. The canal below is no longer water but a spongy, heaped mass of dark red weed from bank to bank. The narrator has stopped in the middle of the bridge with one foot forward and his head up, struck still: the sound has stopped.",
+      "shot": "Vertical shot from the towpath below, the red-choked canal at the bottom, the figure frozen on the bridge against the dim sky.",
+      "light": "DUSK, with RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As I crossed the bridge, the sound of \"Ulla, ulla, ulla, ulla,\" ceased. It was, as it were, cut off.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The silence came like a thunderclap.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "The eye sockets of skulls",
+      "file": "wotw10-p17.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R14"
+      ],
+      "see": "Night falling in a street of tall white stucco houses. Their rows of black, empty windows stare down like the eye sockets of skulls. The road ahead is pitch black. The narrator has turned and runs towards us, looking back over his shoulder in terror.",
+      "shot": "Vertical shot up the street, the pale house fronts and their black windows towering over the small running man.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Night, the mother of fear and mystery, was coming upon me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "London about me gazed at me spectrally. The windows in the white houses were like the eye sockets of skulls.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "The cabmen's shelter",
+      "file": "wotw10-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "Inside a cabmen's shelter, a little wooden hut with a bench round the walls and a cold stove. The narrator sits wedged into the corner with his knees drawn up and his arms round them, wide awake, watching the small dark window.",
+      "shot": "Close shot inside the hut, the huddled figure in the corner, a square of night at the window.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Terror seized me, a horror of my temerity.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I hid from the night and the silence, until long after midnight, in a cabmen's shelter in Harrow Road.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "A third Martian",
+      "file": "wotw10-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R18"
+      ],
+      "see": "The half-light before dawn. A long avenue leads straight to the curve of a bare hill. On the very summit, towering up to the last fading stars, stands a fighting machine, erect and motionless. At the near end of the avenue, tiny, the narrator has stopped to look at it.",
+      "shot": "Vertical shot down the avenue, the small figure at the bottom, the machine on the hilltop high in the frame.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But before the dawn my courage returned,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "On the summit, towering up to the fading stars, was a third Martian, erect and motionless like the others.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "Black birds",
+      "file": "wotw10-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R18"
+      ],
+      "see": "Nearer, in growing light. Round the hood of the motionless machine on the hill a great cloud of black birds wheels and settles, crows and rooks, dozens of them. On the road below, the narrator has broken into a run towards it.",
+      "shot": "Wide shot, the running figure at the lower left, the machine and its circling birds at the upper right against the paling sky.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "An insane resolve possessed me. I would die and end it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw that a multitude of black birds was circling and clustering about the hood. At that my heart gave a bound, and I began running along the road.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "Up the hill",
+      "file": "wotw10-p21.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R2",
+        "R18",
+        "R24"
+      ],
+      "see": "The narrator runs up the grass slope straight towards the legs of the huge machine. It stands dead: the hood hangs open and tilted, limp brown rags trail from it, and crows perch along its rim and on its drooping tentacles. Behind it the crest of the hill is heaped into great earth ramparts with a thin smoke rising beyond.",
+      "shot": "Vertical low shot from behind the running man, the dead machine towering above him, birds all round its hood.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I felt no fear, only a wild, trembling exultation, as I ran up the hill towards the motionless monster.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Out of the hood hung lank shreds of brown, at which the hungry birds pecked and tore.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "The redoubt",
+      "file": "wotw10-p22.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R24"
+      ],
+      "see": "From the crest of the earth rampart, looking down into the last and largest Martian pit: a vast hollow, still in shadow, full of gigantic machines standing here and there, huge mounds of material, and strange low shelters. Nothing in it moves. The narrator stands on the rim at one side, a small dark figure with the dawn behind him.",
+      "shot": "Very wide shot across the whole pit from its rim, the standing figure at the left edge.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another moment I had scrambled up the earthen rampart and stood upon its crest, and the interior of the redoubt was below me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A mighty space it was, with gigantic machines here and there within it, huge mounds of material and strange shelter places.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "Dead!",
+      "file": "wotw10-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R20",
+        "R21",
+        "R24"
+      ],
+      "see": "The floor of the pit. In the grey light lie the Martians, dead: a dozen of the great round leathery bodies laid out stark and still in a row; others slumped in overturned fighting machines; others hanging rigid in the seats of motionless handling-machines. Their tentacles lie slack. Crows walk among them.",
+      "shot": "Wide shot along the row of dead Martians, the stilled machines behind them.",
+      "light": "DAWN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And scattered about it, some in their overturned war-machines, some in the now rigid handling-machines, and a dozen of them stark and silent and laid in a row, were the Martians—dead!",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "slain, after all man's devices had failed, by the humblest things that God, in his wisdom, has put upon this earth.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "His birthright of the earth",
+      "file": "wotw10-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "The narrator's head and shoulders on the rampart as the first sun strikes him: gaunt, bearded, hat in his hand, his eyes full, his mouth open in a kind of wonder. Behind him the sky is clear.",
+      "shot": "Close portrait from slightly below, the low sun lighting one side of the face.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "By the toll of a billion deaths man has bought his birthright of the earth, and it is his against all comers;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For neither do men live nor die in vain.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "The great flying-machine",
+      "file": "wotw10-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R24"
+      ],
+      "see": "The rising sun strikes the rim of the pit and the tops of the tall machines, which rise weird and strange out of the shadow towards the light. On the far lip of the pit lies a huge, flat, broad machine like nothing on earth, a great disc-like wing, tilted on the heaped earth. The narrator stands on the near rim with the light on him.",
+      "shot": "Wide shot across the pit, sunlit rim and machine tops above, darkness below, the flat flying-machine on the far edge.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I stood staring into the pit, and my heart lightened gloriously, even as the rising sun struck the world to fire about me with his rays.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Across the pit on its farther lip, flat and vast and strange, lay the great flying-machine with which they had been experimenting upon our denser atmosphere when decay and death arrested them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Harmless tripod towers",
+      "file": "wotw10-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R14"
+      ],
+      "see": "Looking down the slope of the hill over the green trees of a park. Two fighting machines stand there where they died, one near, one far, upright and still, each with a halo of circling birds round its hood. The new sun glitters on their metal. Beyond them lies London.",
+      "shot": "Wide shot from the hilltop, the two bright machines among the treetops, the city behind them.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The one had died, even as it had been crying to its companions;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They glittered now, harmless tripod towers of shining metal, in the brightness of the rising sun.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "The great Mother of Cities",
+      "file": "wotw10-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R14"
+      ],
+      "see": "London from the hilltop at sunrise, with no smoke over it for the first time in living memory: a silent wilderness of roofs, spires and factory chimneys stretching to the horizon, every edge sharp and clear, windows flashing white where the sun catches them. In the distance the great dome of the cathedral stands dark against the sunrise, with a huge ragged hole broken in its western side.",
+      "shot": "Very wide panorama, the roofs filling the lower half, the wounded dome on the skyline, a clear sky above.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All about the pit, and saved as by a miracle from everlasting destruction, stretched the great Mother of Cities.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The dome of St. Paul's was dark against the sunrise, and injured, I saw for the first time, by a huge gaping cavity on its western side.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "In a year",
+      "file": "wotw10-p28.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R18",
+        "R2"
+      ],
+      "see": "The narrator stands on the highest point of the rampart with both arms stretched up to the sky, his head thrown back, weeping and laughing. Behind and above him the dead fighting machine stands with its birds. The whole sky is clear morning.",
+      "shot": "Vertical shot from below, the small figure with raised arms in the lower third, the dead machine and the open sky above.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The torment was over. Even that day the healing would begin.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "At the thought I extended my hands towards the sky and began thanking God. In a year, thought I—in a year. . .",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

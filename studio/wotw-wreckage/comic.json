@@ -1,0 +1,1055 @@
+{
+  "slug": "wotw-wreckage",
+  "title": "Wreckage",
+  "series": "The War of the Worlds, Book Two, Chapter IX and the Epilogue",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "fog",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "Among the dead",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving in daylight",
+  "artFolder": "source-art/wotw-wreckage",
+  "episode": 11,
+  "parts": [
+    {
+      "title": "I. The Last Man Left Alive",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Way Home",
+      "start": "p10"
+    },
+    {
+      "title": "III. The Epilogue",
+      "start": "p23"
+    }
+  ],
+  "blurb": "The news goes round the world while the narrator wanders London out of his mind. When he is well again he takes the train home to Woking, to an empty house and an open window. The end of the story.",
+  "speakers": {
+    "narrator": "The narrator",
+    "voice": "A voice",
+    "wife": "His wife"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R1",
+      "name": "The narrator",
+      "file": "wotw-ref-narrator.png"
+    },
+    {
+      "id": "R2",
+      "name": "The fighting machine",
+      "file": "wotw-ref-machine.png"
+    },
+    {
+      "id": "R4",
+      "name": "The horse and dog cart",
+      "file": "wotw-ref-dogcart.png"
+    },
+    {
+      "id": "R5",
+      "name": "The narrator's house",
+      "file": "wotw-ref-house.png"
+    },
+    {
+      "id": "R6",
+      "name": "Maybury Hill and the country",
+      "file": "wotw-ref-country.png"
+    },
+    {
+      "id": "R14",
+      "name": "London, 1898",
+      "file": "wotw4-ref-london.png"
+    },
+    {
+      "id": "R18",
+      "name": "The narrator in Book Two",
+      "file": "wotw7-ref-narrator.png"
+    },
+    {
+      "id": "R20",
+      "name": "The Martians",
+      "file": "wotw7-ref-martian.png"
+    },
+    {
+      "id": "R22",
+      "name": "The Red Weed",
+      "file": "wotw8-ref-red-weed.png"
+    },
+    {
+      "id": "R24",
+      "name": "Primrose Hill",
+      "file": "wotw10-ref-primrose-hill.png"
+    },
+    {
+      "id": "R25",
+      "name": "The narrator's wife and his cousin",
+      "file": "wotw11-ref-wife.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "And then I forget",
+      "file": "wotw11-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R18",
+        "R24"
+      ],
+      "see": "The grassy slope of a hill above London in the early morning. The narrator, ragged and bearded, wanders away down it with his arms hanging loose and his head back, laughing and weeping at once, not looking where he goes. Behind him on the summit stands the dead fighting machine with its birds.",
+      "shot": "Wide shot from the side, the wandering figure in the foreground, the hilltop and the machine behind.",
+      "light": "SUNRISE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I remember, clearly and coldly and vividly, all that I did that day until the time that I stood weeping and praising God upon the summit of Primrose Hill. And then I forget.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "A telegraph to Paris",
+      "file": "wotw11-p02.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [],
+      "see": "A huge, empty telegraph office at night, rows of silent instruments on long desks stretching away into darkness. At one desk a single unshaven man in a torn coat bends over a telegraph key by the light of one lamp, tapping out a message, alone in the building.",
+      "shot": "Medium shot along the row of desks, the one lit figure small among the dark instruments.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "One man—the first—had gone to St. Martin's-le-Grand, and, while I sheltered in the cabmen's hut, had contrived to telegraph to Paris.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Frantic illuminations",
+      "file": "wotw11-p03.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A great boulevard in a foreign city at night, blazing with light: every window lit, strings of lamps across the street, people pouring out of cafes, embracing, throwing hats in the air, climbing lamp-posts, a newsboy mobbed for his papers.",
+      "shot": "Wide shot down the boulevard from a balcony, the lights and the cheering crowd filling the street.",
+      "light": "GAS",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thence the joyful news had flashed all over the world; a thousand cities, chilled by ghastly apprehensions, suddenly flashed into frantic illuminations;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "All England was bell-ringing",
+      "file": "wotw11-p04.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "Inside the ringing chamber of an English church tower. A ring of thin, ragged men and one woman haul on the bell ropes with all their strength, laughing and crying. High above them, through the open trap, the great bells swing mouth-up against the light.",
+      "shot": "Vertical shot from the floor looking up the ropes to the swinging bells.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The church bells that had ceased a fortnight since suddenly caught the news, until all England was bell-ringing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "Unhoped deliverance",
+      "file": "wotw11-p05.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A country lane. A lean, wild-haired man on a bicycle tears along it at full speed, one arm flung up, shouting. At a cottage gate a gaunt family, father, mother and two children, stand staring after him, not yet daring to believe it.",
+      "shot": "Wide shot along the lane, the cyclist flashing past in the foreground, the staring family at the gate.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Men on cycles, lean-faced, unkempt, scorched along every country lane shouting of unhoped deliverance, shouting to gaunt, staring figures of despair.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "Tearing to our relief",
+      "file": "wotw11-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "The open sea, crowded from horizon to horizon with ships all steaming the same way: big cargo steamers low in the water with grain and cattle, liners, tramps, sailing barques, smoke streaming back from a hundred funnels.",
+      "shot": "Wide shot from the deck of one ship, the fleet of relief stretching away ahead and on both sides.",
+      "light": "HAZE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And for the food! Across the Channel, across the Irish Sea, across the Atlantic, corn, bread, and meat were tearing to our relief.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All the shipping in the world seemed going Londonward in those days.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "A demented man",
+      "file": "wotw11-p07.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A leafy London street of villas. The narrator, filthy, bearded and hatless, reels down the middle of the road with his arms spread, singing at the top of his voice, tears on his face. From a garden gate a middle-aged man and his wife come slowly towards him with their hands out, as one approaches a frightened horse.",
+      "shot": "Medium shot in the road, the singing man in the centre, the kind couple approaching from one side.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But of all this I have no memory. I drifted—a demented man.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "The Last Man Left Alive! Hurrah! The Last Man Left Alive!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "Kindly people",
+      "file": "wotw11-p08.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A plain, clean bedroom. The narrator lies in a bed with white sheets, washed, his beard trimmed, hollow-cheeked, his eyes open and sane again. A woman sits beside him with a bowl and spoon; her husband stands at the foot of the bed; a child looks round the door.",
+      "shot": "Medium shot from the foot of the bed, the quiet family round the sick man, daylight from a window.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I found myself in a house of kindly people, who had found me on the third day wandering, weeping, and raving through the streets of St. John's Wood.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I was a lonely man, and they were very kind to me.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "The fate of Leatherhead",
+      "file": "wotw11-p09.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R18"
+      ],
+      "see": "A small parlour. The narrator sits in an armchair with a rug over his knees, quite still, his face empty. The husband sits close beside him, leaning forward with his hand on the narrator's arm, having just told him something; the wife stands behind with her hand to her mouth.",
+      "shot": "Close three-shot, the narrator's still face in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Very gently, when my mind was assured again, did they break to me what they had learned of the fate of Leatherhead.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He had swept it out of existence, as it seemed, without any provocation, as a boy might crush an ant hill, in the mere wantonness of power.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "Returning people",
+      "file": "wotw11-p10.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R14"
+      ],
+      "see": "A London street coming back to life: people walking with bundles and handcarts, a shop with its shutters half up and a man sweeping the step, a public drinking fountain running, with children drinking at it. The narrator, clean and shaved to his moustache again but thin, hollow-eyed and grey-haired, in a plain borrowed dark suit and hat, walks among them, apart, looking at the running water.",
+      "shot": "Wide shot along the street, the fountain in the foreground, the narrator passing behind it.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I went out again into the streets that had lately been so dark and strange and empty.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Already they were busy with returning people; in places even there were shops open, and I saw a drinking fountain running water.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "A city of tramps",
+      "file": "wotw11-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R14"
+      ],
+      "see": "A queue outside a church hall where bread is being handed out from trestle tables. Everyone in it, clerks, ladies, workmen, is thin, sallow, shaggy-haired and in dirty rags, with large bright eyes; some faces are fierce with joy, some grimly set. A haggard special constable with a white armband keeps the line. A cab horse nearby is all ribs.",
+      "shot": "Wide shot along the queue towards the tables, a row of particular faces.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But then I noticed how yellow were the skins of the people I met, how shaggy the hair of the men, how large and bright their eyes, and that every other man still wore his dirty rags.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The vestries were indiscriminately distributing bread sent us by the French government.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "The first newspaper",
+      "file": "wotw11-p12.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R22"
+      ],
+      "see": "The corner of a great stone bridge. Red weed has climbed up its buttresses in a thicket. Stuck into the weed on a stick is a single sheet of paper, a newspaper placard, blank, fluttering. Beside it a boy sells papers from a small pile on the pavement. The narrator, clean and shaved to his moustache again but thin, hollow-eyed and grey-haired, in a plain borrowed dark suit and hat, hands him a coin.",
+      "shot": "Vertical shot, the placard and the red weed above, the newsboy and the narrator below.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw one of the common contrasts of that grotesque time—a sheet of paper flaunting against a thicket of the red weed, transfixed by a stick that kept it in place.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was the placard of the first newspaper to resume publication—the Daily Mail.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "A compartment to myself",
+      "file": "wotw11-p13.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Inside a railway compartment, empty but for the narrator. He sits in the corner seat with his arms folded and his hat on his knee, grey-haired, looking out of the window without expression. Outside the glass, blackened roofless houses slide past in bright sunlight.",
+      "shot": "Close shot from the opposite seat, the narrator in profile against the window.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I got a compartment to myself, and sat with folded arms, looking greyly at the sunlit devastation that flowed past the windows.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "Clerks and navvies",
+      "file": "wotw11-p14.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A wrecked stretch of railway line at a big junction. A gang of men is relaying the track: thin city clerks and shopmen in waistcoats and bowler hats swing picks and carry sleepers side by side with burly navvies. A train creeps past them over the new rails, and they straighten up to wave it through.",
+      "shot": "Wide shot along the line, the mixed gang in the foreground, the slow train passing behind them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There were hundreds of out-of-work clerks and shopmen working side by side with the customary navvies, and we were jolted over a hasty relaying.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "The sixth cylinder",
+      "file": "wotw11-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R22"
+      ],
+      "see": "Seen from a train window: nursery gardens overrun with red weed, and in the middle of them great heaped mounds of earth round a pit. Soldiers with spades work on the mounds; a small crowd of sightseers stands round the edge; and on a pole on the highest heap a Union Jack flaps in the morning breeze.",
+      "shot": "Wide shot from the moving train, the mounds and the flag in the middle distance, soft blue hills beyond.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Beyond Wimbledon, within sight of the line, in certain nursery grounds, were the heaped masses of earth about the sixth cylinder.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Over it flaunted a Union Jack, flapping cheerfully in the morning breeze.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "These vestiges",
+      "file": "wotw11-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R4",
+        "R22"
+      ],
+      "see": "A roadside among pine trees. Half buried in a tangle of red fronds lies the wreck of a light two-wheeled dog cart, warped and broken, one wheel gone; round it are scattered the white bones of a horse. The narrator stands over it with his hat in his hand, looking down.",
+      "shot": "Medium shot from the road, the broken cart and the bones in the red weed, the still figure beside them.",
+      "light": "RED",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Here, moved by curiosity, I turned aside to find, among a tangle of red fronds, the warped and broken dog cart with the whitened bones of the horse scattered and gnawed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "For a time I stood regarding these vestiges. . . .",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "The door had been forced",
+      "file": "wotw11-p17.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "The narrator's own house on its hill, seen from the garden gate: the bushes by the path smashed flat, an upstairs window open with a curtain blowing out of it, and the front door, its lock broken, swinging slowly open by itself. The narrator stands at the gate with one hand on it.",
+      "shot": "Vertical shot from behind the narrator at the gate, the path leading up to the slowly opening door.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I looked at my house with a quick flash of hope that faded immediately.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The door had been forced; it was unfast and was opening slowly as I approached.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "Our muddy footsteps",
+      "file": "wotw11-p18.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R5"
+      ],
+      "see": "The dim hall and staircase of the house, dusty and silent. Up the pale stair carpet, dried hard, go two sets of muddy bootprints, side by side, from the door to the landing. Dead leaves have blown in across the floor.",
+      "shot": "Vertical shot from the front door looking up the stairs, the trail of footprints climbing away.",
+      "light": "GLOOM",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I stumbled into the hall, and the house felt empty.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Our muddy footsteps I saw still went up the stairs.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "In about two hundred years",
+      "file": "wotw11-p19.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R5"
+      ],
+      "see": "The study. On the writing table by the open window lies a single sheet of handwriting, held down by a pale crystal paperweight, exactly as it was left, a pen beside it and dust over everything. The narrator's hand rests on the edge of the table.",
+      "shot": "Close shot down on to the table, the sheet and the paperweight in the centre, the handwriting drawn only as fine illegible lines.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I followed them to my study, and found lying on my writing-table still, with the selenite paper weight upon it, the sheet of work I had left on the afternoon of the opening of the cylinder.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "inscription",
+          "text": "In about two hundred years we may expect—",
+          "box": {
+            "x": 20,
+            "y": 40,
+            "w": 60
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "No one escaped but you",
+      "file": "wotw11-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "The dining room. On the table the remains of a meal a month old: a mouldy joint, a dried loaf, an overturned beer bottle. The narrator stands with his back to us, his shoulders dropped, both hands on a chair back. Behind him the French window to the garden stands open, full of light.",
+      "shot": "Wide shot across the table from the dark side of the room, the narrator between us and the bright open window.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My home was desolate. I perceived the folly of the faint hope I had cherished so long.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "voice",
+          "text": "It is no use. The house is deserted. No one has been here these ten days. Do not stay here to torment yourself. No one escaped but you.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "White and tearless",
+      "file": "wotw11-p21.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R25"
+      ],
+      "see": "Seen from inside through the open French window: on the lawn outside stand a man and a woman who have just stopped dead. The woman, in a dark travelling dress, is white-faced, her eyes huge, one hand rising to her throat. The man beside her, bearded, in country tweeds, has caught her elbow. They are staring straight at us.",
+      "shot": "Vertical shot framed by the window, the two figures on the sunlit lawn, the woman in the centre.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And there, amazed and afraid, even as I stood amazed and afraid, were my cousin and my wife—my wife white and tearless.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "wife",
+          "text": "I came. I knew—knew—",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "In my arms",
+      "file": "wotw11-p22.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R25"
+      ],
+      "see": "On the step of the French window. The narrator has caught his wife as she sways and holds her tightly, his grey head bent over hers, her hands gripping his coat. Behind them, a few steps off on the lawn, the cousin has turned his face away.",
+      "shot": "Close shot of the two holding each other, the garden bright behind them.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "She put her hand to her throat—swayed. I made a step forward, and caught her in my arms.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "The specimen in spirits",
+      "file": "wotw11-p23.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R20"
+      ],
+      "see": "A gallery of a great natural history museum. In a tall glass tank of clear spirit floats a preserved Martian, the huge round leathery head with its great eyes closed and its tentacles hanging. A quiet crowd of visitors, gentlemen, ladies, a schoolboy pressing close, stands looking at it; an artist sits on a stool drawing it.",
+      "shot": "Medium shot along the gallery, the tank in the centre, the visitors dark against it.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But everyone is familiar with the magnificent and almost complete specimen in spirits at the Natural History Museum, and the countless drawings that have been made from it;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "Fiery darts of the sky",
+      "file": "wotw11-p24.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A summer night in an English garden. A family has been sitting out on the lawn; now all of them, parents, a grandmother, three children, have risen and stand looking up in silence at a single shooting star that streaks across the stars. Nobody is smiling.",
+      "shot": "Wide low shot from behind the family, their dark shapes along the bottom, the huge night sky and the one bright streak above.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We have learned now that we cannot regard this planet as being fenced in and a secure abiding place for Man;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Those fiery darts of the sky, the shooting stars, will bring with them as they fall an unavoidable apprehension to all the sons of men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "A remote dream",
+      "file": "wotw11-p25.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "Deep space: a vast field of stars. Low in the frame hangs the small globe of the Earth, half lit, with the Moon beside it. From it, like seed blown from a plant, a faint thread of tiny lights streams upward and outward towards another, brighter planet far above.",
+      "shot": "Vertical shot, the Earth small at the bottom, the stream of lights rising up the frame into the stars.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Dim and wonderful is the vision I have conjured up in my mind of life spreading slowly from this little seed bed of the solar system throughout the inanimate vastness of sidereal space.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But that is a remote dream. It may be, on the other hand, that the destruction of the Martians is only a reprieve.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Writing by lamplight",
+      "file": "wotw11-p26.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R5",
+        "R6"
+      ],
+      "see": "The study at night. The narrator sits at his writing table by a lamp, pen in hand, but he has stopped writing and stares at the window. In the dark glass, instead of the quiet valley, he sees it as it was: the whole valley below set with writhing flames, and the black shape of a fighting machine striding through them.",
+      "shot": "Wide shot from behind the narrator's shoulder, the lamplit desk on one side, the burning valley in the window on the other.",
+      "light": "LAMP, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I sit in my study writing by lamplight, and suddenly I see again the healing valley below set with writhing flames, and feel the house behind and about me empty and desolate.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "The machine that stands there still",
+      "file": "wotw11-p27.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R2",
+        "R14"
+      ],
+      "see": "The top of a London hill on a fine day, months later: flower beds, gravel paths, nursemaids with perambulators, children running with hoops, couples strolling. In the middle of them stands the dead fighting machine, rusting, railed round like a monument, with sightseers looking up at it and a boy climbing the railing. Beyond lies the city under its ordinary haze of smoke.",
+      "shot": "Wide shot across the hilltop, the playing children in the foreground, the silent machine above them, London behind.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And strange, too, it is to stand on Primrose Hill, to see the sight-seers about the Martian machine that stands there still, to hear the tumult of playing children,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "and to recall the time when I saw it all bright and clear-cut, hard and silent, under the dawn of that last great day. . . .",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "Among the dead",
+      "file": "wotw11-p28.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R25"
+      ],
+      "see": "Two hands on the arm of a chair by lamplight: a man's hand, thin, with an old scald scar across the back, holding a woman's hand with a wedding ring. Their fingers are tightly interlaced. Nothing else: the lamp glow, the two hands, darkness beyond.",
+      "shot": "Close-up of the two clasped hands in the upper half of the frame.",
+      "light": "LAMP",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And strangest of all is it to hold my wife's hand again, and to think that I have counted her, and that she has counted me, among the dead.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}

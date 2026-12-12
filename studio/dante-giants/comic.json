@@ -1,0 +1,537 @@
+{
+  "slug": "dante-giants",
+  "title": "The Ring of Giants",
+  "series": "Inferno, Canto XXXI",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "nimrod": "Nimrod"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-giants",
+  "blurb": "Through a dusk as thick as fog, a horn blast louder than thunder shakes the dark, and Dante sees a ring of towers ahead. They are not towers. Chained giants stand waist-deep around the great well at the bottom of Hell, and one of them will have to carry the poets down.",
+  "work": "Inferno",
+  "order": 31,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXXI",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante31-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil and Dante cross the last bank in silence, leaving the reeking ditch behind them; ahead lies a grey half-dark, and Dante turns his head at a sound.",
+      "shot": "Wide shot.",
+      "light": "Dusk-grey murk, faint glow behind.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "We turned our backs upon the wretched valley, / Upon the bank that girds it round about, / Going across it without any speech.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There it was less than night, and less than day, / So that my sight went little in advance; / But I could hear the blare of a loud horn,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "We turned our backs upon the wretched valley,\nUpon the bank that girds it round about,\nGoing across it without any speech.\n\nThere it was less than night, and less than day,\nSo that my sight went little in advance;\nBut I could hear the blare of a loud horn,"
+    },
+    {
+      "id": "p02",
+      "file": "dante31-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante peers into the murk, where a ring of tall dark shapes rises like the towers of a walled town; Virgil walks beside him.",
+      "shot": "Wide shot from behind the poets.",
+      "light": "Dusk-grey murk, towers in silhouette.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Short while my head turned thitherward I held / When many lofty towers I seemed to see,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Master, say, what town is this?",
+          "box": {
+            "x": 6,
+            "y": 60,
+            "w": 36,
+            "phone": {
+              "x": 2,
+              "y": 66,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 24,
+            "y": 58
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Short while my head turned thitherward I held\nWhen many lofty towers I seemed to see,\nWhereat I: \"Master, say, what town is this?\"\n\nAnd he to me: \"Because thou peerest forth\nAthwart the darkness at too great a distance,\nIt happens that thou errest in thy fancy.\n\nWell shalt thou see, if thou arrivest there,\nHow much the sense deceives itself by distance;\nTherefore a little faster spur thee on.\""
+    },
+    {
+      "id": "p03",
+      "file": "dante31-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil tenderly takes Dante's hand and leans close to warn him, the dark towers looming behind them.",
+      "shot": "Medium shot, the poets close.",
+      "light": "Dusk-grey murk.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then tenderly he took me by the hand,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Know that these are not towers, but giants, and they are in the well, around the bank, from navel downward, one and all of them.",
+          "box": {
+            "x": 50,
+            "y": 46,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 60,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then tenderly he took me by the hand,\nAnd said: \"Before we farther have advanced,\nThat the reality may seem to thee\n\nLess strange, know that these are not towers, but giants,\nAnd they are in the well, around the bank,\nFrom navel downward, one and all of them.\""
+    },
+    {
+      "id": "p04",
+      "file": "dante31-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "As the fog thins, the towers become giants: huge figures standing waist-deep in a vast round pit, ringing its edge like towers on a castle wall; Dante shrinks back.",
+      "shot": "Wide shot.",
+      "light": "Fog lifting, cold grey light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So, piercing through the dense and darksome air, / More and more near approaching tow'rd the verge, / My error fled, and fear came over me;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "E'en thus the margin which surrounds the well / With one half of their bodies turreted / The horrible giants, whom Jove menaces / E'en now from out the heavens when he thunders.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As, when the fog is vanishing away,\nLittle by little doth the sight refigure\nWhate'er the mist that crowds the air conceals,\n\nSo, piercing through the dense and darksome air,\nMore and more near approaching tow'rd the verge,\nMy error fled, and fear came over me;\n\nBecause as on its circular parapets\nMontereggione crowns itself with towers,\nE'en thus the margin which surrounds the well\n\nWith one half of their bodies turreted\nThe horrible giants, whom Jove menaces\nE'en now from out the heavens when he thunders."
+    },
+    {
+      "id": "p05",
+      "file": "dante31-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Nimrod's colossal head and shoulders tower above the rim of the pit, his face as large as a great bronze pine-cone; the poets are tiny figures at the edge.",
+      "shot": "Low angle up at the giant.",
+      "light": "Cold grey light from above.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "His face appeared to me as long and large / As is at Rome the pine-cone of Saint Peter's, / And in proportion were the other bones;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "His face appeared to me as long and large\nAs is at Rome the pine-cone of Saint Peter's,\nAnd in proportion were the other bones;\n\nSo that the margin, which an apron was\nDown from the middle, showed so much of him\nAbove it, that to reach up to his hair\n\nThree Frieslanders in vain had vaunted them;\nFor I beheld thirty great palms of him\nDown from the place where man his mantle buckles."
+    },
+    {
+      "id": "p06",
+      "file": "dante31-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Nimrod bellows down at them, a great horn slung on a belt across his chest; Virgil shouts back up at him, unafraid.",
+      "shot": "Low angle up at the giant.",
+      "light": "Cold grey light.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "nimrod",
+          "text": "Raphel mai amech izabi almi,",
+          "box": {
+            "x": 50,
+            "y": 4,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 30
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Soul idiotic, keep to thy horn, and vent thyself with that, when wrath or other passion touches thee.",
+          "box": {
+            "x": 3,
+            "y": 30,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 18,
+            "y": 62
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Began to clamor the ferocious mouth, / To which were not befitting sweeter psalms.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"Raphel mai amech izabi almi,\"\nBegan to clamor the ferocious mouth,\nTo which were not befitting sweeter psalms.\n\nAnd unto him my Guide: \"Soul idiotic,\nKeep to thy horn, and vent thyself with that,\nWhen wrath or other passion touches thee.\n\nSearch round thy neck, and thou wilt find the belt\nWhich keeps it fastened, O bewildered soul,\nAnd see it, where it bars thy mighty breast.\""
+    },
+    {
+      "id": "p07",
+      "file": "dante31-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Virgil turns away from the babbling giant; in the murk behind Nimrod looms the faint ghost of a vast unfinished tower reaching for the sky.",
+      "shot": "Wide shot.",
+      "light": "Cold grey light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "This one is Nimrod, by whose evil thought one language in the world is not still used. For even such to him is every language as his to others, which to none is known.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 48,
+            "phone": {
+              "x": 2,
+              "y": 2,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then said to me: \"He doth himself accuse;\nThis one is Nimrod, by whose evil thought\nOne language in the world is not still used.\n\nHere let us leave him and not speak in vain;\nFor even such to him is every language\nAs his to others, which to none is known.\""
+    },
+    {
+      "id": "p08",
+      "file": "dante31-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A crossbow-shot farther on, a giant even more huge and fierce stands bound in heavy chains wound round and round his body, one arm pinned behind, one in front.",
+      "shot": "Wide shot.",
+      "light": "Cold grey light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Turned to the left, and a crossbow-shot off / We found another far more fierce and large.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "This proud one wished to make experiment of his own power against the Supreme Jove. Ephialtes is his name; he showed great prowess. The arms he wielded never more he moves.",
+          "box": {
+            "x": 3,
+            "y": 58,
+            "w": 50,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 56
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Therefore a longer journey did we make,\nTurned to the left, and a crossbow-shot off\nWe found another far more fierce and large.\n\nIn binding him, who might the master be\nI cannot say; but he had pinioned close\nBehind the right arm, and in front the other,\n\nWith chains, that held him so begirt about\nFrom the neck down, that on the part uncovered\nIt wound itself as far as the fifth gyre.\n\n\"This proud one wished to make experiment\nOf his own power against the Supreme Jove,\"\nMy Leader said, \"whence he has such a guerdon.\n\nEphialtes is his name; he showed great prowess,\nWhat time the giants terrified the Gods;\nThe arms he wielded never more he moves.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante31-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Ephialtes suddenly heaves against his chains like an earthquake; Dante cowers against Virgil, staring at the straining manacles.",
+      "shot": "Low angle up at the giant.",
+      "light": "Grey light, dust falling.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "There never was an earthquake of such might / That it could shake a tower so violently, / As Ephialtes suddenly shook himself.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then was I more afraid of death than ever, / For nothing more was needful than the fear, / If I had not beheld the manacles.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "There never was an earthquake of such might\nThat it could shake a tower so violently,\nAs Ephialtes suddenly shook himself.\n\nThen was I more afraid of death than ever,\nFor nothing more was needful than the fear,\nIf I had not beheld the manacles."
+    },
+    {
+      "id": "p10",
+      "file": "dante31-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Antaeus, unchained, rises from a cavern in the rim of the pit; Virgil stands below him, arms open, calling up.",
+      "shot": "Low angle up at the giant.",
+      "light": "Cold grey light, darkness below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And to Antaeus came, who, full five ells / Without the head, forth issued from the cavern.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Place us below, nor be disdainful of it, there where the cold doth lock Cocytus up.",
+          "box": {
+            "x": 4,
+            "y": 58,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 26,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then we proceeded farther in advance,\nAnd to Antaeus came, who, full five ells\nWithout the head, forth issued from the cavern.\n\n\"O thou, who in the valley fortunate,\nWhich Scipio the heir of glory made,\nWhen Hannibal turned back with all his hosts,\n\nOnce brought'st a thousand lions for thy prey,\nAnd who, hadst thou been at the mighty war\nAmong thy brothers, some it seems still think\n\nThe sons of Earth the victory would have gained;\nPlace us below, nor be disdainful of it,\nThere where the cold doth lock Cocytus up."
+    },
+    {
+      "id": "p11",
+      "file": "dante31-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Antaeus's enormous hands close around Virgil, who holds Dante tight against him, the two poets bundled together in the giant's grip.",
+      "shot": "Medium shot on the hands.",
+      "light": "Cold grey light.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So said the Master; and in haste the other / His hands extended and took up my Guide— / Hands whose great pressure Hercules once felt.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Draw nigh, that I may take thee",
+          "box": {
+            "x": 56,
+            "y": 62,
+            "w": 34,
+            "phone": {
+              "x": 2,
+              "y": 68,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 56,
+            "y": 54
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then of himself and me one bundle made.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "So said the Master; and in haste the other\nHis hands extended and took up my Guide—\nHands whose great pressure Hercules once felt.\n\nVirgilius, when he felt himself embraced,\nSaid unto me: \"Draw nigh, that I may take thee\";\nThen of himself and me one bundle made."
+    },
+    {
+      "id": "p12",
+      "file": "dante31-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Antaeus bends down into the black abyss like a leaning tower under a passing cloud, setting the poets on the ice far below, then straightens up like a ship's mast.",
+      "shot": "Wide shot, looking down the well.",
+      "light": "Grey light above, cold blue ice below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Such did Antaeus seem to me, who stood / Watching to see him stoop, and then it was / I could have wished to go some other way.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But lightly in the abyss, which swallows up / Judas with Lucifer, he put us down; / Nor thus bowed downward made he there delay, / But, as a mast does in a ship, uprose.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As seems the Carisenda, to behold\nBeneath the leaning side, when goes a cloud\nAbove it so that opposite it hangs;\n\nSuch did Antaeus seem to me, who stood\nWatching to see him stoop, and then it was\nI could have wished to go some other way.\n\nBut lightly in the abyss, which swallows up\nJudas with Lucifer, he put us down;\nNor thus bowed downward made he there delay,\n\nBut, as a mast does in a ship, uprose."
+    }
+  ]
+}

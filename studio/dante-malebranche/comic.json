@@ -1,0 +1,651 @@
+{
+  "slug": "dante-malebranche",
+  "title": "The Boiling Pitch",
+  "series": "Inferno, Canto XXI",
+  "author": "Dante Alighieri",
+  "source": "Translated by Henry Wadsworth Longfellow, 1867",
+  "style": "Engraving lit by fire",
+  "speakers": {
+    "dante": "Dante",
+    "virgil": "Virgil",
+    "demon": "A Black Devil",
+    "demons": "The Malebranche",
+    "malacoda": "Malacoda"
+  },
+  "voices": {
+    "narrator": "Dante, looking back"
+  },
+  "formatVersion": 1,
+  "artFolder": "source-art/dante-malebranche",
+  "blurb": "The fifth ditch is a river of black boiling pitch where corrupt officials are held under by a gang of winged devils armed with hooks. While Dante hides behind a rock, Virgil walks out alone to face them. Their captain offers the poets an escort.",
+  "work": "Inferno",
+  "order": 21,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "hatch",
+    "colours": {
+      "bg": "#0b0908",
+      "bg2": "#1a120d",
+      "ink": "#e9e0cc",
+      "muted": "#9a8f7b",
+      "accent": "#e0662a",
+      "captionBg": "#e7dcc3",
+      "captionInk": "#1b140f",
+      "captionEdge": "#2a1f17",
+      "bubbleBg": "#f3eee2",
+      "bubbleInk": "#120d0a",
+      "bubbleEdge": "#1b140f",
+      "panelBg": "#1c1916"
+    },
+    "fonts": {
+      "title": "IM Fell English SC",
+      "caption": "IM Fell English",
+      "speech": "EB Garamond",
+      "inscription": "Cinzel",
+      "sfx": "Cinzel Decorative"
+    },
+    "tagline": "Engraving lit by fire",
+    "motif": "gate"
+  },
+  "parts": [
+    {
+      "title": "Inferno, Canto XXI",
+      "start": "p01"
+    }
+  ],
+  "sampler": true,
+  "panels": [
+    {
+      "id": "p01",
+      "file": "dante21-p01.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The poets reach the top of another stone arch and stop; below them the fifth ditch lies in deep, oily blackness.",
+      "shot": "Wide shot.",
+      "light": "Almost dark, a faint red sheen below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "From bridge to bridge thus, speaking other things / Of which my Comedy cares not to sing, / We came along, and held the summit,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I beheld it marvellously dark.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "From bridge to bridge thus, speaking other things\nOf which my Comedy cares not to sing,\nWe came along, and held the summit, when\n\nWe halted to behold another fissure\nOf Malebolge and other vain laments;\nAnd I beheld it marvellously dark."
+    },
+    {
+      "id": "p02",
+      "file": "dante21-p02.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Split image: above, the busy Venetian Arsenal in winter, shipwrights stirring cauldrons of pitch beside hulls; below, the whole ditch filled with thick black pitch, boiling.",
+      "shot": "Wide shot.",
+      "light": "Firelight in the shipyard, black sheen below.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As in the Arsenal of the Venetians / Boils in the winter the tenacious pitch / To smear their unsound vessels o'er again,",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Thus, not by fire, but by the art divine, / Was boiling down below there a dense pitch / Which upon every side the bank belimed.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "As in the Arsenal of the Venetians\nBoils in the winter the tenacious pitch\nTo smear their unsound vessels o'er again,\n\nFor sail they cannot; and instead thereof\nOne makes his vessel new, and one recaulks\nThe ribs of that which many a voyage has made;\n\nOne hammers at the prow, one at the stern,\nThis one makes oars, and that one cordage twists,\nAnother mends the mainsail and the mizzen;\n\nThus, not by fire, but by the art divine,\nWas boiling down below there a dense pitch\nWhich upon every side the bank belimed."
+    },
+    {
+      "id": "p03",
+      "file": "dante21-p03.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante stares down at great bubbles swelling and sinking in the pitch; Virgil seizes his arm and yanks him back.",
+      "shot": "Medium shot.",
+      "light": "Dim red sheen on the pitch.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw it, but I did not see within it / Aught but the bubbles that the boiling raised, / And all swell up and resubside compressed.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Beware, beware!",
+          "box": {
+            "x": 56,
+            "y": 40,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 62,
+            "y": 46
+          }
+        }
+      ],
+      "media": null,
+      "passage": "I saw it, but I did not see within it\nAught but the bubbles that the boiling raised,\nAnd all swell up and resubside compressed.\n\nThe while below there fixedly I gazed,\nMy Leader, crying out: \"Beware, beware!\"\nDrew me unto himself from where I stood."
+    },
+    {
+      "id": "p04",
+      "file": "dante21-p04.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "A black winged devil with high, sharp shoulders races along the crag towards them, a sinner slung over his shoulders, gripped by the ankles.",
+      "shot": "Low angle up at the devil.",
+      "light": "Red sheen, harsh shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And I beheld behind us a black devil, / Running along upon the crag, approach.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Ah, how ferocious was he in his aspect! / And how he seemed to me in action ruthless, / With open wings and light upon his feet!",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Then I turned round, as one who is impatient\nTo see what it behoves him to escape,\nAnd whom a sudden terror doth unman,\n\nWho, while he looks, delays not his departure;\nAnd I beheld behind us a black devil,\nRunning along upon the crag, approach.\n\nAh, how ferocious was he in his aspect!\nAnd how he seemed to me in action ruthless,\nWith open wings and light upon his feet!\n\nHis shoulders, which sharp-pointed were and high,\nA sinner did encumber with both haunches,\nAnd he held clutched the sinews of the feet."
+    },
+    {
+      "id": "p05",
+      "file": "dante21-p05.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "From the bridge the devil hurls the sinner head-first down into the pitch, shouting to the devils below.",
+      "shot": "Wide shot.",
+      "light": "Red sheen.",
+      "quietZone": "bottom",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "demon",
+          "text": "O Malebranche, behold one of the elders of Saint Zita; plunge him beneath, for I return for others unto that town, which is well furnished with them.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 4,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "demon",
+          "text": "No into Yes for money there is changed.",
+          "box": {
+            "x": 54,
+            "y": 22,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 30,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 46,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "From off our bridge, he said: \"O Malebranche,\nBehold one of the elders of Saint Zita;\nPlunge him beneath, for I return for others\n\nUnto that town, which is well furnished with them.\nAll there are barrators, except Bonturo;\nNo into Yes for money there is changed.\"\n\nHe hurled him down, and over the hard crag\nTurned round, and never was a mastiff loosened\nIn so much hurry to pursue a thief."
+    },
+    {
+      "id": "p06",
+      "file": "dante21-p06.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The sinner bobs up, a dark shape in the pitch, and a ring of black winged devils lunge from under the bridge with long hooked rakes to shove him back under.",
+      "shot": "Wide shot.",
+      "light": "Red sheen on black pitch.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "demons",
+          "text": "Here the Santo Volto has no place! Here swims one otherwise than in the Serchio.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 40,
+            "y": 56
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They seized him then with more than a hundred rakes;",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "demons",
+          "text": "It here behoves thee to dance covered, that, if thou canst, thou secretly mayest pilfer.",
+          "box": {
+            "x": 54,
+            "y": 30,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 66,
+            "y": 54
+          }
+        }
+      ],
+      "media": null,
+      "passage": "The other sank, and rose again face downward;\nBut the demons, under cover of the bridge,\nCried: \"Here the Santo Volto has no place!\n\nHere swims one otherwise than in the Serchio;\nTherefore, if for our gaffs thou wishest not,\nDo not uplift thyself above the pitch.\"\n\nThey seized him then with more than a hundred rakes;\nThey said: \"It here behoves thee to dance covered,\nThat, if thou canst, thou secretly mayest pilfer.\"\n\nNot otherwise the cooks their scullions make\nImmerse into the middle of the cauldron\nThe meat with hooks, so that it may not float."
+    },
+    {
+      "id": "p07",
+      "file": "dante21-p07.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante crouches behind a jagged rock on the bridge, peering out; Virgil walks calmly on alone towards the far end.",
+      "shot": "Medium shot.",
+      "light": "Red sheen, deep shadow.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "That it be not apparent thou art here, crouch thyself down behind a jag, that thou mayest have some screen.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 44,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 44
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "For once before was I in such a scuffle.",
+          "box": {
+            "x": 54,
+            "y": 52,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 64,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 60,
+            "y": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Said the good Master to me: \"That it be not\nApparent thou art here, crouch thyself down\nBehind a jag, that thou mayest have some screen;\n\nAnd for no outrage that is done to me\nBe thou afraid, because these things I know,\nFor once before was I in such a scuffle.\"\n\nThen he passed on beyond the bridge's head,\nAnd as upon the sixth bank he arrived,\nNeed was for him to have a steadfast front."
+    },
+    {
+      "id": "p08",
+      "file": "dante21-p08.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The devils pour out from under the bridge like dogs on a beggar, all their grappling-irons turned on Virgil, who stands firm with a hand raised.",
+      "shot": "Wide shot.",
+      "light": "Red sheen, flashing hooks.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They issued from beneath the little bridge, / And turned against him all their grappling-irons;",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Be none of you malignant! Before those hooks of yours lay hold of me, let one of you step forward, who may hear me.",
+          "box": {
+            "x": 52,
+            "y": 44,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 52,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "With the same fury, and the same uproar,\nAs dogs leap out upon a mendicant,\nWho on a sudden begs, where'er he stops,\n\nThey issued from beneath the little bridge,\nAnd turned against him all their grappling-irons;\nBut he cried out: \"Be none of you malignant!\n\nBefore those hooks of yours lay hold of me,\nLet one of you step forward, who may hear me,\nAnd then take counsel as to grappling me.\""
+    },
+    {
+      "id": "p09",
+      "file": "dante21-p09.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Malacoda, the devils' captain, has stepped up to Virgil; at Virgil's words he lets his grapnel fall clattering at his feet.",
+      "shot": "Medium two-shot.",
+      "light": "Red sheen.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let me go on, for it in Heaven is willed that I another show this savage road.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 28,
+            "y": 40
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then was his arrogance so humbled in him, / That he let fall his grapnel at his feet,",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "malacoda",
+          "text": "Now strike him not.",
+          "box": {
+            "x": 56,
+            "y": 34,
+            "w": 38,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 70,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "They all cried out: \"Let Malacoda go\";\nWhereat one started, and the rest stood still,\nAnd he came to him, saying: \"What avails it?\"\n\n\"Thinkest thou, Malacoda, to behold me\nAdvanced into this place,\" my Master said,\n\"Safe hitherto from all your skill of fence,\n\nWithout the will divine, and fate auspicious?\nLet me go on, for it in Heaven is willed\nThat I another show this savage road.\"\n\nThen was his arrogance so humbled in him,\nThat he let fall his grapnel at his feet,\nAnd to the others said: \"Now strike him not.\""
+    },
+    {
+      "id": "p10",
+      "file": "dante21-p10.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Dante presses close against Virgil's side as the devils crowd in, leering, hooks lowered; one pokes his rake towards Dante's back while Malacoda turns and snaps at him.",
+      "shot": "Medium shot.",
+      "light": "Red sheen, hard shadows on the devils' faces.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Close did I press myself with all my person / Beside my Leader, and turned not mine eyes / From off their countenance, which was not good.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 52
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "demons",
+          "text": "Wilt thou have me hit him on the rump?",
+          "box": {
+            "x": 4,
+            "y": 40,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 50,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 30,
+            "y": 46
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "malacoda",
+          "text": "Be quiet, be quiet, Scarmiglione.",
+          "box": {
+            "x": 56,
+            "y": 46,
+            "w": 40,
+            "phone": {
+              "x": 2,
+              "y": 68,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 72,
+            "y": 40
+          }
+        }
+      ],
+      "media": null,
+      "passage": "Wherefore I started and came swiftly to him;\nAnd all the devils forward thrust themselves,\nSo that I feared they would not keep their compact.\n\nAnd thus beheld I once afraid the soldiers\nWho issued under safeguard from Caprona,\nSeeing themselves among so many foes.\n\nClose did I press myself with all my person\nBeside my Leader, and turned not mine eyes\nFrom off their countenance, which was not good.\n\nThey lowered their rakes, and \"Wilt thou have me hit him,\"\nThey said to one another, \"on the rump?\"\nAnd answered: \"Yes; see that thou nick him with it.\"\n\nBut the same demon who was holding parley\nWith my Conductor turned him very quickly,\nAnd said: \"Be quiet, be quiet, Scarmiglione\";"
+    },
+    {
+      "id": "p11",
+      "file": "dante21-p11.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "Malacoda points along the ridge with a sly smile and calls out his squad: ten winged black devils step forward, one tusked like a boar, one with a mad red glare.",
+      "shot": "Wide shot.",
+      "light": "Red sheen.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "malacoda",
+          "text": "And if it still doth please you to go onward, pursue your way along upon this rock; near is another crag that yields a path.",
+          "box": {
+            "x": 4,
+            "y": 4,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 40
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "malacoda",
+          "text": "Go ye with them; for they will not be vicious. Step forward, Alichino and Calcabrina, and thou, Cagnazzo; and Barbariccia, do thou guide the ten.",
+          "box": {
+            "x": 52,
+            "y": 52,
+            "w": 46,
+            "phone": {
+              "x": 2,
+              "y": 62,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 44,
+            "y": 44
+          }
+        }
+      ],
+      "media": null,
+      "passage": "And if it still doth please you to go onward,\nPursue your way along upon this rock;\nNear is another crag that yields a path.\n\nYesterday, five hours later than this hour,\nOne thousand and two hundred sixty-six\nYears were complete, that here the way was broken.\n\nI send in that direction some of mine\nTo see if any one doth air himself;\nGo ye with them; for they will not be vicious.\n\nStep forward, Alichino and Calcabrina,\"\nBegan he to cry out, \"and thou, Cagnazzo;\nAnd Barbariccia, do thou guide the ten."
+    },
+    {
+      "id": "p12",
+      "file": "dante21-p12.png",
+      "shape": "wide",
+      "aspect": "16:9",
+      "see": "The ten devils wheel off along the left-hand dike, each sticking its tongue out at their leader Barbariccia, who strides ahead with his back to us; Dante clings to Virgil and follows, aghast.",
+      "shot": "Wide shot.",
+      "light": "Red sheen, black silhouettes.",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "dante",
+          "text": "Dost thou not see that they do gnash their teeth, and with their brows are threatening woe to us?",
+          "box": {
+            "x": 54,
+            "y": 4,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 40,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 72,
+            "y": 50
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "virgil",
+          "text": "Let them gnash on, according to their fancy, because they do it for those boiling wretches.",
+          "box": {
+            "x": 54,
+            "y": 34,
+            "w": 42,
+            "phone": {
+              "x": 2,
+              "y": 56,
+              "w": 96
+            }
+          },
+          "tail": {
+            "x": 80,
+            "y": 48
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "But first had each one thrust his tongue between / His teeth towards their leader for a signal; / And he had made a trumpet of his rump.",
+          "box": {
+            "band": "bottom",
+            "x": 3,
+            "w": 52
+          }
+        }
+      ],
+      "media": null,
+      "passage": "\"O me! what is it, Master, that I see?\nPray let us go,\" I said, \"without an escort,\nIf thou knowest how, since for myself I ask none.\n\nIf thou art as observant as thy wont is,\nDost thou not see that they do gnash their teeth,\nAnd with their brows are threatening woe to us?\"\n\nAnd he to me: \"I will not have thee fear;\nLet them gnash on, according to their fancy,\nBecause they do it for those boiling wretches.\"\n\nAlong the left-hand dike they wheeled about;\nBut first had each one thrust his tongue between\nHis teeth towards their leader for a signal;\n\nAnd he had made a trumpet of his rump."
+    }
+  ]
+}

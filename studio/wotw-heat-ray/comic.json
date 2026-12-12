@@ -1,0 +1,1322 @@
+{
+  "slug": "wotw-heat-ray",
+  "title": "The Heat-Ray",
+  "series": "The War of the Worlds, Book One, Chapters V to IX",
+  "author": "H. G. Wells",
+  "source": "First book edition, 1898",
+  "work": "The War of the Worlds",
+  "formatVersion": 1,
+  "theme": {
+    "atmosphere": "embers",
+    "placeholder": "storm",
+    "colours": {
+      "bg": "#060606",
+      "bg2": "#151313",
+      "ink": "#ecebe6",
+      "muted": "#8d8a84",
+      "accent": "#c2281d",
+      "captionBg": "#ece6d6",
+      "captionInk": "#111010",
+      "captionEdge": "#111010",
+      "bubbleBg": "#f7f5ef",
+      "bubbleInk": "#0e0e0e",
+      "bubbleEdge": "#0e0e0e",
+      "panelBg": "#101010"
+    },
+    "fonts": {
+      "title": "Playfair Display SC",
+      "caption": "Old Standard TT",
+      "speech": "Old Standard TT",
+      "inscription": "Playfair Display SC",
+      "sfx": "Playfair Display SC"
+    },
+    "tagline": "An invisible, inevitable sword of heat",
+    "motif": "tripod"
+  },
+  "ambient": null,
+  "style": "Victorian engraving at dusk, lit by the Heat-Ray",
+  "artFolder": "source-art/wotw-heat-ray",
+  "episode": "0b",
+  "parts": [
+    {
+      "title": "I. The Heat-Ray",
+      "start": "p01"
+    },
+    {
+      "title": "II. The Chobham Road",
+      "start": "p09"
+    },
+    {
+      "title": "III. How I Reached Home",
+      "start": "p14"
+    },
+    {
+      "title": "IV. The Fighting Begins",
+      "start": "p21"
+    }
+  ],
+  "blurb": "A deputation walks out to the pit under a white flag, and the Martians answer with fire. The town does not believe it; the narrator talks himself calm over dinner. By the next evening his own hill is burning, and he is driving his wife to safety.",
+  "speakers": {
+    "narrator": "The narrator",
+    "stranger": "A neighbour",
+    "woman": "A woman",
+    "wife": "His wife",
+    "neighbour": "His neighbour",
+    "sapper": "A sapper",
+    "sapper2": "Another sapper",
+    "darkman": "A little dark sapper",
+    "landlord": "The landlord"
+  },
+  "voices": {
+    "narrator": "The narrator, remembering"
+  },
+  "refs": [
+    {
+      "id": "R1",
+      "name": "The narrator",
+      "file": "wotw-ref-narrator.png"
+    },
+    {
+      "id": "R4",
+      "name": "The horse and dog cart",
+      "file": "wotw-ref-dogcart.png"
+    },
+    {
+      "id": "R5",
+      "name": "The narrator's house",
+      "file": "wotw-ref-house.png"
+    },
+    {
+      "id": "R6",
+      "name": "Maybury Hill and the country",
+      "file": "wotw-ref-country.png"
+    },
+    {
+      "id": "R25",
+      "name": "The narrator's wife and his cousin",
+      "file": "wotw11-ref-wife.png"
+    },
+    {
+      "id": "R26",
+      "name": "Ogilvy, Henderson and Stent",
+      "file": "wotw0a-ref-astronomers.png"
+    },
+    {
+      "id": "R28",
+      "name": "The cylinder on Horsell Common",
+      "file": "wotw0a-ref-cylinder.png"
+    },
+    {
+      "id": "R29",
+      "name": "The Heat-Ray mirror over the pit",
+      "file": "wotw0b-ref-mirror.png"
+    }
+  ],
+  "panels": [
+    {
+      "id": "p01",
+      "beat": "Knee-deep in the heather",
+      "file": "wotw0b-p01.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R28"
+      ],
+      "see": "Sunset on the heath. The narrator stands alone knee-deep in heather among young pines and furze, hatless, staring at the heaped sand round the pit a hundred yards off. Far away to left and right, small knots of people stand watching too. Nothing moves at the pit.",
+      "shot": "Wide shot from behind and to one side of the narrator, the sand heaps dark against the low sun.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I remained standing knee-deep in the heather, staring at the mound that hid them. I was a battleground of fear and curiosity.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p02",
+      "beat": "A circular disk",
+      "file": "wotw0b-p02.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R28",
+        "R29"
+      ],
+      "see": "Above the heaped sand of the pit, against the bright sunset sky, a thin jointed metal rod is rising up, section by section, and on its top a round flat disk like a mirror spins with a wobbling motion. A moment before, a bunch of thin black whips flickered up beside it and vanished. Nothing else of the Martians shows.",
+      "shot": "Low shot from the heather, the sand heaps along the bottom, the thin mast and its disk standing up tall into the empty sky.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Once a leash of thin black whips, like the arms of an octopus, flashed across the sunset and was immediately withdrawn, and afterwards a thin rod rose up, joint by joint, bearing at its apex a circular disk that spun with a wobbling motion.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "What could be going on there?",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p03",
+      "beat": "Ugly brutes",
+      "file": "wotw0b-p03.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "The narrator stands beside a stranger, a neighbour of his: a middle-aged man in a bowler hat and a dark suit, white-faced, shaking his head, talking to nobody. The narrator turns to him, asking. Both are lit from the side by the low sun.",
+      "shot": "Medium two-shot, the stranger nearer, the narrator half turned to him.",
+      "light": "SUNSET",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "stranger",
+          "text": "What ugly brutes! Good God! What ugly brutes!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "He repeated this over and over again.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Did you see a man in the pit?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p04",
+      "beat": "The white flag",
+      "file": "wotw0b-p04.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28"
+      ],
+      "see": "Dusk on the heath. A thin, broken crescent of small black figures, in twos and threes, creeps in towards the pit from all sides, stopping and starting. Nearest the pit, a little black knot of men walks forward together, the leading man holding up a white flag on a pole.",
+      "shot": "Very wide shot from a low knoll, the figures tiny and black against the pale ground, the white flag the one bright spot.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Vertical black figures in twos and threes would advance, stop, watch, and advance again, spreading out as they did so in a thin irregular crescent that promised to enclose the pit in its attenuated horns.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "And then, within thirty yards of the pit, advancing from the direction of Horsell, I noted a little black knot of men, the foremost of whom was waving a white flag.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p05",
+      "beat": "The Deputation",
+      "file": "wotw0b-p05.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R26",
+        "R28"
+      ],
+      "see": "Closer on the little group walking towards the pit in the dusk: Ogilvy, Stent and Henderson among half a dozen others, in their hats and coats, walking slowly and carefully. Stent holds the white flag high and waves it from side to side. Ahead of them the dark mound of sand.",
+      "shot": "Medium shot from the side, the men in a short line, the flag above them.",
+      "light": "DUSK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This was the Deputation.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Flutter, flutter, went the flag, first to the right, then to the left.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p06",
+      "beat": "Three puffs of green",
+      "file": "wotw0b-p06.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28",
+        "R29"
+      ],
+      "see": "From the pit, three puffs of glowing greenish smoke burst one after another straight up into the still evening air. Beyond the pit, the little group with the white flag has stopped dead, a knot of small black upright shapes, their faces lit a pale green for a moment.",
+      "shot": "Wide shot from the narrator's distance, the green puffs rising tall in the centre, the tiny group beneath them.",
+      "light": "DUSK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Suddenly there was a flash of light, and a quantity of luminous greenish smoke came out of the pit in three distinct puffs, which drove up, one after the other, straight into the still air.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "As the green smoke arose, their faces flashed out pallid green, and faded again as it vanished.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p07",
+      "beat": "Turned to fire",
+      "file": "wotw0b-p07.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28",
+        "R29"
+      ],
+      "see": "A dark humped shape has risen out of the pit, the disk turning on its mast above it. Where the little group stood, a row of blinding white flashes leaps from figure to figure: the men are only tiny dark silhouettes inside the glare, too far off to make out. Behind them, others turn to run.",
+      "shot": "Very wide shot from far off, the humped shape and its disk on the left, the white flashes small and sharp on the right.",
+      "light": "DUSK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Slowly a humped shape rose out of the pit, and the ghost of a beam of light seemed to flicker out from it.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was as if each man were suddenly and momentarily turned to fire.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p08",
+      "beat": "The sword of heat",
+      "file": "wotw0b-p08.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "The narrator stands frozen in the heather, dazzled, one arm half raised. Across the heath towards him runs a curving line of sudden fire: pine trees burst into flame one after another and furze bushes flare up, and the dark ground between them smokes. The line has swept round to within a few yards of him.",
+      "shot": "Low shot from behind the narrator, the curve of fire sweeping from the far distance round towards his feet.",
+      "light": "DUSK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was sweeping round swiftly and steadily, this flaming death, this invisible, inevitable sword of heat.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Then it was as if an invisible yet intensely heated finger were drawn through the heather between me and the Martians, and all along a curving line beyond the sand pits the dark ground smoked and crackled.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p09",
+      "beat": "Void of men",
+      "file": "wotw0b-p09.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R28",
+        "R29"
+      ],
+      "see": "The heath after the Heat-Ray, in the last light. The rolling ground is almost black; pale sandy roads cross it. In the west the sky is still a pale, bright afterglow, and the pine tops and roofs of a village stand sharp and black against it. Over the pit only the thin mast and its wobbling disk show. Bushes and lone trees smoulder and glow here and there, and far off a row of houses sends up spires of flame. The narrator stands small and alone.",
+      "shot": "Very wide, still shot, most of the frame dark ground and pale sky.",
+      "light": "DUSK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was dark, and suddenly void of men.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The Martians and their appliances were altogether invisible, save for that thin mast upon which their restless mirror wobbled.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p10",
+      "beat": "Fear",
+      "file": "wotw0b-p10.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "The narrator stumbles running through dark heather, away from us, his face turned down, weeping, his hands up. He does not look back. Behind him on the skyline a few small fires glow.",
+      "shot": "Low shot from the heather, the narrator running away into the dark, the sky above him almost empty.",
+      "light": "DARK",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It came to me that I was upon this dark common, helpless, unprotected, and alone. Suddenly, like a thing falling upon me from without, came—fear.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I ran weeping silently as a child might do. Once I had turned, I did not dare to look back.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p11",
+      "beat": "Over their heads",
+      "file": "wotw0b-p11.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "Twilight on a road between high banks at the edge of the heath, packed with a crowd of townspeople out for an evening walk: young couples, shop folk, a mounted policeman. A low hummock of heathery sand lies between them and the heath. Just above their heads an unseen beam has passed: the tops of the beech trees along the road burst into flame, and at the corner the gable end of a brick house cracks and crumbles, its windows bursting.",
+      "shot": "Wide shot from the heath side, over the hummock, the crowd below the burning treetops and the breaking gable.",
+      "light": "DUSK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Only the fact that a hummock of heathery sand intercepted the lower part of the Heat-Ray saved them.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The beam swung close over their heads, lighting the tops of the beech trees that line the road, and splitting the bricks, smashing the windows, firing the window frames, and bringing down in crumbling ruin a portion of the gable of the house nearest the corner.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p12",
+      "beat": "They're coming!",
+      "file": "wotw0b-p12.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [],
+      "see": "Chaos in the road. Sparks and burning leaves drift down on the crowd. A mounted policeman gallops straight through them, his hands clasped over his head, his mouth open, his horse wild-eyed. In the foreground a young woman in a straw hat turns and shrieks.",
+      "shot": "Medium shot in the crowd, the horse rearing up behind the woman.",
+      "light": "DUSK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Sparks and burning twigs began to fall into the road, and single leaves like puffs of flame.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Suddenly a mounted policeman came galloping through the confusion with his hands clasped over his head, screaming.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "woman",
+          "text": "They're coming!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p13",
+      "beat": "Like a flock of sheep",
+      "file": "wotw0b-p13.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "The crowd seen from behind, pouring away down the road towards the town in the dark, pushing and shoving, a dense mass of hats and shoulders jamming where the road narrows between two high black banks. Behind them the treetops still burn.",
+      "shot": "Wide shot from high on the bank, looking down on the jam of people in the narrow road.",
+      "light": "DARK, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "They must have bolted as blindly as a flock of sheep.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Where the road grows narrow and black between the high banks the crowd jammed, and a desperate struggle occurred.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p14",
+      "beat": "By the wayside",
+      "file": "wotw0b-p14.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1"
+      ],
+      "see": "Night by a canal bridge near a gasworks: the hump of the brick bridge, the dark gasholders behind, electric lamps alight. The narrator sits up by the wayside at the foot of the bridge, hatless, his collar burst open, dazed, one hand to his head.",
+      "shot": "Low shot along the road, the narrator in the foreground, the bridge and the lamps behind him.",
+      "light": "GAS",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I staggered and fell by the wayside. That was near the bridge that crosses the canal by the gasworks. I fell and lay still.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My hat had gone, and my collar had burst away from its fastener.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p15",
+      "beat": "Clatter, clatter, clap, rap",
+      "file": "wotw0b-p15.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1"
+      ],
+      "see": "Night. Over a railway arch a train goes flying past: a billowing tumult of white smoke lit red by the engine's fire, and a long line of lighted carriage windows. Below, the narrator walks unsteadily over the bridge. A workman with a basket and a little boy pass him, the workman touching his cap good night.",
+      "shot": "Wide shot from the road, the train streaming across the top of the frame, the small figures below.",
+      "light": "GAS",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "Over the Maybury arch a train, a billowing tumult of white, firelit smoke, and a long caterpillar of lighted windows, went flying south—clatter, clatter, clap, rap, and it had gone.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "It was all so real and so familiar.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p16",
+      "beat": "What news from the common?",
+      "file": "wotw0b-p16.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "A row of pretty little gabled houses under a street lamp. At one garden gate stand two men and a woman in an apron, chatting. The narrator, hatless and dishevelled, has stopped at the gate, speaking urgently. The woman leans on the gate, amused; the men grin.",
+      "shot": "Medium shot across the gate, the narrator on the left, the three on the right.",
+      "light": "GAS",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "What news from the common?",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "woman",
+          "text": "People seem fair silly about the common. What's it all abart?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Haven't you heard of the men from Mars? the creatures from Mars?",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "woman",
+          "text": "Quite enough. Thenks.",
+          "box": {
+            "x": 49,
+            "y": 55,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 82
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p17",
+      "beat": "So haggard was I",
+      "file": "wotw0b-p17.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R25",
+        "R5"
+      ],
+      "see": "The narrator's dining room at night, lit by one lamp with a pink shade. A cold dinner lies untouched on the white cloth. The narrator sits at the table, haggard and dishevelled, a glass of wine in his hand, telling his story. His wife sits close beside him, young, pale, listening.",
+      "shot": "Wide shot across the dining table, the lamp between them.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I startled my wife at the doorway, so haggard was I.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "The dinner, which was a cold one, had already been served, and remained neglected on the table while I told my story.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p18",
+      "beat": "But the horror of them!",
+      "file": "wotw0b-p18.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R25"
+      ],
+      "see": "Close on the couple at the table. The narrator talks, hands open, trying to sound reassuring, but his eyes give him away. His wife has knitted her brows and laid her hand on his.",
+      "shot": "Close two-shot across the corner of the table, their hands together in the lamplight.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "They are the most sluggish things I ever saw crawl. They may keep the pit and kill people who come near them, but they cannot get out of it. But the horror of them!",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "wife",
+          "text": "Don't, dear!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "wife",
+          "text": "They may come here.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p19",
+      "beat": "A shell in the pit",
+      "file": "wotw0b-p19.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [
+        "R1",
+        "R25"
+      ],
+      "see": "The end of dinner. The narrator leans back in his chair, fingering his wineglass, confident again, a cigarette between his fingers. Across the table, under the pink lamp shade, his wife's anxious face looks up at him. The white cloth, the silver and the glass gleam in the lamplight.",
+      "shot": "Shot from the narrator's side of the table, the lamp and the wife's face beyond his raised glass.",
+      "light": "LAMP",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "A shell in the pit, if the worst comes to the worst will kill them all.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "My dear wife's sweet anxious face peering at me from under the pink lamp shade, the white cloth with its silver and glass table furniture, the crimson-purple wine in my glass, are photographically distinct.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p20",
+      "beat": "The dodo",
+      "file": "wotw0b-p20.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [],
+      "see": "A tropical island beach in the seventeenth century. In the foreground a plump dodo sits comfortably on its nest among the rocks, looking out to sea with complete self-assurance. Out in the bay a tall sailing ship lies at anchor, and a boatload of sailors rows towards the shore.",
+      "shot": "Wide shot from behind the dodo, the ship small in the bay beyond it.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "So some respectable dodo in the Mauritius might have lorded it in his nest, and discussed the arrival of that shipful of pitiless sailors in want of animal food. “We will peck them to death tomorrow, my dear.”",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I did not know it, but that was the last civilised dinner I was to eat for very many strange and terrible days.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p21",
+      "beat": "A poisoned dart",
+      "file": "wotw0b-p21.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R28",
+        "R29"
+      ],
+      "see": "Night over the heath, seen from far off. In the centre the dark mound of the pit. A puff of greenish-white smoke whirls up from it into the starlit sky. All round it the heath is black and silent, with a few bushes still burning. Far off along its edges, small lights in houses and a thin line of soldiers' campfires.",
+      "shot": "Very wide, high shot, the pit small at the centre, the sky full of stars.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In the centre, sticking into the skin of our old planet Earth like a poisoned dart, was this cylinder. But the poison was scarcely working yet.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "All night long the Martians were hammering and stirring, sleepless, indefatigable, at work upon the machines they were making ready, and ever and again a puff of greenish-white smoke whirled up to the starlit sky.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p22",
+      "beat": "The second cylinder",
+      "file": "wotw0b-p22.png",
+      "shape": "tall",
+      "aspect": "2:3",
+      "refs": [],
+      "see": "Midnight in a town road. A small crowd of people in the road turn and look up as a falling star streaks down out of the sky into a dark pine wood beyond the roofs, lighting the whole sky with a silent green brightness like summer lightning.",
+      "shot": "Low shot from among the crowd, the streak of light coming down through the tall frame.",
+      "light": "DARK, with GREEN",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "A few seconds after midnight the crowd in the Chertsey road, Woking, saw a star fall from heaven into the pine woods to the northwest.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "This was the second cylinder.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p23",
+      "beat": "A pretty penny",
+      "file": "wotw0b-p23.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R5"
+      ],
+      "see": "A bright, hot Saturday morning in the narrator's garden. Over the fence, his cheerful neighbour, a stout man in shirt sleeves and a straw hat, holds out a handful of strawberries to him and laughs, pointing with his other hand at a haze of smoke rising beyond the trees. The narrator takes the strawberries.",
+      "shot": "Wide two-shot across the fence, the gardens bright, the smoke haze on the skyline.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "neighbour",
+          "text": "They say that there's another of those blessed things fallen there—number two. But one's enough, surely.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "neighbour",
+          "text": "This lot'll cost the insurance people a pretty penny before everything's settled.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p24",
+      "beat": "Octopuses",
+      "file": "wotw0b-p24.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "Under a brick railway bridge, a group of sappers lounge and argue: men in small round caps, dirty red jackets unbuttoned over blue shirts, dark trousers and boots to the calf. One, a little dark man, smokes a pipe. The narrator stands among them, describing something with his hands.",
+      "shot": "Medium shot in the shade of the arch, the bright road beyond.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "sapper",
+          "text": "Crawl up under cover and rush 'em, say I.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "sapper2",
+          "text": "Get aht! What's cover against this 'ere 'eat? Sticks to cook yer!",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "darkman",
+          "text": "Octopuses, that's what I calls 'em. Talk about fishers of men—fighters of fish it is this time!",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p25",
+      "beat": "Tea in the summerhouse",
+      "file": "wotw0b-p25.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R25",
+        "R5",
+        "R6"
+      ],
+      "see": "Six in the evening. The narrator has leapt up from a tea table in a garden summerhouse and stands on the lawn; his wife stares behind him. Over the trees at the top of the hill, the treetops burst into smoky red flame, and a small church tower slides down into ruin. A piece of the narrator's own chimney is crashing down the roof tiles onto a flower bed.",
+      "shot": "Wide shot from the summerhouse, the couple in the foreground, the burning treetops and falling tower above the garden wall.",
+      "light": "DAY, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "About six in the evening, as I sat at tea with my wife in the summerhouse talking vigorously about the battle that was lowering upon us, I heard a muffled detonation from the common, and immediately after a gust of firing.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I saw the tops of the trees about the Oriental College burst into smoky red flame, and the tower of the little church beside it slide down into ruin.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p26",
+      "beat": "Leatherhead!",
+      "file": "wotw0b-p26.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1",
+        "R25",
+        "R6"
+      ],
+      "see": "In the road outside the house. The narrator grips his wife's arm and shouts. She looks back at him in terror. Down the hill, neighbours come out of their houses, staring, and a few hussars ride up under a railway bridge. Smoke drives across a sun that shows blood red through it.",
+      "shot": "Medium two-shot in the road, the hill falling away behind them.",
+      "light": "DAY, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "We can't possibly stay here.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "wife",
+          "text": "But where are we to go?",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "Leatherhead!",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p27",
+      "beat": "Two pounds",
+      "file": "wotw0b-p27.png",
+      "shape": "square",
+      "aspect": "1:1",
+      "refs": [
+        "R1"
+      ],
+      "see": "The bar of a country inn. The landlord, a broad man in shirt sleeves and apron, leans on the counter talking to a customer who stands with his back to us. The narrator, breathless, hatless, pushes in over the stranger's shoulder, holding up two fingers.",
+      "shot": "Medium shot over the bar, the landlord facing us.",
+      "light": "DAY",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "speech",
+          "speaker": "landlord",
+          "text": "I must have a pound, and I've no one to drive it.",
+          "box": {
+            "x": 5,
+            "y": 4,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 31
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "narrator",
+          "text": "I'll give you two.",
+          "box": {
+            "x": 49,
+            "y": 21,
+            "w": 46
+          },
+          "tail": {
+            "x": 77,
+            "y": 48
+          }
+        },
+        {
+          "type": "speech",
+          "speaker": "landlord",
+          "text": "Lord! what's the hurry? I'm selling my bit of a pig.",
+          "box": {
+            "x": 5,
+            "y": 38,
+            "w": 46
+          },
+          "tail": {
+            "x": 23,
+            "y": 65
+          }
+        }
+      ],
+      "media": null
+    },
+    {
+      "id": "p28",
+      "beat": "Down Maybury Hill",
+      "file": "wotw0b-p28.png",
+      "shape": "wide",
+      "aspect": "3:2",
+      "refs": [
+        "R1",
+        "R25",
+        "R4",
+        "R6"
+      ],
+      "see": "Early evening sun on a quiet country road between wheat fields. The dog cart spanks down the slope towards us, the narrator driving with the whip raised, his wife beside him holding her hat, a servant's box roped on behind. Behind them, over the crest of the hill they have just left, thick streamers of black smoke shot with threads of red fire drive up into the still air.",
+      "shot": "Wide shot from the road ahead, the cart coming towards us, the smoke towering over the hill behind.",
+      "light": "DAY, with FIRE",
+      "quietZone": "top",
+      "words": [
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "In another moment we were clear of the smoke and noise, and spanking down the opposite slope of Maybury Hill towards Old Woking.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        },
+        {
+          "type": "caption",
+          "voice": "narrator",
+          "text": "I slashed the horse with the whip, and gave him a loose rein until Woking and Send lay between us and that quivering tumult.",
+          "box": {
+            "band": "top",
+            "x": 3,
+            "w": 67
+          }
+        }
+      ],
+      "media": null
+    }
+  ]
+}
